@@ -161,6 +161,13 @@ body:has(.about-page) {
   margin: 0;
 }
 
+.about-overview__attribution {
+  margin-block: 1rem 0;
+  color: var(--about-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
 .about-overview__actions {
   display: flex;
   flex-wrap: wrap;
@@ -1470,6 +1477,14 @@ body:has(.about-page) .vocs_Layout_headerSpacer {
     grid-column: 1 / -1;
     grid-row: 2;
     justify-self: center;
+    text-align: center;
+  }
+
+  .about-overview__attribution {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: center;
+    margin-block: 0.25rem 0;
     text-align: center;
   }
 

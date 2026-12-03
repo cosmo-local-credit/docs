@@ -3,6 +3,8 @@ import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { literalStrongMarkers } from './heading_data.mjs'
+import { keepsPreviousSoftwareSource, softwareDocsRollout } from './software_reference_rollout.mjs'
+import { keepsPreviousPaperSource, paperReviewEntry, supersedesPaperSource, whitePaperRelease } from './white_paper_release.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const read = (path) => readFileSync(resolve(root, path), 'utf8')
@@ -30,6 +32,18 @@ for (const unit of report.units) {
 for (const [route, entry] of Object.entries(report.pages)) {
   const source = read(`docs/pages/${entry.source}`)
   const translated = read(`docs/pages/zh/${entry.source}`)
+  if (supersedesPaperSource(route, entry.sourceSha256)) {
+    assert.equal(hash(source), whitePaperRelease.source.routes[route].sha256, `${route}: new publication source changed`)
+    if (keepsPreviousPaperSource('zh', route)) {
+      assert.equal(hash(translated), entry.sha256, `${route}: pending publication changed`)
+    } else {
+      const current = paperReviewEntry('zh', route)
+      assert.ok(current, `${route}: new publication review missing`)
+      assert.equal(current.sha256, hash(translated), `${route}: new publication translation changed`)
+      assert.equal(current.sourceSha256, hash(source), `${route}: new publication English source changed`)
+    }
+    continue
+  }
   assert.equal(hash(source), entry.sourceSha256, `${route}: reviewed English source changed`)
   assert.equal(hash(translated), entry.sha256, `${route}: reviewed Chinese text changed`)
   assert.equal(entry.sourceSha256, rollout.source.routes[route].sha256, `${route}: approved source differs`)
@@ -48,9 +62,25 @@ for (const [route, entry] of Object.entries(report.pages)) {
 }
 const covered = new Set(Object.keys(report.pages))
 for (const [route, entry] of Object.entries(report.precedingReview.routes)) {
+  const current = paperReviewEntry('zh', route)
+  if (current && softwareDocsRollout.source.liveServiceRevision?.routes?.[route]) {
+    const source = manifest.pages[route].source
+    assert.equal(hash(read(`docs/pages/${source}`)), current.sourceSha256, `${route}: current reviewed English changed`)
+    assert.equal(hash(read(`docs/pages/zh/${source}`)), current.sha256, `${route}: current reviewed Chinese changed`)
+    assert.ok(softwareReview.followUpReviews?.some((review) =>
+      review.previousPages?.[route]?.sourceSha256 === entry.sourceSha256 &&
+      review.previousPages?.[route]?.sha256 === entry.sha256), `${route}: preceding review history missing`)
+    covered.add(route)
+    continue
+  }
   assert.deepEqual(entry, softwareReview.pages[route], `${route}: preceding review changed`)
   const source = manifest.pages[route].source
-  assert.equal(hash(read(`docs/pages/${source}`)), entry.sourceSha256, `${route}: preceding English source changed`)
+  if (keepsPreviousSoftwareSource('zh', route)) {
+    assert.equal(softwareDocsRollout.locales.zh.reviewedSources[route], entry.sourceSha256, `${route}: preceding reviewed source differs`)
+    assert.equal(manifest.pages[route].sourceSha256, entry.sourceSha256, `${route}: pending translation source changed`)
+  } else {
+    assert.equal(hash(read(`docs/pages/${source}`)), entry.sourceSha256, `${route}: preceding English source changed`)
+  }
   assert.equal(hash(read(`docs/pages/zh/${source}`)), entry.sha256, `${route}: preceding Chinese text changed`)
   covered.add(route)
 }

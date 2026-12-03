@@ -1,10 +1,12 @@
 # Itifaki
 
+Kuunganisha ahadi tayari kunawezekana katika **[CLC App inayofanya kazi](https://cosmolocal.credit)**, iliyoundwa na kuendeshwa na [Grassroots Economics Foundation](https://grassecon.org). Ukurasa huu unaeleza itifaki inayotumiwa na huduma hiyo.
+
 **Itifaki ya Kuunganisha Ahadi (CPP)** inaeleza jinsi Vikundi vinavyosimamiwa kwa kujitegemea huchagua Vocha, huchapisha sheria za ubadilishaji na kuwezesha ubadilishaji. Baadaye, Mmiliki hutumia Vocha kwa Mtoaji wake kupata bidhaa au huduma zilizoahidiwa. Hizi ni hatua tofauti, zenye wajibu tofauti.
 
 Tovuti hii inaeleza dhana hizo na jinsi ya kutumia CLC App. [Nyaraka za programu za CLC](https://software.cosmolocal.credit/) ndizo marejeo rasmi ya utekelezaji wa programu, mikataba, API, usakinishaji na uendeshaji. Kwa sasa zinapatikana kwa Kiingereza.
 
-Anza na [Dhana na msamiati](/sw/introduction/concepts) kwa maneno ya pamoja, au [Waraka Mweupe](/sw/white-paper) kwa muundo na mapendekezo mapana zaidi.
+Anza na [Dhana na msamiati](/sw/introduction/concepts) kwa istilahi zinazotumika pamoja. [Waraka Mweupe](/sw/white-paper) unaeleza huduma iliyopo na kutofautisha mapendekezo ya maendeleo ya baadaye.
 
 ## Mfumo wa utekelezaji
 

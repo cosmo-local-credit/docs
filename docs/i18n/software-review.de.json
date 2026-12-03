@@ -5,8 +5,8 @@
   "status": "review-complete",
   "pages": {
     "/protocol/overview": {
-      "sourceSha256": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
-      "sha256": "8962a182663d5dca528d7ebb6f2382fadaa9318f12c244af97bacde6b92b0be2"
+      "sourceSha256": "5f900a9eb40d766507cc6b6f10b6ad42c057f4e4a6eb2cd519d38ce5bac88c22",
+      "sha256": "a66906d2792fb7b2b33ceb5c426fb61c7edb98467ac58f83248eb152d984b857"
     },
     "/protocol/smart-contracts": {
       "sourceSha256": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
@@ -17,8 +17,8 @@
       "sha256": "d989ad8472333d53237360de54acbca5d61d7f80cf6edd88563b4257173b62e8"
     },
     "/introduction/getting-started": {
-      "sourceSha256": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
-      "sha256": "1b204188b3d934c20bdec5a1e19512d7e6b899a6b00f4abc2f785b5e01e4cbdc"
+      "sourceSha256": "ddfb5bf624f7c31362e31009241371b86e40d6c54f37f9961bd02af6b99e5a69",
+      "sha256": "087eaf16990e30b0986279095af194c533b5994cf2d0b532aab87e60276615a8"
     },
     "/introduction/concepts": {
       "sourceSha256": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
@@ -29,8 +29,8 @@
       "sha256": "2341333bb493fd16459cf56e7a5d12944326c5973b59c813681e4eff25f7dcbe"
     },
     "/governance/mechanics": {
-      "sourceSha256": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d",
-      "sha256": "5b3a56bde00e5c234d95ae97cee12bab7010cbbe0d5bc6083f67d82e8877b87c"
+      "sourceSha256": "5b38a59f40cc3bc73a2cb00665ca9e6690b10c53c37b3b205c85c8e345fdd7d6",
+      "sha256": "d3c1cfd0490b507bff13dfb219642719052a9576ff8bbf4277cca113588a13f4"
     }
   },
   "units": [
@@ -570,5 +570,26 @@
     "previousSourceSha256": "1aaee69ed09f2f939bb4a5ba1fc10fbb1f8222d73e8b345108aec5030a30bfa5",
     "sourceSha256": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
     "meaningReview": "Only the Privacy destination fragment changed. Link labels and normalized prose are byte-for-byte unchanged, so the recorded independent back-translation remains applicable. Destination verified against the corresponding legal-page heading; no legal source edited."
-  }
+  },
+  "followUpReviews": [
+    {
+      "date": "3 December 2026",
+      "report": "publication-review.de.json",
+      "scope": "Live-service and GEF attribution; final units were independently back-translated and reviewed.",
+      "previousPages": {
+        "/introduction/getting-started": {
+          "sourceSha256": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+          "sha256": "1b204188b3d934c20bdec5a1e19512d7e6b899a6b00f4abc2f785b5e01e4cbdc"
+        },
+        "/protocol/overview": {
+          "sourceSha256": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+          "sha256": "8962a182663d5dca528d7ebb6f2382fadaa9318f12c244af97bacde6b92b0be2"
+        },
+        "/governance/mechanics": {
+          "sourceSha256": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d",
+          "sha256": "5b3a56bde00e5c234d95ae97cee12bab7010cbbe0d5bc6083f67d82e8877b87c"
+        }
+      }
+    }
+  ]
 }

@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { keepsPreviousSoftwareSource, softwareDocsRollout } from './software_reference_rollout.mjs'
+import { keepsPreviousPaperSource } from './white_paper_release.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const locale = process.argv[2] ?? 'fr'
@@ -23,7 +24,7 @@ for (const [route, entry] of Object.entries(manifest.pages)) {
   const pendingEnglishReview = !softwareDocsRollout.source.routes[route] &&
     englishReviewRollout.locales[locale]?.status === 'pending' &&
     englishReviewRollout.source.routes[route]
-  if (!pendingEnglishReview && !keepsPreviousSoftwareSource(locale, route)) entry.sourceSha256 = sha256(english)
+  if (!pendingEnglishReview && !keepsPreviousSoftwareSource(locale, route) && !keepsPreviousPaperSource(locale, route)) entry.sourceSha256 = sha256(english)
   entry.locales[locale].sha256 = sha256(translated)
 }
 

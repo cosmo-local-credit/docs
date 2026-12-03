@@ -1,10 +1,12 @@
 # Protocole
 
+La mise en commun des engagements est déjà disponible dans **[CLC App](https://cosmolocal.credit), en service**, développée et exploitée par [Grassroots Economics Foundation](https://grassecon.org). Cette page explique le protocole sur lequel repose ce service.
+
 Le **Protocole de mise en commun des engagements (CPP)** décrit comment des Bassins gouvernés de façon indépendante sélectionnent des Bons d’échange, publient leurs règles et permettent les échanges. Le Détenteur utilise ensuite son Bon auprès de l’Émetteur pour obtenir les biens ou services promis. Ces étapes sont distinctes, tout comme les responsabilités qui les accompagnent.
 
 Ce site explique ces concepts et l’utilisation de la CLC App. La [documentation des logiciels CLC](https://software.cosmolocal.credit/) est la référence pour leur fonctionnement technique, les contrats, les API, le déploiement et l’exploitation. Elle est actuellement disponible en anglais.
 
-Consultez [Concepts et vocabulaire](/fr/introduction/concepts) pour les termes communs, ou le [Livre blanc](/fr/white-paper) pour la conception générale et les propositions.
+Consultez [Concepts et vocabulaire](/fr/introduction/concepts) pour les termes communs. Le [Livre blanc](/fr/white-paper) présente le service existant et distingue les propositions d’évolutions futures.
 
 ## Modèle de déploiement
 

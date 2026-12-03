@@ -46,19 +46,17 @@
     },
     "/introduction/getting-started": {
       "source": "introduction/getting-started.mdx",
-      "sourceSha256": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+      "sourceSha256": "ddfb5bf624f7c31362e31009241371b86e40d6c54f37f9961bd02af6b99e5a69",
       "locales": {
         "de": {
-          "sha256": "1b204188b3d934c20bdec5a1e19512d7e6b899a6b00f4abc2f785b5e01e4cbdc",
+          "sha256": "087eaf16990e30b0986279095af194c533b5994cf2d0b532aab87e60276615a8",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
             "units": 3,
-            "meanBackTranslationSimilarity": 0.7439,
             "lowConfidenceUnits": 0,
-            "report": "software-review.de.json",
-            "linkVerification": "24 November 2026; software-review.de.json"
+            "report": "publication-review.de.json"
           }
         }
       }
@@ -97,18 +95,17 @@
     },
     "/protocol/overview": {
       "source": "protocol/overview.md",
-      "sourceSha256": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+      "sourceSha256": "5f900a9eb40d766507cc6b6f10b6ad42c057f4e4a6eb2cd519d38ce5bac88c22",
       "locales": {
         "de": {
-          "sha256": "8962a182663d5dca528d7ebb6f2382fadaa9318f12c244af97bacde6b92b0be2",
+          "sha256": "a66906d2792fb7b2b33ceb5c426fb61c7edb98467ac58f83248eb152d984b857",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
-            "units": 18,
-            "meanBackTranslationSimilarity": 0.7798,
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 2,
             "lowConfidenceUnits": 0,
-            "report": "software-review.de.json"
+            "report": "publication-review.de.json"
           }
         }
       }
@@ -133,18 +130,17 @@
     },
     "/governance/mechanics": {
       "source": "governance/mechanics.md",
-      "sourceSha256": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d",
+      "sourceSha256": "5b38a59f40cc3bc73a2cb00665ca9e6690b10c53c37b3b205c85c8e345fdd7d6",
       "locales": {
         "de": {
-          "sha256": "5b3a56bde00e5c234d95ae97cee12bab7010cbbe0d5bc6083f67d82e8877b87c",
+          "sha256": "d3c1cfd0490b507bff13dfb219642719052a9576ff8bbf4277cca113588a13f4",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
-            "units": 2,
-            "meanBackTranslationSimilarity": 0.853,
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 4,
             "lowConfidenceUnits": 0,
-            "report": "software-review.de.json"
+            "report": "publication-review.de.json"
           }
         }
       }
@@ -249,14 +245,17 @@
     },
     "/white-paper/archive": {
       "source": "white-paper/archive.md",
-      "sourceSha256": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+      "sourceSha256": "9123854ea20fecf90aec473da5c40fb7e0ef134f4102fd7dfe93ea3592c6eeb5",
       "locales": {
         "de": {
-          "sha256": "948b69d2a51630d0d9aa0c62ea22ac5fd93af99b983c53fcfa806df94230da58",
+          "sha256": "fcd58dafb7bd9ce9d5e0ced7770e88f6694e8486a16ef9ca6455d84b73988de5",
           "review": {
-            "units": 9,
-            "meanBackTranslationSimilarity": 0.8012,
-            "unitsBelow0_35": 0
+            "status": "review-complete",
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 8,
+            "lowConfidenceUnits": 3,
+            "report": "publication-review.de.json"
           }
         }
       }
@@ -492,9 +491,12 @@
         "de": {
           "sha256": "51e231b443343043b4da5ed0c5b0b75efb0f5cabb32c5bb859a084c4c08687ec",
           "review": {
-            "units": 46,
-            "meanBackTranslationSimilarity": 0.5801,
-            "unitsBelow0_35": 10
+            "status": "review-complete",
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 0,
+            "lowConfidenceUnits": 0,
+            "report": "publication-review.de.json"
           }
         }
       }
@@ -515,28 +517,34 @@
     },
     "/white-paper/executive-summary": {
       "source": "white-paper/executive-summary.md",
-      "sourceSha256": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+      "sourceSha256": "75df97afdf533d1105d00b897c0d823efa8ec77de22f0b049610cddb3a20bb0d",
       "locales": {
         "de": {
-          "sha256": "4b793ad3853dfd55845baa6863237d52c5db23bdf7917e2b2b25fe01e5b9ef25",
+          "sha256": "6665da96d3d0749ee9e84eb895680d508de24e1d4e5847e9c31d0e9324908a8e",
           "review": {
-            "units": 35,
-            "meanBackTranslationSimilarity": 0.6774,
-            "unitsBelow0_35": 9
+            "status": "review-complete",
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 2,
+            "lowConfidenceUnits": 0,
+            "report": "publication-review.de.json"
           }
         }
       }
     },
     "/white-paper": {
       "source": "white-paper/index.mdx",
-      "sourceSha256": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+      "sourceSha256": "ed0766fe5c354bb42728d9dbd2542eeac6328d04a822ef3e781f6806df5cd23c",
       "locales": {
         "de": {
-          "sha256": "62c25a21718d62805692f1caed054c8a3acf2fcf9925785abfaface508055c1d",
+          "sha256": "dfd1c70e0cc41a61d6405d9b8bd84d4dafb30de43c562a9d4511a5bc1ae1c5a4",
           "review": {
-            "units": 115,
-            "meanBackTranslationSimilarity": 0.677,
-            "unitsBelow0_35": 21
+            "status": "review-complete",
+            "date": "3 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 7,
+            "lowConfidenceUnits": 0,
+            "report": "publication-review.de.json"
           }
         }
       }

@@ -14,11 +14,11 @@ L'émetteur devrait publier et tenir à jour:
 - l'offre, l'unité, la fourniture, la valeur déclarée et la capacité associées;
 - les lieux et les procédures de présentation;
 - le calendrier d'exécution et les éléments de preuve;
-- la date d'expiration, les frais, les taxes, les restrictions et les règles relatives à la modification des matériaux;
+- la date d’expiration, les frais, les taxes, les restrictions et les règles applicables aux modifications importantes ;
 - les plaintes, les substitutions, les remboursements ou autres recours ; et
 - la méthode de décharge permettant d'éviter la réutilisation après l'exécution.
 
-Un contrat symbolique n'établit pas ces termes ni ne prouve la performance.
+Un contrat de jeton ne définit pas ces conditions et ne prouve pas que l’engagement a été exécuté.
 
 ## **17.2 Divulgations de groupes**
 
@@ -27,18 +27,18 @@ Un Gestionnaire de Bassin devrait publier:
 - l'objectif du bassin et les décideurs responsables;
 - le propriétaire de `SwapPool`, l'administrateur de proxy, les contrôleurs de dépendance et les bénéficiaires de redevances;
 - les actifs admis et les règles de suspension ou de retrait;
-- les méthodes d'évaluation, les sources de cotation, les frais, les plafonds du solde symbolique, l'inventaire et les pouvoirs de retrait du propriétaire;
+- les méthodes d’évaluation, les sources de cotation, les frais, les plafonds de solde des jetons, l’inventaire et les pouvoirs de retrait du propriétaire ;
 - les droits de contribution et de sortie;
 - chaque réserve, garantie, garant, police d'assurance et règle de répartition des pertes ; et
 - processus de gouvernance, de mise à niveau, d'urgence, de plainte, de migration et de résiliation.
 
-La cotation n'est pas une approbation, une évaluation, une assurance ou une garantie de GEF.
+Le référencement ne constitue ni une approbation, ni une évaluation, ni une assurance, ni une garantie de GEF.
 
 ## **17.3 Actions et obligations**
 
 Un **swap de Bassin ordinaire** échange des actifs pris en charge selon une cotation affichée et des limites de transaction. Le sens du transfert d’actifs n’en fait ni un prêt, ni un remboursement, ni une utilisation auprès de l’émetteur, ni une exécution dans le monde réel.
 
-La **présentation pour utilisation ** retourne ou présente des unités de bon d’échange à un émetteur. L’** exécution ** correspond à la prestation promise par l’émetteur. La ** décharge ** enregistre les unités exécutées afin qu’elles ne puissent pas être réutilisées. L’action **« Redeem »** de l’application prépare actuellement un transfert vers le propriétaire du jeton ; ce transfert ne prouve pas à lui seul l’exécution.
+La **présentation pour utilisation** consiste à rendre ou à présenter des unités de bon à leur Émetteur. L’**exécution** désigne la prestation promise par l’Émetteur. La **décharge** enregistre les unités exécutées pour empêcher leur réutilisation. L’action **« Redeem »** de l’application prépare actuellement un transfert vers le propriétaire du jeton ; ce transfert ne prouve pas à lui seul l’exécution de la prestation.
 
 L’action **« Demander le retrait »** de l’Application soumet une demande du propriétaire à l’examen d’un administrateur. Le Bon d’échange ou le Bassin reste actif tant que la demande est en attente ; celle-ci peut être approuvée, rejetée ou annulée. Le retrait approuvé d’un Bon d’échange supprime sa fiche des usages actifs du catalogue sans supprimer les soldes, les contrats, l’historique, les créances ou les obligations. Le retrait approuvé d’un Bassin bloque les nouveaux échanges et dépôts tout en maintenant possibles les retraits disponibles. Aucune de ces actions ne constitue une destruction, une Exécution ou une Décharge.
 
@@ -48,6 +48,6 @@ Un prêt futur ou un autre produit de crédit nécessiterait des conditions comp
 
 Une limite, une réserve, une entrée dans le registre, une liste d'applications ou une transaction blockchain n'est pas automatiquement une garantie ou une police d'assurance. Toute protection doit identifier la partie responsable, l'événement couvert, le financement, le plafond, les exclusions, la durée, les éléments de preuve, le processus de réclamation et les conditions applicables.
 
-Les preuves de la chaîne publique peuvent montrer des adresses, des actifs, des montants, des horloges et des événements contractuels. Il ne prouve pas par lui-même l'identité, la capacité d'émetteur, l'exécution, l'exécution, la délibération en matière de gouvernance, la décharge juridique ou l'impact social.
+Les données d’une chaîne publique peuvent montrer des adresses, des actifs, des montants, des horodatages et des événements de contrat. Elles ne prouvent pas à elles seules l’identité, la capacité de l’Émetteur, l’exécution d’un engagement, sa satisfaction, les délibérations de gouvernance, la décharge juridique ou l’impact social.
 
 Les fonctionnalités peuvent être restreintes ou indisponibles en raison de la loi, des sanctions, de l'admissibilité, de l'état du contrat, de l'inventaire, des limites, de la sécurité, de la juridiction ou des services de tiers. Les émetteurs, Gestionnaires de Bassins, les fournisseurs et les participants restent responsables de la détermination et du respect de la législation applicable.

@@ -1,41 +1,49 @@
 # Libro Blanco de Cosmo-Local Credit
 
-> **Acerca de esta traducción.** Esta es una traducción del Libro Blanco v0.9 (White Paper v0.9). La fuente en inglés se publicó el 16 de noviembre de 2026. Esta traducción fue publicada el 17 de noviembre de 2026. El texto original es en inglés. <a data-english-source="true" href="/white-paper" hrefLang="en">Leer el texto original en inglés</a>.
+> **Acerca de esta traducción.** Esta es una traducción del Libro Blanco v1.00. El texto fuente en inglés se publicó el 3 de diciembre de 2026. Esta traducción se publicó el 3 de diciembre de 2026. El inglés es el idioma del texto fuente. <a data-english-source="true" href="/white-paper" hrefLang="en">Leer el texto original en inglés</a>.
 
-## Una red para la red de crédito, la coordinación de los compromisos y la financiación de una economía cosmo-local saludable
+## Una red para canalizar crédito, coordinar compromisos y financiar una economía cosmolocal saludable
 
-**Versión:** 0.9
+**Versión:** 1.00
 
-**Fecha:** 16 de noviembre de 2026
+**Fecha:** 3 de diciembre de 2026
 
 **Los autores:** William O. Ruddick y Mohamed Sohail
 
 **Contacto:** [info@grassecon.org](mailto:info@grassecon.org)
 
-**Descargar:** <a href="/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-es.pdf">Libro Blanco CLC v0.9 en español (PDF)</a>
+**Estado del servicio:** CLC App ya está en funcionamiento en [cosmolocal.credit](https://cosmolocal.credit). Las personas pueden crear Vales y Ofertas, publicar Necesidades e intercambiar Vales admitidos a través de Fondos de Compromisos.
+
+**Operador y responsable de la red:** [Grassroots Economics Foundation](https://grassecon.org) (GEF) desarrolla, mantiene y opera el servicio CLC abierto al público. Su supervisión de la red abarca el software compartido, los servicios de apoyo, las normas de la plataforma, la moderación de catálogos y la coordinación. Los Emisores siguen siendo responsables de las promesas de sus Vales y los Responsables de los Fondos, de sus Fondos y sus reglas publicadas.
+
+**Derechos de autor del software:** Grassroots Economics Foundation posee los derechos de autor del software original de CLC. Las licencias de los repositorios siguen siendo aplicables; el código y los materiales de terceros conservan sus respectivos derechos y licencias.
+
+**Descargar:** <a href="/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-es.pdf">Libro Blanco CLC v1.00 en español (PDF)</a>
 
 **Edición accesible:** Los capítulos HTML de esta sección constituyen la edición web accesible. El PDF descargable es un artefacto de publicación fijo y actualmente no está etiquetado para la navegación mediante tecnologías de asistencia.
 
 **Publicación:** Publicación pública en versión final. Este documento no es asesoramiento sobre inversiones y no constituye una oferta de venta ni una solicitud de compra de ningún tipo de valor o instrumento financiero. Las versiones posteriores pueden revisar los diseños descritos aquí.
 
-## Cómo leer este periódico
+## Cómo leer este documento
 
 Este documento combina cuatro tipos de material. El estatus se aplica en todas partes, incluso cuando un capítulo no lo repite.
 
 | El estado | Significado |
 | --- | --- |
-| **Corriente** | Comportamiento verificado en los contratos CLC App o en los contratos públicos Protocol v1.1.0. El [Referencia al protocolo](/es/protocol/overview) es la fuente factual de dichos contratos. |
+| **Actual** | Funcionamiento verificado en CLC App o en los contratos públicos de Protocol v1.1.0. La [referencia del protocolo](/es/protocol/overview) es la fuente factual sobre esos contratos. |
 | **Dependiente del despliegue** | Capacidad que sólo existe cuando un grupo, proveedor, jurisdicción, órgano de gobernanza o política publicada lo permita. |
-| **Histórica** | Evidencia o funcionalidad del servicio anterior Sarafu Network. No es la adopción o prueba actual de CLC que un usuario, activo, registro o obligación haya migrado. |
+| **Histórico** | Datos o funciones del anterior servicio Sarafu Network. No representan la adopción actual de CLC ni prueban que se haya transferido un usuario, activo, registro u obligación. |
 | **Proposición** | Un diseño, un modelo económico, un mecanismo de gobernanza o un elemento de la hoja de ruta que no se representa como implementado. |
 
 El Protocol v1.1.0 actual incluye la ejecución directa de `SwapPool`, la curaduría opcional, la valoración, los límites del saldo de tokens del Fondo, las comisiones del Fondo, una comisión adicional del protocolo y un `SwapRouter` Solidity que solo calcula cotizaciones. La CLC App y CLC Core en producción proporcionan descubrimiento de rutas en la misma cadena, cotizaciones en un bloque fijado, simulación, ejecución atómica de un lote firmado por la billetera a través de hasta tres Fondos y recibos agrupados. El enrutamiento HTLC o mediante depósito en garantía entre cadenas, el reequilibrio automático de Fondos, la compensación por lotes, el seguro compartido, el token de gobernanza CLC propuesto, el Fondo de Red CLC propuesto, los mecanismos de créditos de comisiones y los programas de liquidez de red son propuestas o dependen del despliegue.
 
 **Público previsto:** Constructores de Fondos y administradores, ingenieros de protocolos y auditores, financiadores de liquidez y mandatos, diseñadores de gobernanza y revisores legales o de cumplimiento.
 
-## Abstracto
+## Resumen
 
-Cosmo-Local Credit es una familia de productos construida en torno a **Protocolo de agrupación de compromisos (CPP)** CPP describe cómo Fondos de Compromisos, gobernada de forma independiente, puede gestionar los compromisos canjeables, publicar los métodos y límites de los tipos de cambio, mantener inventarios y permitir un intercambio responsable.
+**CLC App es un servicio existente y en funcionamiento**, desarrollado y operado por [Grassroots Economics Foundation](https://grassecon.org) en [cosmolocal.credit](https://cosmolocal.credit). Este documento explica ese servicio y distingue las propuestas para su desarrollo futuro. Las capacidades que dependen del despliegue solo se aplican cuando se cumplen las condiciones indicadas.
+
+Cosmo-Local Credit es una familia de productos basada en el **Protocolo de Agrupación de Compromisos (CPP)**. CPP describe cómo los Fondos de Compromisos con gobernanza independiente pueden seleccionar compromisos canjeables ante sus Emisores, publicar métodos de tipo de cambio y límites, mantener inventario y permitir intercambios con responsabilidades claras.
 
 Un **Fondo de Compromisos** es el acuerdo gobernado. Un `SwapPool` del actual **Protocol v1.1.0** es uno de sus componentes contractuales: una bóveda de tokens y un motor de intercambio directo. Una implementación puede conectar ese contrato a registros, cotizadores, límites del saldo de tokens del Fondo, políticas de comisiones y otros servicios.
 
@@ -45,9 +53,9 @@ Cosmo-local significa compartir estándares abiertos, software y conocimientos a
 
 GEF opera la CLC App en [cosmolocal.credit](https://cosmolocal.credit). Proporciona acceso a cuentas y billeteras, un catálogo público del Mercado e interfaces compatibles para tokens, vales, Ofertas, Wants, Fondos de Compromisos, transferencias, intercambios directos de Fondo e intercambios enrutados en el nivel de la aplicación. CLC Core proporciona descubrimiento de rutas, cotizaciones autorizadas, simulación de transacciones, coordinación de retransmisión, conciliación con la cadena y recibos agrupados. La disponibilidad depende de la interfaz, los contratos, el inventario, los límites y comisiones configurados, el tipo de billetera, el estado de la red, la elegibilidad, los proveedores, la jurisdicción y las condiciones publicadas por el emisor o el Fondo.
 
-El funcionamiento de la interfaz no hace que GEF sea un emisor, Responsable del Fondo, custodio, prestamista, prestatario, corredor, garante, redentor, asesor, asegurador o parte de las obligaciones entre los participantes. El uso de la aplicación se rige por el [Términos de servicio](/es/governance/terms).
+Operar la interfaz no convierte por sí solo a GEF en Emisor, Responsable del Fondo, custodio, prestamista, prestatario, intermediario, garante, responsable del canje ante el Emisor, asesor, aseguradora o parte de las obligaciones entre participantes. Los [Términos de servicio](/es/governance/terms) rigen el uso de la aplicación.
 
-Protocol v1.1.0 separa las funciones responsables del control técnico. Un propietario de Responsable del Fondo, `SwapPool`, administrador de proxy, controlador de dependencias, moderador de catálogo y destinatario de la tarifa pueden ser partes diferentes. Veamos . [Conceptos y vocabulario](/es/introduction/concepts) para la terminología compartida.
+Protocol v1.1.0 distingue las funciones responsables del control técnico. El Responsable del Fondo, el propietario de `SwapPool`, el administrador del proxy, quien controla una dependencia, el moderador del catálogo y el destinatario de las comisiones pueden ser partes distintas. Consulte [Conceptos y vocabulario](/es/introduction/concepts) para conocer la terminología común.
 
 ## El linaje histórico
 

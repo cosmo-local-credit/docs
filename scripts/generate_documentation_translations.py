@@ -2320,6 +2320,7 @@ def translate_segments(
     *,
     protect_names: bool = True,
     forward_beam_size: int = 4,
+    back_translate: bool = True,
 ) -> tuple[list[str], dict[str, object]]:
     protected_segments: list[tuple[list[str], list[Protected]]] = []
     flat_chunks: list[str] = []
@@ -2449,7 +2450,7 @@ def translate_segments(
         raise ValueError("Not every translated policy unit was reconstructed")
 
     # Verification is a separate full back-translation pass over every unit.
-    back_chunks = translator.translate_many(final_translated, locale, "en", beam_size=1)
+    back_chunks = translator.translate_many(final_translated, locale, "en", beam_size=1) if back_translate else [''] * len(final_translated)
     similarities = [
         SequenceMatcher(None, source.casefold(), back.casefold()).ratio()
         for source, back in strict_zip(segments, back_chunks)

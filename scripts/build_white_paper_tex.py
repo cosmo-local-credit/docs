@@ -8,6 +8,7 @@ import argparse
 import json
 import re
 from pathlib import Path
+from typing import TypedDict
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,8 +16,8 @@ PAGES_ROOT = ROOT / "docs" / "pages"
 PAGES = PAGES_ROOT / "white-paper"
 OUT_DIR = ROOT / "white-paper"
 OUT_TEX = OUT_DIR / "clc_white_paper.tex"
-ROUTING_ROLLOUT = json.loads(
-    (ROOT / "docs" / "i18n" / "routing-rollout.json").read_text(encoding="utf-8")
+PUBLICATION_RELEASE = json.loads(
+    (ROOT / "docs" / "i18n" / "white-paper-release.json").read_text(encoding="utf-8")
 )
 LOCALES = ["en", "ar", "zh", "zh-Hant", "dz", "de", "es", "fil", "fr", "hi", "it", "nl", "nl-BE", "pt", "sr", "uk", "sw"]
 POLYGLOSSIA_LANGUAGES = {
@@ -448,7 +449,13 @@ def convert_lines(lines: list[str], locale: str) -> list[str]:
     return out
 
 
-def extract_index(pages_dir: Path = PAGES) -> tuple[list[str], str, dict[str, str]]:
+class PublicationMetadata(TypedDict):
+    version: str
+    date: str
+    serviceContext: list[str]
+
+
+def extract_index(pages_dir: Path = PAGES) -> tuple[list[str], str, PublicationMetadata]:
     text = normalize_source((pages_dir / "index.mdx").read_text(encoding="utf-8"))
     lines = text.splitlines()
     version = ""
@@ -456,6 +463,7 @@ def extract_index(pages_dir: Path = PAGES) -> tuple[list[str], str, dict[str, st
     distribution = ""
     framing = ""
     audience = ""
+    service_context: list[str] = []
     abstract: list[str] = []
     body: list[str] = []
     in_abstract = False
@@ -467,6 +475,8 @@ def extract_index(pages_dir: Path = PAGES) -> tuple[list[str], str, dict[str, st
             version = stripped
         elif stripped.startswith("**Date:**"):
             publication_date = stripped
+        elif stripped.startswith(("**Service status:**", "**Operator and network steward:**", "**Software copyright:**")):
+            service_context.append(stripped)
         elif stripped.startswith("**Distribution:**"):
             distribution = stripped
         elif stripped.startswith("**Framing note:**"):
@@ -523,10 +533,11 @@ def extract_index(pages_dir: Path = PAGES) -> tuple[list[str], str, dict[str, st
     return front_lines, abstract_text, {
         "version": version_value,
         "date": date_value,
+        "serviceContext": service_context,
     }
 
 
-def english_preamble(abstract_text: str, version: str, publication_date: str) -> list[str]:
+def english_preamble(abstract_text: str, version: str, publication_date: str, service_context: list[str]) -> list[str]:
     return [
         r"\documentclass[11pt]{article}",
         "",
@@ -552,7 +563,8 @@ def english_preamble(abstract_text: str, version: str, publication_date: str) ->
         r"  linkcolor=blue,",
         r"  citecolor=blue,",
         r"  urlcolor=blue,",
-        r"  pdftitle={Cosmo-Local Credit (CLC) White Paper},",
+        rf"  pdftitle={{Cosmo-Local Credit (CLC) White Paper v{escape_text(version)}}},",
+        r"  pdflang={en},",
         r"  pdfauthor={William O. Ruddick and Mohamed Sohail}",
         r"}",
         "",
@@ -562,6 +574,8 @@ def english_preamble(abstract_text: str, version: str, publication_date: str) ->
         "",
         r"\begin{document}",
         r"\maketitle",
+        "",
+        *[r"\noindent " + render_inline(line) + "\n" for line in service_context],
         "",
         r"\begin{abstract}",
         abstract_text,
@@ -580,6 +594,7 @@ def localized_preamble(
     subtitle: str,
     version: str,
     translation_publication_date: str,
+    service_context: list[str],
 ) -> list[str]:
     language = POLYGLOSSIA_LANGUAGES[locale]
     language_setup = [
@@ -688,6 +703,7 @@ def localized_preamble(
         "",
         r"\begin{document}",
         r"\maketitle",
+        *[r"\noindent " + render_inline(line) + "\n" for line in service_context],
         *([r"\newpage"] if locale == "dz" else []),
         r"\tableofcontents",
         r"\newpage",
@@ -697,7 +713,7 @@ def localized_preamble(
     ]
 
 
-def localized_index(pages_dir: Path) -> tuple[list[str], str]:
+def localized_index(pages_dir: Path, locale: str) -> tuple[list[str], str, list[str]]:
     lines = normalize_source((pages_dir / "index.mdx").read_text(encoding="utf-8")).splitlines()
     subtitle = "A Network for Routing Credit, Coordinating Commitments, and Financing a Healthy Cosmo-Local Economy"
     output: list[str] = []
@@ -710,23 +726,33 @@ def localized_index(pages_dir: Path) -> tuple[list[str], str]:
             found_subtitle = True
             continue
         output.append(re.sub(r"^## ", "# ", line) if line.startswith("## ") else line)
-    return output, subtitle
+    context: list[str] = []
+    catalog = ROOT / "docs/i18n" / f"live-service.{locale}.json"
+    if PUBLICATION_RELEASE["locales"][locale]["version"] == PUBLICATION_RELEASE["source"]["version"]:
+        labels = json.loads(catalog.read_text())["publicationFields"].values()
+        for label in labels:
+            line = next((line for line in lines if line.startswith(f"**{label}:**")), None)
+            if line is None:
+                raise ValueError(f"{locale}: missing published service metadata {label}")
+            context.append(line)
+    return output, subtitle, context
 
 
 def build(locale: str = "en") -> str:
     if locale == "en":
         front_lines, abstract_text, meta = extract_index()
-        out = english_preamble(abstract_text, meta["version"], meta["date"])
+        out = english_preamble(abstract_text, meta["version"], meta["date"], meta["serviceContext"])
         pages_dir = PAGES
     else:
         pages_dir = PAGES_ROOT / locale / "white-paper"
-        front_lines, subtitle = localized_index(pages_dir)
-        release = ROUTING_ROLLOUT["locales"][locale]
+        front_lines, subtitle, service_context = localized_index(pages_dir, locale)
+        release = PUBLICATION_RELEASE["locales"][locale]
         out = localized_preamble(
             locale,
             subtitle,
-            release["whitePaperVersion"],
+            release["version"],
             release["translationPublicationDate"],
+            service_context,
         )
     out.extend(convert_lines(front_lines, locale))
     for filename in ORDER:
@@ -743,7 +769,7 @@ def main() -> None:
     parser.add_argument("--locale", choices=LOCALES)
     args = parser.parse_args()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    locales = LOCALES if args.all else [args.locale or "en"]
+    locales = [locale for locale in LOCALES if PUBLICATION_RELEASE["locales"][locale]["status"] == "current"] if args.all else [args.locale or "en"]
     for locale in locales:
         output = OUT_TEX if locale == "en" else OUT_DIR / f"clc_white_paper_{locale}.tex"
         output.write_text(build(locale), encoding="utf-8")

@@ -18,13 +18,13 @@ PUBLIC_DIR = ROOT / "docs/public/white-paper"
 BUILD_ROOT = TEX_DIR / "build"
 TEX_CACHE = BUILD_ROOT / ".texlive-cache"
 LOCALES = ["en", "ar", "zh", "zh-Hant", "dz", "de", "es", "fil", "fr", "hi", "it", "nl", "nl-BE", "pt", "sr", "uk", "sw"]
-ROUTING_ROLLOUT = json.loads(
-    (ROOT / "docs" / "i18n" / "routing-rollout.json").read_text(encoding="utf-8")
+PUBLICATION_RELEASE = json.loads(
+    (ROOT / "docs" / "i18n" / "white-paper-release.json").read_text(encoding="utf-8")
 )
 
 
 def source_date_epoch(locale: str) -> str:
-    value = ROUTING_ROLLOUT["locales"][locale]["translationPublicationDate"]
+    value = PUBLICATION_RELEASE["locales"][locale]["translationPublicationDate"]
     parsed = datetime.strptime(value, "%d %B %Y").replace(
         hour=12,
         tzinfo=timezone.utc,
@@ -33,6 +33,8 @@ def source_date_epoch(locale: str) -> str:
 
 
 def compile_pdf(locale: str) -> None:
+    if PUBLICATION_RELEASE["locales"][locale]["status"] != "current":
+        raise RuntimeError(f"{locale}: do not overwrite a prior PDF while its new edition is pending")
     stem = "clc_white_paper" if locale == "en" else f"clc_white_paper_{locale}"
     source = TEX_DIR / f"{stem}.tex"
     build_dir = BUILD_ROOT if locale == "en" else BUILD_ROOT / locale
@@ -62,7 +64,8 @@ def compile_pdf(locale: str) -> None:
 
     built = build_dir / f"{stem}.pdf"
     suffix = "" if locale == "en" else f"-{locale}"
-    version = ROUTING_ROLLOUT["locales"][locale]["whitePaperVersion"].removeprefix("0.")
+    version = PUBLICATION_RELEASE["locales"][locale]["version"]
+    version = version.removeprefix("0.")
     published = PUBLIC_DIR / f"Cosmo-Local-Credit-CLC-White-Paper-v{version}{suffix}.pdf"
     shutil.copyfile(built, published)
     if built.read_bytes() != published.read_bytes():
@@ -75,7 +78,7 @@ def main() -> None:
     parser.add_argument("--locale", choices=LOCALES)
     args = parser.parse_args()
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
-    locales = [args.locale] if args.locale else LOCALES
+    locales = [args.locale] if args.locale else [locale for locale in LOCALES if PUBLICATION_RELEASE["locales"][locale]["status"] == "current"]
     for locale in locales:
         compile_pdf(locale)
 

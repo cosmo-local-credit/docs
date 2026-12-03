@@ -1,10 +1,14 @@
 # Governance mechanics
 
-Governance in Cosmo-Local Credit (CLC) is divided among distinct roles rather than assigned to one universal authority. This page describes governance options for CLC-compatible networks; it does not prescribe a single legal form, voting system, or organization.
+[Grassroots Economics Foundation](https://grassecon.org) (**GEF**) builds, maintains and operates the **live [CLC App](https://cosmolocal.credit)** and provides network-level oversight and stewardship for this public service. Its operational role covers shared software, supporting services, platform standards, catalog moderation and coordination.
 
-Grassroots Economics Foundation (GEF) operates the public progressive web app at `cosmolocal.credit` and its supporting services. In that role, GEF may maintain interfaces and catalogs, apply minimum listing or safety standards, moderate content, restrict App features, and coordinate technical operations. Unless it expressly accepts another role for a particular arrangement, GEF is not the Issuer of a user-created Voucher, the Steward of a user-created Pool, a guarantor, insurer, custodian, lender, borrower, redeemer, or party to a user-to-user transaction.
+That oversight sits alongside local responsibility: Issuers are accountable for their Voucher promises, and Pool Stewards for their Pools and published rules. Compatible networks and independently governed Pools can use different legal forms, voting systems and accountable organizations.
+
+GEF may apply minimum listing or safety standards, moderate content, restrict App features and coordinate technical operations. Unless it expressly accepts another role for a particular arrangement, GEF is not the Issuer of a user-created Voucher, the Steward of a user-created Pool, a guarantor, insurer, custodian, lender, borrower, redeemer, or party to a user-to-user transaction.
 
 The [Terms of Service](/governance/terms) govern use of the public App and explain these responsibilities in detail.
+
+**Software copyright.** Grassroots Economics Foundation holds copyright in the original CLC software. The CLC App source is published under [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). Third-party code and materials retain their respective rights and licences. Software copyright, platform operation and control of an individual Pool are distinct responsibilities.
 
 [Concepts and vocabulary](/introduction/concepts) maps these public roles to contract ownership, proxy administration, dependency control, catalog moderation, and fee receipt.
 

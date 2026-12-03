@@ -1,0 +1,502 @@
+{
+  "source": {
+    "version": "1.00",
+    "publicationDate": "3 December 2026",
+    "previousVersion": "0.9",
+    "previousPublicationDate": "16 November 2026",
+    "baselineCommit": "1a55c1b5dfcd635acc2a5491d316eb3945b97607",
+    "routes": {
+      "/white-paper": {
+        "source": "white-paper/index.mdx",
+        "sha256": "ed0766fe5c354bb42728d9dbd2542eeac6328d04a822ef3e781f6806df5cd23c"
+      },
+      "/white-paper/executive-summary": {
+        "source": "white-paper/executive-summary.md",
+        "sha256": "75df97afdf533d1105d00b897c0d823efa8ec77de22f0b049610cddb3a20bb0d"
+      },
+      "/white-paper/archive": {
+        "source": "white-paper/archive.md",
+        "sha256": "9123854ea20fecf90aec473da5c40fb7e0ef134f4102fd7dfe93ea3592c6eeb5"
+      },
+      "/white-paper/chapter-17-legal-compliance-note": {
+        "source": "white-paper/chapter-17-legal-compliance-note.md",
+        "sha256": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      }
+    },
+    "previousRoutes": {
+      "/white-paper": {
+        "source": "white-paper/index.mdx",
+        "sha256": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69"
+      },
+      "/white-paper/executive-summary": {
+        "source": "white-paper/executive-summary.md",
+        "sha256": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f"
+      },
+      "/white-paper/archive": {
+        "source": "white-paper/archive.md",
+        "sha256": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef"
+      },
+      "/white-paper/chapter-17-legal-compliance-note": {
+        "source": "white-paper/chapter-17-legal-compliance-note.md",
+        "sha256": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      }
+    },
+    "previousPdfSha256": {
+      "Cosmo-Local-Credit-CLC-White-Paper-v9.pdf": "2ec5fd34c1dea4da17aba0e9b93ca7634e44bef4db768f2d2597fc7b10db8816",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-fr.pdf": "243ce6442bc70ed8d6ed06537ac52e639edf80724286b1410d9a0835bd7702a6",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-es.pdf": "6cbada30de6996af3572237bea7e897603c24ff890ac39774e6148bf860ed550",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-pt.pdf": "75f65211102b7d4cc14d49e3b6874ce8bf807dcb6e7e3689715f9fc4c709c2e6",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-it.pdf": "4c35bca325c16ef77ec4a8ea6525036fa23b6e8bf3b095fba1d6a794da88b8aa",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-sw.pdf": "0b0125c7d1976041ac08a45fbbd64e597e66e15c1252dbbab3d709afedc7cc94",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-de.pdf": "ec7ba70a2b3377de934761d89da68701c71e69f008c91d81a8a8d35946d51151",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-uk.pdf": "572d9253618de5cf40504f92519a565ab264428aa485d84d19516eb3883bc0b8",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-sr.pdf": "3178295896e4a62c0b7a4b046f2ef91263f4aaccddeb5a0ac70979b1ab5db4dc",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-ar.pdf": "e816e44f9e4dadbb71e30fa562652fbd834f546af0bd8676650f20a763d701b1",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-dz.pdf": "89d24f2b07c1556963448b9c5b11325099faa816ea4851adc10b83b6b9fabd79",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-nl.pdf": "7e2351b6e670e4d003414be0e2cfe78714ec2895ec4728a2de1f6b3ce9c3feea",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-hi.pdf": "6ff158f86d925cc696fe278a8b55aa1b7c9d7b417e1e1d6e344dcc6a9fbe9d9d",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-zh.pdf": "dd54f905e1b9b7e83e58d0a11e62dadd44b8781672c6ea652aae965f71877f27",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-zh-Hant.pdf": "39b2e373188c42dbe58579c2159e4f1c21a702829cc7d8bba714325fe68e9554",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-fil.pdf": "5915c64b41934869fe705c3c20c81c9c58b485192dbb6d269a972a746a527e91",
+      "Cosmo-Local-Credit-CLC-White-Paper-v9-nl-BE.pdf": "a039d12bda30391dd20a6c6e1795c608c66d5fcabe6f851279b970502f1cd9db"
+    },
+    "scope": "Live CLC service, GEF operator/original-software copyright/public-network stewardship, and explicit current/proposed boundaries. No change to approved legal texts or new capability claims.",
+    "allPaperSources": {
+      "/white-paper/appendix-a-math-box": {
+        "source": "white-paper/appendix-a-math-box.md",
+        "sha256": "935a5a4be1b1526890e3a6e6539084fc21c5640f697d2ad8190d55fff6eec9b8"
+      },
+      "/white-paper/appendix-b-fee-waterfall": {
+        "source": "white-paper/appendix-b-fee-waterfall.md",
+        "sha256": "83ac7abed09168a05e90a4189a6e5d41d130b55e38b2ee6d9cf9535303ddb365"
+      },
+      "/white-paper/appendix-c-kpi-definitions": {
+        "source": "white-paper/appendix-c-kpi-definitions.md",
+        "sha256": "b28e628c52bbe30a8a1d459b15c3757f26bd1653d605f759a32af9becd4c6855"
+      },
+      "/white-paper/appendix-d-launch-parameters": {
+        "source": "white-paper/appendix-d-launch-parameters.md",
+        "sha256": "11f898b7db644757ce7d4d779bb6f4536facc11b4881b60800ec0f612619c9e6"
+      },
+      "/white-paper/appendix-e-worked-example": {
+        "source": "white-paper/appendix-e-worked-example.md",
+        "sha256": "a0b0679362195553716cca5784feb70098632672abb7e5aaa5c5193e5a6e56db"
+      },
+      "/white-paper/appendix-f-dataroom-checklist": {
+        "source": "white-paper/appendix-f-dataroom-checklist.md",
+        "sha256": "f62429e945da0c41cf7199cae344940333505b53b40bad329bbc97e11eac806c"
+      },
+      "/white-paper/archive": {
+        "source": "white-paper/archive.md",
+        "sha256": "9123854ea20fecf90aec473da5c40fb7e0ef134f4102fd7dfe93ea3592c6eeb5"
+      },
+      "/white-paper/chapter-01-commitment-pooling-protocol-cpp-the-core-primitive": {
+        "source": "white-paper/chapter-01-commitment-pooling-protocol-cpp-the-core-primitive.md",
+        "sha256": "a815bc9a08df876dad41e83806082f1bc92e2679603e9fed72d80bcd2c01455e"
+      },
+      "/white-paper/chapter-02-the-accounting-shift-from-assets-to-trust": {
+        "source": "white-paper/chapter-02-the-accounting-shift-from-assets-to-trust.md",
+        "sha256": "9e545da5c588476892b0e88b329409eccd6e9f21197241c358fc1f7a64adb93d"
+      },
+      "/white-paper/chapter-03-velocity-of-settlement-why-liquidity-providers-should-care": {
+        "source": "white-paper/chapter-03-velocity-of-settlement-why-liquidity-providers-should-care.md",
+        "sha256": "7f4c1f3004c414956cbeea9dd2131a11913e0dc6e412164873ab28789682b902"
+      },
+      "/white-paper/chapter-04-reusable-forward-style-collateral": {
+        "source": "white-paper/chapter-04-reusable-forward-style-collateral.md",
+        "sha256": "7768b979e2e9a3a5e262717d13bc7f454c947135338f66d52e2a210a86a45b13"
+      },
+      "/white-paper/chapter-05-from-isolated-pools-to-a-federated-network": {
+        "source": "white-paper/chapter-05-from-isolated-pools-to-a-federated-network.md",
+        "sha256": "0c3f4f49671c9113d78630b9a80ec96ddb8282016233b8cd75a106b52cf6999c"
+      },
+      "/white-paper/chapter-06-the-missing-piece-network-level-liquidity-governance": {
+        "source": "white-paper/chapter-06-the-missing-piece-network-level-liquidity-governance.md",
+        "sha256": "af4160cd803571f3861274658608ad2a0a88f7214b70f2906718664f744dfc83"
+      },
+      "/white-paper/chapter-07-clc-stewardship-and-the-clc-token": {
+        "source": "white-paper/chapter-07-clc-stewardship-and-the-clc-token.md",
+        "sha256": "1664448c4ea12b14fdc9d8de3e069b8fcf715fede1d5dfdbd19765adb37c6bc1"
+      },
+      "/white-paper/chapter-08-technical-scope-growth": {
+        "source": "white-paper/chapter-08-technical-scope-growth.md",
+        "sha256": "aa80d2c089f1b2f0d4f39d2326d864fea93c84e54c60acb7acfc862bbd6e2571"
+      },
+      "/white-paper/chapter-09-economics-for-lps": {
+        "source": "white-paper/chapter-09-economics-for-lps.md",
+        "sha256": "df0eb5a143e2730445af5d96876130e45ceccef8c1b53f5b3e9fc7dfe897063e"
+      },
+      "/white-paper/chapter-10-comprehensive-risk-framework": {
+        "source": "white-paper/chapter-10-comprehensive-risk-framework.md",
+        "sha256": "8ec96bd0d796be30346db967e222c465fbd98a05badd7370352465568b9439b5"
+      },
+      "/white-paper/chapter-11-governance-mechanics": {
+        "source": "white-paper/chapter-11-governance-mechanics.md",
+        "sha256": "b1ef1b60030b39462f6a6de0679b17859388dc9baa661c401e5b5111fa0ea3c5"
+      },
+      "/white-paper/chapter-12-lp-term-sheet-non-binding-outline": {
+        "source": "white-paper/chapter-12-lp-term-sheet-non-binding-outline.md",
+        "sha256": "a9a2d169a0a7664b1a16ca78179e349e7e224cac5af1822dc905397f023f902d"
+      },
+      "/white-paper/chapter-13-jargon-plain-language-glossary": {
+        "source": "white-paper/chapter-13-jargon-plain-language-glossary.md",
+        "sha256": "3b271fae0454af04875aa3133df05ae9cd3b1a9d8420bff65caa6fcb2e64db79"
+      },
+      "/white-paper/chapter-14-kpis-health-indicators": {
+        "source": "white-paper/chapter-14-kpis-health-indicators.md",
+        "sha256": "ecce9dbdc05131184c384a139db958732bdcf61bbf70247a378a0f437e6dafa8"
+      },
+      "/white-paper/chapter-15-roadmap-indicative": {
+        "source": "white-paper/chapter-15-roadmap-indicative.md",
+        "sha256": "9a249102dae1b56e6ab1691d4d03396d401271273600269bb33e704359113517"
+      },
+      "/white-paper/chapter-16-values-evaluation-template-for-listings-liquidity-mandates": {
+        "source": "white-paper/chapter-16-values-evaluation-template-for-listings-liquidity-mandates.md",
+        "sha256": "c63fccd27eb18f7b225940b68d4d9e88d3d9c86a8afbb0b7675b12dfb2c164fa"
+      },
+      "/white-paper/chapter-17-legal-compliance-note": {
+        "source": "white-paper/chapter-17-legal-compliance-note.md",
+        "sha256": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "/white-paper/chapter-18-conclusion": {
+        "source": "white-paper/chapter-18-conclusion.md",
+        "sha256": "f9a90d11dc1505873a7ff0ef8a4f60dd76ef192095906faf2606900fcf405c75"
+      },
+      "/white-paper/executive-summary": {
+        "source": "white-paper/executive-summary.md",
+        "sha256": "75df97afdf533d1105d00b897c0d823efa8ec77de22f0b049610cddb3a20bb0d"
+      },
+      "/white-paper": {
+        "source": "white-paper/index.mdx",
+        "sha256": "ed0766fe5c354bb42728d9dbd2542eeac6328d04a822ef3e781f6806df5cd23c"
+      }
+    },
+    "previousTexSha256": {
+      "clc_white_paper_pt.tex": "054738b34620230394aea21d980976823f440883133f898534e0a397ca2af78d",
+      "clc_white_paper_es.tex": "17ebd9016934260012eb48187816aee074db68fc0bd16fd809a0dbb0ca924b69",
+      "clc_white_paper.tex": "cc0e9969450228f4047b08a2d50c81387be102983e98b07e1ca8cc2d4c9ce2e6",
+      "clc_white_paper_hi.tex": "2db633fc46ba8c8559ee5edcd72c3eb587ac98523e098ddb04e17ba7fd5b9d79",
+      "clc_white_paper_fil.tex": "771bfd000e74fe35973069caed25a8171237755e387605b934131d47ed74cbb2",
+      "clc_white_paper_uk.tex": "2195450c8d4afbad6ff1e2f03561cd93d315400341d6e1789f3129b71245699e",
+      "clc_white_paper_zh-Hant.tex": "1711992610e48ad803dad9b4ef17e417332cfaab7d06905ff4fdd315ac0fde30",
+      "clc_white_paper_de.tex": "8aada27da78d88e2d6bde9134f98cdb893f3017a2c3041352d7eef9d97165cba",
+      "clc_white_paper_dz.tex": "7247fb432b577d56bb63a116dd5b7dd4bc9133574b190bb033eaae8c05d04cf8",
+      "clc_white_paper_sw.tex": "28dc3ad5e07d3f00d823e824542e528e3e77f254bdebef7df5716680a8389db0",
+      "clc_white_paper_zh.tex": "fa0be0fde867740c474e7bbfd856611091347f103a7a0b3dbe66b8c98a33072d",
+      "clc_white_paper_nl-BE.tex": "cca3e5c6e653ef5d57f3fb5dce9feab43a6f5da2ea0a794f256e325618dd49c8",
+      "clc_white_paper_sr.tex": "16be516e8d4a9d2c74214cab2272666a86d14d874d0ee5e4bdc48368773aff65",
+      "clc_white_paper_fr.tex": "997fc478fc598cecb463bc3445f9d1c235ea715dace56f343bc5ba40967a712c",
+      "clc_white_paper_nl.tex": "9465189c28430dcb1b7d28b9d6e88e938b3371728e09bb1d36c87debdb178eab",
+      "clc_white_paper_ar.tex": "0ecd38ab00d8c650e070b029bc10fc41552c1eebd7738cfb2caf612faf2070b0",
+      "clc_white_paper_it.tex": "c678c8419a3c7fdfc6068400ba78218f420cbb495ac97c3ba830d6a51d6a2364"
+    }
+  },
+  "locales": {
+    "en": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {},
+      "reviewedTargets": {},
+      "reviewReport": "publication-review.en.json"
+    },
+    "fr": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "7401308f2358ebd10fc40ae16bebc4e91daf4ed5426d87689aee55b8152d5936",
+        "/white-paper/executive-summary": "a3930a20b46a5f5c403dd1095ca843805e936d699ed65fd7a3c0574137b3c7a4",
+        "/white-paper/archive": "0d2fb033bd64d680b0df277dc3ff710eb1adbb0c8b280992a9586354f1852108",
+        "/white-paper/chapter-17-legal-compliance-note": "55bbeb1719a07882ccf8e3c60c67ed90ccc2fcc35c37686ac2206e521795e726"
+      },
+      "reviewReport": "publication-review.fr.json"
+    },
+    "es": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "f23192b799e3549ed36dc6db2320126d883a64a4e205231c93859e2b2d4daad9",
+        "/white-paper/executive-summary": "d44983c23e009f3348469f1a185bffa5580718402a2d52a5f6206dd82fea7181",
+        "/white-paper/archive": "4178d0f63d27c86cf3c0881f36e2bafc180040d9fea85407febfd14fae363647",
+        "/white-paper/chapter-17-legal-compliance-note": "8a15c3ae2e5ea233fb7c5d927f9017c0605f9b48c837eb7bed9f5d765ac5c7a6"
+      },
+      "reviewReport": "publication-review.es.json"
+    },
+    "pt": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "2c34ab99a46c76340cf85a61a7a3059ce3adbacd69f14becc90ec275ed17e63d",
+        "/white-paper/executive-summary": "cf6c93c1acea44c278750cb8dad30c255c7bd489a236d6bad1f138ae61abb1f4",
+        "/white-paper/archive": "01341de21b785b358b94dc77ab02f28fb7d5a6682909d1da9d5acdf7c9c07970",
+        "/white-paper/chapter-17-legal-compliance-note": "dc518a2ad7332bf2584f9b1d4472951c8fa1a1c9d466179363705e5c120b3f95"
+      },
+      "reviewReport": "publication-review.pt.json"
+    },
+    "it": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "88b45add547ff82f7d22deead1859388b93959be86444a53938a8b6dbfbf712b",
+        "/white-paper/executive-summary": "38bf89ecef6b0bbcf16b21936825c77fde9b6466d865024c785afe9c0ebe86d3",
+        "/white-paper/archive": "3508755ca72625a1e945a82110b617588d8a7ba6188d12649ea32d47ed9ebd6c",
+        "/white-paper/chapter-17-legal-compliance-note": "5c7f4963d52a096056e9985165c146dafecabc44c2633030a39788394911a93b"
+      },
+      "reviewReport": "publication-review.it.json"
+    },
+    "sw": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "92ea3256922249123ddeb2b428858155b53c9dbd244a4bd6bb2228043d57df14",
+        "/white-paper/executive-summary": "2391bffbb0bc0181f017ad1bb8d9e398bb58b78180a178f8ed736cf79c4d0ee6",
+        "/white-paper/archive": "0fa82e13264a878f56300021719f50c8c604bd0bd799c0e5a9e5aa0e868710eb",
+        "/white-paper/chapter-17-legal-compliance-note": "adc4f516861bb8310ed3849bad55eb1856df78c010b93b27ae4ab8dc58db26de"
+      },
+      "reviewReport": "publication-review.sw.json"
+    },
+    "de": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "62c25a21718d62805692f1caed054c8a3acf2fcf9925785abfaface508055c1d",
+        "/white-paper/executive-summary": "4b793ad3853dfd55845baa6863237d52c5db23bdf7917e2b2b25fe01e5b9ef25",
+        "/white-paper/archive": "948b69d2a51630d0d9aa0c62ea22ac5fd93af99b983c53fcfa806df94230da58",
+        "/white-paper/chapter-17-legal-compliance-note": "51e231b443343043b4da5ed0c5b0b75efb0f5cabb32c5bb859a084c4c08687ec"
+      },
+      "reviewReport": "publication-review.de.json"
+    },
+    "uk": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "2d0b7a22f06eb470bced68ffe752ba9b5dfad0170943497d6904bd0305e2ef11",
+        "/white-paper/executive-summary": "89fc2fdccd76fe8715f319fb08daa6cfe0977d7305b390ae6b26d0ac2cefb40b",
+        "/white-paper/archive": "6d3d7f1134a00f65bef79bb54222360a434987acaab47864fa5eee9eef61aaff",
+        "/white-paper/chapter-17-legal-compliance-note": "d066f47172aff3f03d80bcaa04490ea787f284f5360507a54b8f8c49d41d70e7"
+      },
+      "reviewReport": "publication-review.uk.json"
+    },
+    "sr": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "bfe4808138932f3f9567732208736713df7fb3199355df04869be56bdbe4e9be",
+        "/white-paper/executive-summary": "e5b51f83d0272f99d0023f46be387482ee90dd6f009c105c005bb9b05c0f0594",
+        "/white-paper/archive": "48bf231f7109ede829782337decf141d4d46726c878c9bac83b0783a17292d01",
+        "/white-paper/chapter-17-legal-compliance-note": "51334d43679039c9027984a36c4c84f187ac94c3d0c84cbddf5cb5ab36923dee"
+      },
+      "reviewReport": "publication-review.sr.json"
+    },
+    "ar": {
+      "status": "current",
+      "version": "1.00",
+      "sourcePublicationDate": "3 December 2026",
+      "translationPublicationDate": "3 December 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "373e1edbe761eafd5897462719fdf5db47c2792229fc798ed5975456df46ddc9",
+        "/white-paper/executive-summary": "9fcf1b32fceba2d0e2ea8cbbcf755d6cd9c05c5f5c235b27b7ce0d51048abc10",
+        "/white-paper/archive": "f6e004400ed3be0e49a7c356b6732265d5081af1144a00ee163d8497abeafa09",
+        "/white-paper/chapter-17-legal-compliance-note": "c22501813b46671d6af41de02f84cdff72930fc9504018875c74ed917942cd2c"
+      },
+      "reviewReport": "publication-review.ar.json"
+    },
+    "dz": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "17 November 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "461b38831845632146472b680e5b516b5d92a5d105eaf86197ed383b27c61850",
+        "/white-paper/executive-summary": "d7e2158abeba25074632364354a0aebaf55ad9ac45b5c5a6f422cf37531708f2",
+        "/white-paper/archive": "0ea6a4270e46761cf9524507705b398c6974d490be8c78b66943347acc0024d2",
+        "/white-paper/chapter-17-legal-compliance-note": "38ffda041b6543583717cf72461104640278fea7ac7de4f99190d2ef335b363e"
+      }
+    },
+    "nl": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "17 November 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "8cfd635f6bfee64c05dbe080e85a3be9f5c2a55448c9fa27d2808ca1d961eba2",
+        "/white-paper/executive-summary": "2bd4e250f9b905237af5bd3b6415135bbe63cedab7356d097daa30e704027267",
+        "/white-paper/archive": "cb55dd6a82779a3d5a499d3b5dbadfb3e24a29a25bdf865926dc5141b7f57630",
+        "/white-paper/chapter-17-legal-compliance-note": "d73ceecd82172349f0e157dc1beaf4368723a9676e704a8462b1402dc2227a42"
+      }
+    },
+    "hi": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "17 November 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "e5af6184baf344b31380cdbdad186e07f00520539c55ac0e8eceb70f794238e7",
+        "/white-paper/executive-summary": "d9aba8b245d373d4ab974266d269ac09cec5b3cb8c36958de7c7378e635d2f72",
+        "/white-paper/archive": "7c16dd0254afd03b31dc5010e07f576b980c89a8246a2b1ae642fe0580e8a829",
+        "/white-paper/chapter-17-legal-compliance-note": "a420d410f1a4a9407b701bd1857d4cbac834f9b57dddc4bb4301c0c1ac2497bb"
+      }
+    },
+    "zh": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "24 November 2026",
+      "reviewedSources": {
+        "/white-paper": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+        "/white-paper/executive-summary": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+      },
+      "reviewedTargets": {
+        "/white-paper": "bb02a7a144df6eb7f49460b9d8707d1760dcded3ef205edae9d0b3d398e2f425",
+        "/white-paper/executive-summary": "a8fdfbb6140f9fc5ec316586e496b0619efe069e8b0d0905e920a103a6d391aa",
+        "/white-paper/archive": "29677a4ecc6a8fbaeae2f57c1f4db6edc1cacafeccc8a0a05537a81a2c95b3a0",
+        "/white-paper/chapter-17-legal-compliance-note": "07abb8b983364b9c113efaabb1602b72db01c0aa15980fb3a5f6d30f2990f6b4"
+      }
+    },
+    "zh-Hant": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "17 November 2026",
+      "reviewedSources": {
+        "/white-paper": "dfba309365534fa5271db0c53356428084c398f47024400c4857e7ab72e38aaf",
+        "/white-paper/executive-summary": "0ea6749f959a98aef81f15e20f9385688758614efb3a81896af2079355b33175",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "dd18e711224203ad9caf9695aba24868114e8fa11515418479825eb66e7b4ed5"
+      },
+      "reviewedTargets": {
+        "/white-paper": "476c1818840fe24887ffcc75af8eebe614371d19ff2ad44fa0fc2a11aa60cdc9",
+        "/white-paper/executive-summary": "960e85c312303c90e2bc850568b2c3c426a14228c0b99d2a4f8c640dd08424f1",
+        "/white-paper/archive": "ac2d531fd14479919e479e569e143f101eade600a1b2a082dabf9c00c9e095a1",
+        "/white-paper/chapter-17-legal-compliance-note": "b2ed2ec6320a31d5f821b47f915de67fb22ceeeb2bc9ce26085831da0d7bcf93"
+      }
+    },
+    "fil": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "17 November 2026",
+      "reviewedSources": {
+        "/white-paper": "dfba309365534fa5271db0c53356428084c398f47024400c4857e7ab72e38aaf",
+        "/white-paper/executive-summary": "0ea6749f959a98aef81f15e20f9385688758614efb3a81896af2079355b33175",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "dd18e711224203ad9caf9695aba24868114e8fa11515418479825eb66e7b4ed5"
+      },
+      "reviewedTargets": {
+        "/white-paper": "f47341be9b1f552d4caaa56c2e39e28254b2fbfb6d94b78c34359cf2b30ee2f6",
+        "/white-paper/executive-summary": "2e45d7e9d287d817e9ed1ac7503ad26df055c10b70795f8ddba8ef6c0d1b066b",
+        "/white-paper/archive": "9f2f4baf239b88d283598f2bdae965c214199857fd5532c43e17c4a3a2a6df16",
+        "/white-paper/chapter-17-legal-compliance-note": "8f6ac295da932b5a9eb155c8d7d8e27bfd07c65304cf23c0b17e832f15b768af"
+      }
+    },
+    "nl-BE": {
+      "status": "pending",
+      "version": "0.9",
+      "sourcePublicationDate": "16 November 2026",
+      "translationPublicationDate": "17 November 2026",
+      "reviewedSources": {
+        "/white-paper": "dfba309365534fa5271db0c53356428084c398f47024400c4857e7ab72e38aaf",
+        "/white-paper/executive-summary": "0ea6749f959a98aef81f15e20f9385688758614efb3a81896af2079355b33175",
+        "/white-paper/archive": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+        "/white-paper/chapter-17-legal-compliance-note": "dd18e711224203ad9caf9695aba24868114e8fa11515418479825eb66e7b4ed5"
+      },
+      "reviewedTargets": {
+        "/white-paper": "9d8383a83c9f0d762c0bdefa64a7f5ffe5f7233ba42ff3d29bc3eda76b3ac7cb",
+        "/white-paper/executive-summary": "f2198139de25a7b7df1d67b843034f34ba19ae2521e76596e40297be2947b2f5",
+        "/white-paper/archive": "eb6234158b7294eb7d6c742625b95e281b3fa7b2dcabf8c60bb80b5f46ec5ad0",
+        "/white-paper/chapter-17-legal-compliance-note": "011065cf93f89ad24b09d817cffc14858c317292bd2dca9de3728a77e40c2297"
+      }
+    }
+  }
+}

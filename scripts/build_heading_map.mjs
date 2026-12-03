@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { headingData } from './heading_data.mjs'
+import { keepsPreviousPaperSource, whitePaperRelease } from './white_paper_release.mjs'
 import { keepsPreviousSoftwareSource, softwareDocsRollout } from './software_reference_rollout.mjs'
 import {
   policyDocumentationLocales,
@@ -66,6 +67,7 @@ function keepsPreviousRoutingSource(locale, route) {
 
 
 function keepsPreviousSource(locale, route) {
+  if (whitePaperRelease.source.routes[route]) return keepsPreviousPaperSource(locale, route)
   if (softwareDocsRollout.source.routes[route]) return keepsPreviousSoftwareSource(locale, route)
   return keepsPreviousRoutingSource(locale, route) || (
     locale !== 'en' &&

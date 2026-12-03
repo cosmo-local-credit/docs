@@ -1,0 +1,872 @@
+[
+  {
+    "index": 0,
+    "route": "/introduction/getting-started",
+    "source": "The **CLC App is live** at [cosmolocal.credit](https://cosmolocal.credit). [Grassroots Economics Foundation](https://grassecon.org) (GEF) builds, maintains and operates the service."
+  },
+  {
+    "index": 1,
+    "route": "/introduction/getting-started",
+    "source": "Cosmo-Local Credit (CLC) helps people describe what they offer, publish what they need, and exchange vouchers through independently governed Commitment Pools."
+  },
+  {
+    "index": 2,
+    "route": "/introduction/getting-started",
+    "source": "These instructions describe the working App. The [White Paper](/white-paper) also explores future developments, identified as proposed or deployment-dependent."
+  },
+  {
+    "index": 3,
+    "route": "/protocol/overview",
+    "source": "Commitment pooling is already available in the **live [CLC App](https://cosmolocal.credit)**, built and operated by [Grassroots Economics Foundation](https://grassecon.org). This page explains the protocol behind that working service."
+  },
+  {
+    "index": 4,
+    "route": "/protocol/overview",
+    "source": "Start with [Concepts and vocabulary](/introduction/concepts) for the shared terms. The [White Paper](/white-paper) describes the existing service alongside separately identified proposals for future development."
+  },
+  {
+    "index": 5,
+    "route": "/governance/mechanics",
+    "source": "[Grassroots Economics Foundation](https://grassecon.org) (**GEF**) builds, maintains and operates the **live [CLC App](https://cosmolocal.credit)** and provides network-level oversight and stewardship for this public service. Its operational role covers shared software, supporting services, platform standards, catalog moderation and coordination."
+  },
+  {
+    "index": 6,
+    "route": "/governance/mechanics",
+    "source": "That oversight sits alongside local responsibility: Issuers are accountable for their Voucher promises, and Pool Stewards for their Pools and published rules. Compatible networks and independently governed Pools can use different legal forms, voting systems and accountable organizations."
+  },
+  {
+    "index": 7,
+    "route": "/governance/mechanics",
+    "source": "GEF may apply minimum listing or safety standards, moderate content, restrict App features and coordinate technical operations. Unless it expressly accepts another role for a particular arrangement, GEF is not the Issuer of a user-created Voucher, the Steward of a user-created Pool, a guarantor, insurer, custodian, lender, borrower, redeemer, or party to a user-to-user transaction."
+  },
+  {
+    "index": 8,
+    "route": "/governance/mechanics",
+    "source": "**Software copyright.** Grassroots Economics Foundation holds copyright in the original CLC software. The CLC App source is published under [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). Third-party code and materials retain their respective rights and licences. Software copyright, platform operation and control of an individual Pool are distinct responsibilities."
+  },
+  {
+    "index": 9,
+    "route": "/white-paper",
+    "source": "Cosmo-Local Credit White Paper"
+  },
+  {
+    "index": 10,
+    "route": "/white-paper",
+    "source": "A network for routing credit, coordinating commitments, and financing a healthy cosmo-local economy"
+  },
+  {
+    "index": 11,
+    "route": "/white-paper",
+    "source": "**Version:** 1.00"
+  },
+  {
+    "index": 12,
+    "route": "/white-paper",
+    "source": "**Date:** 3 December 2026"
+  },
+  {
+    "index": 13,
+    "route": "/white-paper",
+    "source": "**Authors:** William O. Ruddick and Mohamed Sohail"
+  },
+  {
+    "index": 14,
+    "route": "/white-paper",
+    "source": "**Contact:** [info@grassecon.org](mailto:info@grassecon.org)"
+  },
+  {
+    "index": 15,
+    "route": "/white-paper",
+    "source": "**Service status:** The CLC App is live at [cosmolocal.credit](https://cosmolocal.credit). People can create Vouchers and Offerings, publish Wants, and exchange supported Vouchers through Commitment Pools."
+  },
+  {
+    "index": 16,
+    "route": "/white-paper",
+    "source": "**Operator and network steward:** [Grassroots Economics Foundation](https://grassecon.org) (GEF) builds, maintains and operates the public CLC service. Its network-level oversight covers shared software, supporting services, platform standards, catalog moderation and coordination. Issuers remain responsible for their Voucher promises, and Pool Stewards for their Pools and published rules."
+  },
+  {
+    "index": 17,
+    "route": "/white-paper",
+    "source": "**Software copyright:** Grassroots Economics Foundation holds copyright in the original CLC software. Repository licences continue to apply; third-party code and materials retain their respective rights and licences."
+  },
+  {
+    "index": 18,
+    "route": "/white-paper",
+    "source": "**Download:** <a href=\"/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00.pdf\">CLC White Paper v1.00 PDF</a>"
+  },
+  {
+    "index": 19,
+    "route": "/white-paper",
+    "source": "**Accessible edition:** The HTML chapters in this section are the accessible web edition. The downloadable PDF is a fixed publication artifact and is not currently tagged for assistive-document navigation."
+  },
+  {
+    "index": 20,
+    "route": "/white-paper",
+    "source": "**Publication:** Final versioned public publication. This paper is not investment advice and does not constitute an offer to sell or a solicitation to buy any security or financial instrument. Later versions may revise the designs described here."
+  },
+  {
+    "index": 21,
+    "route": "/white-paper",
+    "source": "How to read this paper"
+  },
+  {
+    "index": 22,
+    "route": "/white-paper",
+    "source": "This paper combines four kinds of material. The status applies throughout, even where a chapter does not repeat it."
+  },
+  {
+    "index": 23,
+    "route": "/white-paper",
+    "source": "Status"
+  },
+  {
+    "index": 24,
+    "route": "/white-paper",
+    "source": "Meaning"
+  },
+  {
+    "index": 25,
+    "route": "/white-paper",
+    "source": "**Current**"
+  },
+  {
+    "index": 26,
+    "route": "/white-paper",
+    "source": "Behavior verified in the CLC App or the public Protocol v1.1.0 contracts. The [Protocol reference](/protocol/overview) is the factual source for those contracts."
+  },
+  {
+    "index": 27,
+    "route": "/white-paper",
+    "source": "**Deployment-dependent**"
+  },
+  {
+    "index": 28,
+    "route": "/white-paper",
+    "source": "A capability that exists only where a particular Pool, provider, jurisdiction, governance body, or published policy enables it."
+  },
+  {
+    "index": 29,
+    "route": "/white-paper",
+    "source": "**Historical**"
+  },
+  {
+    "index": 30,
+    "route": "/white-paper",
+    "source": "Evidence or functionality from the earlier Sarafu Network service. It is not current CLC adoption or proof that a user, asset, record, or obligation migrated."
+  },
+  {
+    "index": 31,
+    "route": "/white-paper",
+    "source": "**Proposed**"
+  },
+  {
+    "index": 32,
+    "route": "/white-paper",
+    "source": "A design, economic model, governance mechanism, or roadmap item that is not represented as deployed."
+  },
+  {
+    "index": 33,
+    "route": "/white-paper",
+    "source": "Current Protocol v1.1.0 includes direct `SwapPool` execution, optional curation, valuation, Pool token-balance caps, Pool fees, an additional protocol fee, and a quote-only Solidity `SwapRouter`. The production CLC App and CLC Core provide same-chain route discovery, pinned-block quoting, simulation, signed atomic wallet-batch execution through as many as three Pools, and grouped receipts. Cross-chain HTLC or escrow routing, automatic Pool rebalancing, batch netting, shared insurance, the proposed CLC governance token, the proposed CLC Network Pool, fee-credit mechanisms, and network liquidity programs are proposed or deployment-dependent."
+  },
+  {
+    "index": 34,
+    "route": "/white-paper",
+    "source": "**Intended audience:** Pool builders and Stewards, protocol engineers and auditors, liquidity and mandate funders, governance designers, and legal or compliance reviewers."
+  },
+  {
+    "index": 35,
+    "route": "/white-paper",
+    "source": "Abstract"
+  },
+  {
+    "index": 36,
+    "route": "/white-paper",
+    "source": "The **CLC App is an existing, live service**, built and operated by [Grassroots Economics Foundation](https://grassecon.org) at [cosmolocal.credit](https://cosmolocal.credit). This paper explains that working service and separately identifies proposals for future development. Deployment-dependent capabilities apply only where their stated conditions are met."
+  },
+  {
+    "index": 37,
+    "route": "/white-paper",
+    "source": "Cosmo-Local Credit is a product family built around the **Commitment Pooling Protocol (CPP)**. CPP describes how independently governed Commitment Pools can curate redeemable commitments, publish exchange-rate methods and limits, hold inventory, and enable accountable exchange."
+  },
+  {
+    "index": 38,
+    "route": "/white-paper",
+    "source": "A **Commitment Pool** is the governed arrangement. A current Protocol v1.1.0 **`SwapPool`** is one contract component: a token vault and direct-swap engine. A deployment can connect that contract to registries, quoters, Pool token-balance caps, fee policies, and other services."
+  },
+  {
+    "index": 39,
+    "route": "/white-paper",
+    "source": "Cosmo-local means sharing open standards, software, and knowledge globally while keeping issuance, fulfillment, governance, and real-world accountability local. An issuer remains responsible for its voucher. A Pool Steward remains responsible for Pool rules and any guarantee it expressly assumes. Neither the CLC App nor GEF automatically guarantees a voucher, Pool, value, route, liquidity position, or outcome."
+  },
+  {
+    "index": 40,
+    "route": "/white-paper",
+    "source": "Current deployment"
+  },
+  {
+    "index": 41,
+    "route": "/white-paper",
+    "source": "GEF operates the CLC App at [cosmolocal.credit](https://cosmolocal.credit). It provides account and wallet access, a public Market catalog, and supported interfaces for tokens, vouchers, Offerings, Wants, Commitment Pools, transfers, direct Pool swaps, and application-level routed exchanges. CLC Core supports route discovery, authoritative quotes, transaction simulation, relay coordination, chain reconciliation, and grouped receipts. Availability depends on the interface, contracts, inventory, configured limits and fees, wallet type, network state, eligibility, providers, jurisdiction, and published issuer or Pool terms."
+  },
+  {
+    "index": 42,
+    "route": "/white-paper",
+    "source": "Operating the interface does not by itself make GEF an issuer, Pool Steward, custodian, lender, borrower, broker, guarantor, redeemer, adviser, insurer, or party to obligations between participants. Use of the App is governed by the [Terms of Service](/governance/terms)."
+  },
+  {
+    "index": 43,
+    "route": "/white-paper",
+    "source": "Protocol v1.1.0 separates accountable roles from technical control. A Pool Steward, `SwapPool` owner, proxy administrator, dependency controller, catalog moderator, and fee recipient may be different parties. See [Concepts and vocabulary](/introduction/concepts) for the shared terminology."
+  },
+  {
+    "index": 44,
+    "route": "/white-paper",
+    "source": "Historical lineage"
+  },
+  {
+    "index": 45,
+    "route": "/white-paper",
+    "source": "The historic Sarafu Network preceded the CLC App and provided evidence about community currencies and commitment pooling. Its service transition to Cosmo-Local Credit did not transfer every historic account, wallet, token, voucher, Pool, balance, report, participant, or obligation."
+  },
+  {
+    "index": 46,
+    "route": "/white-paper",
+    "source": "Historical metrics in this paper use a dated, internally coherent Sarafu dataset. They are not current CLC usage figures. See the [Executive Summary](/white-paper/executive-summary) for the source and measurement period."
+  },
+  {
+    "index": 47,
+    "route": "/white-paper",
+    "source": "Design model"
+  },
+  {
+    "index": 48,
+    "route": "/white-paper",
+    "source": "CPP uses four broad functions:"
+  },
+  {
+    "index": 49,
+    "route": "/white-paper",
+    "source": "**Curation:** decide which vouchers or other assets are admitted."
+  },
+  {
+    "index": 50,
+    "route": "/white-paper",
+    "source": "**Valuation:** publish the method used to produce Pool exchange rates or quotes."
+  },
+  {
+    "index": 51,
+    "route": "/white-paper",
+    "source": "**Limitation:** apply current Pool token-balance caps or other separately implemented risk controls."
+  },
+  {
+    "index": 52,
+    "route": "/white-paper",
+    "source": "**Exchange:** hold inventory and execute Pool swaps under disclosed fees and bounds."
+  },
+  {
+    "index": 53,
+    "route": "/white-paper",
+    "source": "A deployment may add routing, monitoring, liquidity support, guarantees, reserves, insurance, or governance services only under separately published policies. Listing, curation, a limit, a reserve, or a blockchain record does not by itself establish issuer capacity, fulfillment, endorsement, a guarantee, or insurance."
+  },
+  {
+    "index": 54,
+    "route": "/white-paper",
+    "source": "Values and design principles"
+  },
+  {
+    "index": 55,
+    "route": "/white-paper",
+    "source": "**Care for people:** support individual and collective well-being."
+  },
+  {
+    "index": 56,
+    "route": "/white-paper",
+    "source": "**Care for the environment:** reduce ecological harm and support regenerative practice."
+  },
+  {
+    "index": 57,
+    "route": "/white-paper",
+    "source": "**Fairness:** promote secure and equitable access to resources, knowledge, and care."
+  },
+  {
+    "index": 58,
+    "route": "/white-paper",
+    "source": "**Reciprocity:** share risk, cost, responsibility, and surplus under disclosed rules."
+  },
+  {
+    "index": 59,
+    "route": "/white-paper",
+    "source": "**Non-dominance:** resist concentrated control over people, data, finance, knowledge, and material resources."
+  },
+  {
+    "index": 60,
+    "route": "/white-paper",
+    "source": "**Resilience:** help communities prepare for and adapt to economic, political, and climate disruptions."
+  },
+  {
+    "index": 61,
+    "route": "/white-paper",
+    "source": "**Local accountability:** keep real-world fulfillment and legal responsibility with identified parties."
+  },
+  {
+    "index": 62,
+    "route": "/white-paper",
+    "source": "**Forkability:** allow compatible communities and deployments to leave shared registries or services without erasing valid balances or obligations."
+  },
+  {
+    "index": 63,
+    "route": "/white-paper",
+    "source": "The digital layer is shared memory and coordination infrastructure. It is not a substitute for relationships, issuer performance, local governance, or legal accountability."
+  },
+  {
+    "index": 64,
+    "route": "/white-paper",
+    "source": "Current and proposed flows"
+  },
+  {
+    "index": 65,
+    "route": "/white-paper",
+    "source": "Current direct or routed Pool flow"
+  },
+  {
+    "index": 66,
+    "route": "/white-paper",
+    "source": "A holder reviews a voucher, its issuer, its terms, and associated Offerings."
+  },
+  {
+    "index": 67,
+    "route": "/white-paper",
+    "source": "A Pool admits supported assets and publishes its configuration and responsible authorities."
+  },
+  {
+    "index": 68,
+    "route": "/white-paper",
+    "source": "The holder may use the **Credit** view to discover a direct swap or a route through several independently governed Pools."
+  },
+  {
+    "index": 69,
+    "route": "/white-paper",
+    "source": "CLC Core reads the selected Pools at one pinned block, produces a time-bounded quote, itemizes each hop's Pool and protocol fees, simulates the complete batch, and prepares the calls for the holder's wallet."
+  },
+  {
+    "index": 70,
+    "route": "/white-paper",
+    "source": "The holder reviews and signs. The App relays one same-chain transaction whose complete batch reverts if any call fails."
+  },
+  {
+    "index": 71,
+    "route": "/white-paper",
+    "source": "Each `SwapPool` performs its own on-chain settlement. The App groups the transaction status, hops, settled amounts, and fees into one routed-exchange receipt."
+  },
+  {
+    "index": 72,
+    "route": "/white-paper",
+    "source": "If the holder later chooses **“Redeem”** in the App, the App prepares a transfer to the token owner as redemption presentment."
+  },
+  {
+    "index": 73,
+    "route": "/white-paper",
+    "source": "The issuer separately performs the promised fulfillment and records discharge so fulfilled units cannot be reused."
+  },
+  {
+    "index": 74,
+    "route": "/white-paper",
+    "source": "Taking inventory from a Pool is a swap. It is redemption only if that Pool has separately assumed the issuer role and fulfills the applicable voucher terms."
+  },
+  {
+    "index": 75,
+    "route": "/white-paper",
+    "source": "The current public route configuration searches up to three Pool swaps and supports App-compatible EOA/Calibur wallets. It does not currently prepare routed exchanges for Safes or other contract wallets. The Solidity `SwapRouter` remains quote-only; CLC Core and the signed wallet batch coordinate execution above the contracts."
+  },
+  {
+    "index": 76,
+    "route": "/white-paper",
+    "source": "Wider proposed design"
+  },
+  {
+    "index": 77,
+    "route": "/white-paper",
+    "source": "The proposed design explores cross-domain HTLC or escrow routing, opt-in Pool rebalancing, batch netting, additional shared services, network liquidity programs, insurance policies, and governance assets. Each would require implementation, responsible parties, adopted rules, funding, controls, and public disclosures before it could apply."
+  },
+  {
+    "index": 78,
+    "route": "/white-paper",
+    "source": "The proposed fee model may use a network rake taken from Pool fees and separate routing or service fees. That proposal is distinct from Protocol v1.1.0, where an optional protocol fee is additional to the Pool fee."
+  },
+  {
+    "index": 79,
+    "route": "/white-paper",
+    "source": "Supporters or liquidity providers receive no automatic Pool shares, repayment, withdrawal, reward, or governance rights from the current `SwapPool`. Any current or future program must separately disclose the transfer type, responsible party, control, recovery or withdrawal rights, losses, rewards, fees, and governance rights."
+  },
+  {
+    "index": 80,
+    "route": "/white-paper",
+    "source": "Reader map"
+  },
+  {
+    "index": 81,
+    "route": "/white-paper",
+    "source": "Current terminology and action lifecycle: [Concepts and vocabulary](/introduction/concepts)"
+  },
+  {
+    "index": 82,
+    "route": "/white-paper",
+    "source": "Verified deployed contracts: [Protocol v1.1.0](/protocol/overview)"
+  },
+  {
+    "index": 83,
+    "route": "/white-paper",
+    "source": "Historical evidence: [Executive Summary](/white-paper/executive-summary)"
+  },
+  {
+    "index": 84,
+    "route": "/white-paper",
+    "source": "Confederation and interoperability: Chapters 5, 8, and 11"
+  },
+  {
+    "index": 85,
+    "route": "/white-paper",
+    "source": "Proposed guarantees and insurance boundaries: Chapters 10 and 11"
+  },
+  {
+    "index": 86,
+    "route": "/white-paper",
+    "source": "Proposed liquidity and fee models: Chapters 7, 9, and 12"
+  },
+  {
+    "index": 87,
+    "route": "/white-paper",
+    "source": "Proposed measurement framework: Chapter 14 and Appendices A–C"
+  },
+  {
+    "index": 88,
+    "route": "/white-paper",
+    "source": "Proposed roadmap: Chapter 15"
+  },
+  {
+    "index": 89,
+    "route": "/white-paper",
+    "source": "Legal and compliance considerations: Chapter 17"
+  },
+  {
+    "index": 90,
+    "route": "/white-paper",
+    "source": "[Previous White Paper versions](/white-paper/archive) are retained only as clearly superseded historical publications."
+  },
+  {
+    "index": 91,
+    "route": "/white-paper/executive-summary",
+    "source": "Executive summary"
+  },
+  {
+    "index": 92,
+    "route": "/white-paper/executive-summary",
+    "source": "**Cosmo-Local Credit is live** at [cosmolocal.credit](https://cosmolocal.credit). [Grassroots Economics Foundation](https://grassecon.org) (GEF) builds, maintains and operates the CLC App, holds copyright in the original CLC software, and provides network-level stewardship for the public service. Issuers and Pool Stewards retain their own responsibilities; third-party software retains its respective rights and licences."
+  },
+  {
+    "index": 93,
+    "route": "/white-paper/executive-summary",
+    "source": "This paper describes the working service alongside separately identified future proposals. Proposed features are future designs. Deployment-dependent capabilities apply only where their stated conditions are met."
+  },
+  {
+    "index": 94,
+    "route": "/white-paper/executive-summary",
+    "source": "The **Commitment Pooling Protocol (CPP)** describes how independently governed Commitment Pools can curate redeemable commitments, publish exchange-rate methods and limits, hold inventory, and enable accountable exchange. Issuers remain responsible for their voucher commitments. Pool Stewards remain responsible for Pool rules and any guarantee they expressly assume. Neither the CLC App nor GEF is a universal guarantor."
+  },
+  {
+    "index": 95,
+    "route": "/white-paper/executive-summary",
+    "source": "Protocol v1.1.0 provides current direct-swap building blocks: `GiftableToken`, `SwapPool`, optional registries and valuation modules, Pool token-balance caps, Pool fees, an additional protocol fee, and a quote-only Solidity `SwapRouter`. The production CLC App and CLC Core now discover same-chain routes through as many as three Pools, produce pinned-block quotes, simulate and prepare signed atomic wallet batches, relay them, and group their settlement records. The contracts still do not record real-world fulfillment, create automatic liquidity-provider shares, perform cross-chain routing or batch netting, or provide universal reserves, guarantees, or insurance."
+  },
+  {
+    "index": 96,
+    "route": "/white-paper/executive-summary",
+    "source": "The historic **Sarafu Network** used commitment-pooling concepts across community currencies, savings groups, mutual-aid systems, and production commitments. Its service later transitioned to the CLC App. This was not a representation that every historic account, wallet, token, voucher, Pool, balance, report, participant, or obligation migrated."
+  },
+  {
+    "index": 97,
+    "route": "/white-paper/executive-summary",
+    "source": "**Historical Sarafu Network snapshot — Celo activity from 5 July 2023 through 20 July 2025**"
+  },
+  {
+    "index": 98,
+    "route": "/white-paper/executive-summary",
+    "source": "**Source:** [Dune Analytics dashboard](https://dune.com/grassrootseconomics/sarafu-network)"
+  },
+  {
+    "index": 99,
+    "route": "/white-paper/executive-summary",
+    "source": "26,367 users"
+  },
+  {
+    "index": 100,
+    "route": "/white-paper/executive-summary",
+    "source": "285,197 peer-to-peer exchanges"
+  },
+  {
+    "index": 101,
+    "route": "/white-paper/executive-summary",
+    "source": "188 unique active Commitment Pools"
+  },
+  {
+    "index": 102,
+    "route": "/white-paper/executive-summary",
+    "source": "745 unique active vouchers"
+  },
+  {
+    "index": 103,
+    "route": "/white-paper/executive-summary",
+    "source": "$320,692 Pool swap volume"
+  },
+  {
+    "index": 104,
+    "route": "/white-paper/executive-summary",
+    "source": "899 reports published ([historical reports archive](https://sarafu.network/reports))"
+  },
+  {
+    "index": 105,
+    "route": "/white-paper/executive-summary",
+    "source": "These figures are historical evidence, not current CLC usage figures."
+  },
+  {
+    "index": 106,
+    "route": "/white-paper/executive-summary",
+    "source": "The figures reproduce the dashboard's published labels for one coherent measurement window. “User,” “active,” “exchange,” and the USD conversion for Pool swap volume depend on the underlying dashboard queries and valuation method; they should not be treated as universal CLC KPI definitions. This repository has not independently recomputed the dataset. Any reuse should preserve the dates, source link, labels, and historical qualification. The proposed measurement requirements in [Appendix C](/white-paper/appendix-c-kpi-definitions) are stricter for future reporting."
+  },
+  {
+    "index": 107,
+    "route": "/white-paper/executive-summary",
+    "source": "The wider CLC design combines current routing with proposals for how compatible networks could:"
+  },
+  {
+    "index": 108,
+    "route": "/white-paper/executive-summary",
+    "source": "extend accountable route services across additional registry or policy profiles and domains;"
+  },
+  {
+    "index": 109,
+    "route": "/white-paper/executive-summary",
+    "source": "coordinate accountable network services without overriding local responsibility;"
+  },
+  {
+    "index": 110,
+    "route": "/white-paper/executive-summary",
+    "source": "support separately funded liquidity mandates, guarantees, reserves, or insurance policies;"
+  },
+  {
+    "index": 111,
+    "route": "/white-paper/executive-summary",
+    "source": "measure Pool swaps separately from voucher presentment, fulfillment, and discharge; and"
+  },
+  {
+    "index": 112,
+    "route": "/white-paper/executive-summary",
+    "source": "use a proposed network rake and separately adopted service fees to fund shared services."
+  },
+  {
+    "index": 113,
+    "route": "/white-paper/executive-summary",
+    "source": "The proposal includes a **proposed CLC governance token** and a **proposed CLC Network Pool**. Neither is part of the current App or Protocol v1.1.0."
+  },
+  {
+    "index": 114,
+    "route": "/white-paper/executive-summary",
+    "source": "Under the proposed model, liquidity and governance participants could act only through separately adopted programs with published eligibility, risks, controls, transfer rights, recovery terms, and fee rules. Ordinary Pool deposits create no automatic share, repayment, withdrawal, reward, or governance right."
+  },
+  {
+    "index": 115,
+    "route": "/white-paper/executive-summary",
+    "source": "The shared objective is:"
+  },
+  {
+    "index": 116,
+    "route": "/white-paper/executive-summary",
+    "source": "Increase accountable exchange and the fulfillment of real-world commitments while preserving care, fairness, local responsibility, and resilience."
+  },
+  {
+    "index": 117,
+    "route": "/white-paper/executive-summary",
+    "source": "Anti-capture and credible exit remain core design goals. Proposed controls include time-delayed governance, multiple approval thresholds, transparent delegation, conflict rules, incident review, and a documented fork-and-migrate process. These controls would reduce selected governance risks but could not eliminate loss or guarantee outcomes."
+  },
+  {
+    "index": 118,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "17. Legal and compliance note"
+  },
+  {
+    "index": 119,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "CPP can coordinate tokens, vouchers, Pools, and swaps whose legal treatment depends on their design, marketing, use, responsible parties, and jurisdiction. Nothing in this White Paper is legal, tax, investment, credit, or financial advice."
+  },
+  {
+    "index": 120,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "Use of the CLC App is governed by the [Terms of Service](/governance/terms). The [policies and notices hub](/governance/policies) links the current Privacy Notice, Data Protection Policy, and Child Safeguarding Policy. GEF operates the App and supporting infrastructure. Unless GEF expressly assumes another role, it is not an issuer, Pool Steward, custodian, lender, borrower, broker, guarantor, redeemer, adviser, insurer, or party to obligations between participants."
+  },
+  {
+    "index": 121,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "Deployment-dependent payment services must identify their responsible provider, jurisdictions, eligibility, fees, limits, custody model, and terms. The presence of a connector does not mean that GEF or a Pool operates the underlying regulated service."
+  },
+  {
+    "index": 122,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "**17.1 Voucher and Offering disclosures**"
+  },
+  {
+    "index": 123,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "An issuer should publish and keep current:"
+  },
+  {
+    "index": 124,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "responsible identity and contact information;"
+  },
+  {
+    "index": 125,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "the associated Offering, unit, supply, stated value, and capacity;"
+  },
+  {
+    "index": 126,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "presentment locations and procedures;"
+  },
+  {
+    "index": 127,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "fulfillment timing and evidence;"
+  },
+  {
+    "index": 128,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "expiry, fees, taxes, restrictions, and material-change rules;"
+  },
+  {
+    "index": 129,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "complaints, substitutions, refunds, or other remedies; and"
+  },
+  {
+    "index": 130,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "the discharge method preventing reuse after fulfillment."
+  },
+  {
+    "index": 131,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "A token contract does not establish these terms or prove performance."
+  },
+  {
+    "index": 132,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "**17.2 Pool disclosures**"
+  },
+  {
+    "index": 133,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "A Pool Steward should publish:"
+  },
+  {
+    "index": 134,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "the Pool's purpose and accountable decision-makers;"
+  },
+  {
+    "index": 135,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "the `SwapPool` owner, proxy administrator, dependency controllers, and fee recipients;"
+  },
+  {
+    "index": 136,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "admitted assets and suspension or removal rules;"
+  },
+  {
+    "index": 137,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "valuation methods, quote sources, fees, token-balance caps, inventory, and owner-withdrawal powers;"
+  },
+  {
+    "index": 138,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "contribution and exit rights;"
+  },
+  {
+    "index": 139,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "every reserve, guarantee, guarantor, insurance policy, and loss-allocation rule; and"
+  },
+  {
+    "index": 140,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "governance, upgrade, emergency, complaint, migration, and termination processes."
+  },
+  {
+    "index": 141,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "Listing is not endorsement, valuation, insurance, or a guarantee by GEF."
+  },
+  {
+    "index": 142,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "**17.3 Actions and obligations**"
+  },
+  {
+    "index": 143,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "An ordinary **Pool swap** exchanges supported assets under a displayed quote and transaction bounds. Asset direction does not make it a loan, repayment, issuer redemption, or real-world fulfillment."
+  },
+  {
+    "index": 144,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "**Redemption presentment** returns or presents voucher units to an issuer. **Fulfillment** is the issuer's promised performance. **Discharge** records fulfilled units so they cannot be reused. The App's **“Redeem”** action currently prepares a transfer to the token owner; that transfer alone does not prove fulfillment."
+  },
+  {
+    "index": 145,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "The App's **“Request retirement”** action submits an owner request for administrative review. The Voucher or Pool remains active while the request is pending, and the request can be approved, rejected, or cancelled. Approved Voucher retirement removes the catalog record from active use without deleting balances, contracts, history, claims, or obligations. Approved Pool retirement blocks new swaps and deposits while leaving available withdrawals possible. Neither action is burning, fulfillment, or discharge."
+  },
+  {
+    "index": 146,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "A future loan or other credit product would require separately presented supplemental and transaction terms before use. No ordinary send, contribution, Pool deposit, Pool swap, presentment, fulfillment, or discharge creates a loan merely because of its direction or asset type."
+  },
+  {
+    "index": 147,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "**17.4 Protections, evidence, and local law**"
+  },
+  {
+    "index": 148,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "A limit, reserve, registry entry, App listing, or blockchain transaction is not automatically a guarantee or insurance policy. Any protection must identify its responsible party, covered event, funding, cap, exclusions, duration, evidence, claim process, and applicable terms."
+  },
+  {
+    "index": 149,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "Public-chain evidence can show addresses, assets, amounts, timestamps, and contract events. It does not by itself prove identity, issuer capacity, fulfillment, satisfaction, governance deliberation, legal discharge, or social impact."
+  },
+  {
+    "index": 150,
+    "route": "/white-paper/chapter-17-legal-compliance-note",
+    "source": "Features may be restricted or unavailable because of law, sanctions, eligibility, contract state, inventory, limits, security, jurisdiction, or third-party services. Issuers, Pool Stewards, providers, and participants remain responsible for determining and complying with applicable law."
+  },
+  {
+    "index": 151,
+    "route": "/white-paper/archive",
+    "source": "The current publication is [Cosmo-Local Credit White Paper v1.00](/white-paper), dated 3 December 2026."
+  },
+  {
+    "index": 152,
+    "route": "/white-paper/archive",
+    "source": "Version 0.9, published in English on 16 November 2026, is preserved for historical reference."
+  },
+  {
+    "index": 153,
+    "route": "/white-paper/archive",
+    "source": "Version 0.9 PDF in this language"
+  },
+  {
+    "index": 154,
+    "route": "/white-paper/archive",
+    "source": "Version 0.9 English PDF"
+  },
+  {
+    "index": 155,
+    "route": "/white-paper/archive",
+    "source": "Version 0.8 English PDF"
+  },
+  {
+    "index": 156,
+    "route": "/white-paper/archive",
+    "source": "Version 0.7 English PDF"
+  },
+  {
+    "index": 157,
+    "route": "/white-paper/archive",
+    "source": "Version 1.00 makes the existing live service, GEF stewardship and original-software copyright explicit. Versions 0.9, 0.8 and 0.7 remain historical publications. Version 0.9 updated the production status of application-level routing while preserving the distinction between the quote-only Solidity `SwapRouter` and CLC App/Core execution. Earlier vocabulary, status descriptions, formulas, and proposals are superseded and should not be used as the current description of the CLC App, CLC Core, Protocol v1.1.0, participant rights, or proposed network economics."
+  },
+  {
+    "index": 158,
+    "route": "/white-paper/archive",
+    "source": "Version 0.6 has been removed from the public site. Its history remains available through the documentation repository."
+  },
+  {
+    "index": 159,
+    "route": "context.organization",
+    "source": "Grassroots Economics Foundation"
+  },
+  {
+    "index": 160,
+    "route": "context.byline",
+    "source": "Built, maintained and operated by {organization}."
+  },
+  {
+    "index": 161,
+    "route": "context.whitePaper.label",
+    "source": "Live service and future proposals"
+  },
+  {
+    "index": 162,
+    "route": "context.whitePaper.live",
+    "source": "Cosmo-Local Credit is live at {app}."
+  },
+  {
+    "index": 163,
+    "route": "context.whitePaper.operator",
+    "source": "Built, maintained and operated by {organization}, which oversees the public service and shared network standards."
+  },
+  {
+    "index": 164,
+    "route": "context.whitePaper.scope",
+    "source": "This paper describes the working service and future developments. Proposed features are future designs. Deployment-dependent features apply where their stated conditions are met."
+  },
+  {
+    "index": 165,
+    "route": "context.whitePaper.copyright",
+    "source": "Grassroots Economics Foundation holds copyright in the original CLC software. Third-party rights and licences remain applicable."
+  },
+  {
+    "index": 166,
+    "route": "context.publicationFields.serviceStatus",
+    "source": "Service status"
+  },
+  {
+    "index": 167,
+    "route": "context.publicationFields.operator",
+    "source": "Operator and network steward"
+  },
+  {
+    "index": 168,
+    "route": "context.publicationFields.copyright",
+    "source": "Software copyright"
+  },
+  {
+    "index": 169,
+    "route": "splash.metadata.description",
+    "source": "Cosmo-Local Credit is live. Create vouchers and exchange them through Commitment Pools using the CLC App, built and operated by Grassroots Economics Foundation."
+  },
+  {
+    "index": 170,
+    "route": "splash.overview.paragraphs.0",
+    "source": "Cosmo-Local Credit is live. Use the CLC App to describe what you offer, discover what others offer and exchange commitments for useful goods and services."
+  },
+  {
+    "index": 171,
+    "route": "splash.features.intro.2",
+    "source": "Cosmo-Local Credit is built, maintained and operated by {organization}, a Kenyan nonprofit developing community exchange tools since 2010. The Foundation oversees the public service and shared network standards. It grows from lessons learned through community currencies, Sarafu Network and commitment pooling."
+  },
+  {
+    "index": 172,
+    "route": "splash.footer.lineage",
+    "source": "Original CLC software © 2026 Grassroots Economics Foundation. Built on lessons from Sarafu Network."
+  },
+  {
+    "index": 173,
+    "route": "/white-paper#translation-notice",
+    "source": "This is a translation of White Paper v1.00. The English source was published on 3 December 2026. This translation was published on 3 December 2026. English is the source text."
+  }
+]

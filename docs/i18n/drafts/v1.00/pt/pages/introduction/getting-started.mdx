@@ -1,0 +1,135 @@
+# Começar
+
+A **CLC App já está em funcionamento** em [cosmolocal.credit](https://cosmolocal.credit). A [Grassroots Economics Foundation](https://grassecon.org) (GEF) desenvolve, mantém e opera o serviço.
+
+Cosmo-Local Credit (CLC) ajuda as pessoas a descrever o que oferecem, publicar o que procuram e trocar vales através de Fundos de Compromissos com governação independente.
+
+Estas instruções descrevem a aplicação em funcionamento. O [Livro Branco](/pt/white-paper) também explora desenvolvimentos futuros, identificados como propostas ou capacidades dependentes da implementação.
+
+A ideia básica é simples:
+
+1. Crie um vale — semelhante a um cartão-presente — para algo que possa fornecer.
+2. Publique uma Oferta para que as pessoas descubram os bens ou serviços associados.
+3. Publique ou responda a um Pedido para encontrar possíveis parceiros de troca.
+4. Utilize um Fundo de Compromissos para trocar vales suportados segundo regras publicadas.
+5. Utilize um vale junto do seu Emissor para obter o que as suas condições prometem.
+
+Na aplicação, «Crédito» significa compromissos reconhecidos e capacidade para trocar Vales. Não é automaticamente um empréstimo pessoal, um limite de endividamento ou uma promessa de adiantar dinheiro.
+
+Para obter definições exatas, consulte [Conceitos e vocabulário](/pt/introduction/concepts).
+
+## Um primeiro percurso pela aplicação
+
+### 1. Explorar o Mercado e os Pedidos
+
+Explore a [CLC App](https://cosmolocal.credit) antes de criar alguma coisa. O **Mercado** é um catálogo de descoberta; não é automaticamente um vendedor, local de troca, endosso ou garantia.
+
+Ao analisar um Vale, verifique:
+
+- quem o emitiu;
+- os bens ou serviços que promete;
+- onde, quando e como pode ser utilizado;
+- os seus limites, validade, método de contacto e processo de reclamação; e
+- quais os Fundos de Compromissos que o suportam.
+
+Um **Pedido** expressa uma necessidade. Publicar ou responder a um Pedido não aceita automaticamente um Vale, reserva bens, autoriza uma troca ou cria uma obrigação. Contactar ou enviar uma mensagem a outro participante também não cria, cumpre ou quita, por si só, um compromisso de Vale.
+
+### 2. Criar ou aceder a uma conta e Carteira
+
+A aplicação utiliza uma conta para o acesso ao perfil e à sessão e uma **Carteira** para autorizar operações na blockchain. Proteja a sua chave de acesso, o material da carteira em papel, as informações de recuperação, os dispositivos e quaisquer outras credenciais. Verifique cada endereço, ativo, montante, Fundo, comissão e autorização antes de confirmar uma transação.
+
+A interface pede-lhe que confirme os Termos durante a integração e antes de publicar um Vale ou Fundo. Leia os [Termos de Serviço](/pt/governance/terms) e o [Aviso de Privacidade](/pt/governance/privacy) antes de continuar.
+
+### 3. Criar um Vale e uma Oferta
+
+Crie um Vale para algo que possa fornecer razoavelmente. Pense nele como o seu próprio cartão-presente: descreve o que representa e as condições de utilização.
+
+Um Vale completo tem várias camadas distintas:
+
+1. o funcionamento do contrato do token e os saldos;
+2. as condições do Vale publicadas pelo Emissor;
+3. um ou mais registos de **Oferta** que descrevem os bens ou serviços associados; e
+4. o cumprimento pelo Emissor no mundo real.
+
+Criar ou cunhar um token não prova que existe uma Oferta, que o Emissor tem capacidade ou que a Grassroots Economics Foundation (GEF) garante o cumprimento.
+
+### 4. Publicar ou responder a um Pedido
+
+Utilize um Pedido para descrever aquilo que procura, incluindo o montante, o local, o momento e um método de contacto adequado. Outro participante pode descobri-lo, analisar os seus Vales e Ofertas públicos e decidir se entra em contacto consigo.
+
+Mantenha claras a negociação e as responsabilidades. Uma mensagem pode ajudar os participantes a acordar uma entrega, marcação ou outros pormenores, mas o compromisso é determinado pelas condições aplicáveis do Vale e pelas condições da transação que forem acordadas separadamente.
+
+### 5. Encontrar ou criar um Fundo de Compromissos
+
+Um Fundo de Compromissos seleciona determinados Vales e permite a sua troca. Antes de utilizar ou apoiar um Fundo, verifique:
+
+- o **Gestor do Fundo** responsável e o atual proprietário do contrato;
+- os Vales admitidos e outros ativos suportados;
+- os métodos de taxa de câmbio ou cotação;
+- o **«Limite de crédito»** da aplicação, que limita o saldo do token no Fundo e não é crédito pessoal;
+- as comissões do Fundo e do protocolo;
+- o inventário disponível e o poder do proprietário para levantar liquidez;
+- os controladores de proxy, multisig e dependências; e
+- quaisquer condições de contribuição, garantia, reserva, recompensa ou seguro publicadas separadamente.
+
+Um depósito transfere ativos para o `SwapPool` do Fundo. O Protocol v1.1.0 não concede automaticamente ao depositante participações no Fundo nem direitos de reembolso, levantamento, recompensa ou governação.
+
+### 6. Enviar ou trocar Vales
+
+Utilize **Enviar** para transferir diretamente um Vale. Utilize uma **troca de Fundo** para trocar um ativo suportado por outro através de um único Fundo.
+
+A vista **Crédito** da aplicação também pode encontrar Vales acessíveis através de vários Fundos governados de forma independente. Selecione **Obter** para o Vale que pretende receber ou **Gastar** para o Vale que pretende utilizar. Depois, verifique:
+
+1. a opção **Pagar com** e a **Estimativa**;
+2. os **Detalhes da rota**, incluindo cada Fundo, montante, comissão do Fundo e comissão do protocolo;
+3. o montante mínimo recebido e o prazo da cotação; e
+4. o lote preparado para a Carteira antes de selecionar **Confirmar a troca**.
+
+Nem todos os Vales, Fundos ou Carteiras suportam trocas encaminhadas. A aplicação verifica se existe uma troca disponível para as suas escolhas. A [referência de encaminhamento do software](https://software.cosmolocal.credit/contracts/routing), em inglês, mantém os critérios de elegibilidade e os requisitos técnicos atuais.
+
+A descoberta de rotas é uma estimativa. Antes de assinar, verifique a cotação final, incluindo o mínimo recebido e o prazo. A troca encaminhada atual é concluída na totalidade ou as suas trocas de Fundos são revertidas em conjunto. Após o envio, consulte o recibo para conhecer o resultado, os montantes trocados e as comissões.
+
+### 7. Utilizar um Vale junto do seu Emissor
+
+Leia as condições do Vale e siga o processo de marcação, entrega ou contacto do Emissor. Na aplicação atual, **«Resgatar»** abre o fluxo normal de envio com o endereço do proprietário do token já preenchido. Enviar o Vale constitui a apresentação para resgate; não prova que o Emissor forneceu os bens ou serviços prometidos.
+
+Após o cumprimento, o Emissor deve registar a **quitação** para impedir que as unidades cumpridas voltem a ser utilizadas — por exemplo, recebendo-as, queimando-as, cancelando-as ou desativando-as de outra forma segundo as condições publicadas.
+
+## Antes de publicar
+
+As informações sobre Vales, Fundos, Ofertas, Pedidos, Catálogos, Publicações e Avaliações podem ter diferentes níveis de visibilidade. Antes de publicar um recurso:
+
+- escolha um ponto no mapa que seja seguro tornar público; as coordenadas exatas podem ficar visíveis;
+- verifique que informações são visíveis com e sem sessão iniciada;
+- utilize dados de contacto adequados ao público pretendido;
+- não copie informações privadas do perfil para um recurso público, a menos que pretenda publicá-las; e
+- leia a secção [«O que se torna público?»](/pt/governance/privacy#4-o-que-se-torna-público) do Aviso de Privacidade.
+
+## Ações atuais da aplicação
+
+| Ação da aplicação | O que faz |
+| --- | --- |
+| **Enviar** | Transfere um saldo de tokens para outro endereço. |
+| **Troca de Fundo** | Troca ativos suportados através de um `SwapPool`. A liquidação na cadeia não prova o cumprimento pelo Emissor. |
+| **Troca encaminhada** | Executa uma sequência ordenada de trocas de Fundo numa única transação limitada da Carteira e na mesma cadeia. Não reúne a governação dos Fundos. |
+| **«Resgatar»** | Preenche um envio para o proprietário do token como apresentação para resgate. O cumprimento e a quitação continuam separados. |
+| **«Solicitar retirada»** | Permite ao atual proprietário pedir a um administrador que retire um Vale ou Fundo. O recurso permanece ativo enquanto o pedido está pendente; o proprietário pode cancelá-lo e um administrador pode aprová-lo ou rejeitá-lo. A retirada não elimina contratos, saldos ou histórico. |
+| **Retirada de um Fundo** | Após aprovação, bloqueia novas trocas e depósitos no Fundo, mantendo disponíveis os levantamentos possíveis. Não apaga registos de liquidações anteriores. |
+| **Levantamento de liquidez do Fundo** | Permite ao proprietário transferir o inventário disponível para um endereço escolhido. |
+| **Cobrança de comissões** | Envia as comissões acumuladas do Fundo para o destinatário configurado. |
+
+## Responsabilidades e limites importantes
+
+A [Grassroots Economics Foundation](https://grassrootseconomics.org/about/) gere a aplicação e a infraestrutura de apoio. A menos que a GEF aceite expressamente outra função numa determinada transação, não é o Emissor de um Vale criado por um utilizador, o Gestor de um Fundo criado por um utilizador, custodiante, credor, mutuário, garante, segurador ou responsável pelo resgate.
+
+Antes de efetuar uma transação, lembre-se:
+
+- Deve cumprir os requisitos de idade, capacidade jurídica e jurisdição previstos nos Termos.
+- Os Emissores são responsáveis pelos compromissos dos seus Vales.
+- Os Gestores dos Fundos são responsáveis pelas regras publicadas e por qualquer garantia que assumam expressamente.
+- Uma listagem, avaliação, rota, limite, reserva ou registo na blockchain não é automaticamente um endosso, avaliação de valor, registo de cumprimento, garantia, apólice de seguro ou promessa de conversão em dinheiro.
+- Os serviços de pagamento, recompensas, mecanismos de contribuição e outras integrações de fornecedores dependem da implementação e exigem divulgações próprias.
+
+A aplicação suporta trocas diretas e encaminhadas de Fundos quando estão disponíveis. O encaminhamento entre cadeias, o reequilíbrio automático dos Fundos, a compensação por lotes, os seguros partilhados, os ativos de governação propostos, os programas de liquidez de rede e os meios de pagamento regulados continuam propostos ou dependentes da implementação, salvo quando uma implementação específica os identifique como ativos.
+
+Consulte os [exemplos simples e avançado](/pt/introduction/example), a [visão geral do Protocolo](/pt/protocol/overview) ou os [mecanismos de governação](/pt/governance/mechanics) para obter mais informações.

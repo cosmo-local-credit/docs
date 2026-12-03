@@ -1,10 +1,12 @@
 # Protocolo
 
+La agrupación de compromisos ya está disponible en la **[CLC App en funcionamiento](https://cosmolocal.credit)**, desarrollada y operada por [Grassroots Economics Foundation](https://grassecon.org). Esta página explica el protocolo que utiliza ese servicio.
+
 El **Protocolo de Agrupación de Compromisos (CPP)** describe cómo los Fondos gobernados de forma independiente seleccionan Vales, publican reglas y permiten intercambios. Después, el Titular utiliza un Vale con su Emisor para obtener los bienes o servicios prometidos. Son pasos distintos, con responsabilidades distintas.
 
 Este sitio explica esos conceptos y cómo utilizar la CLC App. La [documentación del software CLC](https://software.cosmolocal.credit/) es la referencia definitiva sobre su implementación, contratos, API, despliegue y operación. Actualmente está disponible en inglés.
 
-Consulta [Conceptos y vocabulario](/es/introduction/concepts) para conocer los términos comunes, o el [Libro Blanco](/es/white-paper) para explorar el diseño general y las propuestas.
+Consulte [Conceptos y vocabulario](/es/introduction/concepts) para conocer los términos comunes. El [Libro Blanco](/es/white-paper) describe el servicio existente y distingue las propuestas para su desarrollo futuro.
 
 ## Modelo de despliegue
 

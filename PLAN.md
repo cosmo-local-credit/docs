@@ -1,10 +1,87 @@
 # Repository completion ledger
 
-Last updated: 24 November 2026
+Last updated: 3 December 2026
 
 This ledger records work that belongs to this documentation repository. The
 technical localization workflow and commands live in the
 [documentation localization guide](docs/i18n/README.md).
+
+## White Paper v1.00 and multilingual completion goal
+
+Active goal: complete the live-service and GEF attribution update in the
+website and current PDFs for all 17 languages, one language at a time. Stop
+only when all current artifacts are reviewed, consistent and release-validated,
+or when the user pauses the work. Deployment remains user-managed.
+
+The new edition is **White Paper v1.00**, dated 3 December 2026. Its opening
+identifies the live App, GEF's operator/original-software copyright/network
+stewardship roles, and the boundaries between current, proposed and
+deployment-dependent capabilities. Approved Terms and policies remain unchanged.
+
+Current PDF names use `Cosmo-Local-Credit-CLC-White-Paper-v1.00.pdf` and
+`-<locale>.pdf` suffixes. All 17 v0.9 PDFs keep their existing URLs; their
+hashes are checked by the release validator. Their exact TeX sources are
+preserved under `white-paper/archive/v0.9/`. Versioned Markdown remains
+available through Git at the baseline recorded in the publication registry.
+
+`docs/i18n/white-paper-release.json` controls the publication version/date for
+each locale independently of the historical routing rollout. Pending locales
+continue serving their reviewed v0.9 web pages/PDFs until their v1.00 update
+passes. A current edition must account for every White Paper page against the
+frozen English source; the three previously pending legal/compliance chapters
+will be reconciled as part of their new paper editions, without altering Terms.
+
+English is the source edition. The table below records each reviewed language
+and its full-tree/browser checkpoint. Each locale receives the splash, three
+guide changes, reader context and a matching current PDF. No language-by-language
+approval wait is required for this goal. Deployment remains user-managed.
+
+| Order | Language | Web / PDF v1.00 | Full-tree / browser checkpoint |
+| ---: | --- | --- | --- |
+| — | English (`en`) | Reviewed; PDF checked | Passed |
+| 1 | French (`fr`) | Reviewed; PDF checked | Passed |
+| 2 | Spanish (`es`) | Reviewed; PDF checked | Passed |
+| 3 | Portuguese (`pt`) | Reviewed; PDF checked | Passed |
+| 4 | Italian (`it`) | Reviewed; PDF checked | Passed |
+| 5 | Kiswahili (`sw`) | Reviewed; PDF checked | Passed |
+| 6 | German (`de`) | Reviewed; PDF checked | Passed |
+| 7 | Ukrainian (`uk`) | Reviewed; PDF checked | Passed |
+| 8 | Serbian (`sr`) | Reviewed; PDF checked | Passed |
+| 9 | Arabic (`ar`) | Reviewed; RTL/PDF checked | Passed |
+| 10 | Dzongkha (`dz`) | Full lead-page correction | In progress |
+| 11 | Dutch (`nl`) | Queued | — |
+| 12 | Hindi (`hi`) | Queued | — |
+| 13 | Simplified Chinese (`zh`) | Queued | — |
+| 14 | Traditional Chinese (`zh-Hant`) | Queued | — |
+| 15 | Filipino (`fil`) | Queued | — |
+| 16 | Flemish (`nl-BE`) | Queued | — |
+
+A pause/commit checkpoint must have a passing main working tree. Candidates
+stay outside public routes. Do not commit or push automatically; report passed
+checkpoints so the user can commit along the way. Review reports live in
+`docs/i18n/publication-review.<locale>.json`; source hashes, archived artifact
+hashes and per-locale edition state are checked by the normal build.
+
+### Attribution scope and frozen material
+
+GEF's oversight covers shared software, supporting services, platform
+standards, catalog moderation and coordination. Issuer promises, independent
+Pool responsibilities, technical control and third-party rights remain separate.
+Copyright attribution follows the product owner's instruction and does not
+replace repository licences or claim third-party ownership. Links use the
+requested `https://grassecon.org`.
+
+The inspected local App commit is `d86812b777db4fc45ff87ee98452d5caf6bdaaa9`
+and Core commit is `fcfe1aa4efb4d94c0f2d33e2393ff6907ed33f84`. The unfinished
+“recent reg…” request is excluded rather than interpreted as a regulation or
+registration claim. No sibling repository is edited.
+
+An earlier English-only, web-context checkpoint passed all 697 routes,
+Cloudflare size checks and desktop/mobile theme/search checks before the new
+edition was authorized. This v1.00 goal supersedes that checkpoint's web-only
+scope. Its old immutable PDF editions remain preserved; approved legal texts
+remain unchanged. The historical routing and clarity ledgers below remain
+review evidence, not permission to mark unrelated legal work complete.
 
 ## Cloudflare release repair — 24 November 2026
 

@@ -29,39 +29,51 @@
   citecolor=blue,
   urlcolor=blue,
   pdflang={es},
-  pdftitle={Cosmo-Local Credit (CLC) White Paper v0.9},
+  pdftitle={Cosmo-Local Credit (CLC) White Paper v1.00},
   pdfauthor={William O. Ruddick and Mohamed Sohail}
 }
 
-\title{Cosmo-Local Credit (CLC)\\Una red para la red de crédito, la coordinación de los compromisos y la financiación de una economía cosmo-local saludable}
+\title{Cosmo-Local Credit (CLC)\\Una red para canalizar crédito, coordinar compromisos y financiar una economía cosmolocal saludable}
 \author{William O. Ruddick \\ Mohamed Sohail \\ Grassroots Economics Foundation \\ \texttt{info@grassecon.org}}
-\date{White Paper v0.9 translation: 17 November 2026}
+\date{White Paper v1.00 translation: 3 December 2026}
 
 \begin{document}
 \maketitle
+\noindent \textbf{Estado del servicio:} CLC App ya está en funcionamiento en \href{https://cosmolocal.credit}{cosmolocal.credit}. Las personas pueden crear Vales y Ofertas, publicar Necesidades e intercambiar Vales admitidos a través de Fondos de Compromisos.
+
+\noindent \textbf{Operador y responsable de la red:} \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) desarrolla, mantiene y opera el servicio CLC abierto al público. Su supervisión de la red abarca el software compartido, los servicios de apoyo, las normas de la plataforma, la moderación de catálogos y la coordinación. Los Emisores siguen siendo responsables de las promesas de sus Vales y los Responsables de los Fondos, de sus Fondos y sus reglas publicadas.
+
+\noindent \textbf{Derechos de autor del software:} Grassroots Economics Foundation posee los derechos de autor del software original de CLC. Las licencias de los repositorios siguen siendo aplicables; el código y los materiales de terceros conservan sus respectivos derechos y licencias.
+
 \tableofcontents
 \newpage
 \sloppy
 \RaggedRight
 
-\textbf{Acerca de esta traducción.} Esta es una traducción del Libro Blanco v0.9 (White Paper v0.9). La fuente en inglés se publicó el 16 de noviembre de 2026. Esta traducción fue publicada el 17 de noviembre de 2026. El texto original es en inglés. \href{https://docs.cosmolocal.credit/white-paper}{Leer el texto original en inglés}.
+\textbf{Acerca de esta traducción.} Esta es una traducción del Libro Blanco v1.00. El texto fuente en inglés se publicó el 3 de diciembre de 2026. Esta traducción se publicó el 3 de diciembre de 2026. El inglés es el idioma del texto fuente. \href{https://docs.cosmolocal.credit/white-paper}{Leer el texto original en inglés}.
 
-\textbf{Versión:} 0.9
+\textbf{Versión:} 1.00
 
-\textbf{Fecha:} 16 de noviembre de 2026
+\textbf{Fecha:} 3 de diciembre de 2026
 
 \textbf{Los autores:} William O. Ruddick y Mohamed Sohail
 
 \textbf{Contacto:} \href{mailto:info@grassecon.org}{info@grassecon.org}
 
-\textbf{Descargar:} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-es.pdf}{Libro Blanco CLC v0.9 en español (PDF)}
+\textbf{Estado del servicio:} CLC App ya está en funcionamiento en \href{https://cosmolocal.credit}{cosmolocal.credit}. Las personas pueden crear Vales y Ofertas, publicar Necesidades e intercambiar Vales admitidos a través de Fondos de Compromisos.
+
+\textbf{Operador y responsable de la red:} \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) desarrolla, mantiene y opera el servicio CLC abierto al público. Su supervisión de la red abarca el software compartido, los servicios de apoyo, las normas de la plataforma, la moderación de catálogos y la coordinación. Los Emisores siguen siendo responsables de las promesas de sus Vales y los Responsables de los Fondos, de sus Fondos y sus reglas publicadas.
+
+\textbf{Derechos de autor del software:} Grassroots Economics Foundation posee los derechos de autor del software original de CLC. Las licencias de los repositorios siguen siendo aplicables; el código y los materiales de terceros conservan sus respectivos derechos y licencias.
+
+\textbf{Descargar:} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-es.pdf}{Libro Blanco CLC v1.00 en español (PDF)}
 
 \textbf{Edición accesible:} Los capítulos HTML de esta sección constituyen la edición web accesible. El PDF descargable es un artefacto de publicación fijo y actualmente no está etiquetado para la navegación mediante tecnologías de asistencia.
 
 \textbf{Publicación:} Publicación pública en versión final. Este documento no es asesoramiento sobre inversiones y no constituye una oferta de venta ni una solicitud de compra de ningún tipo de valor o instrumento financiero. Las versiones posteriores pueden revisar los diseños descritos aquí.
 
-\section*{Cómo leer este periódico}
-\addcontentsline{toc}{section}{Cómo leer este periódico}
+\section*{Cómo leer este documento}
+\addcontentsline{toc}{section}{Cómo leer este documento}
 
 Este documento combina cuatro tipos de material. El estatus se aplica en todas partes, incluso cuando un capítulo no lo repite.
 
@@ -70,9 +82,9 @@ Este documento combina cuatro tipos de material. El estatus se aplica en todas p
 El estado & Significado \\
 \midrule
 \endhead
-\textbf{Corriente} & Comportamiento verificado en los contratos CLC App o en los contratos públicos Protocol v1.1.0. El \href{https://docs.cosmolocal.credit/es/protocol/overview}{Referencia al protocolo} es la fuente factual de dichos contratos. \\
+\textbf{Actual} & Funcionamiento verificado en CLC App o en los contratos públicos de Protocol v1.1.0. La \href{https://docs.cosmolocal.credit/es/protocol/overview}{referencia del protocolo} es la fuente factual sobre esos contratos. \\
 \textbf{Dependiente del despliegue} & Capacidad que sólo existe cuando un grupo, proveedor, jurisdicción, órgano de gobernanza o política publicada lo permita. \\
-\textbf{Histórica} & Evidencia o funcionalidad del servicio anterior Sarafu Network. No es la adopción o prueba actual de CLC que un usuario, activo, registro o obligación haya migrado. \\
+\textbf{Histórico} & Datos o funciones del anterior servicio Sarafu Network. No representan la adopción actual de CLC ni prueban que se haya transferido un usuario, activo, registro u obligación. \\
 \textbf{Proposición} & Un diseño, un modelo económico, un mecanismo de gobernanza o un elemento de la hoja de ruta que no se representa como implementado. \\
 \bottomrule
 \end{longtable}
@@ -81,10 +93,12 @@ El Protocol v1.1.0 actual incluye la ejecución directa de \texttt{SwapPool}, la
 
 \textbf{Público previsto:} Constructores de Fondos y administradores, ingenieros de protocolos y auditores, financiadores de liquidez y mandatos, diseñadores de gobernanza y revisores legales o de cumplimiento.
 
-\section*{Abstracto}
-\addcontentsline{toc}{section}{Abstracto}
+\section*{Resumen}
+\addcontentsline{toc}{section}{Resumen}
 
-Cosmo-Local Credit es una familia de productos construida en torno a \textbf{Protocolo de agrupación de compromisos (CPP)} CPP describe cómo Fondos de Compromisos, gobernada de forma independiente, puede gestionar los compromisos canjeables, publicar los métodos y límites de los tipos de cambio, mantener inventarios y permitir un intercambio responsable.
+\textbf{CLC App es un servicio existente y en funcionamiento}, desarrollado y operado por \href{https://grassecon.org}{Grassroots Economics Foundation} en \href{https://cosmolocal.credit}{cosmolocal.credit}. Este documento explica ese servicio y distingue las propuestas para su desarrollo futuro. Las capacidades que dependen del despliegue solo se aplican cuando se cumplen las condiciones indicadas.
+
+Cosmo-Local Credit es una familia de productos basada en el \textbf{Protocolo de Agrupación de Compromisos (CPP)}. CPP describe cómo los Fondos de Compromisos con gobernanza independiente pueden seleccionar compromisos canjeables ante sus Emisores, publicar métodos de tipo de cambio y límites, mantener inventario y permitir intercambios con responsabilidades claras.
 
 Un \textbf{Fondo de Compromisos} es el acuerdo gobernado. Un \texttt{SwapPool} del actual \textbf{Protocol v1.1.0} es uno de sus componentes contractuales: una bóveda de tokens y un motor de intercambio directo. Una implementación puede conectar ese contrato a registros, cotizadores, límites del saldo de tokens del Fondo, políticas de comisiones y otros servicios.
 
@@ -95,9 +109,9 @@ Cosmo-local significa compartir estándares abiertos, software y conocimientos a
 
 GEF opera la CLC App en \href{https://cosmolocal.credit}{cosmolocal.credit}. Proporciona acceso a cuentas y billeteras, un catálogo público del Mercado e interfaces compatibles para tokens, vales, Ofertas, Wants, Fondos de Compromisos, transferencias, intercambios directos de Fondo e intercambios enrutados en el nivel de la aplicación. CLC Core proporciona descubrimiento de rutas, cotizaciones autorizadas, simulación de transacciones, coordinación de retransmisión, conciliación con la cadena y recibos agrupados. La disponibilidad depende de la interfaz, los contratos, el inventario, los límites y comisiones configurados, el tipo de billetera, el estado de la red, la elegibilidad, los proveedores, la jurisdicción y las condiciones publicadas por el emisor o el Fondo.
 
-El funcionamiento de la interfaz no hace que GEF sea un emisor, Responsable del Fondo, custodio, prestamista, prestatario, corredor, garante, redentor, asesor, asegurador o parte de las obligaciones entre los participantes. El uso de la aplicación se rige por el \href{https://docs.cosmolocal.credit/es/governance/terms}{Términos de servicio}.
+Operar la interfaz no convierte por sí solo a GEF en Emisor, Responsable del Fondo, custodio, prestamista, prestatario, intermediario, garante, responsable del canje ante el Emisor, asesor, aseguradora o parte de las obligaciones entre participantes. Los \href{https://docs.cosmolocal.credit/es/governance/terms}{Términos de servicio} rigen el uso de la aplicación.
 
-Protocol v1.1.0 separa las funciones responsables del control técnico. Un propietario de Responsable del Fondo, \texttt{SwapPool}, administrador de proxy, controlador de dependencias, moderador de catálogo y destinatario de la tarifa pueden ser partes diferentes. Veamos . \href{https://docs.cosmolocal.credit/es/introduction/concepts}{Conceptos y vocabulario} para la terminología compartida.
+Protocol v1.1.0 distingue las funciones responsables del control técnico. El Responsable del Fondo, el propietario de \texttt{SwapPool}, el administrador del proxy, quien controla una dependencia, el moderador del catálogo y el destinatario de las comisiones pueden ser partes distintas. Consulte \href{https://docs.cosmolocal.credit/es/introduction/concepts}{Conceptos y vocabulario} para conocer la terminología común.
 
 \section*{El linaje histórico}
 \addcontentsline{toc}{section}{El linaje histórico}
@@ -179,6 +193,10 @@ Los patrocinadores o proveedores de liquidez no reciben derechos automáticos de
 
 \section*{Resumen ejecutivo}
 \addcontentsline{toc}{section}{Resumen ejecutivo}
+
+\textbf{Cosmo-Local Credit ya está en funcionamiento} en \href{https://cosmolocal.credit}{cosmolocal.credit}. \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) desarrolla, mantiene y opera CLC App, posee los derechos de autor del software original de CLC y coordina la red de este servicio abierto al público. Los Emisores y los Responsables de los Fondos conservan sus propias responsabilidades; el software de terceros conserva sus respectivos derechos y licencias.
+
+Este documento describe el servicio que ya funciona y distingue las propuestas futuras. Las funciones propuestas son diseños para el futuro. Las capacidades que dependen del despliegue solo se aplican cuando se cumplen las condiciones indicadas.
 
 El \textbf{Protocolo de agrupación de compromisos (CPP)} describe cómo Fondos de Compromisos, gobernada de forma independiente, puede gestionar los compromisos canjeables, publicar los métodos y límites de los tipos de cambio, mantener inventarios y permitir un intercambio responsable. Los emisores siguen siendo responsables de sus compromisos de vales. Responsables de Fondos sigue siendo responsable de las normas del grupo y de cualquier garantía que asuman expresamente. Ni el CLC App ni el GEF son un garante universal.
 
@@ -1318,9 +1336,9 @@ La cotización no es una aprobación, valoración, seguro o garantía de GEF.
 \subsection*{17.3 Acciones y obligaciones}
 \addcontentsline{toc}{subsection}{17.3 Acciones y obligaciones}
 
-Un hombre ordinario \textbf{Intercambio de Fondos} los intercambios de activos apoyados en función de una cotización y límites de transacción mostrados. La dirección de los activos no lo convierte en un préstamo, pago, redención del emisor o cumplimiento real.
+Un \textbf{intercambio de Fondo} ordinario cambia activos admitidos conforme a una cotización mostrada y unos límites de transacción. La dirección del movimiento de los activos no lo convierte en un préstamo, un reembolso, un canje ante el Emisor ni una prestación en el mundo real.
 
-La \textbf{presentación para el canje} devuelve o presenta unidades de un vale a su emisor. El \textbf{cumplimiento} es la prestación prometida por el emisor. La \textbf{baja} registra las unidades cumplidas para impedir que vuelvan a utilizarse. La acción \textbf{``Canjear''} de la Aplicación prepara actualmente una transferencia al propietario del token; esa transferencia por sí sola no demuestra el cumplimiento.
+La \textbf{presentación para el canje ante el Emisor} devuelve o presenta unidades de vale a su Emisor. El \textbf{cumplimiento} es la prestación prometida por el Emisor. La \textbf{extinción registrada de la obligación} deja constancia de las unidades cumplidas para impedir que se reutilicen. La acción \textbf{«Redeem»} de la aplicación prepara actualmente una transferencia al propietario del token; esa transferencia por sí sola no demuestra el cumplimiento.
 
 La acción \textbf{«Solicitar retiro»} de la Aplicación presenta una solicitud del propietario para su revisión administrativa. El Vale o Fondo permanece activo mientras la solicitud está pendiente y esta puede aprobarse, rechazarse o cancelarse. El retiro aprobado de un Vale elimina su registro del uso activo del catálogo sin borrar saldos, contratos, historial, derechos ni obligaciones. El retiro aprobado de un Fondo impide nuevos intercambios y depósitos, pero permite los retiros disponibles. Ninguna de estas acciones equivale a la quema, el cumplimiento o la extinción.
 

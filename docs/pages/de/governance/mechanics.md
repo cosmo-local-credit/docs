@@ -1,10 +1,14 @@
 # Governance-Mechanismen
 
-Die Governance in Cosmo-Local Credit (CLC) ist auf verschiedene Rollen verteilt und keiner einzigen allgemeinen Instanz zugewiesen. Diese Seite beschreibt Governance-Möglichkeiten für CLC-kompatible Netzwerke; sie schreibt keine einheitliche Rechtsform, Abstimmungsmethode oder Organisation vor.
+[Grassroots Economics Foundation](https://grassecon.org) (**GEF**) entwickelt, pflegt und betreibt die **[laufende CLC App](https://cosmolocal.credit)** und übernimmt die Aufsicht und Koordination auf Netzwerkebene für diesen öffentlich zugänglichen Dienst. Die operative Rolle umfasst gemeinsam genutzte Software, unterstützende Dienste, Plattformstandards, Katalogmoderation und Koordination.
 
-Die Grassroots Economics Foundation (GEF) betreibt die öffentliche progressive Web-App unter `cosmolocal.credit` und ihre unterstützenden Dienste. In dieser Rolle kann GEF Benutzeroberflächen und Kataloge pflegen, Mindeststandards für Auflistung oder Sicherheit anwenden, Inhalte moderieren, App-Funktionen einschränken und technische Abläufe koordinieren. Sofern GEF für eine bestimmte Vereinbarung nicht ausdrücklich eine andere Rolle übernimmt, ist GEF weder Herausgeber eines von Nutzern erstellten Gutscheins noch Fonds-Verantwortliche eines von Nutzern erstellten Fonds. GEF ist außerdem weder Garant, Versicherer, Verwahrer, Kreditgeber, Kreditnehmer, Einlösestelle noch Partei einer Transaktion zwischen Nutzern.
+Diese Aufsicht ergänzt die lokale Verantwortung: Herausgeber sind für die Zusagen ihrer Gutscheine verantwortlich, Fonds-Verantwortliche für ihre Fonds und deren veröffentlichte Regeln. Kompatible Netzwerke und unabhängig verwaltete Fonds können unterschiedliche Rechtsformen, Abstimmungssysteme und verantwortliche Organisationen nutzen.
+
+GEF kann Mindeststandards für die Aufnahme in Kataloge oder für die Sicherheit anwenden, Inhalte moderieren, App-Funktionen einschränken und den technischen Betrieb koordinieren. Sofern GEF für eine konkrete Vereinbarung nicht ausdrücklich eine andere Rolle übernimmt, ist GEF weder Herausgeber eines nutzerseitig erstellten Gutscheins noch verantwortliche Stelle eines nutzerseitig erstellten Fonds, Garant, Versicherer, Verwahrer, Kreditgeber, Kreditnehmer, Einlösestelle oder Partei einer Transaktion zwischen Nutzern.
 
 Die [Nutzungsbedingungen](/de/governance/terms) regeln die Nutzung der öffentlichen App und erläutern diese Verantwortlichkeiten ausführlich.
+
+**Software-Copyright.** Das Copyright an der ursprünglichen CLC-Software liegt bei Grassroots Economics Foundation. Der Quellcode der CLC App wird unter [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE) veröffentlicht. Code und Materialien Dritter behalten ihre jeweiligen Rechte und Lizenzen. Software-Copyright, Plattformbetrieb und die Kontrolle eines einzelnen Fonds sind unterschiedliche Verantwortlichkeiten.
 
 Unter [Konzepte und Begriffe](/de/introduction/concepts) werden diese öffentlichen Rollen mit Vertragseigentum, Proxy-Administration, Kontrolle von Abhängigkeiten, Katalogmoderation und Gebührenempfang verknüpft.
 

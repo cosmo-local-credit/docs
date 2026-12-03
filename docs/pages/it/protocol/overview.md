@@ -1,10 +1,12 @@
 # Protocollo
 
+La messa in comune degli impegni è già disponibile nella **[CLC App operativa](https://cosmolocal.credit)**, sviluppata e gestita da [Grassroots Economics Foundation](https://grassecon.org). Questa pagina spiega il protocollo alla base del servizio.
+
 Il **Protocollo di messa in comune degli impegni (CPP)** descrive come Fondi governati in modo indipendente selezionano Buoni, pubblicano regole di scambio e rendono possibili gli scambi. In seguito, un Titolare usa un Buono presso il suo Emittente per ottenere i beni o servizi promessi. Sono passaggi distinti, con responsabilità distinte.
 
 Questo sito spiega questi concetti e come usare la CLC App. La [documentazione del software CLC](https://software.cosmolocal.credit/) è il riferimento definitivo per l'implementazione del software, i contratti, le API, l'installazione e la gestione. Al momento è disponibile in inglese.
 
-Inizi da [Concetti e vocabolario](/it/introduction/concepts) per i termini condivisi, oppure dal [Libro bianco](/it/white-paper) per il modello e le proposte più ampie.
+Per i termini comuni, consultare [Concetti e vocabolario](/it/introduction/concepts). Il [Libro bianco](/it/white-paper) descrive il servizio esistente e distingue le proposte per gli sviluppi futuri.
 
 ## Modello di implementazione
 

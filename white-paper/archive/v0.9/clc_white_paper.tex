@@ -1,0 +1,1598 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{url}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\emergencystretch}{2em}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Cosmo-Local Credit (CLC) White Paper},
+  pdfauthor={William O. Ruddick and Mohamed Sohail}
+}
+
+\title{Cosmo-Local Credit (CLC): A Network for Routing Credit, Coordinating Commitments, and Financing a Healthy Cosmo-Local Economy}
+\author{William O. Ruddick \\ Mohamed Sohail \\ Grassroots Economics Foundation \\ \texttt{info@grassecon.org}}
+\date{Version 0.9 --- 16 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Cosmo-Local Credit is a product family built around the \textbf{Commitment Pooling Protocol (CPP)}. CPP describes how independently governed Commitment Pools can curate redeemable commitments, publish exchange-rate methods and limits, hold inventory, and enable accountable exchange.
+
+A \textbf{Commitment Pool} is the governed arrangement. A current Protocol v1.1.0 \textbf{\texttt{SwapPool}} is one contract component: a token vault and direct-swap engine. A deployment can connect that contract to registries, quoters, Pool token-balance caps, fee policies, and other services.
+
+Cosmo-local means sharing open standards, software, and knowledge globally while keeping issuance, fulfillment, governance, and real-world accountability local. An issuer remains responsible for its voucher. A Pool Steward remains responsible for Pool rules and any guarantee it expressly assumes. Neither the CLC App nor GEF automatically guarantees a voucher, Pool, value, route, liquidity position, or outcome.
+\end{abstract}
+
+\noindent\textbf{Publication status:} Final versioned public publication. This paper is not investment advice and does not constitute an offer to sell or a solicitation to buy any security or financial instrument. Later versions may revise the designs described here.
+
+\tableofcontents
+\newpage
+
+\section*{Front Matter and Key Concepts}
+\addcontentsline{toc}{section}{Front Matter and Key Concepts}
+
+\textbf{Version:} 0.9
+
+\textbf{Date:} 16 November 2026
+
+\textbf{Intended audience:} Pool builders and Stewards, protocol engineers and auditors, liquidity and mandate funders, governance designers, and legal or compliance reviewers.
+
+\section*{How to read this paper}
+\addcontentsline{toc}{section}{How to read this paper}
+
+This paper combines four kinds of material. The status applies throughout, even where a chapter does not repeat it.
+
+\begin{longtable}{P{0.30\linewidth} P{0.62\linewidth}}
+\toprule
+Status & Meaning \\
+\midrule
+\endhead
+\textbf{Current} & Behavior verified in the CLC App or the public Protocol v1.1.0 contracts. The \href{https://docs.cosmolocal.credit/protocol/overview}{Protocol reference} is the factual source for those contracts. \\
+\textbf{Deployment-dependent} & A capability that exists only where a particular Pool, provider, jurisdiction, governance body, or published policy enables it. \\
+\textbf{Historical} & Evidence or functionality from the earlier Sarafu Network service. It is not current CLC adoption or proof that a user, asset, record, or obligation migrated. \\
+\textbf{Proposed} & A design, economic model, governance mechanism, or roadmap item that is not represented as deployed. \\
+\bottomrule
+\end{longtable}
+
+Current Protocol v1.1.0 includes direct \texttt{SwapPool} execution, optional curation, valuation, Pool token-balance caps, Pool fees, an additional protocol fee, and a quote-only Solidity \texttt{SwapRouter}. The production CLC App and CLC Core provide same-chain route discovery, pinned-block quoting, simulation, signed atomic wallet-batch execution through as many as three Pools, and grouped receipts. Cross-chain HTLC or escrow routing, automatic Pool rebalancing, batch netting, shared insurance, the proposed CLC governance token, the proposed CLC Network Pool, fee-credit mechanisms, and network liquidity programs are proposed or deployment-dependent.
+
+\section*{Current deployment}
+\addcontentsline{toc}{section}{Current deployment}
+
+GEF operates the CLC App at \href{https://cosmolocal.credit}{cosmolocal.credit}. It provides account and wallet access, a public Market catalog, and supported interfaces for tokens, vouchers, Offerings, Wants, Commitment Pools, transfers, direct Pool swaps, and application-level routed exchanges. CLC Core supports route discovery, authoritative quotes, transaction simulation, relay coordination, chain reconciliation, and grouped receipts. Availability depends on the interface, contracts, inventory, configured limits and fees, wallet type, network state, eligibility, providers, jurisdiction, and published issuer or Pool terms.
+
+Operating the interface does not by itself make GEF an issuer, Pool Steward, custodian, lender, borrower, broker, guarantor, redeemer, adviser, insurer, or party to obligations between participants. Use of the App is governed by the \href{https://docs.cosmolocal.credit/governance/terms}{Terms of Service}.
+
+Protocol v1.1.0 separates accountable roles from technical control. A Pool Steward, \texttt{SwapPool} owner, proxy administrator, dependency controller, catalog moderator, and fee recipient may be different parties. See \href{https://docs.cosmolocal.credit/introduction/concepts}{Concepts and vocabulary} for the shared terminology.
+
+\section*{Historical lineage}
+\addcontentsline{toc}{section}{Historical lineage}
+
+The historic Sarafu Network preceded the CLC App and provided evidence about community currencies and commitment pooling. Its service transition to Cosmo-Local Credit did not transfer every historic account, wallet, token, voucher, Pool, balance, report, participant, or obligation.
+
+Historical metrics in this paper use a dated, internally coherent Sarafu dataset. They are not current CLC usage figures. See the \href{https://docs.cosmolocal.credit/white-paper/executive-summary}{Executive Summary} for the source and measurement period.
+
+\section*{Design model}
+\addcontentsline{toc}{section}{Design model}
+
+CPP uses four broad functions:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Curation:} decide which vouchers or other assets are admitted.
+\item \textbf{Valuation:} publish the method used to produce Pool exchange rates or quotes.
+\item \textbf{Limitation:} apply current Pool token-balance caps or other separately implemented risk controls.
+\item \textbf{Exchange:} hold inventory and execute Pool swaps under disclosed fees and bounds.
+\end{itemize}
+A deployment may add routing, monitoring, liquidity support, guarantees, reserves, insurance, or governance services only under separately published policies. Listing, curation, a limit, a reserve, or a blockchain record does not by itself establish issuer capacity, fulfillment, endorsement, a guarantee, or insurance.
+
+\section*{Values and design principles}
+\addcontentsline{toc}{section}{Values and design principles}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Care for people:} support individual and collective well-being.
+\item \textbf{Care for the environment:} reduce ecological harm and support regenerative practice.
+\item \textbf{Fairness:} promote secure and equitable access to resources, knowledge, and care.
+\item \textbf{Reciprocity:} share risk, cost, responsibility, and surplus under disclosed rules.
+\item \textbf{Non-dominance:} resist concentrated control over people, data, finance, knowledge, and material resources.
+\item \textbf{Resilience:} help communities prepare for and adapt to economic, political, and climate disruptions.
+\item \textbf{Local accountability:} keep real-world fulfillment and legal responsibility with identified parties.
+\item \textbf{Forkability:} allow compatible communities and deployments to leave shared registries or services without erasing valid balances or obligations.
+\end{itemize}
+The digital layer is shared memory and coordination infrastructure. It is not a substitute for relationships, issuer performance, local governance, or legal accountability.
+
+\section*{Current and proposed flows}
+\addcontentsline{toc}{section}{Current and proposed flows}
+
+\subsubsection*{Current direct or routed Pool flow}
+
+\begin{enumerate}[leftmargin=*]
+\item A holder reviews a voucher, its issuer, its terms, and associated Offerings.
+\item A Pool admits supported assets and publishes its configuration and responsible authorities.
+\item The holder may use the \textbf{Credit} view to discover a direct swap or a route through several independently governed Pools.
+\item CLC Core reads the selected Pools at one pinned block, produces a time-bounded quote, itemizes each hop's Pool and protocol fees, simulates the complete batch, and prepares the calls for the holder's wallet.
+\item The holder reviews and signs. The App relays one same-chain transaction whose complete batch reverts if any call fails.
+\item Each \texttt{SwapPool} performs its own on-chain settlement. The App groups the transaction status, hops, settled amounts, and fees into one routed-exchange receipt.
+\item If the holder later chooses \textbf{``Redeem''} in the App, the App prepares a transfer to the token owner as redemption presentment.
+\item The issuer separately performs the promised fulfillment and records discharge so fulfilled units cannot be reused.
+\end{enumerate}
+Taking inventory from a Pool is a swap. It is redemption only if that Pool has separately assumed the issuer role and fulfills the applicable voucher terms.
+
+The current public route configuration searches up to three Pool swaps and supports App-compatible EOA/Calibur wallets. It does not currently prepare routed exchanges for Safes or other contract wallets. The Solidity \texttt{SwapRouter} remains quote-only; CLC Core and the signed wallet batch coordinate execution above the contracts.
+
+\subsubsection*{Wider proposed design}
+
+The proposed design explores cross-domain HTLC or escrow routing, opt-in Pool rebalancing, batch netting, additional shared services, network liquidity programs, insurance policies, and governance assets. Each would require implementation, responsible parties, adopted rules, funding, controls, and public disclosures before it could apply.
+
+The proposed fee model may use a network rake taken from Pool fees and separate routing or service fees. That proposal is distinct from Protocol v1.1.0, where an optional protocol fee is additional to the Pool fee.
+
+Supporters or liquidity providers receive no automatic Pool shares, repayment, withdrawal, reward, or governance rights from the current \texttt{SwapPool}. Any current or future program must separately disclose the transfer type, responsible party, control, recovery or withdrawal rights, losses, rewards, fees, and governance rights.
+
+\section*{Reader map}
+\addcontentsline{toc}{section}{Reader map}
+
+\begin{itemize}[leftmargin=*]
+\item Current terminology and action lifecycle: \href{https://docs.cosmolocal.credit/introduction/concepts}{Concepts and vocabulary}
+\item Verified deployed contracts: \href{https://docs.cosmolocal.credit/protocol/overview}{Protocol v1.1.0}
+\item Historical evidence: \href{https://docs.cosmolocal.credit/white-paper/executive-summary}{Executive Summary}
+\item Confederation and interoperability: Chapters 5, 8, and 11
+\item Proposed guarantees and insurance boundaries: Chapters 10 and 11
+\item Proposed liquidity and fee models: Chapters 7, 9, and 12
+\item Proposed measurement framework: Chapter 14 and Appendices A--C
+\item Proposed roadmap: Chapter 15
+\item Legal and compliance considerations: Chapter 17
+\end{itemize}
+\href{https://docs.cosmolocal.credit/white-paper/archive}{Previous White Paper versions} are retained only as clearly superseded historical publications.
+
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+
+The \textbf{Commitment Pooling Protocol (CPP)} describes how independently governed Commitment Pools can curate redeemable commitments, publish exchange-rate methods and limits, hold inventory, and enable accountable exchange. Issuers remain responsible for their voucher commitments. Pool Stewards remain responsible for Pool rules and any guarantee they expressly assume. Neither the CLC App nor GEF is a universal guarantor.
+
+Protocol v1.1.0 provides current direct-swap building blocks: \texttt{GiftableToken}, \texttt{SwapPool}, optional registries and valuation modules, Pool token-balance caps, Pool fees, an additional protocol fee, and a quote-only Solidity \texttt{SwapRouter}. The production CLC App and CLC Core now discover same-chain routes through as many as three Pools, produce pinned-block quotes, simulate and prepare signed atomic wallet batches, relay them, and group their settlement records. The contracts still do not record real-world fulfillment, create automatic liquidity-provider shares, perform cross-chain routing or batch netting, or provide universal reserves, guarantees, or insurance.
+
+The historic \textbf{Sarafu Network} used commitment-pooling concepts across community currencies, savings groups, mutual-aid systems, and production commitments. Its service later transitioned to the CLC App. This was not a representation that every historic account, wallet, token, voucher, Pool, balance, report, participant, or obligation migrated.
+
+\subsubsection*{Historical Sarafu Network snapshot --- Celo activity from 5 July 2023 through 20 July 2025}
+
+\textbf{Source:} \href{https://dune.com/grassrootseconomics/sarafu-network}{Dune Analytics dashboard}
+
+\begin{itemize}[leftmargin=*]
+\item 26,367 users
+\item 285,197 peer-to-peer exchanges
+\item 188 unique active Commitment Pools
+\item 745 unique active vouchers
+\item \$320,692 Pool swap volume
+\item 899 reports published (\href{https://sarafu.network/reports}{historical reports archive})
+\end{itemize}
+These figures are historical evidence, not current CLC usage figures.
+
+The figures reproduce the dashboard's published labels for one coherent measurement window. ``User,'' ``active,'' ``exchange,'' and the USD conversion for Pool swap volume depend on the underlying dashboard queries and valuation method; they should not be treated as universal CLC KPI definitions. This repository has not independently recomputed the dataset. Any reuse should preserve the dates, source link, labels, and historical qualification. The proposed measurement requirements in \href{https://docs.cosmolocal.credit/white-paper/appendix-c-kpi-definitions}{Appendix C} are stricter for future reporting.
+
+The wider CLC design combines current routing with proposals for how compatible networks could:
+
+\begin{enumerate}[leftmargin=*]
+\item extend accountable route services across additional registry or policy profiles and domains;
+\item coordinate accountable network services without overriding local responsibility;
+\item support separately funded liquidity mandates, guarantees, reserves, or insurance policies;
+\item measure Pool swaps separately from voucher presentment, fulfillment, and discharge; and
+\item use a proposed network rake and separately adopted service fees to fund shared services.
+\end{enumerate}
+The proposal includes a \textbf{proposed CLC governance token} and a \textbf{proposed CLC Network Pool}. Neither is part of the current App or Protocol v1.1.0.
+
+Under the proposed model, liquidity and governance participants could act only through separately adopted programs with published eligibility, risks, controls, transfer rights, recovery terms, and fee rules. Ordinary Pool deposits create no automatic share, repayment, withdrawal, reward, or governance right.
+
+The shared objective is:
+
+Increase accountable exchange and the fulfillment of real-world commitments while preserving care, fairness, local responsibility, and resilience.
+
+Anti-capture and credible exit remain core design goals. Proposed controls include time-delayed governance, multiple approval thresholds, transparent delegation, conflict rules, incident review, and a documented fork-and-migrate process. These controls would reduce selected governance risks but could not eliminate loss or guarantee outcomes.
+
+
+\section*{1. Commitment Pooling Protocol (CPP): the core primitive}
+\addcontentsline{toc}{section}{1. Commitment Pooling Protocol (CPP): the core primitive}
+
+\textbf{Mental model:} A Commitment Pool is a governed arrangement for admitting vouchers or other assets, publishing exchange rules, holding inventory, and enabling swaps. Holders later present vouchers to their issuers for real-world fulfillment. Pool exchange and issuer fulfillment are separate lifecycles.
+
+CPP coordinates value through clearly described commitments. The model is discussed in \href{https://willruddick.substack.com/p/grassroots-economics-the-book-is}{Grassroots Economics: Reflection and Practice}.
+
+\subsection*{1.1 What is a commitment?}
+\addcontentsline{toc}{subsection}{1.1 What is a commitment?}
+
+A commitment is an identified party's promise of future delivery---for example food, transport, labor, storage, or another lawful good, service, benefit, or performance. A \textbf{voucher} is a token or record represented as that commitment under published terms.
+
+The token contract records digital mechanics. Voucher terms identify the issuer, Offering, capacity, place, timing, restrictions, presentment, fulfillment, complaints, and discharge process.
+
+\subsection*{1.2 What is a Commitment Pool?}
+\addcontentsline{toc}{subsection}{1.2 What is a Commitment Pool?}
+
+A Commitment Pool is the governed arrangement. It can be stewarded by an individual, cooperative, community group, public agency, federation, multisig, service operator, or another accountable structure.
+
+Relevant roles and authorities include:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Pool Steward:} publishes and administers Pool rules and any expressly assumed guarantee;
+\item \textbf{Pool owner:} holds current \texttt{SwapPool} owner powers;
+\item \textbf{proxy administrator:} can upgrade a proxied implementation;
+\item \textbf{dependency controllers:} govern configured registries, quoters, limiters, or fee components;
+\item \textbf{route service operator:} may discover, quote, simulate, prepare, relay, and record a separately authorized route within its published scope; and
+\item \textbf{guarantor:} assumes a defined obligation only through published, funded terms.
+\end{itemize}
+CPP groups Pool functions into four concepts:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Curation:} admit supported tokens or vouchers.
+\item \textbf{Valuation:} publish the method used for an exchange rate or quote.
+\item \textbf{Limitation:} apply current Pool token-balance caps or other separately implemented controls.
+\item \textbf{Exchange:} hold inventory, execute swaps, account for fees, and emit transaction records.
+\end{itemize}
+Protocol v1.1.0 implements these functions through \texttt{SwapPool} and optional dependencies. Its current \texttt{Limiter} caps a token balance at a Pool; it does not provide rolling, per-account, or network-wide swap limits. Its current Solidity \texttt{SwapRouter} calculates multi-Pool quotes; it does not execute swaps.
+
+The production CLC App and CLC Core implement application-level same-chain routing above those contracts. CLC Core discovers paths, reads the selected Pools at a pinned block, prepares and simulates a signed Calibur wallet batch, coordinates relay, and groups the resulting settlement records. The current public configuration searches up to three Pool swaps. Every Pool remains independently governed, and each hop still executes directly through its own \texttt{SwapPool}.
+
+The wider proposed CPP design may add rolling limits, account controls, cross-domain HTLC or escrow paths, automatic Pool rebalancing, and batch netting. Those are proposed components, not descriptions of the current limiter, Solidity router, or App/Core route flow.
+
+\subsection*{1.3 Current direct-swap logic}
+\addcontentsline{toc}{subsection}{1.3 Current direct-swap logic}
+
+A current direct Pool swap:
+
+\begin{enumerate}[leftmargin=*]
+\item checks the optional registry for the input and output tokens;
+\item measures the input received;
+\item obtains a quote from the configured quoter or applies raw-unit parity;
+\item checks the resulting Pool token balance against the optional limiter;
+\item calculates the Pool fee and any additional protocol fee;
+\item checks available output inventory;
+\item transfers the protocol fee and output and accounts for the Pool fee; and
+\item emits swap events.
+\end{enumerate}
+The quote is a transaction parameter, not proof of issuer capacity, redemption value, fair value, cash convertibility, or a guarantee.
+
+\subsection*{1.4 Wider use}
+\addcontentsline{toc}{subsection}{1.4 Wider use}
+
+Commitment Pools can support community exchange, production, mutual aid, public programs, and other accountable structures. A separately documented credit product could use a voucher as collateral or a repayment instrument, but it would require supplemental and transaction-specific terms. An ordinary send, Pool deposit, Pool swap, redemption presentment, fulfillment, or discharge is not automatically a loan or repayment.
+
+CPP is intended for accountable exchange and auditable transaction records, not speculative churn. On-chain records still do not prove real-world fulfillment or social impact.
+
+
+\section*{2. The accounting shift: from assets to trust}
+\addcontentsline{toc}{section}{2. The accounting shift: from assets to trust}
+
+Traditional finance begins with \textbf{Assets - Liabilities = Equity}. CPP reframes this for a commitment economy:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Acceptance capacity:} how much of an issuer's commitments a Pool or network is still willing to accept.
+\item \textbf{Outstanding commitments:} issued promises that remain unfulfilled and are held by others.
+\item \textbf{Fulfillment capacity:} the issuer's evidenced ability to perform those promises.
+\end{itemize}
+\subsubsection*{Illustrative commitment-capacity relationship:}
+
+Acceptance capacity - outstanding commitments = remaining acceptance capacity
+
+This conceptual identity can inform Pool risk limits: unlimited issuance does not imply unlimited acceptance. It is not a balance-sheet identity or a statement that every Voucher is legally a debt or loan.
+
+\textbf{Example:} A transporter issues ``100 rides'' in Vouchers. A Pool accepts at most 40 rides worth at a time. If 15 accepted rides remain outstanding, the Pool has capacity to accept up to 25 additional rides under that policy. The calculation does not itself create a loan or guarantee fulfillment.
+
+
+
+\section*{3. Fulfillment, discharge, and exchange activity}
+\addcontentsline{toc}{section}{3. Fulfillment, discharge, and exchange activity}
+
+A Pool swap changes which addresses hold assets. Voucher fulfillment occurs when the issuer performs the published commitment. Discharge records the fulfilled units so they cannot be presented again. These events must not be collapsed into one use of ``settlement.''
+
+The proposed measurement framework uses separate records for:
+
+\begin{itemize}[leftmargin=*]
+\item completed Pool swap volume;
+\item valid redemption presentments;
+\item confirmed issuer fulfillment;
+\item discharge;
+\item outstanding eligible commitments; and
+\item measured Pool inventory.
+\end{itemize}
+A proposed commitment-discharge velocity can compare fulfilled value during a period with average outstanding eligible commitment value, but only where both use the same disclosed valuation method. Token supply is not a sufficient denominator: it can include issuer inventory, expired or inaccessible units, tests, and balances that do not represent an outstanding third-party commitment.
+
+A separate Pool swap-activity ratio can compare completed Pool swap value with measured Pool inventory. It describes exchange activity, not issuer fulfillment.
+
+Liquidity may improve inventory availability and make exchanges easier. It does not guarantee that issuers will perform, that contributors will recover assets, or that a Pool quote represents redemption or cash value. Any liquidity-provider rights require separate published terms.
+
+See \href{https://docs.cosmolocal.credit/white-paper/appendix-a-math-box}{Appendix A} for definitions and \href{https://docs.cosmolocal.credit/white-paper/appendix-c-kpi-definitions}{Appendix C} for the proposed measurement specification.
+
+
+\section*{4. Reusable forward-style collateral}
+\addcontentsline{toc}{section}{4. Reusable forward-style collateral}
+
+A separately documented credit facility might accept fungible, transferable vouchers as collateral or as a repayment instrument. If it did:
+
+\begin{itemize}[leftmargin=*]
+\item Pool admission could make the collateral more discoverable;
+\item additional lawful presentment and fulfillment options could support repayment;
+\item limits, inventory, valuation, liquidity, issuer-performance, and default risks would remain; and
+\item no route, fulfillment, repayment, value, or recovery would be guaranteed.
+\end{itemize}
+\subsection*{4.1 Producer credit loop}
+\addcontentsline{toc}{subsection}{4.1 Producer credit loop}
+
+A future CLC-compatible service could support producer credit only when the parties establish a distinct facility and expressly present the transaction as a repayable advance. Its transaction terms would identify the creditor and debtor and state:
+
+\begin{itemize}[leftmargin=*]
+\item the advance and repayment amounts;
+\item due dates, interest, fees, and permitted collateral use;
+\item assignment and any change in the creditor or claim holder;
+\item how voucher fulfillment is valued and evidenced for repayment accounting;
+\item partial repayment, remaining amounts, default, and discharge; and
+\item available remedies under applicable law.
+\end{itemize}
+An illustrative flow is:
+
+\begin{enumerate}[leftmargin=*]
+\item A producer or service provider issues a voucher representing a commitment to future output, such as ten taxi rides, 50 kilograms of maize, or ten labor-hours.
+\item A Pool Steward admits that voucher and publishes the Pool's exchange-rate method, limits, fees, inventory rules, and any expressly assumed protection.
+\item A lender or liquidity program separately provides an advance under written transaction terms and accepts the producer's vouchers as collateral or an agreed repayment instrument.
+\item Holders may transfer the vouchers, swap them through compatible Pools, or present them to the issuer.
+\item The issuer's confirmed fulfillment satisfies the voucher commitment. It reduces the separate credit balance only to the extent, at the value, and upon the evidence specified in the credit terms.
+\item Records distinguish voucher fulfillment from credit accounting and identify any partial repayment, remaining amount, assignment, default, or discharge.
+\end{enumerate}
+This structure could permit agreed in-kind repayment while preserving separate records for the voucher and credit obligations. It does not arise from an ordinary transfer, deposit, Pool swap, redemption presentment, fulfillment, or discharge.
+
+\textbf{Illustrative example:} A producer receives a \$1,000 advance under terms stating that confirmed fulfillment of specified maize vouchers is credited against the repayment amount using a stated valuation method. The lender applies a credit only after receiving the evidence required by those terms. If the credit terms do not make that connection, acquiring, transferring, swapping, presenting, or fulfilling the voucher does not affect the advance.
+
+
+\section*{5. From isolated Pools to a federated network}
+\addcontentsline{toc}{section}{5. From isolated Pools to a federated network}
+
+Current Protocol v1.1.0 supports direct execution through one \texttt{SwapPool} and provides a quote-only Solidity \texttt{SwapRouter}. The production CLC App and CLC Core coordinate participant-initiated same-chain routes through as many as three Pools by preparing one signed Calibur wallet batch. The contracts do not themselves execute a multi-hop route, and the current App/Core flow does not provide cross-chain HTLCs, escrow routes, automatic Pool rebalancing, batch netting, or cross-network clearing.
+
+This chapter explains the current participant route and distinguishes it from proposed coordination that would require new Pool authority. In both cases, independent Pools retain their own admission, valuation, limit, fee, inventory, authorization, and governance rules.
+
+\subsection*{5.1 Separate exchange and fulfillment measures}
+\addcontentsline{toc}{subsection}{5.1 Separate exchange and fulfillment measures}
+
+Routing can improve access to inventory, but it does not merge the voucher and exchange lifecycles. Measurement should keep these events separate:
+
+\begin{enumerate}[leftmargin=*]
+\item a route is quoted;
+\item one or more Pool swaps execute and settle on-chain;
+\item a holder presents voucher units to the issuer;
+\item the issuer fulfills the commitment; and
+\item fulfilled units are discharged.
+\end{enumerate}
+More quoted or executed routes do not prove more fulfillment. Reports would state the cohort, period, assets, valuation method and timestamp, exclusions, corrections, and off-chain evidence required by Appendix C.
+
+\textbf{Illustrative route:} A school holds maize vouchers but needs transport vouchers. CLC Core can identify compatible Pool inventories, quote the selected path at one pinned block, and prepare the bounded calls for the school's wallet. Execution succeeds only if every hop remains within its quote bounds, limits, fees, inventory, supported behavior, and policy. The resulting swaps do not prove that either issuer later fulfilled its voucher commitments.
+
+\subsection*{5.2 Current participant routing and proposed rebalancing}
+\addcontentsline{toc}{subsection}{5.2 Current participant routing and proposed rebalancing}
+
+Two activities require different authority.
+
+\textbf{Current participant-initiated execution.} Given input and output vouchers and an amount, CLC Core estimates paths from the participant's eligible holdings. For a selected route, it reads the Pools at one pinned block, produces an authoritative quote, simulates the complete batch, and prepares three calls per hop: allowance reset, allowance grant, and bounded \texttt{SwapPool.withdraw}. The participant signs, and the relayer submits one same-chain Calibur transaction with \texttt{revertOnFailure} enabled. A failed call reverts every route call. The App groups the transaction and per-hop settlement into one receipt.
+
+Each hop retains its own responsible Pool, quote inputs, authorization, fees, limits, inventory, and settlement event. The current App adds no separate route-service fee. The current flow supports App-compatible EOA/Calibur wallets, not Safes or other contract wallets.
+
+\textbf{Opt-in Pool rebalancing.} Pool Stewards could publish inventory targets, allowed counterparties, asset classes, quote-deviation bounds, and per-period limits. An accountable service could search for compatible cycles or chains and execute only the authorized intents.
+
+Rebalancing would be opt-in. A Pool can allow ordinary participant routes without authorizing a service to move inventory for rebalancing. A future mandate could enable only selected assets, counterparties, and amounts. Every executed hop would produce a receipt, and any service fee would be disclosed separately from Pool and Protocol fees.
+
+Cross-chain HTLC or escrow execution is also separate from the current same-chain atomic batch. It would require adopted timeout, abort, controller, recovery, and residual-risk rules.
+
+\subsubsection*{5.2.1 Confederation and interoperability}
+
+Independent deployments can operate their own registries, interfaces, route services, and policy profiles while choosing compatible data and receipt standards. The current public App uses its configured registry and service profile. Cross-profile execution remains deployment-dependent.
+
+A compatible profile would:
+
+\begin{itemize}[leftmargin=*]
+\item identify its registry roots, service operators, controllers, and applicable terms;
+\item disclose allowed and denied counterparties, assets, adapters, and routes;
+\item apply every participating Pool's authorization, limits, fees, and inventory constraints;
+\item preserve per-hop quote-to-receipt evidence; and
+\item allow otherwise functional Pools to leave or select another registry without erasing balances or issuer obligations.
+\end{itemize}
+Compatibility can increase available exchange paths and reduce dependency on one registry or operator. It does not make the network, CLC App, GEF, or another Pool responsible for an issuer's fulfillment.
+
+\subsection*{5.3 Proposed network-rake and service-fee model}
+\addcontentsline{toc}{subsection}{5.3 Proposed network-rake and service-fee model}
+
+Current Protocol v1.1.0 charges a Pool fee and, when configured, an additional Protocol fee on a direct Pool swap. Those current fees remain distinct.
+
+The production routed exchange applies those current fees independently at every hop and itemizes them in the quote and receipt. It does not currently add a separate routing-service fee.
+
+A future program could separately receive:
+
+\begin{enumerate}[leftmargin=*]
+\item a \textbf{network rake}, defined as a stated share of participating Pools' collected Pool fees; and
+\item a \textbf{routing or service fee}, charged for an identified future service.
+\end{enumerate}
+The proposed network rake is not an additional percentage applied to the full swap amount after already counting the Pool fee. For Pool \texttt{p}:
+
+\[
+\tau_p = f_p \cdot r_p
+\]
+
+where \texttt{f\_p} is the Pool-fee rate and \texttt{r\_p} is the proposed share of that Pool fee allocated to the network program.
+
+For a measured period:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{gross Pool fees} are the sum of each Pool's actual collected Pool fees;
+\item \textbf{network-rake receipts} are the stated shares of those collected fees;
+\item \textbf{service-fee receipts} are separately collected routing or service fees; and
+\item \textbf{program fee receipts} equal network-rake receipts plus service-fee receipts.
+\end{itemize}
+No category is counted twice. Current Protocol fees are not included unless a separately adopted policy lawfully redirects actual Protocol-fee receipts into the future program.
+
+For an aggregate approximation, let:
+
+\begin{itemize}[leftmargin=*]
+\item \texttt{Q\_swap} be the value of executed Pool swaps for the defined cohort and period; and
+\item \texttt{$\tau$} be the effective rate of the proposed network rake and separately identified service fees over that executed swap value.
+\end{itemize}
+Then:
+
+\[
+F \approx \tau \cdot Q_{\mathrm{swap}}
+\]
+
+This is an analytical approximation, not a promise of revenue. Every input requires a stated cohort, period, unit, valuation timestamp, exclusions, and correction policy.
+
+\subsubsection*{5.3.1 Cash-eligible and in-kind receipts}
+
+Fees may arrive in cash-eligible fungible assets or in vouchers and other in-kind assets. In-kind receipts cannot automatically pay cash expenses or coverage claims. Any exchange or conversion would require authority, available inventory, disclosed venues, bounds, and actual execution.
+
+Let \texttt{$\chi$} be the realized share of fee receipts that is cash-eligible after policy restrictions, failed conversions, and slippage. Cash-usable receipts are:
+
+\[
+F_{\mathrm{cash}} \approx \chi \cdot F
+\]
+
+Budget and break-even analysis would use realized \texttt{F\_cash}, not gross quoted fees or the face value of in-kind inventory. A future program would report gross Pool fees, network-rake receipts, service fees, asset composition, conversion results, and cash-usable receipts separately.
+
+\subsection*{5.4 Proposed liquidity programs}
+\addcontentsline{toc}{subsection}{5.4 Proposed liquidity programs}
+
+A future, separately documented liquidity program could allocate assets to designated Pools or routing services. Current \texttt{SwapPool} contracts do not mint Pool shares or automatically create repayment, withdrawal, reward, governance, or profit rights.
+
+Any program would publish:
+
+\begin{itemize}[leftmargin=*]
+\item the responsible entity and participating Pool Stewards;
+\item contributed assets and whether the transfer is repayable, withdrawable, donated, or endowed;
+\item custody and technical-control arrangements;
+\item permitted uses, limits, lockups, withdrawal gates, and loss allocation;
+\item fee or incentive eligibility and whether the amount may be zero;
+\item reporting, conflicts, complaints, and remedies; and
+\item migration, termination, and treatment of remaining assets and obligations.
+\end{itemize}
+Material risks include inventory that is difficult to exchange or fulfill, low cash eligibility, issuer non-performance, contract or provider failures, governance changes, and restrictions on exit. Limits, reserves, receipts, and dashboards may reduce or reveal some risks; they do not eliminate loss.
+
+For an ex-post analytical metric, let:
+
+\begin{itemize}[leftmargin=*]
+\item \texttt{$\phi$} be the realized fraction of program fee receipts allocated under the program's adopted terms; and
+\item \texttt{K} be the measured value of assets covered by the program under one stated method.
+\end{itemize}
+Then:
+
+\[
+\mathrm{FeeFlow}_{LP} \approx \frac{\phi \cdot F}{K} = \frac{\phi \cdot \tau \cdot Q_{\mathrm{swap}}}{K}
+\]
+
+This metric describes realized fee flow per measured program asset. It is not APY, a forecast, a dividend, or a guaranteed return. Reports would keep swap volume, redemption presentment, issuer fulfillment, discharge, holding duration, losses, withdrawals, and fee receipts separate.
+
+
+\section*{6. Proposed network-level liquidity and governance}
+\addcontentsline{toc}{section}{6. Proposed network-level liquidity and governance}
+
+Experience from the historic Sarafu Network motivated research into two wider design questions:
+
+\begin{enumerate}[leftmargin=*]
+\item how independently governed Pools could coordinate liquidity and routing services; and
+\item how shared services could remain accountable as participation grows.
+\end{enumerate}
+One proposed CLC design introduces a \textbf{proposed CLC Network Pool} as a network-level clearing and budget-coordination arrangement and a \textbf{proposed CLC governance token}. Neither exists in the current App or Protocol v1.1.0. Other deployments could use cooperatives, public agencies, federations, multisigs, service operators, or other accountable structures without adopting either proposal.
+
+\subsection*{6.1 Downside controls and optionality}
+\addcontentsline{toc}{subsection}{6.1 Downside controls and optionality}
+
+Current Protocol v1.1.0 can apply Pool token-balance caps and inventory checks. These controls constrain selected contract actions; they do not prevent issuer non-performance, loss of value, key loss, contract failure, or every other loss.
+
+A future deployment could add circuit breakers, timelocks, reserves, guarantees, or insurance. Any protection would need an identified responsible party, covered event, funding, cap, exclusions, duration, evidence, claims process, and applicable terms.
+
+Proposed governance should keep registry and service powers narrow and reviewable. Ordinary actions can use notice, delay, reason publication, appeal, and correction processes. Emergency actions should produce incident records and expire or receive review under an adopted policy.
+
+The production CLC App and CLC Core now provide compatible route discovery and same-chain multi-hop execution for participant-authorized routes through the configured public profile. Quotes apply per-hop limits, fees, inventory, bounds, and simulation, while one signed wallet batch reverts as a whole if a call fails.
+
+That service does not authorize automatic Pool rebalancing or network-level control of Pool inventory. Rebalancing, batch netting, cross-domain HTLC or escrow execution, and shared liquidity governance would require additional authority, software, bounds, failure handling, and adopted rules. More quoted or executed swaps do not by themselves prove voucher fulfillment or social impact.
+
+
+\section*{7. Proposed CLC stewardship and governance assets}
+\addcontentsline{toc}{section}{7. Proposed CLC stewardship and governance assets}
+
+This chapter presents one optional future governance and liquidity-coordination design. The proposed CLC governance token, stCLC, sCLC, governance vault, insurance fund, Waterfall, gauges, mandates, fee-credit windows, and external-market programs are not part of the current CLC App or Protocol v1.1.0. Each would require an implementation, accountable operator, published policy and terms, security review, and applicable legal approval.
+
+CPP does not require this token model. Compatible deployments could instead use cooperatives, public agencies, federations, multisigs, services, or other accountable structures.
+
+\subsection*{7.1 Purpose}
+\addcontentsline{toc}{subsection}{7.1 Purpose}
+
+If adopted, the proposed governance layer could:
+
+\begin{itemize}[leftmargin=*]
+\item coordinate shared registries and route services;
+\item allocate approved liquidity mandates across independently governed Pools;
+\item administer an optional, expressly scoped, funded coverage program;
+\item maintain common infrastructure and observability;
+\item recognize contributors under published eligibility and anti-gaming rules; and
+\item preserve review, appeal, transparency, and credible exit as participation grows.
+\end{itemize}
+\subsection*{7.2 Proposed governance-asset model}
+\addcontentsline{toc}{subsection}{7.2 Proposed governance-asset model}
+
+The design contains three distinct proposed assets:
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Proposed CLC governance token:} a transferable base governance asset under adopted issuance, custody, voting, and compliance rules.
+\item \textbf{stCLC:} a non-transferable vote-escrow receipt minted when the proposed CLC governance token is locked. It would represent time-bounded governance power and could permit disclosed delegation.
+\item \textbf{sCLC:} an epoch-scoped authorization or incentive asset issued under policy. It could support capped fee-credit access or approved liquidity and routing incentives and could expire or be burned at epoch end.
+\end{enumerate}
+Neither stCLC nor sCLC would be equity, a dividend, a residual claim, a promise of return, or a community voucher. An adopted policy could set sCLC issuance and fee-credit access to zero in any epoch.
+
+Governance lockups, minimum durations, cooldowns, delegation, concentration caps, and critical-action thresholds would be published before use. Unlocked proposed CLC governance tokens would not vote under this design.
+
+\subsubsection*{7.2.1 Illustrative supply and allocation}
+
+The illustrative total proposed CLC governance-token supply is \textbf{500,000,000}. This is a design parameter, not a current issuance, offer, valuation, or promise of liquidity.
+
+An illustrative allocation is:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{15\% --- Grassroots Economics Foundation:} permanently staked, non-transferable, and bound to an identified GEF multisig under published signer and rotation rules.
+\item \textbf{15\% --- core team and early partners:} staked during a policy-set cliff and linear vesting period of 24 months, with voting and transfer rules disclosed in advance.
+\item \textbf{30\% --- private endowments:} recognition for early contributors providing approved network liquidity, with policy-set vesting of 24 months.
+\item \textbf{40\% --- public-liquidity reserve:} held in a timelocked governance vault for optional external-market and accessibility programs.
+\end{itemize}
+Under the illustrative public-liquidity controls:
+
+\begin{itemize}[leftmargin=*]
+\item no more than 10\% of total supply would be active across external venues at one time;
+\item each deployment would expire after 90 days unless renewed through the adopted process;
+\item liquidity positions and any position tokens would remain under disclosed governance control; and
+\item proposed CLC governance tokens used in liquidity positions would not vote unless locked under the same rules as other voting tokens.
+\end{itemize}
+A future launch could begin with a disclosed multisig and transition only after separately approved hardening milestones, such as independent audits, monitoring, incident runbooks, and tested pause and fork procedures. Every adopted parameter and change process would be published separately.
+
+\subsubsection*{7.2.2 Availability and endowment stages}
+
+A future endowment program could use staged contribution windows and a published reference value for intake and budgeting. That reference would not be a promise of market price, appreciation, repayment, or exit.
+
+Contribution terms would state whether assets are donated, endowed, withdrawable, or repayable; who controls them; their permitted use; lockups; loss allocation; reporting; and exit conditions. Large contributions could face voting caps or diminishing governance weight.
+
+Any external-market liquidity would require a separate decision identifying venues, responsible operators, assets, caps, timing, conflicts, risk controls, reporting, and termination. The policy would not target or guarantee a price.
+
+\subsubsection*{7.2.3 Proposed impact-seeding program}
+
+A future program could allocate part of the governance vault to contributors who place assets into designated Commitment Pools and measurably improve exchange access and confirmed issuer fulfillment.
+
+An adopted eligibility policy would:
+
+\begin{enumerate}[leftmargin=*]
+\item identify approved Pools, assets, minimum duration, and lockup terms;
+\item define productive contribution using executed-swap evidence and separately evidenced presentment, fulfillment, and discharge;
+\item measure marginal contribution rather than total value locked alone;
+\item exclude self-dealing and circular wash activity;
+\item apply per-entity caps and diminishing returns; and
+\item provide an observation, dispute, and correction window before final allocation.
+\end{enumerate}
+Any grant would remain subject to the program's published terms, vesting, eligibility, compliance, and loss rules.
+
+\subsection*{7.3 Proposed voting, incentives, and fee access}
+\addcontentsline{toc}{subsection}{7.3 Proposed voting, incentives, and fee access}
+
+Under this design, stCLC holders could vote on eligible Pools, route-service mandates, shared budgets, or other adopted proposals. A curated gauge system could translate votes into bounded sCLC incentives for eligible liquidity or routing operators.
+
+The measurement policy would keep executed swaps and issuer fulfillment separate. It would not reward quoted but unexecuted routes, unresolved presentments, self-dealing, or total value locked without evidence of useful activity.
+
+An adopted governance process could also publish an epoch fee-credit budget. Eligible stCLC holders might receive sCLC authorizing capped, time-limited swaps from designated fee-holding Pools into allowlisted assets or programs. This would be policy-gated access to available inventory, not passive income or ownership of the fee-holding Pool.
+
+\subsubsection*{7.3.1 Service-fee enforcement and profile choice}
+
+A future registry profile could require participating Pools or route services to use a compatible fee adapter or hook. The profile might refuse discovery, routing, or program support when the required receipt does not prove fee collection.
+
+Names such as \textbf{PoolFactory} or \textbf{FeeHook} describe possible future modules; they are not Protocol v1.1.0 contracts. Any implementation would disclose the code, addresses, controllers, recipients, rates, eligible transactions, failure handling, and audit status.
+
+Enforcement would be profile-specific. A Pool excluded by one profile could continue operating locally or join another compatible registry if its contracts and dependencies remained functional. Clients should expose available profiles and show applicable fees before authorization.
+
+\subsubsection*{7.3.2 sCLC budget and optional external-float controls}
+
+After funding adopted higher-priority budgets, a future process could publish an epoch fee-credit budget \texttt{F\_epoch}, including zero. A policy might assign a participant limit in proportion to stCLC voting power:
+
+\[
+\mathrm{limit}_{\mathrm{user,epoch}} = F_{\mathrm{epoch}} \times \frac{\mathrm{stCLC}_{\mathrm{user}}}{\mathrm{stCLC}_{\mathrm{total}}}
+\]
+
+Every window would remain subject to allowlists, caps, inventory, eligibility, incident rules, and applicable law.
+
+A separate policy could authorize a capped, time-weighted acquisition of the proposed CLC governance token only to reduce a measured external governance-attack surface. It would require:
+
+\begin{itemize}[leftmargin=*]
+\item a published trigger based on external float over a stated period;
+\item a maximum share of realized, eligible fees and venue volume;
+\item time-weighted execution with no exact timing announcement;
+\item an automatic stop when adopted coverage or operating thresholds are not met;
+\item retirement or placement of acquired tokens in a disclosed non-voting account; and
+\item an explicit statement that the program does not target or guarantee a price and does not affect issuer fulfillment.
+\end{itemize}
+The policy could remain disabled indefinitely.
+
+\subsubsection*{7.3.3 Portfolio Pools and attestations}
+
+A \textbf{portfolio Pool} would be an ordinary Commitment Pool curated around a mission or service domain. Its Pool Steward could be an individual, cooperative, community group, public agency, federation, multisig, service operator, or another accountable structure.
+
+Support could occur through:
+
+\begin{enumerate}[leftmargin=*]
+\item direct contributions under the Pool's published terms;
+\item time-bounded liquidity mandates approved through the adopted governance process; or
+\item sCLC-directed access to a bounded post-Waterfall budget when that mechanism is enabled.
+\end{enumerate}
+Portfolio Pools would remain independently governed and could use shared or independent registries.
+
+Certifications could inform admission or risk treatment but would not create entitlement to fees, profit, or residual assets. A deployment might use:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{registry-bound attestations} from an identified verifier applying a published method; or
+\item \textbf{verification-service vouchers} representing a redeemable commitment to perform a stated audit or assessment.
+\end{itemize}
+The Pool would disclose how an attestation affects admission, exchange-rate methods, limits, or eligibility and how errors, expiry, conflicts, and appeals are handled.
+
+\subsection*{7.4 Proposed Waterfall and budgets}
+\addcontentsline{toc}{subsection}{7.4 Proposed Waterfall and budgets}
+
+The proposed Waterfall would allocate only realized, eligible receipts under an adopted governance process. It would distinguish:
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{cash-eligible assets (\texttt{E\_cash}):} allowlisted fungible assets that may be used or converted under policy for cash-denominated obligations; and
+\item \textbf{in-kind assets (\texttt{E\_kind}):} vouchers or other assets that may support in-network exchange but do not count toward cash-denominated coverage or operating obligations unless actually converted.
+\end{itemize}
+A conversion policy would identify authorized operators, assets, venues, price sources, time windows, slippage bounds, caps, conflicts, records, and incident procedures. Treasury conversion would not determine an issuer's voucher obligation or a Pool's exchange-rate method.
+
+An illustrative priority order is:
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Funded coverage target:} build any adopted reserve or proposed insurance fund to its disclosed target for defined covered events.
+\item \textbf{Core operations:} fund a capped, disclosed budget for legal work, education, communications, infrastructure, audits, and observability.
+\item \textbf{Liquidity mandates:} allocate approved assets to stated Pool or route-service purposes under caps and sunset review.
+\item \textbf{Optional external-float control:} fund only when its published trigger and higher-priority thresholds are satisfied; otherwise allocate zero.
+\item \textbf{Proposed fee-credit budget:} allocate any approved remainder to designated fee-holding Pools and publish \texttt{F\_epoch}, which may be zero.
+\end{enumerate}
+Budget decisions could consider confirmed fulfillment, covered exposure, eligible reserves, limit utilization, executed routes, concentration, incidents, and guarantor performance. Each metric would follow the evidence and cohort rules in Appendix C.
+
+A possible contributor flow would be:
+
+\begin{enumerate}[leftmargin=*]
+\item contributors transfer eligible assets under separately adopted endowment or program terms;
+\item eligible participants receive and, where permitted, lock proposed CLC governance tokens to obtain stCLC;
+\item realized eligible rake or service-fee receipts enter the Waterfall;
+\item the Waterfall funds adopted priorities in order; and
+\item only an enabled post-Waterfall policy issues sCLC or opens a capped fee-credit window.
+\end{enumerate}
+No step creates ownership, repayment, withdrawal, coverage, reward, or governance rights beyond those expressly stated in the applicable terms.
+
+
+\section*{8. Technical scope and growth}
+\addcontentsline{toc}{section}{8. Technical scope and growth}
+
+This chapter separates the current production routing service from optional or proposed growth. A current capability described here remains specific to the public CLC App/Core deployment; it is not automatically a feature of the Protocol v1.1.0 contracts or another deployment.
+
+The current public deployment includes:
+
+\begin{itemize}[leftmargin=*]
+\item graph-based discovery of vouchers reachable through compatible Pools;
+\item authoritative pinned-block quotes for selected same-chain routes;
+\item per-hop Pool and protocol fee calculation, minimum outputs, and deadlines;
+\item complete-batch simulation, participant signing, and relayed Calibur execution;
+\item one same-chain transaction that reverts every route call if a call fails; and
+\item grouped receipts and reconciliation of per-hop settlement events.
+\end{itemize}
+Possible growth areas include:
+
+\begin{itemize}[leftmargin=*]
+\item timelocked escrow or HTLC adapters for cross-domain execution where atomic settlement is unavailable;
+\item additional registry or policy profiles and cross-profile routing;
+\item opt-in Pool inventory rebalancing and batch netting;
+\item interfaces and policy tools for small or personal Pools;
+\item auditable registries for vouchers, Pools, exchange-rate methods, limits, controllers, and fees;
+\item deployment-specific payment-provider connectors, checkout flows, and eligibility controls;
+\item fungible-asset connections to external liquidity venues for rebalancing and payment liquidity; and
+\item policy-capped treasury conversion for adopted coverage, operating costs, or liquidity mandates.
+\end{itemize}
+External-market prices would not determine what an issuer owes under voucher terms. A Pool could use a guarded external reference for a fungible asset, but its published exchange-rate method, limits, fees, and inventory would govern its quotes.
+
+\subsection*{8.1 Current route service and wider norms}
+\addcontentsline{toc}{subsection}{8.1 Current route service and wider norms}
+
+\textbf{Discovery.} CLC Core maintains a reconciled graph from configured catalogs, registry relationships, Pool parameters, fees, limits, balances, and chain events. It estimates what a session wallet can reach and marks stale data. The public configuration searches routes of up to three hops. Discovery is not an executable promise.
+
+\textbf{Authoritative quote.} For a selected route, CLC Core reads the participating Pools at one pinned block and reproduces supported \texttt{SwapPool} arithmetic. It itemizes Pool and protocol fees, sets per-hop minimum outputs and a deadline, prepares the wallet calls, and simulates the complete batch. Unsupported tokens, quoters, wallets, or Pool conditions are refused.
+
+\textbf{Current execution.} The participant signs a Calibur batch containing allowance reset, allowance grant, and bounded withdrawal for every hop. A relayer submits one same-chain transaction with \texttt{revertOnFailure} enabled. This provides transaction-level all-or-nothing behavior for the current route. It is not cross-chain atomicity, HTLC or escrow routing, automatic rebalancing, or netting.
+
+\textbf{Receipts and operations.} The App groups the route under one tracking ID and records transaction status, hop order, Pools, token pairs, quoted and settled amounts, Pool fees, protocol fees, and intermediate remainders. The service monitors graph freshness, route enumeration and quote outcomes, simulation failures, reconciliation duration and corrections, and unresolved or unknown indexed members. Operational telemetry does not prove issuer fulfillment.
+
+\textbf{Network profiles.} A client could support more than one registry root or policy profile. It would tell the participant which profile, counterparties, adapters, constraints, and responsible service operators a quote uses. A cross-profile route would need to satisfy every applicable hop's conditions.
+
+\textbf{Path policy.} An accountable operator could exclude unsafe dependencies or counterparties and apply route-level caps, freshness requirements, and health criteria. These signals would support a decision; they would not guarantee fulfillment or protection from loss.
+
+\textbf{Fees and limits.} The current quote itemizes Pool fees and any additional Protocol fee for every hop. The public App currently adds no separate routing-service fee. Any future service fee would be separately disclosed. Execution rejects expired quotes or breached bounds.
+
+\textbf{Cross-domain atomicity and recovery.} Where a future route cannot use the current same-chain atomic batch and instead uses HTLCs or escrow, the service would disclose timeouts, abort paths, responsible controllers, incident procedures, and residual risks.
+
+\textbf{Proposed batch netting and rebalancing.} An opt-in service might collect rebalance intents and search for compatible cycles or chains. It would:
+
+\begin{enumerate}[leftmargin=*]
+\item publish a machine-readable receipt identifying executed cycles, assets, amounts, valuation timestamps, and fees;
+\item enforce adopted per-period caps and counterparty policies;
+\item reject activity that breaches any participating Pool's authorization, limits, or available inventory; and
+\item preserve deterministic inputs and receipts for review and dispute handling.
+\end{enumerate}
+\textbf{SDK and interface requirements.} A reusable route integration should provide deterministic quote-to-receipt mapping, per-hop invariant checks, understandable failure codes, and audit-friendly logs. The current production App/Core implementation provides these functions for its own profile. The Protocol v1.1.0 Solidity \texttt{SwapRouter} remains quote-only and does not execute the route.
+
+\subsubsection*{8.1.1 Minimum confederation compatibility specification}
+
+A Pool ecosystem seeking cross-profile routing would publish machine-readable information for:
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Registry roots:} identifiers for assets, Pools, exchange-rate methods, limits, and fee policies, or one root that deterministically resolves them.
+\item \textbf{Receipts:} the profile, assets in and out, amounts, quote source and timestamp, limit snapshot, fees, inventory result, and execution outcome for every hop.
+\item \textbf{Operational signals:} freshness-bounded information about inventory, limit utilization, incidents, and any separately evidenced fulfillment or funded protection.
+\item \textbf{Policy constraints:} allowed or denied counterparties, asset classes, adapters, and any escrow requirements.
+\item \textbf{Failure codes:} deterministic explanations for rejection, expiry, limit, inventory, policy, dependency, or incident failures.
+\end{enumerate}
+A profile could add coverage, compliance, arbitration, or other services without making them requirements for basic CPP compatibility. Each optional service would identify its responsible party, authority, scope, and terms.
+
+\subsection*{8.2 Licensing, verification, and exit}
+\addcontentsline{toc}{subsection}{8.2 Licensing, verification, and exit}
+
+Protocol v1.1.0 contracts are EVM-compatible. Contracts in the Protocol repository's \texttt{src} directory are published under AGPL-3.0 except for identified unmodified third-party components that retain their own terms. Published source, ABIs, and deployment instructions support independent review but do not by themselves prove an audit, safe deployment, or legal compliance.
+
+Each deployment would separately disclose its code version, build provenance, addresses, controller and upgrade powers, audit status, registry mirrors, and any timelock or pause protections.
+
+A proposed \textbf{fork kit} could include:
+
+\begin{enumerate}[leftmargin=*]
+\item deterministic deployment scripts;
+\item registry snapshot and export tools;
+\item a documented process for repointing route services, SDKs, and interfaces to a new registry root;
+\item a Pool Steward checklist for leaving a shared registry safely; and
+\item a migration checklist for outstanding vouchers, including issuer notices, presentment and fulfillment deadlines, continued access to records, and remedies.
+\end{enumerate}
+Compatible forks can improve resilience when communities, cooperatives, public agencies, federations, multisigs, or service operators need different governance. Actual continuity still depends on contract ownership, keys, dependencies, interfaces, infrastructure, legal obligations, and third-party services.
+
+
+\section*{9. Proposed economics for liquidity programs}
+\addcontentsline{toc}{section}{9. Proposed economics for liquidity programs}
+
+This chapter describes a future, separately adopted model. It is not a current App feature, an offer, a promised return, or a right created by depositing into \texttt{SwapPool}.
+
+\subsection*{9.1 Proposed revenue sources}
+\addcontentsline{toc}{subsection}{9.1 Proposed revenue sources}
+
+A future network budget could receive:
+
+\begin{enumerate}[leftmargin=*]
+\item a disclosed \textbf{network rake} taken as a share of participating Pools' collected fees;
+\item separate routing or service fees from implemented shared services; and
+\item other expressly adopted, received revenue.
+\end{enumerate}
+Gross Pool fees retained by Pools are not network revenue. Current Protocol v1.1.0 uses a different model: an optional protocol fee is additional to the Pool fee and is sent directly to its configured recipient.
+
+The production CLC App route workflow adds no separate routing-service fee. A routed exchange can still incur a Pool fee and protocol fee at every hop. Those current per-hop charges must not be labeled as the proposed network rake or counted again as future service revenue.
+
+\subsection*{9.2 Illustrative rake math}
+\addcontentsline{toc}{subsection}{9.2 Illustrative rake math}
+
+If a participating Pool charges a 2.00\% Pool fee and an adopted network rake receives 20\% of that Pool fee, the proposed effective network-rake rate on routed value is:
+
+\texttt{rake\_rate = 2.00\% $\times$ 20\% = 0.40\% = 40 bps}
+
+If 25\% of received rake and service-fee assets are eligible and convertible for a stated cash-denominated use after costs, the cash-usable share of the 40-bps rake is approximately 10 bps.
+
+Proposed network revenue is:
+
+\texttt{network\_rake\_received + routing\_or\_service\_fees\_received}
+
+Do not add gross Pool fees to the network rake: the rake is a transfer from those fees and would otherwise be counted twice.
+
+\subsection*{9.3 Liquidity-program rights}
+\addcontentsline{toc}{subsection}{9.3 Liquidity-program rights}
+
+A separately adopted program could fund Pool inventory, routing services, monitoring, or other mandates. Its terms would need to disclose:
+
+\begin{itemize}[leftmargin=*]
+\item whether a transfer is a gift, endowment, loan, recoverable contribution, or purchase;
+\item custody and control;
+\item withdrawal, repayment, loss, and priority rules;
+\item fee and reward eligibility;
+\item governance rights;
+\item valuation and reporting methods; and
+\item suspension, termination, and remedies.
+\end{itemize}
+The current \texttt{SwapPool} creates no Pool-share token or automatic contributor entitlement. Any ex-post metric must be based on realized receipts and losses, must not be presented as promised yield, and may be zero or negative.
+
+
+\section*{10. Comprehensive risk framework}
+\addcontentsline{toc}{section}{10. Comprehensive risk framework}
+
+This proposed framework separates ten risk categories. For each category it identifies possible indicators, controls, stress tests, and an indicative risk appetite. These are design recommendations, not claims that every control is deployed, effective, or sufficient. Limits, reserves, guarantees, monitoring, coverage, and governance cannot eliminate loss.
+
+\subsection*{10.1 Protocol and smart-contract risk}
+\addcontentsline{toc}{subsection}{10.1 Protocol and smart-contract risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} contract bugs, upgrade errors, dependency failures, and misconfigured limits or fees.
+\item \textbf{Indicators:} audit findings, unexplained inventory movements, invariant failures, and unusual reverts.
+\item \textbf{Possible controls:} independent audits; minimal privileged roles; disclosed proxy and dependency controllers; timelocked upgrades; on-chain monitoring; incident pauses with published authority and criteria; and a tested migration path.
+\item \textbf{Stress tests:} unavailable quote or limit dependencies, inventory shortfalls, paused contracts, and burst traffic.
+\item \textbf{Risk appetite:} low before scaling outstanding obligations or swap volume.
+\end{itemize}
+\subsection*{10.2 Economic and market risk}
+\addcontentsline{toc}{subsection}{10.2 Economic and market risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} thin inventory, one-sided flows, rapid withdrawals, and manipulated or stale price references.
+\item \textbf{Indicators:} high Pool token-balance-cap utilization, widening quote differences, frequent limit rejections, and concentrated inventory.
+\item \textbf{Possible controls:} current Pool token-balance caps; proposed rolling or account limits; separately adopted reserves; guarded price references; route exclusions; and time-limited incident fees or limits.
+\item \textbf{Stress tests:} large reference-price moves, presentment surges, withdrawal requests, and data-source outages.
+\item \textbf{Risk appetite:} moderate only within published parameters and funded loss-bearing capacity.
+\end{itemize}
+\subsection*{10.3 Issuer and voucher risk}
+\addcontentsline{toc}{subsection}{10.3 Issuer and voucher risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} issuance beyond fulfillment capacity, issuer default, misleading terms, and poorly specified availability or presentment windows.
+\item \textbf{Indicators:} declining confirmed-fulfillment rates, aging outstanding vouchers, unresolved complaints, and concentrated exposure to one issuer.
+\item \textbf{Possible controls:} issuer due diligence; clear voucher and Offering terms; issuance or admission limits; independently funded bonds or guarantees; cohort reporting; and accountable registry review.
+\item \textbf{Stress tests:} issuer insolvency, regional production shocks, counterfeit claims, and prolonged fulfillment delays.
+\item \textbf{Risk appetite:} lower as issuer or Offering concentration increases.
+\end{itemize}
+\subsection*{10.4 Redemption-presentment and fulfillment risk}
+\addcontentsline{toc}{subsection}{10.4 Redemption-presentment and fulfillment risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} invalid or duplicate presentment, insufficient issuer capacity, stockouts, logistics failures, and missing discharge records.
+\item \textbf{Indicators:} request-to-fulfillment latency, failed or disputed presentments, stockouts, ticket backlogs, and fulfilled units lacking discharge.
+\item \textbf{Possible controls:} published presentment and fulfillment procedures; capacity disclosures; multiple fulfillment venues where lawful; evidence standards; complaint and remedy paths; and records separating presentment, fulfillment, and discharge.
+\item \textbf{Stress tests:} two-to-four-times presentment volume, facility outages, supplier failures, and duplicate-use attempts.
+\item \textbf{Risk appetite:} low where essential goods, vulnerable participants, or long fulfillment windows are involved.
+\end{itemize}
+\subsection*{10.5 Governance risk}
+\addcontentsline{toc}{subsection}{10.5 Governance risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} Steward or controller capture, rushed parameter changes, conflicts of interest, hidden technical powers, and weak appeals.
+\item \textbf{Indicators:} concentrated authority, frequent emergency actions, unexplained policy changes, and repeated overrides.
+\item \textbf{Possible controls:} role-and-power disclosures; proportional approval thresholds; timelocks; conflicts and recusal rules; public change records; appeals; automatic emergency-power sunsets; and forkability.
+\item \textbf{Stress tests:} adversarial proposals, signer loss, bribery attempts, and capture through accumulation or delegated control.
+\item \textbf{Risk appetite:} low for actions affecting value methods, withdrawals, registry roots, coverage, or emergency powers.
+\end{itemize}
+For a future deployment of the proposed CLC governance token, the capture test would include accumulation followed by attempts to redirect budgets, weaken registry standards, approve related-party mandates, or drain funded coverage. Possible safeguards include governance lockups, higher thresholds for critical actions, delayed execution, transparent delegation and concentration monitoring, an incident process, and a credible fork-and-exit procedure. None is represented as deployed merely by appearing here.
+
+\subsection*{10.6 Legal and compliance risk}
+\addcontentsline{toc}{subsection}{10.6 Legal and compliance risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} a voucher, service, promotion, or governance asset receiving unexpected regulatory treatment; consumer-protection failures; money-laundering or sanctions exposure; and cross-border restrictions.
+\item \textbf{Indicators:} jurisdiction flags, regulator inquiries, complaints, restricted-party matches, and divergence between advertised and actual behavior.
+\item \textbf{Possible controls:} review by class and jurisdiction; accurate disclosures; geofenced interfaces; proportionate eligibility or attestation checks; promotion controls; records of authority and acceptance; and clear responsible parties.
+\item \textbf{Stress tests:} a jurisdictional restriction, provider termination, mandatory reclassification, and an order to pause a feature or asset class.
+\item \textbf{Risk appetite:} low; restrict or pause unsupported activity.
+\end{itemize}
+\subsubsection*{10.6.1 Legal positioning and proposed-token treatment}
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Verifiable infrastructure:} Protocol v1.1.0 contracts are EVM-compatible and their source is published under the licences and third-party exceptions identified in the Protocol repository. Publication enables review but does not itself prove an audit, safe deployment, or legal compliance. Each deployment should disclose its code version, build provenance, addresses, controller powers, and audit status.
+\item \textbf{Proposed-token posture:} in this design, the proposed CLC governance token would coordinate governance and policy-gated access. It would not create dividends, profit sharing, residual rights, or a guarantee of value or liquidity.
+\item \textbf{Related proposed assets:} a separately implemented policy might allow locking the proposed CLC governance token to mint stCLC and might authorize epoch-scoped sCLC. The adopted terms would need to define their exact rights, limits, expiry, transferability, and treatment.
+\item \textbf{Communications:} materials for any proposed CLC governance-token, stCLC, or sCLC deployment should not promise profit, appreciation, passive income, or guaranteed access.
+\item \textbf{Jurisdiction controls:} a deployment might require interface geofencing, attestations for restricted classes, promotion limits, asset-specific review, or controls that pause a proposed feature.
+\item \textbf{Participant notice:} adopted terms would explain when access can be reduced or disabled for legal, operational, or risk reasons and whether any compensation or remedy applies.
+\end{enumerate}
+\subsection*{10.7 Routing and cross-domain risk}
+\addcontentsline{toc}{subsection}{10.7 Routing and cross-domain risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Current same-chain threats:} stale discovery data, insufficient inventory, limit or admission changes, quote expiry, unsupported wallets or dependencies, simulation failure, relay failure, chain reorganization, and path inflation.
+\item \textbf{Current controls and evidence:} pinned-block authoritative quotes, complete-batch simulation, per-hop minimum outputs and deadlines, a signed Calibur batch with \texttt{revertOnFailure}, deterministic grouped receipts, reconciliation, and explicit failure codes. These controls reduce selected execution risks but do not guarantee availability or issuer fulfillment.
+\item \textbf{Proposed cross-domain threats:} partial execution across domains, stuck hops, bridge, HTLC or escrow exploits, timeout mismatch, and recovery disputes.
+\item \textbf{Indicators:} route discovery and quote outcomes, quote-to-execution differences, route depth, simulation failures, reversions, reconciliation failures, repeated unnecessary hops, and---for future cross-domain systems---escrow backlogs and bridge incidents.
+\item \textbf{Possible additional controls:} path and counterparty policies; route-level caps; accountable service operators; and conservative HTLC or escrow timeout, abort, and recovery rules.
+\item \textbf{Stress tests:} stale graph state, dependency outage, one failed hop in the current atomic batch, a chain reorganization, and---for a future cross-domain route---a bridge halt or expired escrow.
+\item \textbf{Risk appetite:} low to moderate only for identified and monitored dependencies.
+\end{itemize}
+\subsection*{10.8 Custody and key-management risk}
+\addcontentsline{toc}{subsection}{10.8 Custody and key-management risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} lost or compromised keys, signer collusion, and unclear recovery or administrator authority.
+\item \textbf{Indicators:} anomalous signatures, controller changes, failed rotations, and unusual withdrawals.
+\item \textbf{Possible controls:} multisig or threshold authorization; hardware-backed keys; role separation; signer rotation; public controller inventories; monitored withdrawal limits; and tested recovery procedures.
+\item \textbf{Risk appetite:} low.
+\end{itemize}
+\subsection*{10.9 Reputation and social risk}
+\addcontentsline{toc}{subsection}{10.9 Reputation and social risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} misleading claims, harmful incentives, inaccessible complaints, poor fulfillment experiences, privacy failures, and protections that favor insiders.
+\item \textbf{Indicators:} complaints by cohort, unresolved disputes, issuer-performance trends, concentration of benefits or losses, and community feedback.
+\item \textbf{Possible controls:} plain-language disclosures; grievance and correction paths; accessible evidence; transparent reporting; incident review; and proportionate sanctions for misrepresentation.
+\item \textbf{Risk appetite:} low, with particular care for affected communities and vulnerable participants.
+\end{itemize}
+\subsection*{10.10 Concentration and fragmentation risk}
+\addcontentsline{toc}{subsection}{10.10 Concentration and fragmentation risk}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Threats:} dependence on a small number of issuers, Pools, controllers, providers, networks, or incompatible forks.
+\item \textbf{Indicators:} concentration measures by issuer, Pool, inventory, controller, or service provider; route failures between clusters; and critical single dependencies.
+\item \textbf{Possible controls:} published concentration thresholds; multiple accountable operators; compatible standards; independent registries; tested exit procedures; and safe interoperability.
+\item \textbf{Stress tests:} loss of the largest issuer, Pool, operator, provider, or registry root.
+\item \textbf{Risk appetite:} deployment-specific and disclosed, with stricter limits for essential services or irreplaceable dependencies.
+\end{itemize}
+
+\section*{11. Governance mechanics}
+\addcontentsline{toc}{section}{11. Governance mechanics}
+
+This chapter proposes a governance template. It does not represent that the current CLC App uses governance-token voting, timelocks, shared insurance, a claims process, or every control described below. Each deployment would need to identify its actual decision-makers, authorities, contracts, processes, and policies.
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Constitutional values:} care for people, care for the environment, fairness, reciprocity, non-dominance, and resilience.
+\item \textbf{Proposal types:} fee, limit, and index changes; liquidity mandates; Pool listings and removals; optional coverage decisions; and parameter guardrails.
+\item \textbf{Accountable process:} intake $\to$ evaluation $\to$ risk review $\to$ approval $\to$ timelock where appropriate $\to$ execution. Approval may come from stewards, cooperatives, public agencies, federations, multisigs, on-chain voting, or another disclosed and accountable structure.
+\item \textbf{Approval thresholds:} parameterized by action class, with higher thresholds for value-index changes, emergency powers, and other critical actions.
+\item \textbf{Delegation:} optional delegation with public mandates, conflicts disclosures, and recall.
+\item \textbf{Circuit breakers:} emergency pauses with stated criteria, authorized operators, resume conditions, and required post-mortems.
+\item \textbf{Transparency:} published changes and flows, with separate evidence for swap settlement, issuer fulfillment, reserves, limit utilization, routing, and guarantors.
+\end{itemize}
+\textbf{Registry governance.} A CPP-compatible deployment may maintain discovery registries for vouchers, tokens, and Pools. Authorized controls may add, update, suspend, or remove registry entries through the deployment's disclosed governance process. Registry removal affects discovery and routing through that registry; it does not by itself erase a token, alter a holder's balance, discharge an issuer's obligation, or disable an otherwise functional contract.
+
+Published registry rules should make status conditional and may identify repeated non-fulfillment, fraud or misrepresentation, unsafe contract behavior, or persistent violation of published principles as grounds for suspension or removal. Where feasible, the process should provide notice, an opportunity to remedy, and an appeal path. Emergency removal should require a public incident report and automatic review or sunset.
+
+\textbf{Prohibited listings.} Under this template, a registry would not admit:
+
+\begin{enumerate}[leftmargin=*]
+\item instruments that directly fund or incentivize ecological destruction beyond agreed boundaries, violence or weaponization, coercive extraction, or systemic abuse; or
+\item a voucher class that lacks clear presentment and fulfillment terms, accountability, and remedy paths.
+\end{enumerate}
+The prohibited list would be versioned, publicly auditable, and changeable only through the adopted critical-action threshold and timelock, illustrated as Q3 + T3 in Appendix D.
+
+\subsection*{11.1 Exchange-rate and limit governance}
+\addcontentsline{toc}{subsection}{11.1 Exchange-rate and limit governance}
+
+\textbf{Timelocked changes.} A deployment following this template would change exchange-rate methods and separately implemented limit parameters only after a public timelock. An emergency path would use a separately disclosed authorization process and include an automatic sunset or review.
+
+\textbf{Approval thresholds.} The template proposes higher approval thresholds for value-index base changes and global limit-tier changes, intermediate thresholds for Pool-specific third-party changes, and standard thresholds for routine fee changes.
+
+\textbf{Published feeds.} A participating deployment would publish, for each Pool, the on-chain index variables, oracle sources or medians, update cadence, limit windows and caps, and failure modes or safe constants.
+
+\textbf{Emergency-pause criteria.} A participating deployment would predeclare conditions such as an oracle outage, high limit utilization combined with fulfillment failures, or an invariant failure, together with resume checks and post-incident review requirements.
+
+\subsubsection*{Example public index feed for one Pool and voucher}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Symbol:} for example, \texttt{Maize\_50kg@IssuerY}.
+\item \textbf{Reference unit:} Index Unit (IUX).
+\item \textbf{Published value:} 30.000 IUX.
+\item \textbf{Source:} median of identified sources, such as a local market survey, ministry bulletin, and deployment baseline.
+\item \textbf{Update cadence:} daily at 18:00 EAT, with a 24-hour timelock.
+\item \textbf{Failure mode:} freeze at the last valid value, apply a disclosed limit policy, and pause after a 72-hour outage.
+\item \textbf{Rationale:} published notes and a change record from the prior update.
+\item \textbf{Signers:} disclosed multisig addresses and approval threshold.
+\end{itemize}
+\subsection*{11.2 Proposed insurance-fund runbook}
+\addcontentsline{toc}{subsection}{11.2 Proposed insurance-fund runbook}
+
+\textbf{Optional design only.} This runbook applies only to a deployment that has expressly adopted and funded an insurance fund and published the covered events, eligible claimants, responsible entity, assets, limits, exclusions, evidence requirements, process, and governing terms. Neither the current CLC App nor GEF provides coverage merely because this design appears in the White Paper.
+
+\textbf{Possible triggers.} An adopted policy could cover defined issuer non-fulfillment, a Pool reserve shortfall, or a bridge or escrow loss. A technical incident does not qualify automatically; the applicable policy would control.
+
+\textbf{Assessment.} The responsible body would reconcile transaction receipts, inventory balances, guarantor bonds, redemption-presentment records, issuer responses, and other required evidence, then publish an incident record consistent with privacy and law.
+
+\textbf{Illustrative loss waterfall.} Where each layer exists and lawfully applies, a policy could use: (1) responsible issuer bonds or guarantor stakes $\to$ (2) Pool-level reserves $\to$ (3) a proposed network insurance fund $\to$ (4) a temporary reduction to an optional coverage claim, only where pre-existing terms and applicable law expressly authorize it $\to$ (5) lawful recovery for proven fraud or abuse.
+
+A coverage adjustment does not reduce an issuer's underlying voucher commitment or alter an on-chain balance unless valid pre-existing terms and applicable law expressly permit that result and any required holder consent is obtained.
+
+\textbf{Limits and exclusions.} Published coverage would define caps, eligible presentments, evidence, claim windows, excluded routes or events, geographic restrictions, and the treatment of exhausted reserves. A payout could be zero after applicable limits are reached.
+
+\textbf{Illustrative recovery schedule.} If adopted and published:
+
+\begin{enumerate}[leftmargin=*]
+\item claims would draw first from the responsible issuer or guarantor bond, then from applicable Pool reserves, then from the proposed network insurance fund;
+\item any reduction to an optional coverage claim would be limited to what pre-existing coverage terms and applicable law authorize, up to the published incident cap;
+\item a recovery plan could apply a stated share of recovered value for a stated period, after which any remaining covered shortfall would become a recorded loss with a public post-mortem; and
+\item each decision would produce a receipt with the incident ID, affected claim and vouchers, decision, recovery plan, and appeal window.
+\end{enumerate}
+\subsection*{11.3 Guarantor framework}
+\addcontentsline{toc}{subsection}{11.3 Guarantor framework}
+
+This section distinguishes issuer responsibility, optional Pool protections, and third-party guarantees. Pools can compete on curation, terms, and expressly offered protections without implying that the CLC App, CPP, GEF, or any wider network automatically guarantees a voucher.
+
+\subsubsection*{Baseline issuer responsibility}
+
+\begin{itemize}[leftmargin=*]
+\item Each voucher is first and foremost its issuer's responsibility. The issuer commits to provide the stated good, service, or lawful cash-equivalent under its published terms.
+\item Issuers would publish who may present the voucher, what fulfillment means, where and when it is available, what evidence is required, and what remedies apply.
+\item If an issuer fails to fulfill, the issuer is the primary responsible party. Pool or network protections apply only when separately adopted, funded, and disclosed.
+\end{itemize}
+\subsubsection*{Optional Pool protections}
+
+A Pool Steward may choose to add a narrowly defined protection to admitted vouchers. It is not automatic and would need to identify the responsible party, funding, eligible events, caps, windows, evidence, exclusions, and remedies in Pool metadata and applicable terms.
+
+Illustrative protection types include:
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Reserve-asset coverage:} after verified issuer non-fulfillment, the responsible Pool entity pays a defined amount in a designated reserve asset, subject to its published cap and available funded reserves.
+\item \textbf{Swap-back window:} after a qualifying event, the Pool offers a time-limited swap path into the prior or another approved asset, subject to caps and inventory. This is an inventory-dependent liquidity protection, not a promise that every swap is reversible.
+\item \textbf{Alternative fulfillment:} the responsible party arranges an approved substitute provider within a published quantity or value cap.
+\item \textbf{Exchange-rate-band protection:} for selected voucher classes, a Pool offers only the coverage adjustment or swap-back remedy stated in its pre-existing terms. This does not reduce the issuer's underlying voucher obligation.
+\end{enumerate}
+\subsubsection*{Possible funding sources}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Issuer bond:} collateral posted by the issuer or held in a disclosed reserve and available after a verified covered event.
+\item \textbf{Pool reserve:} assets controlled by the responsible Pool entity and allocated to the protections it advertises.
+\item \textbf{Third-party guarantor bond:} collateral posted by an identified external guarantor for stated issuers, voucher classes, or events.
+\end{itemize}
+Guarantor participation would follow published eligibility criteria, bond sizing, concentration limits, decision authority, and lawful enforcement rules.
+
+\subsubsection*{Claims process}
+
+An adopted policy would define auditable triggers, such as a fulfillment deadline missed after valid redemption presentment, verified issuer insolvency, a covered bridge or escrow failure, or a formally declared incident state. It would also define:
+
+\begin{itemize}[leftmargin=*]
+\item how a participant opens a claim and supplies the required presentment and fulfillment evidence;
+\item who verifies voucher terms, issuer responses, and technical records;
+\item the decision and appeal windows; and
+\item the authorized payout path, assets, caps, and receipt.
+\end{itemize}
+Recovery proceeds from issuers, arbitration, or lawful enforcement would refill the applicable bonds or reserves according to the published policy before being used for proposed CLC Network Pool swap access.
+
+\subsubsection*{Required disclosures}
+
+For every covered Pool and voucher class, the responsible party would publish:
+
+\begin{itemize}[leftmargin=*]
+\item whether a guarantor is absent, optional, or required;
+\item bond or reserve sizing and concentration caps;
+\item the protection types, assets, caps, windows, and exclusions;
+\item presentment, fulfillment, claim, and appeal deadlines; and
+\item a plain-language statement of who guarantees what and what is not guaranteed.
+\end{itemize}
+\textbf{Curation principle.} Pool Stewards and the responsible legal or governance structures are accountable for the protections they advertise. A CPP-compatible deployment may provide standards, registries, or optional shared policies, but neither CLC nor GEF automatically guarantees vouchers or Pools.
+
+\subsection*{11.4 Anti-capture guardrails}
+\addcontentsline{toc}{subsection}{11.4 Anti-capture guardrails}
+
+Under this template, the following would be critical actions requiring the adopted highest approval tier and a long timelock:
+
+\begin{enumerate}[leftmargin=*]
+\item changing the proposed fee waterfall, including its coverage and core-operations priorities;
+\item changing canonical registry roots;
+\item changing coverage scope, claim caps, or decision authority;
+\item expanding emergency-pause powers; or
+\item weakening forkability, transparency, or Pool sovereignty commitments stated in this paper.
+\end{enumerate}
+\subsection*{11.5 Fork and exit procedure}
+\addcontentsline{toc}{subsection}{11.5 Fork and exit procedure}
+
+If governance were captured or values drifted materially, communities, Pool Stewards, and operators could seek to exit by forking the network governance layer. Continuity of underlying Pools and vouchers would depend on the deployed contracts, keys, interfaces, infrastructure, third-party services, and applicable obligations.
+
+An exit process could:
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Publish a snapshot:} export the selected registries, vouchers, values, limits, and fee policies, then publish a signed snapshot hash.
+\item \textbf{Redeploy governance services:} deploy new registry roots, route services, and any adopted fee or coverage modules under a new accountable structure.
+\item \textbf{Re-register:} allow Pool Stewards to opt in by registering their Pool addresses under the new root without requiring holders to migrate otherwise functional vouchers.
+\item \textbf{Repoint clients:} add the new root as a selectable network profile in SDKs and interfaces, with any default change made through the disclosed governance process.
+\item \textbf{Manage a bridge period:} maintain compatible routes where safe and deny routes that violate the new profile's rules.
+\end{enumerate}
+The design objective is that leaving a canonical registry does not disable otherwise functional local Pools. Actual continuity remains deployment-dependent; federation is an opt-in discovery and coordination layer.
+
+
+\section*{12. Proposed liquidity-program term sheet (non-binding outline)}
+\addcontentsline{toc}{section}{12. Proposed liquidity-program term sheet (non-binding outline)}
+
+This is an illustrative checklist for a future, separately documented program. It is not an offer, a current App feature, or a promise of liquidity, access, insurance, return, value, or exit.
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Eligible contributions:} stablecoins, reserve tokens, or approved community vouchers, as stated by the program.
+\item \textbf{Placement:} designated Commitment Pools or the proposed CLC Network Pool under a separately adopted mandate.
+\item \textbf{Lockup and exit:} program-specific terms, such as rolling 30--90 day periods and disclosed gates under stress.
+\item \textbf{Policy-gated fee credit:} an optional ex-post mechanism under published caps and windows, not a promised return.
+\item \textbf{Risk sharing:} any reduction to an optional coverage claim must be expressly authorized by pre-existing terms and applicable law. It does not itself change an issuer's voucher commitment or an on-chain balance.
+\item \textbf{Reporting:} periodic dashboards and attestations covering Pool health, inventory, limits, fees, and any funded coverage reserves.
+\item \textbf{Covenants:} use-of-proceeds constraints, oracle controls, limit tiers, conflicts rules, and remedies.
+\item \textbf{Possible proposed-token eligibility:} contributors who seed designated Pools might qualify for vested proposed CLC governance-token grants based on measured Pool-swap access and confirmed issuer fulfillment, subject to adopted terms, anti-gaming rules, and policy caps.
+\end{itemize}
+
+
+\section*{13. Plain-language glossary}
+\addcontentsline{toc}{section}{13. Plain-language glossary}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Cosmo-Local Credit (CLC):} The product family, including the CLC App, documentation, and wider commitment-pooling work.
+\item \textbf{CLC App:} The progressive web app operated by GEF at \texttt{cosmolocal.credit}.
+\item \textbf{Commitment Pooling Protocol (CPP):} The reusable model of curation, valuation, limitation, exchange, and accountable governance.
+\item \textbf{Protocol v1.1.0:} The verified public smart-contract release.
+\item \textbf{Commitment Pool:} A governed arrangement that admits supported assets and publishes exchange rules.
+\item \textbf{\texttt{SwapPool}:} The current token vault and direct-swap contract.
+\item \textbf{Token:} An on-chain balance or digital asset. Token mechanics alone do not create a redeemable promise.
+\item \textbf{Voucher:} A token or record represented by an issuer as a redeemable commitment under published terms.
+\item \textbf{Offering:} A catalog record for goods or services associated with a voucher.
+\item \textbf{Want:} A published expression of demand. It does not by itself accept an Offering or voucher, authorize a swap, reserve inventory, or create an obligation.
+\item \textbf{Issuer:} The party responsible for publishing and fulfilling a voucher commitment.
+\item \textbf{Pool Steward:} The accountable structure that publishes and administers Pool rules.
+\item \textbf{Registry:} A discovery and permission record for identified contracts, Pools, tokens, or other resources. Inclusion does not by itself establish endorsement, issuer capacity, fulfillment, a guarantee, or insurance.
+\item \textbf{Pool exchange rate or quote:} A transaction parameter produced by a configured quoter; not proof of cash or redemption value.
+\item \textbf{Value Index:} A relative valuation input used by a configured quoter to calculate a Pool exchange quote. It is not automatically a market price, cash value, or issuer obligation.
+\item \textbf{Limiter:} The optional Protocol v1.1.0 component that sets a maximum token balance for a Pool. The App may label this cap \textbf{``Credit limit.''} It is not a personal borrowing limit or a network-wide rolling limit.
+\item \textbf{Pool swap:} A direct asset exchange through one \texttt{SwapPool}.
+\item \textbf{Route:} An ordered path of one or more Pool swaps from a wallet's input voucher to a target voucher.
+\item \textbf{Route depth:} The number of Pool swaps in a route. The current public deployment searches up to three.
+\item \textbf{Route discovery:} An estimate of possible paths from reconciled graph and wallet-holding data. A discovered path is not an executable promise.
+\item \textbf{Route quote:} A time-bounded authoritative proposal for a selected path, calculated from supported Pool state read at one pinned block and simulated before signing.
+\item \textbf{Routed exchange:} A participant-authorized sequence of Pool swaps. The current App submits it as one same-chain Calibur wallet batch whose calls revert together if one fails.
+\item \textbf{Routed-exchange receipt:} One grouped technical record of route status, transaction hash, hops, settled amounts, and per-hop Pool and protocol fees.
+\item \textbf{Liquidity:} Eligible Pool output inventory available under current admission, balance-cap, quote, fee, reservation, and withdrawal conditions. A graph edge or token balance alone does not prove usable liquidity.
+\item \textbf{Swap settlement:} The on-chain transfers and fee accounting completing a Pool swap.
+\item \textbf{Redemption presentment:} Returning or otherwise presenting voucher units to the issuer.
+\item \textbf{Fulfillment:} The issuer provides the promised good, service, benefit, or other performance.
+\item \textbf{Discharge:} A record preventing fulfilled units from being presented again.
+\item \textbf{Solidity \texttt{SwapRouter}:} The Protocol v1.1.0 quote-only contract. It can calculate across a supplied path but does not custody assets, approve tokens, or execute swaps.
+\item \textbf{Application routing workflow:} The current CLC App and CLC Core service that discover, quote, simulate, prepare, relay, reconcile, and report same-chain routes above the Pool contracts.
+\item \textbf{Rebalancing:} Moving Pool inventory toward adopted targets under a Steward-authorized mandate. Current participant-initiated routing does not itself authorize automatic rebalancing.
+\item \textbf{Clearing or netting:} Combining multiple obligations or intended transfers to calculate reduced net positions. It is not part of the current App/Core routed exchange.
+\item \textbf{Repair:} An accountable process for correcting a configuration, registry record, service failure, dispute, or unmet commitment within an identified authority. Registry or route-service repair does not silently rewrite an independent Pool's rules or discharge an issuer's obligation.
+\item \textbf{Proposed CLC Network Pool:} A future network-level clearing and budget-coordination arrangement.
+\item \textbf{Proposed CLC governance token:} A future governance design, not a current App or Protocol v1.1.0 asset.
+\item \textbf{Network rake:} A proposed share of Pool fees transferred to a future network budget.
+\item \textbf{Guarantee or insurance:} A protection that applies only when an identified party expressly assumes, funds, and publishes it.
+\end{itemize}
+
+\section*{14. KPIs and health indicators}
+\addcontentsline{toc}{section}{14. KPIs and health indicators}
+
+A deployment should publish a KPI only when it can define the event, source, cohort or period, unit, valuation method and timestamp, exclusions, correction policy, off-chain evidence, and data-quality limitations.
+
+Current route services can measure discovery, quote, execution, settlement, and reconciliation events. Voucher fulfillment and social outcomes still require separate evidence. Recommended measures include:
+
+\begin{itemize}[leftmargin=*]
+\item valid redemption presentments;
+\item cohort-based fulfillment rate;
+\item discharge completeness;
+\item presentment-to-fulfillment latency;
+\item acquisition-to-presentment holding duration;
+\item outstanding eligible commitments under a stated methodology;
+\item completed direct Pool swap volume;
+\item route discovery attempts and the number of available candidate routes;
+\item authoritative route-quote attempts, outcomes, depth, expiry, and quoted fees;
+\item routed-exchange attempts, confirmed and reverted routes, and failure reasons;
+\item whole-route input and output volume, counted once per route rather than once per hop;
+\item per-hop settlement amounts, Pool fees, protocol fees, and intermediate remainders;
+\item route constraints, including insufficient liquidity, Pool token-balance caps, unsupported dependencies, and wallet limitations;
+\item graph freshness, reconciliation duration, corrections, and failures;
+\item measured Pool inventory;
+\item Pool token-balance-cap utilization;
+\item discovery success and quote pass rates, kept separate from route execution and settlement rates;
+\item eligible reserves divided by expressly covered exposure;
+\item guarantor claims and recoveries under an identified policy;
+\item current per-hop Pool and protocol fees, kept separate from any proposed network rake or future service fees;
+\item governance detection, decision, pause, repair, and closure times;
+\item complaints, disputes, corrections, and remedies; and
+\item separately evidenced social or ecological outcomes.
+\end{itemize}
+On-chain transaction data does not by itself prove identity, issuer performance, satisfaction, causality, community health, or social impact. Those claims require their own methodology and evidence.
+
+See \href{https://docs.cosmolocal.credit/white-paper/appendix-c-kpi-definitions}{Appendix C} for the proposed measurement specification.
+
+
+\section*{15. Roadmap (indicative)}
+\addcontentsline{toc}{section}{15. Roadmap (indicative)}
+
+\subsection*{15.1 Current foundation}
+\addcontentsline{toc}{subsection}{15.1 Current foundation}
+
+GEF operates the CLC App at \texttt{cosmolocal.credit} on Gnosis Chain. The App provides supported account and wallet access, a public Market catalog, and interfaces for tokens, vouchers, Offerings, Wants, Commitment Pools, transfers, direct Pool swaps, and routed exchanges.
+
+Protocol v1.1.0 provides the current contract foundation: \texttt{GiftableToken}, direct \texttt{SwapPool} execution, optional registries, valuation modules, Pool token-balance caps, Pool fees, an additional protocol fee, and a quote-only Solidity \texttt{SwapRouter}.
+
+CLC Core now provides the public App's same-chain routing and observability foundation: reconciled graph discovery, routes of up to three Pool swaps, pinned-block quotes, per-hop bounds and fees, complete-batch simulation, signed atomic Calibur execution, relay tracking, settlement reconciliation, grouped receipts, and operational metrics. Availability still depends on the interface, supported wallet and token behavior, deployed contracts, inventory, configuration, service freshness, network state, eligibility, providers, jurisdiction, and published issuer or Pool terms.
+
+\subsection*{15.2 Proposed milestones}
+\addcontentsline{toc}{subsection}{15.2 Proposed milestones}
+
+These named milestones are design directions, not release numbers, delivery dates, or commitments that a feature will launch.
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Governance Foundation:} proposed CLC governance token; proposed CLC Network Pool; fee adapters; quorum, timelock, and governance foundations.
+\item \textbf{Routing \& Observability:} extend the current route and receipt interfaces to additional profiles; publish health dashboards and service-level reporting; develop an insurance-policy framework; design opt-in rebalance intents; and prototype batch netting.
+\item \textbf{Cross-Domain Risk Tools:} HTLC or escrow routing; separately governed guarantor modules; rolling, account, and tiered limit presets.
+\item \textbf{Regulated Access:} deployment-specific third-party payment services; personal micro-pools; compliance-service discovery; third-party audits of voucher classes.
+\end{itemize}
+Any payment service would be provided by separately identified third parties under the applicable jurisdiction, eligibility, fees, limits, and terms. The CLC App and Protocol v1.1.0 contracts do not themselves operate fiat rails.
+
+Cross-domain multi-hop execution, automatic Pool rebalancing, shared insurance, the proposed CLC governance token and proposed CLC Network Pool, batch netting, personal micro-pools, and regulated payment services remain proposed or deployment-dependent until an implementation and its governing terms identify them as active. Same-chain participant-initiated routing in the public CLC App is current.
+
+
+\section*{16. Proposed evaluation template}
+\addcontentsline{toc}{section}{16. Proposed evaluation template}
+
+A registry, Pool, or future liquidity program can adapt this template. It is not a current universal listing standard or guarantee.
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Observed facts:} issuer identity and history, voucher terms, Offerings, capacity evidence, Pool configuration, controllers, inventory, limits, reserves, guarantors, incidents, and unresolved obligations.
+\item \textbf{Purpose and affected parties:} intended benefit, risks, conflicts, ecological and social effects, and who bears loss or responsibility.
+\item \textbf{Valuation:} Offering price, voucher stated value, Pool exchange-rate method, oracle reference, units, timestamps, and reasons for any divergence.
+\item \textbf{Boundaries:} eligibility, prohibited uses, concentration, token-balance caps, pauses, geographic or legal restrictions, and review triggers.
+\item \textbf{Protections:} identified obligated party, covered event, funding, cap, exclusions, duration, evidence, claim process, and remedies.
+\item \textbf{Decision:} approve, revise, reject, pause, or escalate for human review; identify the decision-maker, reasons, conditions, review date, and appeal or correction process.
+\end{enumerate}
+The output should not describe curation, limits, reserves, or verification as endorsement, issuer capacity, insurance, or guaranteed fulfillment unless the responsible party has expressly established that protection.
+
+
+\section*{17. Legal and compliance note}
+\addcontentsline{toc}{section}{17. Legal and compliance note}
+
+CPP can coordinate tokens, vouchers, Pools, and swaps whose legal treatment depends on their design, marketing, use, responsible parties, and jurisdiction. Nothing in this White Paper is legal, tax, investment, credit, or financial advice.
+
+Use of the CLC App is governed by the \href{https://docs.cosmolocal.credit/governance/terms}{Terms of Service}. The \href{https://docs.cosmolocal.credit/governance/policies}{policies and notices hub} links the current Privacy Notice, Data Protection Policy, and Child Safeguarding Policy. GEF operates the App and supporting infrastructure. Unless GEF expressly assumes another role, it is not an issuer, Pool Steward, custodian, lender, borrower, broker, guarantor, redeemer, adviser, insurer, or party to obligations between participants.
+
+Deployment-dependent payment services must identify their responsible provider, jurisdictions, eligibility, fees, limits, custody model, and terms. The presence of a connector does not mean that GEF or a Pool operates the underlying regulated service.
+
+\subsection*{17.1 Voucher and Offering disclosures}
+\addcontentsline{toc}{subsection}{17.1 Voucher and Offering disclosures}
+
+An issuer should publish and keep current:
+
+\begin{itemize}[leftmargin=*]
+\item responsible identity and contact information;
+\item the associated Offering, unit, supply, stated value, and capacity;
+\item presentment locations and procedures;
+\item fulfillment timing and evidence;
+\item expiry, fees, taxes, restrictions, and material-change rules;
+\item complaints, substitutions, refunds, or other remedies; and
+\item the discharge method preventing reuse after fulfillment.
+\end{itemize}
+A token contract does not establish these terms or prove performance.
+
+\subsection*{17.2 Pool disclosures}
+\addcontentsline{toc}{subsection}{17.2 Pool disclosures}
+
+A Pool Steward should publish:
+
+\begin{itemize}[leftmargin=*]
+\item the Pool's purpose and accountable decision-makers;
+\item the \texttt{SwapPool} owner, proxy administrator, dependency controllers, and fee recipients;
+\item admitted assets and suspension or removal rules;
+\item valuation methods, quote sources, fees, token-balance caps, inventory, and owner-withdrawal powers;
+\item contribution and exit rights;
+\item every reserve, guarantee, guarantor, insurance policy, and loss-allocation rule; and
+\item governance, upgrade, emergency, complaint, migration, and termination processes.
+\end{itemize}
+Listing is not endorsement, valuation, insurance, or a guarantee by GEF.
+
+\subsection*{17.3 Actions and obligations}
+\addcontentsline{toc}{subsection}{17.3 Actions and obligations}
+
+An ordinary \textbf{Pool swap} exchanges supported assets under a displayed quote and transaction bounds. Asset direction does not make it a loan, repayment, issuer redemption, or real-world fulfillment.
+
+\textbf{Redemption presentment} returns or presents voucher units to an issuer. \textbf{Fulfillment} is the issuer's promised performance. \textbf{Discharge} records fulfilled units so they cannot be reused. The App's \textbf{``Redeem''} action currently prepares a transfer to the token owner; that transfer alone does not prove fulfillment.
+
+The App's \textbf{``Request retirement''} action submits an owner request for administrative review. The Voucher or Pool remains active while the request is pending, and the request can be approved, rejected, or cancelled. Approved Voucher retirement removes the catalog record from active use without deleting balances, contracts, history, claims, or obligations. Approved Pool retirement blocks new swaps and deposits while leaving available withdrawals possible. Neither action is burning, fulfillment, or discharge.
+
+A future loan or other credit product would require separately presented supplemental and transaction terms before use. No ordinary send, contribution, Pool deposit, Pool swap, presentment, fulfillment, or discharge creates a loan merely because of its direction or asset type.
+
+\subsection*{17.4 Protections, evidence, and local law}
+\addcontentsline{toc}{subsection}{17.4 Protections, evidence, and local law}
+
+A limit, reserve, registry entry, App listing, or blockchain transaction is not automatically a guarantee or insurance policy. Any protection must identify its responsible party, covered event, funding, cap, exclusions, duration, evidence, claim process, and applicable terms.
+
+Public-chain evidence can show addresses, assets, amounts, timestamps, and contract events. It does not by itself prove identity, issuer capacity, fulfillment, satisfaction, governance deliberation, legal discharge, or social impact.
+
+Features may be restricted or unavailable because of law, sanctions, eligibility, contract state, inventory, limits, security, jurisdiction, or third-party services. Issuers, Pool Stewards, providers, and participants remain responsible for determining and complying with applicable law.
+
+
+\section*{18. Conclusion}
+\addcontentsline{toc}{section}{18. Conclusion}
+
+Cosmo-Local Credit connects a current application and Protocol v1.1.0 foundation with a wider proposed design for independently governed Commitment Pools. Current direct Pool swaps and App/Core routed exchanges can connect participant-held vouchers through several Pools while preserving per-hop rules, fees, bounds, settlement records, and governance. These transactions do not prove issuer fulfillment, create contributor rights, or guarantee value, liquidity, redemption, insurance, legal status, or protection from loss.
+
+Proposed cross-domain routing, automatic Pool rebalancing, netting, governance assets, network clearing, liquidity programs, and shared protections would require separate implementation, funding, governance, and published terms. The design aims to expand interoperability while keeping issuer performance, Pool governance, and real-world accountability with identified parties.
+
+
+\section*{A. Proposed measurement and fee model}
+\addcontentsline{toc}{section}{A. Proposed measurement and fee model}
+
+This appendix defines a proposed measurement framework. Protocol v1.1.0 does not record issuer fulfillment, real-world discharge, or every data field required below.
+
+\subsection*{Event and stock definitions}
+\addcontentsline{toc}{subsection}{Event and stock definitions}
+
+For voucher class \emph{j}, cohort or period \emph{t}, and a disclosed valuation method \emph{m}:
+
+\begin{itemize}[leftmargin=*]
+\item \texttt{O\_\{j,t,m\}}: value of outstanding eligible commitments at the measurement boundary.
+\item \texttt{X\_\{j,t,m\}}: value of completed Pool swaps during the period.
+\item \texttt{P\_\{j,t\}}: units validly presented to the issuer for redemption.
+\item \texttt{F\_\{j,t\}}: presented units with separately evidenced issuer fulfillment.
+\item \texttt{G\_\{j,t\}}: fulfilled units with a discharge record preventing reuse.
+\end{itemize}
+\texttt{O} cannot be inferred from token supply alone. A measurement policy must identify the responsible issuer and exclude, as applicable, issuer-held inventory, burned units, expired units, discharged units, test balances, inaccessible balances, and tokens whose terms do not create an outstanding third-party commitment.
+
+Each valued measure must publish the unit, source, valuation method, timestamp, and treatment of divergent Pool exchange rates. An on-chain transfer can support \texttt{X} or presentment evidence; it does not by itself establish \texttt{F} or \texttt{G}.
+
+\subsection*{Cohort-based fulfillment measures}
+\addcontentsline{toc}{subsection}{Cohort-based fulfillment measures}
+
+For a cohort of valid redemption presentments:
+
+\texttt{FulfillmentRate = FulfilledPresentments / ValidPresentments}
+
+\texttt{DischargeCompleteness = DischargedFulfillments / FulfilledPresentments}
+
+Use the same closed or mature cohort in each numerator and denominator. Report rejected, withdrawn, expired, disputed, partially fulfilled, corrected, and still-open presentments separately.
+
+\texttt{FulfillmentLatency = median(t\_fulfilled - t\_presented)}
+
+\texttt{HoldingDuration = median(t\_presented - t\_acquired)}
+
+Fulfillment latency measures issuer service after presentment. Holding duration is a separate measure and must not be labelled redemption latency.
+
+\subsection*{Distinct velocity measures}
+\addcontentsline{toc}{subsection}{Distinct velocity measures}
+
+A proposed commitment-discharge velocity may be calculated only where \texttt{O} and fulfilled value use the same valuation method:
+
+\[
+V_{\mathrm{commit},t} = \frac{\mathrm{FulfilledValue}_t}{\mathrm{AverageOutstandingEligibleCommitmentValue}_t}
+\]
+
+A Pool swap-activity measure is separate:
+
+\texttt{V\_swap,t = PoolSwapValue\_t / AverageMeasuredPoolInventoryValue\_t}
+
+Neither value proves social impact, issuer capacity, profitability, or cash convertibility.
+
+\subsection*{Proposed network revenue}
+\addcontentsline{toc}{subsection}{Proposed network revenue}
+
+Let:
+
+\begin{itemize}[leftmargin=*]
+\item \texttt{PF\_t} be gross Pool fees generated during the period;
+\item \texttt{NR\_t} be the proposed network rake actually received as a disclosed share of those Pool fees;
+\item \texttt{RF\_t} be separate proposed routing or service fees actually received; and
+\item \texttt{$\chi$\_t} be the measured share of received revenue that is eligible and convertible for a stated cash-denominated use after costs and policy constraints.
+\end{itemize}
+From the proposed network-budget perspective:
+
+\texttt{ProposedNetworkRevenue\_t = NR\_t + RF\_t}
+
+\texttt{CashUsableNetworkRevenue\_t = $\chi$\_t $\times$ (NR\_t + RF\_t)}
+
+Do not add \texttt{PF\_t} to \texttt{NR\_t}: the rake is a transfer from gross Pool fees and would otherwise be counted twice. Current Protocol v1.1.0 instead supports an additional protocol fee; its receipts must be reported separately from this proposed rake model.
+
+
+\section*{B. Illustrative future fee waterfall}
+\addcontentsline{toc}{section}{B. Illustrative future fee waterfall}
+
+This is a proposed design for a future deployment. It applies only if implemented, funded, and adopted through published governance and participant terms. It does not describe a current Protocol v1.1.0 fee, contributor right, reserve, guarantee, or insurance arrangement.
+
+Let \texttt{F\_in} be revenue actually received by the proposed network budget during an epoch: the proposed network rake, separate routing or service fees, and any other expressly designated revenue. Gross Pool fees that remain with Pools are not included.
+
+Revenue assets must be classified as:
+
+\begin{itemize}[leftmargin=*]
+\item \texttt{E\_cash}: assets eligible for a stated cash-denominated use under the adopted policy; or
+\item \texttt{E\_kind}: in-kind vouchers or other assets that are not treated as cash-convertible.
+\end{itemize}
+Any conversion policy would need asset and venue allowlists, responsible authorities, price sources, slippage limits, reporting, and applicable legal controls.
+
+A proposed waterfall could apply received revenue in this order:
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Covered reserve target:} fund an adopted reserve or insurance target based only on defined covered exposure, eligible assets, exclusions, and claim rules.
+\item \textbf{Core operations:} fund a disclosed, capped operating budget.
+\item \textbf{Liquidity mandates:} fund approved, separately governed Pool or routing programs.
+\item \textbf{Remaining budget:} allocate any remaining amount among operations, liquidity programs, and an additional buffer under published caps.
+\end{enumerate}
+A reserve target is not itself a guarantee. Any insurance or guarantee must identify the obligated party, covered event, funding, cap, exclusions, duration, evidence, claim process, and loss allocation.
+
+\textbf{Guardrail:} Waterfall allocations are intended for adopted coverage, operations, and liquidity services. They must not be framed or executed as price-support operations.
+
+Under the proposed model, any proposed CLC governance tokens acquired through a separately enabled external-liquidity program would be retired or placed in a disclosed non-voting sink. This mechanism is not deployed.
+
+
+\section*{C. Proposed KPI definitions}
+\addcontentsline{toc}{section}{C. Proposed KPI definitions}
+
+These KPIs form a proposed measurement specification, not a statement that the current App or Protocol records every required event.
+
+Every published KPI must include:
+
+\begin{itemize}[leftmargin=*]
+\item responsible publisher and data source;
+\item event or state definition;
+\item cohort or measurement period;
+\item unit and valuation method;
+\item valuation timestamp;
+\item inclusion and exclusion rules;
+\item treatment of partial, disputed, expired, inaccessible, and corrected records;
+\item required off-chain evidence or attestation;
+\item revision history and data-quality limitations; and
+\item whether the result is on-chain, reported, attested, independently verified, or estimated.
+\end{itemize}
+\begin{longtable}{P{0.31\linewidth} P{0.31\linewidth} P{0.31\linewidth}}
+\toprule
+KPI & Proposed definition & Required evidence and exclusions \\
+\midrule
+\endhead
+\textbf{Valid presentments} & Count or units accepted into the issuer's redemption process during a period & Presentment identifier, issuer, holder authorization, amount, time, status; exclude duplicates and invalid requests \\
+\textbf{Fulfillment rate} & Fulfilled valid presentments divided by valid presentments for the same mature cohort & Separate issuer-performance evidence; report open, rejected, disputed, partial, and corrected cases \\
+\textbf{Discharge completeness} & Fulfilled presentments with a discharge record divided by fulfilled presentments & Burn, cancellation, disabling record, or other non-reuse evidence tied to the fulfillment \\
+\textbf{Fulfillment latency} & Median and 90th percentile of presentment-to-fulfillment time & Do not substitute issue-to-presentment or acquisition-to-presentment holding time \\
+\textbf{Holding duration} & Median and distribution of acquisition-to-presentment time & Identify the acquisition event and exclude unknown acquisition times \\
+\textbf{Outstanding eligible commitments} & Eligible third-party commitments remaining after defined exclusions & Issuer identity and terms; exclude applicable issuer inventory, expiry, burn, discharge, tests, and non-commitment tokens \\
+\textbf{Direct Pool swap volume} & Value of completed swaps initiated as one-Pool exchanges under one disclosed valuation method & On-chain settlement events, token units, rate source, time; do not classify as issuer fulfillment \\
+\textbf{Route discovery attempts} & Valid requests to find reachable vouchers or candidate paths during a period & Graph version, indexed block, freshness, wallet scope, requested depth, candidate count, omission or search-budget state; not an authoritative quote \\
+\textbf{Available candidate routes} & Candidate paths returned by discovery for the defined request cohort & Count each distinct ordered Pool/token path; state route depth and exclusions; do not classify as executable or settled \\
+\textbf{Route quote pass rate} & Authoritative route quotes returned divided by valid quote attempts & Pinned block, path, amount mode, expiry, result or refusal reason; keep separate from discovery success and execution \\
+\textbf{Route execution rate} & Confirmed routed transactions divided by valid signed execution attempts for the same mature cohort & Tracking ID, transaction hash, dispatch status, confirmation or reversion, route depth, and failure reason; exclude unsigned quotes \\
+\textbf{Whole-route volume} & Input and output value of confirmed routed exchanges, counted once per route & Use the first hop's settled input and final hop's settled output under one valuation method; do not sum all hop values as independent economic volume \\
+\textbf{Per-hop settlement} & Settled input, gross output, Pool fee, protocol fee, and net output for each hop of a confirmed route & Ordered Pool and token identifiers, settlement events, transaction hash, block, log index, and any intermediate remainder \\
+\textbf{Route fees} & Current Pool and protocol fees actually settled across the route & Report each hop and aggregate by fee type; do not label them as a proposed network rake or unimplemented service fee \\
+\textbf{Route constraints} & Count and share of route or quote refusals by identified cause & Admission, deposit cap, liquidity, fee domain, unsupported token or quoter, wallet balance or type, gas, search budget, expiry, mismatch, or simulation evidence \\
+\textbf{Route reconciliation health} & Freshness and reliability of the indexed graph and grouped settlement records & Graph version and age, dirty-queue depth, reconciliation duration, corrections, failures, unknown members, and unresolved receipts \\
+\textbf{Pool inventory} & Measured supported assets held by a Pool at a stated time & Contract balances, fee reservations, inaccessible assets, valuation method, and owner-withdrawal powers \\
+\textbf{Reserve adequacy} & Eligible, available reserve assets divided by expressly covered exposure & Coverage policy, asset eligibility, custody/control, liabilities, exclusions, and valuation; not total token supply by default \\
+\textbf{Limit utilization} & Measured Pool token balance divided by its current configured cap & Limiter address, token, Pool, timestamp, changes, and periods without a limiter \\
+\textbf{Guarantor recovery} & Eligible recovery received divided by covered claims paid & Identified guarantor, claim policy, timing, costs, disputes, and write-offs \\
+\textbf{Proposed network revenue} & Proposed network rake received plus separate routing/service fees received & Exclude gross Pool fees retained by Pools and avoid counting the rake twice \\
+\textbf{Governance timeliness} & Time to detect, decide, pause, repair, and close an incident & Defined clocks, responsible bodies, emergency powers, appeals, and missing events \\
+\bottomrule
+\end{longtable}
+
+Social-impact claims require a separate methodology. Blockchain activity alone does not establish identity, issuer performance, satisfaction, community health, causality, or impact.
+
+
+\section*{D. Proposed launch parameters}
+\addcontentsline{toc}{section}{D. Proposed launch parameters}
+
+Every value below is illustrative. It is not a current App default, Protocol v1.1.0 setting, guarantee, offer, or delivery commitment. A future deployment would need to adopt, enforce, monitor, and publish its actual parameters.
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Quorum tiers for the proposed CLC governance token:}
+\begin{itemize}[leftmargin=*]
+\item Q1 routine: at least 4\% quorum and more than 50\% approval.
+\item Q2 sensitive: at least 10\% quorum and at least 60\% approval.
+\item Q3 critical: at least 20\% quorum and at least 66.7\% approval.
+\end{itemize}
+\item \textbf{Proposed timelocks:}
+\begin{itemize}[leftmargin=*]
+\item T1: 48 hours for Q1 actions.
+\item T2: 7 days for Q2 actions.
+\item T3: 30 days for Q3 actions.
+\end{itemize}
+\item \textbf{Epoch cadence:} 7 days, including any adopted voting, budget publication, and proposed sCLC windows.
+\item \textbf{Emergency pause:} immediate through an identified emergency authority, expiring after 72 hours unless ratified under the adopted process.
+\item \textbf{Proposed network rake:} 20\% of participating Pool fees by default, bounded by policy.
+\item \textbf{Illustrative Pool fee range:} 0\%--20\%, published by each participating Pool.
+\item \textbf{Proposed routing or service fee cap:} 20 bps per route.
+\item \textbf{Proposed network-rake rate:} \texttt{rake\_rate\_p = pool\_fee\_p $\times$ rake\_share\_p}.
+\item \textbf{Revenue eligibility:} classify received assets as cash-eligible \texttt{E\_cash} or in-kind \texttt{E\_kind} under a published method.
+\item \textbf{Conversion controls:} asset and venue allowlists, responsible authorities, price sources, time windows, slippage limits, caps, and reporting.
+\item \textbf{Budget enablement:} publish a proposed fee-access budget only after adopted covered-reserve and operating targets are satisfied; the budget may be zero.
+\item \textbf{Risk lanes:} do not expose one asset class to another class's risk without explicit, informed opt-in under applicable law.
+\item \textbf{Proposed rolling and account limits:} deny unapproved cross-class activity and apply adopted caps.
+\item \textbf{Optional coverage reduction:} only where pre-existing coverage terms, required consent, and applicable law authorize it; it does not by itself reduce an issuer's voucher commitment or an on-chain balance.
+\item \textbf{External-liquidity controls, if separately enabled:} publish venue scope, measurement method, triggers, spend and volume caps, execution controls, emergency stops, and receipts. Do not present the program as token-price support.
+\end{itemize}
+Current Protocol v1.1.0 Pool fees, additional protocol fees, and Pool token-balance caps remain governed by the deployed contracts and configuration, not these proposed values.
+
+
+\section*{E. Worked example --- proposed network rake}
+\addcontentsline{toc}{section}{E. Worked example --- proposed network rake}
+
+This example illustrates the proposed rake model. It is not the additional protocol-fee calculation used by Protocol v1.1.0.
+
+Assume:
+
+\begin{itemize}[leftmargin=*]
+\item a participating Pool charges a 2.00\% Pool fee;
+\item the proposed network rake receives 20\% of that Pool fee; and
+\item 25\% of the received rake is eligible and convertible for a stated cash-denominated use after costs.
+\end{itemize}
+The effective proposed network-rake rate on routed value is:
+
+\texttt{rake\_rate = 2.00\% $\times$ 20\% = 0.40\% = 40 bps}
+
+The cash-usable portion under the assumed 25\% eligibility factor is:
+
+\texttt{cash\_usable\_rate = 40 bps $\times$ 25\% = 10 bps}
+
+If a proposed network budget has a monthly cash-denominated requirement of \$150,000 and no other revenue, the illustrative routed value required at a 10-bps cash-usable rate is:
+
+\texttt{required\_routed\_value = \$150,000 / 0.001 = \$150,000,000 per month}
+
+This calculation does not include gross Pool fees retained by Pools. Adding those fees to the network rake would double-count the rake source.
+
+A real budget analysis would also need to publish:
+
+\begin{itemize}[leftmargin=*]
+\item actual rake and service-fee receipts;
+\item asset eligibility and conversion costs;
+\item Pool participation and route scope;
+\item adopted reserve and operating targets;
+\item losses, disputes, corrections, and unavailable assets; and
+\item sensitivity scenarios rather than promised growth or returns.
+\end{itemize}
+Any proposed fee-access or liquidity-program budget would remain downstream of its adopted priorities and could be zero.
+
+
+\section*{F. Dataroom checklist}
+\addcontentsline{toc}{section}{F. Dataroom checklist}
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Historical Sarafu Network evidence}
+\begin{itemize}[leftmargin=*]
+\item Archive dated swap volume, active-user and asset definitions, incidents, redemption presentments, aging vouchers, confirmed fulfillment, discharge, holding-duration measures, periods, exclusions, and methodology separately from current Cosmo-Local Credit metrics.
+\item Preserve the \href{https://dune.com/grassrootseconomics/sarafu-network}{historical Dune Analytics dashboard}.
+\end{itemize}
+\item \textbf{Proposed fee-enforcement evidence, if implemented}
+\begin{itemize}[leftmargin=*]
+\item Show that any fee hook and registry gating are integrated into the executed transaction path rather than enforced only by an interface.
+\item Provide tests showing that the applicable execution service rejects a hop whose receipt does not prove fee collection under the adopted policy.
+\item Publish test vectors, failure cases, eligible assets, and compliant Pools tied to an identified registry version.
+\item Link the applicable \href{https://software.grassecon.org}{software description}.
+\end{itemize}
+\item \textbf{Guarantor and coverage pack}
+\begin{itemize}[leftmargin=*]
+\item Publish eligibility, responsible parties, funding, caps, premiums where applicable, triggers, evidence, exclusions, decision authority, and dispute and appeal examples.
+\item Include sample voucher and Pool disclosures that distinguish issuer responsibility from any expressly offered Pool protection or third-party guarantee.
+\item Preserve the \href{https://sarafu.network/reports}{historical Sarafu Network reports archive} and \href{https://youtu.be/5yGaP31bvs0?si=fZ-AMTEXsmVR8Ulv}{historical year-in-review presentation} as lineage evidence, not proof of current CLC coverage or adoption.
+\end{itemize}
+\item \textbf{Legal and compliance pack}
+\begin{itemize}[leftmargin=*]
+\item Document jurisdiction strategy, voucher classes, cash-equivalent policies, KYC or attestation options, geofencing, consumer disclosures, mis-selling controls, and the distinction between an ordinary Pool swap and an express credit product.
+\item Link the effective \href{https://docs.cosmolocal.credit/governance/terms}{Cosmo-Local Credit Terms of Service} and preserve superseded versions through controlled records.
+\end{itemize}
+\item \textbf{Governance hardening}
+\begin{itemize}[leftmargin=*]
+\item Provide conflict-of-interest and recusal procedures, decision and appeal records, sanctions, registry-removal due process, emergency-power limits, and examples of timelocked exchange-rate and limit changes.
+\end{itemize}
+\item \textbf{Source and assurance pack}
+\begin{itemize}[leftmargin=*]
+\item Publish the source and licence inventory, deployed addresses and versions, available audit reports, invariants, build provenance, administrator powers, incident contacts, and monitoring dashboards.
+\item Link the applicable \href{https://github.com/grassrootseconomics}{Grassroots Economics repositories}.
+\end{itemize}
+\end{enumerate}
+
+\end{document}

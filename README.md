@@ -3,6 +3,14 @@
 Public explanations, App guidance, governance, policies, and the versioned
 White Paper for Cosmo-Local Credit.
 
+The [CLC App](https://cosmolocal.credit) is live. It is built, maintained and
+operated by [Grassroots Economics Foundation](https://grassecon.org), which
+provides stewardship of the public service and holds copyright in the original
+CLC software. Issuers and Pool Stewards retain their own responsibilities.
+
+The current publication rollout is **White Paper v1.00**. `PLAN.md` records
+each language's reviewed web/PDF checkpoint; earlier editions remain archived.
+
 The definitive software reference is [CLC Developer Docs](https://software.cosmolocal.credit/),
 maintained in [software-docs](https://github.com/cosmo-local-credit/software-docs).
 Link there for contract mechanics, APIs, deployment, configuration, and service
@@ -52,4 +60,6 @@ CLC_VOCS_HEAP_MB=5120 npm run build
 
 ## License
 
-[CC-BY-SA-4.0](LICENSE).
+Documentation: [CC-BY-SA-4.0](LICENSE). Software licences are stated in the
+respective repositories; the [CLC App uses AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE).
+Third-party code and materials retain their respective notices.

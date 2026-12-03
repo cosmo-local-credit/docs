@@ -40,6 +40,65 @@ hashes without review, or leave commit exclusions for the user to remember.
 When review changes a published translation, reconcile its HTML and localized
 TeX/PDF together; preserve the controlling English publication and legal text.
 
+## White Paper v1.00 and live-service clarification (3 December 2026)
+
+The English splash and three participant guides now lead with the live App and
+GEF's operator, copyright and network-stewardship roles. The source revision
+and exact prior hashes are in `software-docs-rollout.json` under
+`source.liveServiceRevision`. Consult `PLAN.md` and the registries for current
+per-language progress; November reports remain evidence for earlier text.
+Only routes whose English hashes actually changed keep their previous source.
+Unchanged guides remain strictly checked. Never refresh pending hashes as a
+substitute for translation and review.
+
+`white-paper-release.json` assigns each language its current version, dates,
+frozen English sources and review report. It supersedes the historical routing
+registry for publication metadata. Current files use `v1.00` in PDF names;
+all v0.9 PDFs and their exact archived TeX sources remain immutable.
+
+For each language, use the existing translation Python environment and
+machine-local model/cache, outside Git:
+
+1. Inventory candidate units with
+   `python scripts/reconcile_service_publication.py --locale fr --workspace docs/i18n/drafts/v1.00/fr --cache /tmp/clc-v1-fr-cache.json --prepare-only`.
+2. Prepare a complete semantic draft as `curated.json`, keyed by unit index.
+   Run the same command with `--curated <path>` instead of `--prepare-only`.
+   Without that option, the local model creates the initial candidate.
+3. Revise every unit for meaning and natural language. Record replacements in
+   `corrections.json`; record additional source-aligned edits in
+   `additional-corrections.json`. Do not edit public candidates directly.
+4. Run `python scripts/review_service_publication.py --workspace <workspace> --cache <machine-local-cache>`.
+   It independently back-translates every final changed unit. Compare every
+   unit with English; adjudicate all low-confidence results directly rather
+   than accepting a similarity score. Record the actual manual review in
+   `final-review.json` before setting `review-complete`.
+5. Run `python scripts/promote_service_publication.py --workspace <workspace>`.
+   It preserves bookmarks, promotes reviewed files, updates only this locale's
+   evidence, and builds its matching TeX/PDF. Existing Terms/policies stay frozen.
+6. Run `npm run i18n:headings`, `npm run build` and `git diff --check`.
+   Inspect PDF text/fonts and desktop/mobile pages in both themes; verify
+   localized search, current downloads, print exclusions and old-edition links.
+7. Record the passed checkpoint in `PLAN.md` before the next language. Commit,
+   push and deploy remain user-managed.
+
+The current workflow checks all 27 paper sources, including the archive, for
+each promoted edition. It does not retranslate unchanged reviewed chapters.
+Historic routing generators and their v0.9 instructions below are retained
+for provenance; use this workflow for the v1.00 publication.
+
+`readingNoteStatus` is independent of guide revision status. Previously approved
+localized software-reference notes remain visible and their original review
+hashes are still verified while the new guide copy awaits translation.
+
+The English catalog `live-service.en.json` owns the new byline and White Paper
+reader context. Reviewed locale catalogs wrap their current web chapters;
+the context stays outside the paper source and is hidden in print. Archived
+editions are preserved, while the current v1.00 source and matching TeX/PDF
+carry their own explicit service/operator/copyright statements. Translate complete strings and keep
+organization names, ownership boundaries and external link destinations intact.
+Follow the one-language queue in `PLAN.md`; do not expose an English context
+block on other languages before its localized catalog has been reviewed.
+
 ## Software-reference consolidation
 
 The definitive software implementation reference is

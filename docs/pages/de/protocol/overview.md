@@ -1,10 +1,12 @@
 # Protokoll
 
+Die Bündelung von Verpflichtungen ist bereits in der **[laufenden CLC App](https://cosmolocal.credit)** verfügbar, die [Grassroots Economics Foundation](https://grassecon.org) entwickelt und betreibt. Diese Seite erklärt das Protokoll hinter diesem Dienst.
+
 Das **Commitment-Pooling-Protokoll (CPP)** beschreibt, wie unabhängig verwaltete Fonds Gutscheine auswählen, Tauschregeln veröffentlichen und den Tausch ermöglichen. Ein Inhaber nutzt einen Gutschein später bei dessen Herausgeber für die versprochenen Waren oder Dienstleistungen. Das sind getrennte Schritte mit getrennten Verantwortlichkeiten.
 
 Diese Website erklärt diese Konzepte und die Nutzung der CLC App. Die [CLC-Softwaredokumentation](https://software.cosmolocal.credit/) ist die maßgebliche Referenz für Softwareimplementierung, Verträge, APIs, Bereitstellung und Betrieb. Sie ist derzeit auf Englisch verfügbar.
 
-Beginnen Sie mit [Konzepten und Begriffen](/de/introduction/concepts) für die gemeinsamen Begriffe oder dem [Whitepaper](/de/white-paper) für den übergreifenden Entwurf und die Vorschläge.
+Die gemeinsamen Begriffe stehen unter [Konzepte und Begriffe](/de/introduction/concepts). Das [Whitepaper](/de/white-paper) beschreibt den bestehenden Dienst und unterscheidet davon gesondert gekennzeichnete Vorschläge für künftige Entwicklungen.
 
 ## Bereitstellungsmuster
 

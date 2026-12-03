@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { extname, join, relative, resolve } from 'node:path'
 import { literalStrongMarkers } from './heading_data.mjs'
+import { keepsPreviousPaperSource, paperPdfName, supersedesPaperSource, validateWhitePaperRelease, whitePaperRelease } from './white_paper_release.mjs'
 import {
   keepsPreviousSoftwareSource,
   softwareDocsRollout,
@@ -85,6 +86,7 @@ function keepsPreviousEnglishReviewSource(locale, route) {
 }
 
 function keepsPreviousSource(locale, route) {
+  if (whitePaperRelease.source.routes[route]) return keepsPreviousPaperSource(locale, route)
   if (softwareDocsRollout.source.routes[route]) return keepsPreviousSoftwareSource(locale, route)
   return keepsPreviousRoutingSource(locale, route) ||
     keepsPreviousEnglishReviewSource(locale, route)
@@ -109,12 +111,13 @@ for (const [route, entry] of Object.entries(englishReviewRollout.source.routes))
     .find(existsSync)
   if (!sourcePath) errors.push(`English review rollout references missing route ${route}`)
   else if (sha256(readFileSync(sourcePath, 'utf8')) !== entry.sha256 &&
-      !supersedesEnglishReviewSource(route, entry.sha256)) {
+      !supersedesEnglishReviewSource(route, entry.sha256) && !supersedesPaperSource(route, entry.sha256)) {
     errors.push(`${route}: English review rollout hash is stale`)
   }
 }
 
 errors.push(...validateSoftwareReferenceRollout(locales))
+errors.push(...validateWhitePaperRelease(locales))
 
 if (policyDocumentationLocales[0] !== 'en') {
   errors.push('Policy locale registry must list English first')
@@ -280,7 +283,7 @@ function validateTranslation(source, route, english, locale) {
     return
   }
   const translated = readFileSync(translatedPath, 'utf8')
-  if (!previousSource && softwareDocsRollout.source.routes[route]) {
+  if (!previousSource && (softwareDocsRollout.source.routes[route] || whitePaperRelease.source.routes[route])) {
     for (const { line } of literalStrongMarkers(translated)) {
       errors.push(`${route}: ${locale} has unrendered emphasis at line ${line}`)
     }
@@ -314,7 +317,7 @@ function validateTranslation(source, route, english, locale) {
       const target = match[1]
       const publicAsset = target.startsWith('/about/') ||
         (/^\/white-paper\/.+\.(?:pdf|svg|png|jpe?g)$/i.test(target))
-      const controllingEnglishPolicy = (policyRouteSet.has(route) || route === '/governance/terms') && target === route
+      const controllingEnglishPolicy = (policyRouteSet.has(route) || route === '/governance/terms' || route === '/white-paper/archive') && target === route
       if (!target.startsWith(`/${locale}/`) && !publicAsset && !controllingEnglishPolicy) {
         errors.push(`${route}: ${locale} has an unlocalized internal link ${target}`)
       }
@@ -343,12 +346,11 @@ function validateTranslation(source, route, english, locale) {
       if (!translated.includes(required)) errors.push(`${route}: ${locale} is missing ${required}`)
     }
   }
-  if ((route === '/white-paper' || route === '/white-paper/archive') && !translated.includes('data-english-source="true"')) {
+  if ((route === '/white-paper' || route === '/white-paper/archive') && !translated.includes('data-english-source="true"') && !translated.includes(`](${route})`)) {
     errors.push(`${route}: ${locale} is missing the White Paper translation notice`)
   }
   if (route === '/white-paper') {
-    const version = routingRollout.locales[locale].whitePaperVersion.replace(/^0\./, '')
-    const localizedPdf = `/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v${version}-${locale}.pdf`
+    const localizedPdf = `/white-paper/${paperPdfName(whitePaperRelease.locales[locale].version, locale)}`
     if (!translated.includes(`href="${localizedPdf}"`)) {
       errors.push(`${route}: ${locale} is missing its localized White Paper PDF link`)
     }
@@ -421,9 +423,7 @@ for (const [route, mapping] of Object.entries(headingMap)) {
 }
 
 for (const locale of documentationLocales) {
-  const suffix = locale === 'en' ? '' : `-${locale}`
-  const version = routingRollout.locales[locale].whitePaperVersion.replace(/^0\./, '')
-  const pdf = join(publicPaper, `Cosmo-Local-Credit-CLC-White-Paper-v${version}${suffix}.pdf`)
+  const pdf = join(publicPaper, paperPdfName(whitePaperRelease.locales[locale].version, locale))
   if (!existsSync(pdf)) errors.push(`${locale}: missing current White Paper PDF`)
   const tex = locale === 'en'
     ? join(root, 'white-paper/clc_white_paper.tex')

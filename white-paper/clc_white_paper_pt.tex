@@ -29,32 +29,44 @@
   citecolor=blue,
   urlcolor=blue,
   pdflang={pt},
-  pdftitle={Cosmo-Local Credit (CLC) White Paper v0.9},
+  pdftitle={Cosmo-Local Credit (CLC) White Paper v1.00},
   pdfauthor={William O. Ruddick and Mohamed Sohail}
 }
 
 \title{Cosmo-Local Credit (CLC)\\Uma rede de encaminhamento de crédito, coordenação de compromissos e financiamento de uma economia cosmo-local saudável}
 \author{William O. Ruddick \\ Mohamed Sohail \\ Grassroots Economics Foundation \\ \texttt{info@grassecon.org}}
-\date{White Paper v0.9 translation: 17 November 2026}
+\date{White Paper v1.00 translation: 3 December 2026}
 
 \begin{document}
 \maketitle
+\noindent \textbf{Estado do serviço:} A CLC App já está em funcionamento em \href{https://cosmolocal.credit}{cosmolocal.credit}. As pessoas podem criar Vales e Ofertas, publicar Necessidades e trocar Vales aceites através de Fundos de Compromissos.
+
+\noindent \textbf{Operador e responsável pela rede:} A \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) desenvolve, mantém e opera o serviço CLC aberto ao público. A sua supervisão da rede abrange o software partilhado, os serviços de apoio, as normas da plataforma, a moderação de catálogos e a coordenação. Os Emissores continuam responsáveis pelas promessas dos seus Vales e os Gestores dos Fundos pelos seus Fundos e pelas regras publicadas.
+
+\noindent \textbf{Direitos de autor do software:} A Grassroots Economics Foundation detém os direitos de autor do software original de CLC. As licenças dos repositórios continuam a aplicar-se; o código e os materiais de terceiros mantêm os respetivos direitos e licenças.
+
 \tableofcontents
 \newpage
 \sloppy
 \RaggedRight
 
-\textbf{Sobre esta tradução.} Esta é uma tradução do Livro Branco v0.9 (White Paper v0.9). A fonte em inglês foi publicada em 16 de novembro de 2026. Esta tradução foi publicada em 17 de novembro de 2026. O texto fonte está em inglês. \href{https://docs.cosmolocal.credit/white-paper}{Ler o texto fonte em inglês}.
+\textbf{Sobre esta tradução.} Esta é uma tradução do Livro Branco v1.00. O texto-fonte em inglês foi publicado em 3 de dezembro de 2026. Esta tradução foi publicada em 3 de dezembro de 2026. O inglês é a língua do texto-fonte. \href{https://docs.cosmolocal.credit/white-paper}{Ler o texto original em inglês}.
 
-\textbf{Versão:} 0.9
+\textbf{Versão:} 1.00
 
-\textbf{Data:} 16 de novembro de 2026
+\textbf{Data:} 3 de dezembro de 2026
 
 \textbf{Autores:} William O. Ruddick e Mohamed Sohail
 
 \textbf{Contacto:} \href{mailto:info@grassecon.org}{info@grassecon.org}
 
-\textbf{Transferir:} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-pt.pdf}{Livro Branco CLC v0.9 em português (PDF)}
+\textbf{Estado do serviço:} A CLC App já está em funcionamento em \href{https://cosmolocal.credit}{cosmolocal.credit}. As pessoas podem criar Vales e Ofertas, publicar Necessidades e trocar Vales aceites através de Fundos de Compromissos.
+
+\textbf{Operador e responsável pela rede:} A \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) desenvolve, mantém e opera o serviço CLC aberto ao público. A sua supervisão da rede abrange o software partilhado, os serviços de apoio, as normas da plataforma, a moderação de catálogos e a coordenação. Os Emissores continuam responsáveis pelas promessas dos seus Vales e os Gestores dos Fundos pelos seus Fundos e pelas regras publicadas.
+
+\textbf{Direitos de autor do software:} A Grassroots Economics Foundation detém os direitos de autor do software original de CLC. As licenças dos repositórios continuam a aplicar-se; o código e os materiais de terceiros mantêm os respetivos direitos e licenças.
+
+\textbf{Transferir:} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-pt.pdf}{Livro Branco CLC v1.00 em português (PDF)}
 
 \textbf{Edição acessível:} Os capítulos HTML desta secção constituem a edição web acessível. O PDF transferível é um artefacto de publicação fixo e, atualmente, não está etiquetado para navegação com tecnologias de apoio.
 
@@ -84,6 +96,8 @@ O Protocol v1.1.0 atual inclui execução direta de \texttt{SwapPool}, curadoria
 \section*{Resumo}
 \addcontentsline{toc}{section}{Resumo}
 
+A \textbf{CLC App é um serviço existente e em funcionamento}, desenvolvido e operado pela \href{https://grassecon.org}{Grassroots Economics Foundation} em \href{https://cosmolocal.credit}{cosmolocal.credit}. Este documento explica esse serviço e identifica separadamente as propostas de desenvolvimento futuro. As capacidades dependentes da implementação só se aplicam quando as condições indicadas estão reunidas.
+
 Cosmo-Local Credit é uma família de produtos construída em torno do \textbf{Protocolo de Partilha de Compromissos (CPP)}. O CPP descreve como Fundos de Compromissos governados de forma independente podem selecionar compromissos resgatáveis, publicar métodos e limites para as taxas de câmbio, manter inventários e permitir trocas responsáveis.
 
 Um \textbf{Fundo de Compromissos} é a estrutura governada. Um \texttt{SwapPool} do \textbf{Protocol v1.1.0} atual é um dos seus componentes contratuais: um cofre de tokens e um mecanismo de troca direta. Uma implementação pode ligar esse contrato a registos, cotadores, limites para o saldo dos tokens no Fundo, políticas de comissões e outros serviços.
@@ -95,7 +109,7 @@ Cosmo-local significa partilhar normas abertas, software e conhecimento a nível
 
 A GEF opera a CLC App em \href{https://cosmolocal.credit}{cosmolocal.credit}. Esta fornece acesso a contas e carteiras, um catálogo público do Mercado e interfaces suportadas para tokens, vales, Ofertas, Wants, Fundos de Compromissos, transferências, trocas diretas de Fundo e trocas encaminhadas ao nível da aplicação. O CLC Core suporta descoberta de rotas, cotações autorizadas, simulação de transações, coordenação da retransmissão, reconciliação com a cadeia e recibos agrupados. A disponibilidade depende da interface, dos contratos, do inventário, dos limites e comissões configurados, do tipo de carteira, do estado da rede, da elegibilidade, dos fornecedores, da jurisdição e das condições publicadas pelo emissor ou pelo Fundo.
 
-A operação da interface não faz da GEF, por si só, um emissor, Gestor do Fundo, custodiador, credor, mutuante, corretor, garante, redentor, consultor, segurador ou parte de obrigações entre os participantes. A utilização da Aplicação é regida pela \href{https://docs.cosmolocal.credit/pt/governance/terms}{Termos de Serviço}.
+A operação da interface não torna a GEF, por si só, Emissor, Gestor do Fundo, custodiante, mutuante, mutuária, intermediária, garante, responsável pelo resgate, consultora, seguradora ou parte nas obrigações entre participantes. A utilização da aplicação é regida pelos \href{https://docs.cosmolocal.credit/pt/governance/terms}{Termos de Serviço}.
 
 O Protocol v1.1.0 separa as funções responsáveis do controlo técnico. O Gestor do Fundo, o proprietário do \texttt{SwapPool}, o administrador de proxy, o controlador de dependências, o moderador do catálogo e o destinatário das comissões podem ser entidades diferentes. Consulte \href{https://docs.cosmolocal.credit/pt/introduction/concepts}{Conceitos e vocabulário} para conhecer a terminologia comum.
 
@@ -179,6 +193,10 @@ Os apoiadores ou fornecedores de liquidez não recebem direitos automáticos de 
 
 \section*{Resumo executivo}
 \addcontentsline{toc}{section}{Resumo executivo}
+
+\textbf{Cosmo-Local Credit já está em funcionamento} em \href{https://cosmolocal.credit}{cosmolocal.credit}. A \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) desenvolve, mantém e opera a CLC App, detém os direitos de autor do software original de CLC e assegura a coordenação da rede deste serviço aberto ao público. Os Emissores e os Gestores dos Fundos mantêm as suas responsabilidades; o software de terceiros conserva os respetivos direitos e licenças.
+
+Este documento descreve o serviço em funcionamento e distingue as propostas futuras. As funcionalidades propostas são conceções futuras. As capacidades dependentes da implementação só se aplicam quando as condições indicadas estão reunidas.
 
 A Comissão \textbf{Protocolo de Partilha de Compromissos (CPP)} descreve como a Fundos de Compromissos, governada de forma independente, pode criar compromissos reembolsáveis, publicar métodos e limites de taxa de câmbio, manter um inventário e permitir uma troca responsável. Os emitentes continuam a ser responsáveis pelos seus compromissos com os vales. A Gestores de Fundos continua a ser responsável pelas regras do Fundo e por quaisquer garantias que assumam expressamente. Nem o CLC App nem o GEF são um garante universal.
 
@@ -1279,7 +1297,7 @@ A produção não deve descrever a conservação, os limites, as reservas ou a v
 
 CPP pode coordenar tokens, vales, fundos e swaps cujo tratamento legal depende de sua concepção, comercialização, uso, partes responsáveis e jurisdição. Não há nada neste Livro Branco que contenha aconselhamento jurídico, fiscal, de investimento, de crédito ou financeiro.
 
-A utilização da CLC App é regida pelos \href{https://docs.cosmolocal.credit/pt/governance/terms}{Termos de Serviço}. O \href{https://docs.cosmolocal.credit/pt/governance/policies}{centro de políticas e avisos} dá acesso ao Aviso de Privacidade, à Política de Proteção de Dados e à Política de Proteção da Infância atuais. A GEF opera a Aplicação e a infraestrutura de apoio. Salvo se a GEF assumir expressamente outra função, não é Emissor, Gestor do Fundo, custodiante, credor, mutuante, corretor, garante, responsável pelo resgate, consultor, segurador ou parte nas obrigações entre participantes.
+A utilização da CLC App é regida pelos \href{https://docs.cosmolocal.credit/pt/governance/terms}{Termos de Serviço}. O \href{https://docs.cosmolocal.credit/pt/governance/policies}{centro de políticas e avisos} liga ao Aviso de Privacidade, à Política de Proteção de Dados e à Política de Proteção da Infância atuais. A GEF opera a aplicação e a infraestrutura de apoio. Salvo se assumir expressamente outra função, não é Emissor, Gestor do Fundo, custodiante, mutuante, mutuária, intermediária, garante, responsável pelo resgate, consultora, seguradora ou parte nas obrigações entre participantes.
 
 Os serviços de pagamento dependentes da implementação devem identificar o seu prestador responsável, as jurisdições, a elegibilidade, as taxas, os limites, o modelo de custódia e os termos. A presença de um conector não significa que GEF ou um Fundo operem o serviço regulamentado subjacente.
 
@@ -1297,7 +1315,7 @@ Um emissor deve publicar e manter atualizado:
 \item Reclamações, substituições, reembolsos ou outros recursos; e
 \item O método de quitação que impede a reutilização após a realização.
 \end{itemize}
-Um contrato simbólico não estabelece estes termos nem demonstra o desempenho.
+Um contrato de token não estabelece estas condições nem prova o cumprimento da prestação.
 
 \subsection*{17.2 Divulgação do Fundo}
 \addcontentsline{toc}{subsection}{17.2 Divulgação do Fundo}
@@ -1313,14 +1331,14 @@ Um Gestor do Fundo deve publicar:
 \item Toda reserva, garantia, garante, apólice de seguro e regra de repartição de perdas; e
 \item Os processos de governação, de atualização, de emergência, de reclamação, de migração e de encerramento.
 \end{itemize}
-A cotação não é um endosso, avaliação, seguro ou garantia da GEF.
+A inclusão no catálogo não constitui aprovação, avaliação, seguro ou garantia da GEF.
 
 \subsection*{17.3 Ações e obrigações}
 \addcontentsline{toc}{subsection}{17.3 Ações e obrigações}
 
-Um homem comum . \textbf{Intercâmbio de Fundo} as trocas de activos apoiados sob uma cotação e limites de transações exibidos. A direcção dos ativos não o torna em empréstimo, reembolso, resgate do emissor ou realização real.
+Uma \textbf{troca de Fundo} normal troca ativos aceites segundo a cotação apresentada e os limites da transação. A direção dos ativos não a transforma num empréstimo, reembolso, resgate junto do Emissor ou cumprimento de uma prestação no mundo real.
 
-\textbf{apresentação de resgate} Retorna ou apresenta unidades de vale a um emissor. \textbf{Cumprimento} é o desempenho prometido pelo emissor. \textbf{Quitação} registos de unidades preenchidas para que não possam ser reutilizadas. A aplicação \textbf{``Resgatar''} A ação prepara atualmente uma transferência para o titular do token; A transferência por si só não provará a sua realização.
+A \textbf{apresentação para resgate} devolve ou apresenta unidades de vale ao seu Emissor. O \textbf{cumprimento} é a prestação prometida pelo Emissor. A \textbf{quitação} regista as unidades cumpridas para impedir a sua reutilização. A ação \textbf{«Resgatar»} da aplicação prepara atualmente uma transferência para o proprietário do token; essa transferência, por si só, não prova o cumprimento.
 
 A ação \textbf{«Solicitar retirada»} da Aplicação apresenta um pedido do proprietário para análise administrativa. O Vale ou Fundo permanece ativo enquanto o pedido está pendente, e este pode ser aprovado, rejeitado ou cancelado. A retirada aprovada de um Vale remove o respetivo registo da utilização ativa no catálogo, sem eliminar o contrato, os saldos, o histórico de transações ou os compromissos pendentes. A retirada aprovada de um Fundo impede novas trocas e depósitos na Aplicação, mas permite os levantamentos disponíveis. A retirada não conclui o Cumprimento ou a Quitação, não queima nem cancela saldos e não elimina as liquidações anteriores ou as obrigações independentes.
 
@@ -1331,7 +1349,7 @@ Um empréstimo futuro ou outro produto de crédito exigiria que os termos suplem
 
 Um limite, reserva, entrada no registro, listagem de aplicações ou transação blockchain não são automaticamente uma garantia ou apólice de seguro. Qualquer proteção deve identificar a parte responsável, o evento abrangido, o financiamento, o limite máximo, as exclusões, a duração, as provas, o processo de reclamação e os termos aplicáveis.
 
-Evidências de cadeia pública podem mostrar endereços, ativos, montantes, timestamps e eventos contratuais. Não prova por si só a identidade, a capacidade de emissor, a satisfação, a satisfação, a deliberação de governação, a quitação legal ou o impacto social.
+Os registos de uma cadeia pública podem mostrar endereços, ativos, montantes, marcas temporais e eventos contratuais. Por si só, não provam identidade, capacidade do Emissor, cumprimento da prestação, satisfação da obrigação, deliberações de governação, quitação jurídica ou impacto social.
 
 Os recursos podem ser restritos ou indisponíveis devido a lei, sanções, elegibilidade, estado do contrato, inventário, limites, segurança, jurisdição ou serviços de terceiros. Os emitentes, Gestores de Fundos, os prestadores e os participantes continuam a ser responsáveis pela determinação e pelo cumprimento da legislação aplicável.
 

@@ -36,9 +36,9 @@ La cotización no es una aprobación, valoración, seguro o garantía de GEF.
 
 ## **17.3 Acciones y obligaciones**
 
-Un hombre ordinario **Intercambio de Fondos** los intercambios de activos apoyados en función de una cotización y límites de transacción mostrados. La dirección de los activos no lo convierte en un préstamo, pago, redención del emisor o cumplimiento real.
+Un **intercambio de Fondo** ordinario cambia activos admitidos conforme a una cotización mostrada y unos límites de transacción. La dirección del movimiento de los activos no lo convierte en un préstamo, un reembolso, un canje ante el Emisor ni una prestación en el mundo real.
 
-La **presentación para el canje** devuelve o presenta unidades de un vale a su emisor. El **cumplimiento** es la prestación prometida por el emisor. La **baja** registra las unidades cumplidas para impedir que vuelvan a utilizarse. La acción **“Canjear”** de la Aplicación prepara actualmente una transferencia al propietario del token; esa transferencia por sí sola no demuestra el cumplimiento.
+La **presentación para el canje ante el Emisor** devuelve o presenta unidades de vale a su Emisor. El **cumplimiento** es la prestación prometida por el Emisor. La **extinción registrada de la obligación** deja constancia de las unidades cumplidas para impedir que se reutilicen. La acción **«Redeem»** de la aplicación prepara actualmente una transferencia al propietario del token; esa transferencia por sí sola no demuestra el cumplimiento.
 
 La acción **«Solicitar retiro»** de la Aplicación presenta una solicitud del propietario para su revisión administrativa. El Vale o Fondo permanece activo mientras la solicitud está pendiente y esta puede aprobarse, rechazarse o cancelarse. El retiro aprobado de un Vale elimina su registro del uso activo del catálogo sin borrar saldos, contratos, historial, derechos ni obligaciones. El retiro aprobado de un Fondo impide nuevos intercambios y depósitos, pero permite los retiros disponibles. Ninguna de estas acciones equivale a la quema, el cumplimiento o la extinción.
 

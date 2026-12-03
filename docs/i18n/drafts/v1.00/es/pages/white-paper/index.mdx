@@ -1,0 +1,127 @@
+# Libro Blanco de Cosmo-Local Credit
+
+> **Acerca de esta traducción.** Esta es una traducción del Libro Blanco v1.00. El texto fuente en inglés se publicó el 3 de diciembre de 2026. Esta traducción se publicó el 3 de diciembre de 2026. El inglés es el idioma del texto fuente. <a data-english-source="true" href="/white-paper" hrefLang="en">Leer el texto original en inglés</a>.
+
+## Una red para canalizar crédito, coordinar compromisos y financiar una economía cosmolocal saludable
+
+**Versión:** 1.00
+
+**Fecha:** 3 de diciembre de 2026
+
+**Los autores:** William O. Ruddick y Mohamed Sohail
+
+**Contacto:** [info@grassecon.org](mailto:info@grassecon.org)
+
+**Estado del servicio:** CLC App ya está en funcionamiento en [cosmolocal.credit](https://cosmolocal.credit). Las personas pueden crear Vales y Ofertas, publicar Necesidades e intercambiar Vales admitidos a través de Fondos de Compromisos.
+
+**Operador y responsable de la red:** [Grassroots Economics Foundation](https://grassecon.org) (GEF) desarrolla, mantiene y opera el servicio CLC abierto al público. Su supervisión de la red abarca el software compartido, los servicios de apoyo, las normas de la plataforma, la moderación de catálogos y la coordinación. Los Emisores siguen siendo responsables de las promesas de sus Vales y los Responsables de los Fondos, de sus Fondos y sus reglas publicadas.
+
+**Derechos de autor del software:** Grassroots Economics Foundation posee los derechos de autor del software original de CLC. Las licencias de los repositorios siguen siendo aplicables; el código y los materiales de terceros conservan sus respectivos derechos y licencias.
+
+**Descargar:** <a href="/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-es.pdf">Libro Blanco CLC v1.00 en español (PDF)</a>
+
+**Edición accesible:** Los capítulos HTML de esta sección constituyen la edición web accesible. El PDF descargable es un artefacto de publicación fijo y actualmente no está etiquetado para la navegación mediante tecnologías de asistencia.
+
+**Publicación:** Publicación pública en versión final. Este documento no es asesoramiento sobre inversiones y no constituye una oferta de venta ni una solicitud de compra de ningún tipo de valor o instrumento financiero. Las versiones posteriores pueden revisar los diseños descritos aquí.
+
+## Cómo leer este documento
+
+Este documento combina cuatro tipos de material. El estatus se aplica en todas partes, incluso cuando un capítulo no lo repite.
+
+| El estado | Significado |
+| --- | --- |
+| **Actual** | Funcionamiento verificado en CLC App o en los contratos públicos de Protocol v1.1.0. La [referencia del protocolo](/es/protocol/overview) es la fuente factual sobre esos contratos. |
+| **Dependiente del despliegue** | Capacidad que sólo existe cuando un grupo, proveedor, jurisdicción, órgano de gobernanza o política publicada lo permita. |
+| **Histórico** | Datos o funciones del anterior servicio Sarafu Network. No representan la adopción actual de CLC ni prueban que se haya transferido un usuario, activo, registro u obligación. |
+| **Proposición** | Un diseño, un modelo económico, un mecanismo de gobernanza o un elemento de la hoja de ruta que no se representa como implementado. |
+
+El Protocol v1.1.0 actual incluye la ejecución directa de `SwapPool`, la curaduría opcional, la valoración, los límites del saldo de tokens del Fondo, las comisiones del Fondo, una comisión adicional del protocolo y un `SwapRouter` Solidity que solo calcula cotizaciones. La CLC App y CLC Core en producción proporcionan descubrimiento de rutas en la misma cadena, cotizaciones en un bloque fijado, simulación, ejecución atómica de un lote firmado por la billetera a través de hasta tres Fondos y recibos agrupados. El enrutamiento HTLC o mediante depósito en garantía entre cadenas, el reequilibrio automático de Fondos, la compensación por lotes, el seguro compartido, el token de gobernanza CLC propuesto, el Fondo de Red CLC propuesto, los mecanismos de créditos de comisiones y los programas de liquidez de red son propuestas o dependen del despliegue.
+
+**Público previsto:** Constructores de Fondos y administradores, ingenieros de protocolos y auditores, financiadores de liquidez y mandatos, diseñadores de gobernanza y revisores legales o de cumplimiento.
+
+## Resumen
+
+**CLC App es un servicio existente y en funcionamiento**, desarrollado y operado por [Grassroots Economics Foundation](https://grassecon.org) en [cosmolocal.credit](https://cosmolocal.credit). Este documento explica ese servicio y distingue las propuestas para su desarrollo futuro. Las capacidades que dependen del despliegue solo se aplican cuando se cumplen las condiciones indicadas.
+
+Cosmo-Local Credit es una familia de productos basada en el **Protocolo de Agrupación de Compromisos (CPP)**. CPP describe cómo los Fondos de Compromisos con gobernanza independiente pueden seleccionar compromisos canjeables ante sus Emisores, publicar métodos de tipo de cambio y límites, mantener inventario y permitir intercambios con responsabilidades claras.
+
+Un **Fondo de Compromisos** es el acuerdo gobernado. Un `SwapPool` del actual **Protocol v1.1.0** es uno de sus componentes contractuales: una bóveda de tokens y un motor de intercambio directo. Una implementación puede conectar ese contrato a registros, cotizadores, límites del saldo de tokens del Fondo, políticas de comisiones y otros servicios.
+
+Cosmo-local significa compartir estándares abiertos, software y conocimientos a nivel mundial, manteniendo la emisión, el cumplimiento, la gobernanza y la rendición de cuentas del mundo real locales. El emisor seguirá siendo responsable de su vale. Un Responsable del Fondo sigue siendo responsable de las normas del grupo y de cualquier garantía que asuma expresamente. Ni el CLC App ni el GEF garantizan automáticamente un vale, Fondo, valor, ruta, posición de liquidez o resultado.
+
+## Despliegue actual
+
+GEF opera la CLC App en [cosmolocal.credit](https://cosmolocal.credit). Proporciona acceso a cuentas y billeteras, un catálogo público del Mercado e interfaces compatibles para tokens, vales, Ofertas, Wants, Fondos de Compromisos, transferencias, intercambios directos de Fondo e intercambios enrutados en el nivel de la aplicación. CLC Core proporciona descubrimiento de rutas, cotizaciones autorizadas, simulación de transacciones, coordinación de retransmisión, conciliación con la cadena y recibos agrupados. La disponibilidad depende de la interfaz, los contratos, el inventario, los límites y comisiones configurados, el tipo de billetera, el estado de la red, la elegibilidad, los proveedores, la jurisdicción y las condiciones publicadas por el emisor o el Fondo.
+
+Operar la interfaz no convierte por sí solo a GEF en Emisor, Responsable del Fondo, custodio, prestamista, prestatario, intermediario, garante, responsable del canje ante el Emisor, asesor, aseguradora o parte de las obligaciones entre participantes. Los [Términos de servicio](/es/governance/terms) rigen el uso de la aplicación.
+
+Protocol v1.1.0 distingue las funciones responsables del control técnico. El Responsable del Fondo, el propietario de `SwapPool`, el administrador del proxy, quien controla una dependencia, el moderador del catálogo y el destinatario de las comisiones pueden ser partes distintas. Consulte [Conceptos y vocabulario](/es/introduction/concepts) para conocer la terminología común.
+
+## El linaje histórico
+
+El histórico Sarafu Network precedió al CLC App y proporcionó pruebas sobre las monedas comunitarias y la agrupación de compromisos. Su transición de servicio a Cosmo-Local Credit no transfirió todas las cuentas históricas, billetera, token, vale, fondo, saldo, informe, participante o obligación.
+
+Las métricas históricas de este documento utilizan un conjunto de datos de Sarafu datado e internamente coherente. No son las cifras actuales de uso de CLC. Veamos el [Resumen ejecutivo](/es/white-paper/executive-summary) para la fuente y el período de medición.
+
+## Modelo de diseño
+
+CPP utiliza cuatro funciones generales:
+
+- **Cuidadores:** decidir qué vales u otros activos son admitidos.
+- **Valoración:** publicará el método utilizado para la elaboración de los tipos de cambio o cotizaciones del grupo.
+- **Limitación:** aplicar los límites máximos actuales del saldo de tokens del grupo o otros controles de riesgo implementados por separado.
+- **Intercambio:** mantener un inventario y ejecutar intercambios de grupo bajo tarifas y límites revelados.
+
+Un despliegue podrá añadir servicios de enrutamiento, monitoreo, apoyo a la liquidez, garantías, reservas, seguros o gobernanza únicamente en el marco de políticas publicadas por separado. La cotización, la curaduría, un límite, una reserva o un registro de cadena de bloques no establecen por sí mismos la capacidad del emisor, el cumplimiento, la aprobación, una garantía o un seguro.
+
+## Valores y principios de diseño
+
+- **Cuidado con las personas:** apoyar el bienestar individual y colectivo.
+- **Cuidado del medio ambiente:** reducir los daños ecológicos y apoyar las prácticas regenerativas.
+- **La equidad:** promover un acceso seguro y equitativo a los recursos, el conocimiento y la atención.
+- **Reciprocidad:** compartir el riesgo, el coste, la responsabilidad y el excedente en virtud de las normas divulgadas.
+- **No dominación:** resistir el control concentrado sobre las personas, los datos, las finanzas, el conocimiento y los recursos materiales.
+- **Resistencia:** ayudar a las comunidades a prepararse y adaptarse a las perturbaciones económicas, políticas y climáticas.
+- **Responsabilidad local:** mantener el cumplimiento real y la responsabilidad legal con las partes identificadas.
+- **Forcabilidad:** permitir que las comunidades y las implementaciones compatibles abandonen registros o servicios compartidos sin borrar los saldos o obligaciones válidos.
+
+La capa digital es la memoria compartida y la infraestructura de coordinación. No sustituye las relaciones, el rendimiento de los emisores, la gobernanza local o la rendición de cuentas legal.
+
+## Flujos actuales y propuestos
+
+### Flujo actual directo o enrutado de Fondo
+
+1. Un titular revisa un vale, su emisor, sus términos y las Ofertas asociadas.
+2. Un Fondo admite activos compatibles y publica su configuración y las autoridades responsables.
+3. El titular puede usar la vista **Crédito** para descubrir un intercambio directo o una ruta a través de varios Fondos gobernados de forma independiente.
+4. CLC Core lee los Fondos seleccionados en un mismo bloque fijado, genera una cotización con tiempo limitado, detalla las comisiones de Fondo y de protocolo de cada paso, simula el lote completo y prepara las llamadas para la billetera del titular.
+5. El titular revisa y firma. La CLC App retransmite una transacción en la misma cadena cuyo lote completo se revierte si falla alguna llamada.
+6. Cada `SwapPool` realiza su propia liquidación en la cadena. La CLC App agrupa el estado de la transacción, los pasos, los importes liquidados y las comisiones en un único recibo de intercambio enrutado.
+7. Si el titular elige posteriormente **«Canjear»** en la CLC App, esta prepara una transferencia al propietario del token como presentación para el canje.
+8. El emisor cumple por separado lo prometido y registra la extinción para que las unidades ya cumplidas no puedan reutilizarse.
+
+Tomar inventario de un Fondo es un intercambio. Solo es un canje si ese Fondo ha asumido por separado el papel de emisor y cumple las condiciones aplicables del vale.
+
+La configuración pública actual busca rutas de hasta tres intercambios de Fondo y admite billeteras EOA/Calibur compatibles con la CLC App. Actualmente no prepara intercambios enrutados para Safes ni otras billeteras de contrato. El `SwapRouter` Solidity sigue siendo solo para cotizaciones; CLC Core y el lote firmado por la billetera coordinan la ejecución por encima de los contratos.
+
+### Proyecto más amplio propuesto
+
+El diseño propuesto explora el enrutamiento entre dominios mediante HTLC o depósito en garantía, el reequilibrio voluntario de Fondos, la compensación por lotes, servicios compartidos adicionales, programas de liquidez de red, pólizas de seguro y activos de gobernanza. Cada elemento requeriría implementación, partes responsables, reglas adoptadas, financiación, controles e información pública antes de poder aplicarse.
+
+El modelo de tarifas propuesto puede utilizar una comisión de red tomada de las tarifas del grupo y de las tarifas de enrutamiento o de servicio separadas. Dicha propuesta es distinta de la de Protocol v1.1.0, en la que una tarifa de protocolo opcional se suma a la tarifa del grupo.
+
+Los patrocinadores o proveedores de liquidez no reciben derechos automáticos de acciones, reembolsos, retiros, recompensas o gobernanza de la `SwapPool` actual. Cualquier programa actual o futuro debe revelar por separado el tipo de transferencia, la parte responsable, los derechos de control, recuperación o retirada, pérdidas, recompensas, honorarios y derechos de gobernanza.
+
+## Mapa del lector
+
+- Terminología actual y ciclo de vida de la acción: [Conceptos y vocabulario](/es/introduction/concepts)
+- Los contratos implementados verificados: [Protocol v1.1.0](/es/protocol/overview)
+- Pruebas históricas: [Resumen ejecutivo](/es/white-paper/executive-summary)
+- Confederación y interoperabilidad: capítulos 5, 8 y 11
+- Propuestas de garantías y límites de seguros: Capítulos 10 y 11
+- Modelos de liquidez y tasas propuestos: capítulos 7, 9 y 12
+- Marco de medición propuesto: Capítulo 14 y apéndices A–C
+- Plan de ruta propuesto: Capítulo 15
+- Considerancias legales y de conformidad: Capítulo 17
+
+[Anteriores versiones del Libro Blanco](/es/white-paper/archive) Se conservan únicamente como publicaciones históricas claramente sustituidas.

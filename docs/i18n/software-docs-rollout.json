@@ -7,7 +7,7 @@
       "/protocol/overview": {
         "source": "protocol/overview.md",
         "previousSha256": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "sha256": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73"
+        "sha256": "5f900a9eb40d766507cc6b6f10b6ad42c057f4e4a6eb2cd519d38ce5bac88c22"
       },
       "/protocol/smart-contracts": {
         "source": "protocol/smart-contracts.md",
@@ -22,7 +22,7 @@
       "/introduction/getting-started": {
         "source": "introduction/getting-started.mdx",
         "previousSha256": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "sha256": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e"
+        "sha256": "ddfb5bf624f7c31362e31009241371b86e40d6c54f37f9961bd02af6b99e5a69"
       },
       "/introduction/concepts": {
         "source": "introduction/concepts.mdx",
@@ -37,7 +37,7 @@
       "/governance/mechanics": {
         "source": "governance/mechanics.md",
         "previousSha256": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180",
-        "sha256": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+        "sha256": "5b38a59f40cc3bc73a2cb00665ca9e6690b10c53c37b3b205c85c8e345fdd7d6"
       }
     },
     "linkCorrections": {
@@ -150,6 +150,22 @@
           "sha256": "ee356a9575c43815f821b06fa2f5d034a823e4e2ddf3f0c5162a87892fcd6866"
         }
       }
+    },
+    "liveServiceRevision": {
+      "date": "3 December 2026",
+      "scope": "English-first live-service, GEF network stewardship and original-software copyright clarification. Published White Paper editions and approved legal texts remain unchanged.",
+      "routes": {
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "splashSha256": "f863c9950bec822dc53eb509267f89fc8775d8ccc955a773a00eddf6d479f247",
+      "contextSha256": "ef474686cb1570313b4786b21a8cd2f38939925266ed30482c1b6b376b726537",
+      "appInspectedCommit": "d86812b777db4fc45ff87ee98452d5caf6bdaaa9",
+      "coreInspectedCommit": "fcfe1aa4efb4d94c0f2d33e2393ff6907ed33f84",
+      "ownershipBasis": "Product owner instruction to attribute copyright in original CLC software to GEF; third-party rights and repository licences remain applicable.",
+      "oversightBoundary": "Shared software, public App, supporting services, platform standards and catalogs; independent Pool authority and Issuer obligations remain separate.",
+      "unresolvedUserFragment": "The unfinished phrase recent reg is excluded; no regulatory, registration or regional-policy claim has been inferred."
     }
   },
   "locales": {
@@ -160,7 +176,8 @@
         "body": "This is the published White Paper v0.9. For current software implementation, contracts, APIs, and deployment instructions, use the CLC software documentation.",
         "link": "Read the software documentation (English)"
       },
-      "reviewedSources": {}
+      "reviewedSources": {},
+      "readingNoteStatus": "current"
     },
     "ar": {
       "status": "current",
@@ -170,65 +187,69 @@
         "link": "قراءة وثائق البرمجيات (بالإنجليزية)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "zh": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "当前软件参考",
         "body": "这是已发布的白皮书 v0.9。有关软件当前实现、合约、API 和部署说明，请参阅 CLC 软件文档。",
         "link": "阅读软件文档（英文）"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "9d465cf7e501fdc635d855367a81d8e35adce41f9783e22f1f6ed83bd2e48ea9",
-        "/introduction/getting-started": "7efd080573f59b556a0a266620f78a99d804024eda9b662678e7195811c554d1",
-        "/introduction/concepts": "f340e10fa6443749f437f5de273753044ace31b8829d2b833b9ad213751d6086",
-        "/introduction/example": "364f2f12f6035d293fa9998a6f769cfa5adf9722f923be1e663bd26ca34d7bc1",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "zh-Hant": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "目前的軟體參考",
         "body": "這是已發布的白皮書 v0.9。軟體目前的實作、合約、API、部署和操作說明，請參閱 CLC 軟體文件。",
         "link": "閱讀軟體文件（英文）"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "9d465cf7e501fdc635d855367a81d8e35adce41f9783e22f1f6ed83bd2e48ea9",
-        "/introduction/getting-started": "7efd080573f59b556a0a266620f78a99d804024eda9b662678e7195811c554d1",
-        "/introduction/concepts": "f340e10fa6443749f437f5de273753044ace31b8829d2b833b9ad213751d6086",
-        "/introduction/example": "364f2f12f6035d293fa9998a6f769cfa5adf9722f923be1e663bd26ca34d7bc1",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "dz": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "ད་ལྟོའི་མཉེན་ཆས་གཞི་བཞག་ཡིག་ཆ",
         "body": "འདི་པར་བསྐྲུན་འབད་ཡོད་པའི་དེབ་དཀར་ v0.9 ཨིན། ད་ལྟོའི་མཉེན་ཆས་ལག་ལེན་བསྟར་ཐངས་ གན་རྒྱ་ API དང་བཙུགས་སྤྱོད་ལམ་སྟོན་གྱི་དོན་ལུ་ CLC མཉེན་ཆས་ཀྱི་ཡིག་ཆ་ལག་ལེན་འཐབ།",
         "link": "མཉེན་ཆས་ཀྱི་ཡིག་ཆ་དབྱིན་སྐད་ནང་ལྷག"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "de": {
       "status": "current",
@@ -238,14 +259,15 @@
         "link": "Softwaredokumentation lesen (Englisch)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "es": {
       "status": "current",
@@ -255,31 +277,33 @@
         "link": "Leer la documentación del software (en inglés)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "fil": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "Kasalukuyang sanggunian sa software",
         "body": "Ito ang inilathalang White Paper v0.9. Para sa kasalukuyang implementasyon ng software, mga contract, API, at gabay sa deployment, gamitin ang dokumentasyon ng CLC software.",
         "link": "Basahin ang dokumentasyon ng software (Ingles)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "9d465cf7e501fdc635d855367a81d8e35adce41f9783e22f1f6ed83bd2e48ea9",
-        "/introduction/getting-started": "7efd080573f59b556a0a266620f78a99d804024eda9b662678e7195811c554d1",
-        "/introduction/concepts": "f340e10fa6443749f437f5de273753044ace31b8829d2b833b9ad213751d6086",
-        "/introduction/example": "364f2f12f6035d293fa9998a6f769cfa5adf9722f923be1e663bd26ca34d7bc1",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "fr": {
       "status": "current",
@@ -289,31 +313,33 @@
         "link": "Lire la documentation des logiciels (en anglais)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "hi": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "मौजूदा सॉफ़्टवेयर संदर्भ",
         "body": "यह प्रकाशित श्वेत पत्र v0.9 है। सॉफ़्टवेयर की मौजूदा कार्यप्रणाली, अनुबंधों, API और तैनाती के निर्देशों के लिए CLC सॉफ़्टवेयर दस्तावेज़ देखें।",
         "link": "सॉफ़्टवेयर दस्तावेज़ पढ़ें (अंग्रेज़ी)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "it": {
       "status": "current",
@@ -323,48 +349,51 @@
         "link": "Leggere la documentazione del software (in inglese)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "nl": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "Actuele softwarereferentie",
         "body": "Dit is de gepubliceerde White Paper v0.9. Gebruik de CLC-softwaredocumentatie voor de huidige software-implementatie, contracten, API’s en uitrolinstructies.",
         "link": "Softwaredocumentatie lezen (Engels)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "nl-BE": {
-      "status": "current",
+      "status": "pending",
       "readingNote": {
         "label": "Actuele softwarereferentie",
         "body": "Dit is de gepubliceerde White Paper v0.9. Gebruik de CLC-softwaredocumentatie voor de huidige software-implementatie, contracten, API’s en uitrolinstructies.",
         "link": "Softwaredocumentatie lezen (Engels)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "9d465cf7e501fdc635d855367a81d8e35adce41f9783e22f1f6ed83bd2e48ea9",
-        "/introduction/getting-started": "7efd080573f59b556a0a266620f78a99d804024eda9b662678e7195811c554d1",
-        "/introduction/concepts": "f340e10fa6443749f437f5de273753044ace31b8829d2b833b9ad213751d6086",
-        "/introduction/example": "364f2f12f6035d293fa9998a6f769cfa5adf9722f923be1e663bd26ca34d7bc1",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "pt": {
       "status": "current",
@@ -374,14 +403,15 @@
         "link": "Ler a documentação do software (em inglês)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "sr": {
       "status": "current",
@@ -391,14 +421,15 @@
         "link": "Прочитајте софтверску документацију (на енглеском)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "uk": {
       "status": "current",
@@ -408,14 +439,15 @@
         "link": "Читати документацію програмного забезпечення (англійською)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     },
     "sw": {
       "status": "current",
@@ -425,14 +457,15 @@
         "link": "Soma nyaraka za programu (kwa Kiingereza)"
       },
       "reviewedSources": {
-        "/protocol/overview": "498a2c4f6cbaa0f068bad53500922cd7b316548c2269b073e82e151c5681b308",
-        "/protocol/smart-contracts": "6b667ed9948dde5fcf41e6ca90dfb4ff236cfbda138178811c8e4e8c1492a3ed",
-        "/protocol/network": "dfa60b49d68edcb83e944ac483d80107cfc96698a672343755574dc8854ad4ae",
-        "/introduction/getting-started": "d4d1c6fc3baee57697796bdd4d63624932d003720e817a6c35ec7ac13a86f2ac",
-        "/introduction/concepts": "8c401a45e68b0a53d117f1f7908732bd85ae4c2b205a16a0b0424158c24d9c4d",
-        "/introduction/example": "15fc488c336ba1059379a89c21265ee9b0f6c8e5a14d1e6a764f79305e3e69d5",
-        "/governance/mechanics": "d3a2e05aad10d95669e22444c9046698b0043613beab4a901d7851d001885180"
-      }
+        "/protocol/overview": "cf4d399acfd5c79b469bab7cec01e4fa36b286f853399c65f5705999d037ac73",
+        "/protocol/smart-contracts": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+        "/protocol/network": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+        "/introduction/getting-started": "32340df3a673362d87eb373b3a7d41b4b8d3c978214bccca4fb5938e8c7eb59e",
+        "/introduction/concepts": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+        "/introduction/example": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+        "/governance/mechanics": "9915e7911997b17fd9430074fc094ac4547710ff4888a4c6aa8cd62401a1f05d"
+      },
+      "readingNoteStatus": "current"
     }
   }
 }

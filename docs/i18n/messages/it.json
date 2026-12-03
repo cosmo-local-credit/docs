@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Cosmo-Local Credit",
-    "description": "Cosmo-Local Credit aiuta persone e organizzazioni a sostenere, condividere e scambiare beni e servizi."
+    "description": "Cosmo-Local Credit è già operativo. Crea buoni e scambiali attraverso Fondi di Impegni con CLC App, sviluppata e gestita da Grassroots Economics Foundation."
   },
   "controls": {
     "language": "Lingua",
@@ -13,7 +13,7 @@
   "englishDocsNotice": "La documentazione dettagliata e la ricerca sono attualmente disponibili in inglese.",
   "overview": {
     "paragraphs": [
-      "Cosmo-Local Credit aiuta persone e organizzazioni a descrivere, trovare e scambiare impegni relativi a beni e servizi utili.",
+      "Cosmo-Local Credit è già operativo. Usa CLC App per descrivere ciò che offri, scoprire ciò che offrono gli altri e scambiare impegni per beni e servizi utili.",
       "Crea un buono, simile a una carta regalo, per ciò che offri. I Fondi di Impegni permettono di scambiare buoni selezionati secondo regole pubblicate. L'emittente del buono rimane responsabile di fornire ciò che promette."
     ],
     "resourceLabel": "Risorse di Cosmo-Local Credit",
@@ -26,7 +26,7 @@
     "cards": [
       {
         "title": "Crea buoni",
-      "description": "Crea un buono, simile a una carta regalo, per promuovere i tuoi beni o servizi. Aggiungi condizioni chiare affinché le persone sappiano cosa offre e come utilizzarlo."
+        "description": "Crea un buono, simile a una carta regalo, per promuovere i tuoi beni o servizi. Aggiungi condizioni chiare affinché le persone sappiano cosa offre e come utilizzarlo."
       },
       {
         "title": "Scambia tramite i Fondi",
@@ -59,10 +59,22 @@
     "intro": "Creare o gestire un Fondo, promuovere beni o servizi con un buono, scambiare e utilizzare buoni oppure sostenere un Fondo.",
     "navLabel": "Esplora Cosmo-Local Credit per ruolo",
     "roles": [
-      { "title": "Responsabili dei Fondi", "description": "Voglio creare o gestire un Fondo" },
-      { "title": "Creatori di buoni", "description": "Voglio promuovere beni o servizi con un buono" },
-      { "title": "Utenti dei buoni", "description": "Voglio trovare, inviare, scambiare o utilizzare buoni" },
-      { "title": "Sostenitori", "description": "Voglio sostenere un Fondo di Impegni" }
+      {
+        "title": "Responsabili dei Fondi",
+        "description": "Voglio creare o gestire un Fondo"
+      },
+      {
+        "title": "Creatori di buoni",
+        "description": "Voglio promuovere beni o servizi con un buono"
+      },
+      {
+        "title": "Utenti dei buoni",
+        "description": "Voglio trovare, inviare, scambiare o utilizzare buoni"
+      },
+      {
+        "title": "Sostenitori",
+        "description": "Voglio sostenere un Fondo di Impegni"
+      }
     ]
   },
   "howItWorks": {
@@ -141,7 +153,13 @@
       "cardTitle": "Trova un Fondo da sostenere",
       "cardSubtitle": "Esplora i Fondi",
       "badgesLabel": "Esempi di temi dei Fondi",
-      "badges": ["Agricoltura", "Arte", "Biodiversità", "Istruzione", "Giovani"],
+      "badges": [
+        "Agricoltura",
+        "Arte",
+        "Biodiversità",
+        "Istruzione",
+        "Giovani"
+      ],
       "badgeLinkLabel": "Esplora i Fondi: {category}",
       "items": [
         "Scopri a cosa serve il Fondo",
@@ -160,14 +178,18 @@
     "name": "Joseph Kimani",
     "role": "Leader della comunità e titolare di un’attività locale",
     "since": "Usa Sarafu Network dal 2019",
-    "badges": ["Mercati comunitari", "Progetti vulnerabili", "Commercio locale"]
+    "badges": [
+      "Mercati comunitari",
+      "Progetti vulnerabili",
+      "Commercio locale"
+    ]
   },
   "features": {
     "heading": "Perché Cosmo-Local Credit?",
     "intro": [
       "Persone e organizzazioni spesso hanno beni e servizi utili da offrire, anche quando il denaro scarseggia o lo scambio diretto è difficile. Cosmo-Local Credit rende più semplice descrivere, trovare, sostenere e scambiare queste offerte.",
       "I buoni rendono chiare ogni offerta e le sue condizioni. I Fondi di Impegni riuniscono buoni selezionati secondo regole condivise, così non è necessario trovare nello stesso momento qualcuno che desideri esattamente ciò che viene offerto.",
-      "Cosmo-Local Credit è sviluppato e mantenuto da {organization}, un’organizzazione non profit keniota che sviluppa strumenti di scambio comunitario dal 2010. Nasce dalle lezioni apprese con le valute comunitarie, Sarafu Network e la messa in comune degli impegni."
+      "Cosmo-Local Credit è sviluppato, mantenuto e gestito da {organization}, un’organizzazione non profit keniota che sviluppa strumenti di scambio comunitario dal 2010. La Fondazione supervisiona il servizio aperto al pubblico e gli standard condivisi della rete. Il progetto nasce dalle lezioni delle valute comunitarie, di Sarafu Network e della messa in comune degli impegni."
     ],
     "organization": "Grassroots Economics Foundation",
     "historyLink": "Scopri le origini di Cosmo-Local Credit.",
@@ -205,7 +227,7 @@
     "updates": "Ricevi notizie e aggiornamenti"
   },
   "footer": {
-    "lineage": "© 2026 Cosmo-Local Credit. Nato dalle lezioni di Sarafu Network.",
+    "lineage": "Software originale di CLC © 2026 Grassroots Economics Foundation. Basato sulle lezioni di Sarafu Network.",
     "legalLabel": "Informazioni legali",
     "terms": "Termini di servizio",
     "dataPolicy": "Informativa sui dati"

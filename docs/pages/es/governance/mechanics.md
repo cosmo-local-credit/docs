@@ -1,10 +1,14 @@
 # Mecanismos de gobernanza
 
-La gobernanza en Cosmo-Local Credit (CLC) se divide entre funciones distintas en lugar de asignarse a una autoridad universal. Esta página describe las opciones de gobernanza de las redes compatibles con CLC-; no prescribe una sola forma jurídica, sistema de votación o organización.
+[Grassroots Economics Foundation](https://grassecon.org) (**GEF**) desarrolla, mantiene y opera la **[CLC App en funcionamiento](https://cosmolocal.credit)** y supervisa y coordina la red de este servicio abierto al público. Su función operativa abarca el software compartido, los servicios de apoyo, las normas de la plataforma, la moderación de catálogos y la coordinación.
 
-Grassroots Economics Foundation (GEF) opera la aplicación web progresiva pública en `cosmolocal.credit` y sus servicios de apoyo. En ese papel, GEF puede mantener interfaces y catálogos, aplicar normas mínimas de inclusión o seguridad, moderar contenido, restringir las características de las aplicaciones y coordinar operaciones técnicas. A menos que acepte expresamente otro papel para un acuerdo en particular, GEF no es el emisor de un vale creado por el usuario, el administrador de un grupo creado por el usuario, un garante, asegurador, custodio, prestamista, prestatario, redentor o parte de una transacción de usuario a usuario.
+Esa supervisión se complementa con la responsabilidad local: los Emisores responden por las promesas de sus Vales y los Responsables de los Fondos por sus Fondos y sus reglas publicadas. Las redes compatibles y los Fondos con gobernanza independiente pueden adoptar distintas formas jurídicas, sistemas de votación y organizaciones responsables.
+
+GEF puede aplicar normas mínimas de inclusión o seguridad, moderar contenido, restringir funciones de la aplicación y coordinar las operaciones técnicas. Salvo que acepte expresamente otra función para un acuerdo concreto, GEF no es el Emisor de un Vale creado por un usuario, el Responsable de un Fondo creado por un usuario, ni garante, aseguradora, custodio, prestamista, prestatario, responsable del canje ante el emisor o parte de una transacción entre usuarios.
 
 El [Términos de servicio](/es/governance/terms) regir el uso de la aplicación pública y explicar estas responsabilidades en detalle.
+
+**Derechos de autor del software.** Grassroots Economics Foundation posee los derechos de autor del software original de CLC. El código fuente de CLC App se publica bajo [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). El código y los materiales de terceros conservan sus respectivos derechos y licencias. Los derechos de autor del software, la operación de la plataforma y el control de un Fondo concreto son responsabilidades distintas.
 
 [Conceptos y vocabulario](/es/introduction/concepts) mapas de estos roles públicos a la propiedad de contratos, administración de proxy, control de dependencias, moderación de catálogo y recibo de tarifas.
 

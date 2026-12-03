@@ -29,32 +29,44 @@
   citecolor=blue,
   urlcolor=blue,
   pdflang={fr},
-  pdftitle={Cosmo-Local Credit (CLC) White Paper v0.9},
+  pdftitle={Cosmo-Local Credit (CLC) White Paper v1.00},
   pdfauthor={William O. Ruddick and Mohamed Sohail}
 }
 
 \title{Cosmo-Local Credit (CLC)\\Un réseau pour la répartition des crédits, la coordination des engagements et le financement d'une économie cosmolocale saine}
 \author{William O. Ruddick \\ Mohamed Sohail \\ Grassroots Economics Foundation \\ \texttt{info@grassecon.org}}
-\date{White Paper v0.9 translation: 17 November 2026}
+\date{White Paper v1.00 translation: 3 December 2026}
 
 \begin{document}
 \maketitle
+\noindent \textbf{État du service:} CLC App est déjà en service sur \href{https://cosmolocal.credit}{cosmolocal.credit}. Les personnes peuvent créer des bons d'échange et des Offres, publier des Demandes et échanger les bons pris en charge au sein de Bassins d'engagements.
+
+\noindent \textbf{Opérateur et responsable du réseau:} \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) développe, maintient et exploite le service CLC accessible au public. Sa supervision à l'échelle du réseau couvre les logiciels partagés, les services de soutien, les normes de la plateforme, la modération des catalogues et la coordination. Les Émetteurs restent responsables des engagements de leurs bons d'échange, et les Gestionnaires de Bassins de leurs Bassins et des règles publiées.
+
+\noindent \textbf{Droits d'auteur du logiciel:} Grassroots Economics Foundation détient les droits d'auteur sur le logiciel CLC original. Les licences des dépôts continuent de s'appliquer ; le code et les contenus de tiers conservent leurs droits et licences respectifs.
+
 \tableofcontents
 \newpage
 \sloppy
 \RaggedRight
 
-\textbf{À propos de cette traduction.} Ceci est une traduction du White Paper v0.9. La source anglaise a été publiée le 16 novembre 2026. Cette traduction a été publiée le 17 novembre 2026. Le texte source est en anglais. \href{https://docs.cosmolocal.credit/white-paper}{Lire la source en anglais}.
+\textbf{À propos de cette traduction.} Ceci est une traduction du Livre blanc v1.00. Le texte source anglais a été publié le 3 décembre 2026. Cette traduction a été publiée le 3 décembre 2026. L'anglais constitue le texte source. \href{https://docs.cosmolocal.credit/white-paper}{Lire la source en anglais}.
 
-\textbf{Version:} 0.9
+\textbf{Version:} 1.00
 
-\textbf{Date:} 16 novembre 2026
+\textbf{Date:} 3 décembre 2026
 
 \textbf{Les auteurs:} William O. Ruddick et Mohamed Sohail
 
 \textbf{Contact :} \href{mailto:info@grassecon.org}{info@grassecon.org}
 
-\textbf{Télécharger :} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-fr.pdf}{Livre blanc CLC v0.9 en français (PDF)}
+\textbf{État du service:} CLC App est déjà en service sur \href{https://cosmolocal.credit}{cosmolocal.credit}. Les personnes peuvent créer des bons d'échange et des Offres, publier des Demandes et échanger les bons pris en charge au sein de Bassins d'engagements.
+
+\textbf{Opérateur et responsable du réseau:} \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) développe, maintient et exploite le service CLC accessible au public. Sa supervision à l'échelle du réseau couvre les logiciels partagés, les services de soutien, les normes de la plateforme, la modération des catalogues et la coordination. Les Émetteurs restent responsables des engagements de leurs bons d'échange, et les Gestionnaires de Bassins de leurs Bassins et des règles publiées.
+
+\textbf{Droits d'auteur du logiciel:} Grassroots Economics Foundation détient les droits d'auteur sur le logiciel CLC original. Les licences des dépôts continuent de s'appliquer ; le code et les contenus de tiers conservent leurs droits et licences respectifs.
+
+\textbf{Télécharger :} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-fr.pdf}{Livre blanc CLC v1.00 en français (PDF)}
 
 \textbf{Édition accessible :} les chapitres HTML de cette section constituent l'édition web accessible. Le PDF téléchargeable est un artefact de publication figé et n'est pas actuellement balisé pour la navigation au moyen de technologies d'assistance.
 
@@ -70,34 +82,36 @@ Cet article combine quatre types de matériaux. Le statut s'applique dans l'ense
 Statut officiel & La signification \\
 \midrule
 \endhead
-\textbf{Courant} & Comportement vérifié dans les contrats CLC App ou Protocol v1.1.0 publics. Le \href{https://docs.cosmolocal.credit/fr/protocol/overview}{Référence au protocole} est la source factuelle de ces contrats. \\
+\textbf{Actuel} & Fonctionnement vérifié dans CLC App ou dans les contrats publics de Protocol v1.1.0. La \href{https://docs.cosmolocal.credit/fr/protocol/overview}{référence du protocole} fournit les éléments factuels sur ces contrats. \\
 \textbf{Selon le déploiement} & Une capacité qui n'existe que lorsqu'un bassin, un fournisseur, une juridiction, un organisme de gouvernance ou une politique publiée le permettent. \\
-\textbf{Historique} & Evidence ou fonctionnalité du service Sarafu Network antérieur. Il ne s'agit pas d'une adoption actuelle de CLC ou d'une preuve qu'un utilisateur, un actif, un enregistrement ou une obligation a migré. \\
+\textbf{Historique} & Données ou fonctionnalités de l'ancien service Sarafu Network. Elles ne mesurent pas l'adoption actuelle de CLC et ne prouvent pas qu'un utilisateur, un actif, un enregistrement ou une obligation a été transféré. \\
 \textbf{Proposé} & Une conception, un modèle économique, un mécanisme de gouvernance ou un élément de feuille de route qui n'est pas représenté comme déployé. \\
 \bottomrule
 \end{longtable}
 
 Protocol v1.1.0 comprend l'exécution directe par \texttt{SwapPool}, la sélection facultative, l'évaluation, les plafonds de solde des jetons du Bassin, les frais de Bassin, des frais de protocole supplémentaires et un \texttt{SwapRouter} Solidity de cotation uniquement. La CLC App et CLC Core en production assurent la découverte d'itinéraires sur une même chaîne, les cotations à un bloc fixé, la simulation, l'exécution atomique d'un lot de portefeuille signé à travers jusqu'à trois Bassins et les reçus groupés. Le routage HTLC ou sous séquestre entre chaînes, le rééquilibrage automatique des Bassins, la compensation par lots, l'assurance partagée, le jeton de gouvernance CLC proposé, le Bassin de réseau CLC proposé, les mécanismes de crédits de frais et les programmes de liquidité du réseau restent proposés ou dépendants du déploiement.
 
-\textbf{Audience prévue:} Créateurs de bassins et administrateurs, ingénieurs et auditeurs de protocoles, bailleurs de fonds de liquidités et de mandats, concepteurs de gouvernance et examinateurs juridiques ou de conformité.
+\textbf{Public visé :} créateurs et Gestionnaires de Bassins, ingénieurs du protocole et auditeurs, bailleurs de fonds pour la liquidité et les mandats, concepteurs de gouvernance et personnes chargées de l'examen juridique ou de conformité.
 
 \section*{Résumé}
 \addcontentsline{toc}{section}{Résumé}
 
-Cosmo-Local Credit est une famille de produits construite autour du \textbf{Protocole de mise en commun des engagements (CPP)} CPP décrit comment Bassins d'engagements géré de manière indépendante peut organiser des engagements remboursables, publier des méthodes et des limites de taux de change, tenir un inventaire et permettre un échange responsable.
+\textbf{CLC App est un service existant, déjà accessible}, développé et exploité par \href{https://grassecon.org}{Grassroots Economics Foundation} sur \href{https://cosmolocal.credit}{cosmolocal.credit}. Ce document explique ce service en fonctionnement et distingue les propositions d'évolutions futures. Les fonctionnalités dépendantes du déploiement s'appliquent uniquement lorsque les conditions indiquées sont réunies.
 
-À \textbf{Bassin d'engagements } est l'arrangement régie. Un courant Protocol v1.1.0 \textbf{\texttt{SwapPool}} est un composant du contrat: un coffre-fort symbolique et un moteur d'échange direct. Un déploiement peut connecter ce contrat à des registres, des cotations, des plafonds de solde des jetons de bassin, des politiques de redevance et d'autres services.
+Cosmo-Local Credit est une famille de produits fondée sur le \textbf{Protocole de mise en commun des engagements (CPP)}. CPP décrit comment des Bassins d'engagements gérés de manière indépendante peuvent sélectionner des engagements utilisables auprès de leur émetteur, publier des méthodes de taux de change et des limites, détenir un inventaire et permettre des échanges assortis de responsabilités claires.
 
-Cosmo-local signifie partager des normes ouvertes, des logiciels et des connaissances à l'échelle mondiale tout en gardant l'émission, l'exécution, la gouvernance et la responsabilité dans le monde réel locaux. L'émetteur reste responsable de son bon d'échange. Un Gestionnaire de Bassin reste responsable des règles du bassin et de toute garantie qu'il assume expressément. Ni le CLC App ni le GEF ne garantissent automatiquement un bon d'échange, un bassin, une valeur, une route, une position de liquidité ou un résultat.
+Un \textbf{Bassin d'engagements} est une organisation de gouvernance. Dans Protocol v1.1.0, \textbf{\texttt{SwapPool}} est l'un de ses composants contractuels : un coffre de jetons et un moteur d'échange direct. Un déploiement peut relier ce contrat à des registres, des modules de cotation, des plafonds de solde des jetons du Bassin, des politiques de frais et d'autres services.
+
+Cosmolocal signifie partager à l'échelle mondiale des normes ouvertes, des logiciels et des connaissances, tout en conservant localement l'émission, l'exécution des engagements, la gouvernance et la responsabilité concrète. Chaque Émetteur reste responsable de ses bons d'échange. Chaque Gestionnaire de Bassin reste responsable des règles de son Bassin et des garanties qu'il assume expressément. Ni CLC App ni GEF ne garantissent automatiquement un bon, un Bassin, une valeur, un itinéraire, une position de liquidité ou un résultat.
 
 \section*{Déploiement actuel}
 \addcontentsline{toc}{section}{Déploiement actuel}
 
 GEF exploite la CLC App à l'adresse \href{https://cosmolocal.credit}{cosmolocal.credit}. Elle donne accès au compte et au portefeuille, à un catalogue public du Marché et à des interfaces prises en charge pour les jetons, les bons d'échange, les Offres, les Wants, les Bassins d'engagements, les transferts, les échanges directs de Bassin et les échanges routés au niveau de l'application. CLC Core assure la découverte d'itinéraires, les cotations faisant autorité, la simulation des transactions, la coordination du relais, le rapprochement avec la chaîne et les reçus groupés. La disponibilité dépend de l'interface, des contrats, de l'inventaire, des limites et frais configurés, du type de portefeuille, de l'état du réseau, de l'admissibilité, des fournisseurs, de la juridiction et des conditions publiées par l'émetteur ou le Bassin.
 
-L'exploitation de l'interface ne fait pas d'elle-même de GEF un émetteur, de Gestionnaire de Bassin un dépositaire, un prêteur, un emprunteur, un courtier, un garant, un racheteur, un conseiller, un assureur ou une partie à des obligations entre participants. L'utilisation de l'application est régie par le \href{https://docs.cosmolocal.credit/fr/governance/terms}{Conditions d'utilisation}.
+L'exploitation de l'interface ne fait pas à elle seule de GEF un Émetteur, Gestionnaire de Bassin, dépositaire, prêteur, emprunteur, courtier, garant, prestataire chargé d'honorer un bon, conseiller, assureur ou partie aux obligations entre participants. L'utilisation de l'application est régie par les \href{https://docs.cosmolocal.credit/fr/governance/terms}{Conditions d'utilisation}.
 
-Protocol v1.1.0 sépare les rôles responsables du contrôle technique. Un propriétaire Gestionnaire de Bassin, un propriétaire \texttt{SwapPool}, un administrateur de proxy, un contrôleur de dépendance, un modérateur de catalogue et un bénéficiaire de frais peuvent être des parties différentes. Voir aussi \href{https://docs.cosmolocal.credit/fr/introduction/concepts}{Concepts et vocabulaire} pour la terminologie partagée.
+Protocol v1.1.0 distingue les rôles de responsabilité du contrôle technique. Le Gestionnaire de Bassin, le propriétaire du contrat \texttt{SwapPool}, l'administrateur du proxy, les responsables des dépendances, le modérateur du catalogue et le bénéficiaire des frais peuvent être des parties différentes. Consultez \href{https://docs.cosmolocal.credit/fr/introduction/concepts}{Concepts et vocabulaire} pour les termes communs.
 
 \section*{Lignée historique}
 \addcontentsline{toc}{section}{Lignée historique}
@@ -117,7 +131,7 @@ CPP utilise quatre fonctions générales:
 \item \textbf{Limitation de l'utilisation:} appliquer les plafonds actuels du solde des jetons de bassin ou d'autres contrôles des risques mis en œuvre séparément.
 \item \textbf{Échange:} détenir un inventaire et exécuter des swaps de bassin dans le cadre de frais et limites divulgués.
 \end{itemize}
-Un déploiement peut ajouter des services de routage, de surveillance, de soutien à la liquidité, de garanties, de réserves, d'assurance ou de gouvernance uniquement dans le cadre de politiques publiées séparément. La liste, la conservation, une limite, une réserve ou un enregistrement de chaîne de blocs n'établit pas en soi la capacité d'émetteur, l'exécution, l'approbation, une garantie ou une assurance.
+Un déploiement peut ajouter des services de routage, de surveillance, de soutien à la liquidité, de garantie, de réserve, d'assurance ou de gouvernance uniquement selon des politiques publiées séparément. Le référencement, la sélection, une limite, une réserve ou un enregistrement sur une chaîne ne prouvent pas à eux seuls la capacité d'un Émetteur, l'exécution d'un engagement, une approbation, une garantie ou une assurance.
 
 \section*{Valeurs et principes de conception}
 \addcontentsline{toc}{section}{Valeurs et principes de conception}
@@ -130,9 +144,9 @@ Un déploiement peut ajouter des services de routage, de surveillance, de soutie
 \item \textbf{La non-dominance} résister au contrôle concentré des personnes, des données, des finances, des connaissances et des ressources matérielles.
 \item \textbf{La résilience:} aider les communautés à se préparer et à s'adapter aux perturbations économiques, politiques et climatiques.
 \item \textbf{Responsabilité locale:} maintenir l'exécution du monde réel et la responsabilité légale avec les parties identifiées.
-\item \textbf{Pourfait:} permettre aux communautés et aux déploiements compatibles de quitter les registres ou les services partagés sans effacer les soldes ou les obligations valides.
+\item \textbf{Possibilité de créer une version indépendante :} permettre à des communautés et déploiements compatibles de quitter des registres ou services partagés sans effacer les soldes ou obligations valides.
 \end{itemize}
-La couche numérique est la mémoire partagée et l'infrastructure de coordination. Il ne remplace pas les relations, les performances des émetteurs, la gouvernance locale ou la responsabilité juridique.
+La couche numérique fournit une mémoire partagée et une infrastructure de coordination. Elle ne remplace ni les relations humaines, ni l'exécution des engagements par les Émetteurs, ni la gouvernance locale, ni la responsabilité juridique.
 
 \section*{Flux actuel et projeté}
 \addcontentsline{toc}{section}{Flux actuel et projeté}
@@ -149,7 +163,7 @@ La couche numérique est la mémoire partagée et l'infrastructure de coordinati
 \item Si le détenteur choisit ensuite \textbf{« Utiliser »} dans la CLC App, celle-ci prépare un transfert au propriétaire du jeton comme présentation du bon à l'émetteur.
 \item L'émetteur réalise séparément la prestation promise et enregistre l'acquittement afin que les unités exécutées ne puissent pas être réutilisées.
 \end{enumerate}
-Prendre l'inventaire d'un Bassin est un échange. Il ne s'agit d'un remboursement que si ce Bassin a assumé séparément le rôle d'émetteur et remplit les conditions applicables du bon.
+Obtenir des actifs de l'inventaire d'un Bassin constitue un échange. Il ne s'agit de l'utilisation d'un bon auprès de son Émetteur que si ce Bassin assume aussi le rôle d'Émetteur et respecte les conditions du bon concerné.
 
 La configuration publique actuelle recherche des itinéraires comportant jusqu'à trois échanges de Bassin et prend en charge les portefeuilles EOA/Calibur compatibles avec la CLC App. Elle ne prépare actuellement pas d'échanges routés pour les portefeuilles Safe ni pour d'autres portefeuilles contractuels. Le \texttt{SwapRouter} Solidity reste un contrat de cotation uniquement; CLC Core et le lot de portefeuille signé coordonnent l'exécution au-dessus des contrats.
 
@@ -180,29 +194,33 @@ Les partisans ou les fournisseurs de liquidités ne reçoivent aucun droit autom
 \section*{Résumé exécutif}
 \addcontentsline{toc}{section}{Résumé exécutif}
 
-Le \textbf{Protocole de mise en commun des engagements (CPP)} décrit comment Bassins d'engagements, géré de manière indépendante, peut organiser des engagements remboursables, publier des méthodes et des limites de taux de change, tenir un inventaire et permettre un échange responsable. Les émetteurs restent responsables de leurs engagements en matière de bons. Gestionnaires de Bassins reste responsable des règles du bassin et de toute garantie qu'il assume expressément. Ni le CLC App ni le GEF ne sont un garant universel.
+\textbf{Cosmo-Local Credit est déjà en service} sur \href{https://cosmolocal.credit}{cosmolocal.credit}. \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) développe, maintient et exploite CLC App, détient les droits d'auteur sur le logiciel CLC original et assure la gestion du réseau pour ce service accessible au public. Les Émetteurs et les Gestionnaires de Bassins conservent leurs responsabilités respectives ; les logiciels tiers conservent leurs droits et licences respectifs.
+
+Ce document présente le service en fonctionnement et distingue les propositions d'évolutions futures. Les fonctionnalités proposées sont des conceptions futures. Les fonctionnalités dépendantes du déploiement s'appliquent uniquement lorsque les conditions indiquées sont réunies.
+
+Le \textbf{Protocole de mise en commun des engagements (CPP)} décrit comment des Bassins d'engagements gérés de manière indépendante peuvent sélectionner des engagements utilisables auprès de leur Émetteur, publier des méthodes de taux de change et des limites, détenir un inventaire et permettre des échanges assortis de responsabilités claires. Les Émetteurs restent responsables des engagements de leurs bons. Les Gestionnaires de Bassins restent responsables des règles de leurs Bassins et des garanties qu'ils assument expressément. Ni CLC App ni GEF ne constituent un garant universel.
 
 Le protocole v1.1.0 fournit les éléments de base des échanges directs actuels : \texttt{GiftableToken}, \texttt{SwapPool}, les registres et modules d'évaluation facultatifs, les plafonds de solde des jetons du Bassin, les frais du Bassin, des frais de protocole supplémentaires et un \texttt{SwapRouter} Solidity qui calcule uniquement des cotations. L'application CLC de production et CLC Core découvrent désormais des itinéraires sur une même chaîne à travers trois Bassins au maximum, produisent des cotations à un bloc déterminé, simulent et préparent des lots atomiques signés par le portefeuille, les relaient et regroupent les enregistrements de règlement. Les contrats n'enregistrent toujours pas l'exécution dans le monde réel, ne créent pas automatiquement de parts pour les fournisseurs de liquidité, n'effectuent pas de routage interchaînes ni de compensation par lots et ne fournissent pas de réserves, garanties ou assurances universelles.
 
-L'historique \textbf{Sarafu Network} ont utilisé des concepts de regroupement d'engagements entre les monnaies communautaires, les groupes d'épargne, les systèmes d'aide mutuelle et les engagements de production. Son service est ensuite passé au CLC App. Ce n'était pas une représentation que chaque compte historique, portefeuille, jeton, bon d'échange, bassin, solde, rapport, participant ou obligation a migré.
+L'ancien \textbf{Sarafu Network} a appliqué les principes de mise en commun des engagements aux monnaies communautaires, aux groupes d'épargne, aux systèmes d'entraide et aux engagements de production. Ce service a ensuite évolué vers CLC App. Cette évolution ne signifiait pas que chaque compte, portefeuille, jeton, bon, Bassin, solde, rapport, participant ou obligation historique avait été transféré.
 
-\subsubsection*{Historique Sarafu Network instantané  Activité Celo du 5 juillet 2023 au 20 juillet 2025}
+\subsubsection*{Aperçu historique de Sarafu Network --- activité sur Celo du 5 juillet 2023 au 20 juillet 2025}
 
-\textbf{Nom de l'entreprise:} \href{https://dune.com/grassrootseconomics/sarafu-network}{Panneau d'analyse de Dune}
+\textbf{Source :} \href{https://dune.com/grassrootseconomics/sarafu-network}{Tableau de bord Dune Analytics}
 
 \begin{itemize}[leftmargin=*]
 \item 26 367 utilisateurs
-\item 285 197 échanges entre pairs
-\item 188 activité unique Bassins d'engagements
-\item 745 bons d'échange actifs uniques
-\item \$320,692 Volume des échanges dans le bassin
+\item 285 197 échanges entre utilisateurs
+\item 188 Bassins d'engagements actifs distincts
+\item 745 bons d'échange actifs distincts
+\item 320 692 USD de volume d'échanges dans les Bassins
 \item 899 rapports publiés (\href{https://sarafu.network/reports}{archives des rapports historiques})
 \end{itemize}
 Ces chiffres sont des preuves historiques, pas des chiffres actuels d'utilisation de CLC.
 
 Ces chiffres reprennent les libellés publiés par le tableau de bord pour une période de mesure cohérente. Les notions d'« utilisateur », d'« activité » et d'« échange », ainsi que la conversion en dollars du volume des échanges dans les Bassins, dépendent des requêtes et de la méthode d'évaluation du tableau de bord ; elles ne doivent pas être considérées comme des définitions universelles des indicateurs de CLC. Ce dépôt n'a pas recalculé ces données de façon indépendante. Toute réutilisation doit conserver les dates, le lien vers la source, les libellés et la qualification historique. Les exigences de mesure proposées dans l'\href{https://docs.cosmolocal.credit/fr/white-paper/appendix-c-kpi-definitions}{Annexe C} sont plus strictes pour les rapports futurs.
 
-La conception plus large du CLC combine le routage actuel avec des propositions sur la manière dont les réseaux compatibles pourraient:
+La conception élargie de CLC associe le routage actuel à des propositions décrivant comment des réseaux compatibles pourraient :
 
 \begin{enumerate}[leftmargin=*]
 \item étendre les services de routage responsables à d'autres profils de registre ou de politique et à d'autres domaines ;
@@ -211,9 +229,9 @@ La conception plus large du CLC combine le routage actuel avec des propositions 
 \item mesurer les swaps de bassin séparément de la présentation, de l'exécution et de la décharge des bons ; et
 \item utiliser un prélèvement de réseau proposé et des frais de service adoptés séparément pour financer les services partagés.
 \end{enumerate}
-La proposition prévoit un \textbf{le jeton de gouvernance CLC proposé } et une \textbf{ Réservoir de réseau CLC proposé} Il ne fait pas partie de l'application actuelle ou de Protocol v1.1.0.
+La proposition comprend un \textbf{jeton de gouvernance CLC proposé} et un \textbf{Bassin de réseau CLC proposé}. Aucun des deux ne fait partie de l'application actuelle ni de Protocol v1.1.0.
 
-Dans le cadre du modèle proposé, les participants à la liquidité et à la gouvernance ne pourraient agir que par le biais de programmes adoptés séparément avec l'éligibilité, les risques, les contrôles, les droits de transfert, les conditions de recouvrement et les règles relatives aux frais publiés. Les dépôts ordinaires ne créent aucun droit automatique de participation, de remboursement, de retrait, de récompense ou de gouvernance.
+Dans le modèle proposé, les participants à la liquidité et à la gouvernance ne pourraient intervenir qu'au moyen de programmes adoptés séparément, avec des règles publiées sur l'admissibilité, les risques, les pouvoirs de contrôle, les droits de transfert, les modalités de récupération et les frais. Un dépôt ordinaire dans un Bassin ne crée automatiquement aucun droit à des parts, à un remboursement, à un retrait, à une récompense ou à la gouvernance.
 
 L'objectif commun est le suivant:
 
@@ -1293,11 +1311,11 @@ L'émetteur devrait publier et tenir à jour:
 \item l'offre, l'unité, la fourniture, la valeur déclarée et la capacité associées;
 \item les lieux et les procédures de présentation;
 \item le calendrier d'exécution et les éléments de preuve;
-\item la date d'expiration, les frais, les taxes, les restrictions et les règles relatives à la modification des matériaux;
+\item la date d'expiration, les frais, les taxes, les restrictions et les règles applicables aux modifications importantes ;
 \item les plaintes, les substitutions, les remboursements ou autres recours ; et
 \item la méthode de décharge permettant d'éviter la réutilisation après l'exécution.
 \end{itemize}
-Un contrat symbolique n'établit pas ces termes ni ne prouve la performance.
+Un contrat de jeton ne définit pas ces conditions et ne prouve pas que l'engagement a été exécuté.
 
 \subsection*{17.2 Divulgations de groupes}
 \addcontentsline{toc}{subsection}{17.2 Divulgations de groupes}
@@ -1308,19 +1326,19 @@ Un Gestionnaire de Bassin devrait publier:
 \item l'objectif du bassin et les décideurs responsables;
 \item le propriétaire de \texttt{SwapPool}, l'administrateur de proxy, les contrôleurs de dépendance et les bénéficiaires de redevances;
 \item les actifs admis et les règles de suspension ou de retrait;
-\item les méthodes d'évaluation, les sources de cotation, les frais, les plafonds du solde symbolique, l'inventaire et les pouvoirs de retrait du propriétaire;
+\item les méthodes d'évaluation, les sources de cotation, les frais, les plafonds de solde des jetons, l'inventaire et les pouvoirs de retrait du propriétaire ;
 \item les droits de contribution et de sortie;
 \item chaque réserve, garantie, garant, police d'assurance et règle de répartition des pertes ; et
 \item processus de gouvernance, de mise à niveau, d'urgence, de plainte, de migration et de résiliation.
 \end{itemize}
-La cotation n'est pas une approbation, une évaluation, une assurance ou une garantie de GEF.
+Le référencement ne constitue ni une approbation, ni une évaluation, ni une assurance, ni une garantie de GEF.
 
 \subsection*{17.3 Actions et obligations}
 \addcontentsline{toc}{subsection}{17.3 Actions et obligations}
 
 Un \textbf{swap de Bassin ordinaire} échange des actifs pris en charge selon une cotation affichée et des limites de transaction. Le sens du transfert d'actifs n'en fait ni un prêt, ni un remboursement, ni une utilisation auprès de l'émetteur, ni une exécution dans le monde réel.
 
-La \textbf{présentation pour utilisation } retourne ou présente des unités de bon d'échange à un émetteur. L'\textbf{ exécution } correspond à la prestation promise par l'émetteur. La \textbf{ décharge } enregistre les unités exécutées afin qu'elles ne puissent pas être réutilisées. L'action \textbf{« Redeem »} de l'application prépare actuellement un transfert vers le propriétaire du jeton ; ce transfert ne prouve pas à lui seul l'exécution.
+La \textbf{présentation pour utilisation} consiste à rendre ou à présenter des unités de bon à leur Émetteur. L'\textbf{exécution} désigne la prestation promise par l'Émetteur. La \textbf{décharge} enregistre les unités exécutées pour empêcher leur réutilisation. L'action \textbf{« Redeem »} de l'application prépare actuellement un transfert vers le propriétaire du jeton ; ce transfert ne prouve pas à lui seul l'exécution de la prestation.
 
 L'action \textbf{« Demander le retrait »} de l'Application soumet une demande du propriétaire à l'examen d'un administrateur. Le Bon d'échange ou le Bassin reste actif tant que la demande est en attente ; celle-ci peut être approuvée, rejetée ou annulée. Le retrait approuvé d'un Bon d'échange supprime sa fiche des usages actifs du catalogue sans supprimer les soldes, les contrats, l'historique, les créances ou les obligations. Le retrait approuvé d'un Bassin bloque les nouveaux échanges et dépôts tout en maintenant possibles les retraits disponibles. Aucune de ces actions ne constitue une destruction, une Exécution ou une Décharge.
 
@@ -1331,7 +1349,7 @@ Un prêt futur ou un autre produit de crédit nécessiterait des conditions comp
 
 Une limite, une réserve, une entrée dans le registre, une liste d'applications ou une transaction blockchain n'est pas automatiquement une garantie ou une police d'assurance. Toute protection doit identifier la partie responsable, l'événement couvert, le financement, le plafond, les exclusions, la durée, les éléments de preuve, le processus de réclamation et les conditions applicables.
 
-Les preuves de la chaîne publique peuvent montrer des adresses, des actifs, des montants, des horloges et des événements contractuels. Il ne prouve pas par lui-même l'identité, la capacité d'émetteur, l'exécution, l'exécution, la délibération en matière de gouvernance, la décharge juridique ou l'impact social.
+Les données d'une chaîne publique peuvent montrer des adresses, des actifs, des montants, des horodatages et des événements de contrat. Elles ne prouvent pas à elles seules l'identité, la capacité de l'Émetteur, l'exécution d'un engagement, sa satisfaction, les délibérations de gouvernance, la décharge juridique ou l'impact social.
 
 Les fonctionnalités peuvent être restreintes ou indisponibles en raison de la loi, des sanctions, de l'admissibilité, de l'état du contrat, de l'inventaire, des limites, de la sécurité, de la juridiction ou des services de tiers. Les émetteurs, Gestionnaires de Bassins, les fournisseurs et les participants restent responsables de la détermination et du respect de la législation applicable.
 

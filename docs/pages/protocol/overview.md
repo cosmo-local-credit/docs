@@ -1,10 +1,12 @@
 # Protocol
 
+Commitment pooling is already available in the **live [CLC App](https://cosmolocal.credit)**, built and operated by [Grassroots Economics Foundation](https://grassecon.org). This page explains the protocol behind that working service.
+
 The **Commitment Pooling Protocol (CPP)** describes how independently governed Pools select Vouchers, publish exchange rules, and make exchanges possible. A Holder later uses a Voucher with its Issuer for the promised goods or services. These are separate steps, with separate responsibilities.
 
 This site explains those concepts and how to use the CLC App. The [CLC software documentation](https://software.cosmolocal.credit/) is the definitive reference for software implementation, contracts, APIs, deployment, and operation. It is currently available in English.
 
-Start with [Concepts and vocabulary](/introduction/concepts) for the shared terms, or the [White Paper](/white-paper) for the wider design and proposals.
+Start with [Concepts and vocabulary](/introduction/concepts) for the shared terms. The [White Paper](/white-paper) describes the existing service alongside separately identified proposals for future development.
 
 ## Deployment pattern
 

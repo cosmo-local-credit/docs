@@ -10,8 +10,7 @@ const aliases = JSON.parse(readFileSync(resolve(root, 'docs/i18n/heading-aliases
 const built = process.argv.includes('--built')
 let count = 0
 
-for (const [locale, state] of Object.entries(registry.locales)) {
-  if (state.status !== 'current') continue
+for (const locale of Object.keys(registry.locales)) {
   const prefix = locale === 'en' ? '' : `/${locale}`
   for (const [route, entry] of Object.entries(registry.source.routes)) {
     const source = readFileSync(resolve(root, `docs/pages${prefix}`, entry.source), 'utf8')

@@ -9,6 +9,8 @@ import type { SplashMessages } from '../i18n/messages'
 import { introductionGuideMessages } from '../i18n/introduction-guide'
 import { localizedPath, policyNavigationForLocale } from '../i18n/routes'
 import { IntroductionCarousel } from './IntroductionCarousel'
+import { CLCServiceByline, FoundationAttribution } from './CLCServiceContext'
+import { liveServiceMessages } from '../i18n/live-service'
 
 const statistics = [
   { value: 745, key: 'vouchers', tone: 'orange' },
@@ -332,6 +334,7 @@ type AboutPageProps = {
 }
 
 export function AboutPage({ locale, messages }: AboutPageProps) {
+  const serviceMessages = liveServiceMessages[locale]
   const numberFormatter = new Intl.NumberFormat(LOCALE_BY_CODE[locale].intlLocale)
   const supportSection = messages.sections[3]
   const docsPath = (path: string) => localizedPath(path, locale)
@@ -361,6 +364,7 @@ export function AboutPage({ locale, messages }: AboutPageProps) {
                   <p key={paragraph}>{paragraph}</p>
                 ))}
               </div>
+              {serviceMessages && <CLCServiceByline messages={serviceMessages} />}
             </div>
           </div>
 
@@ -685,7 +689,9 @@ export function AboutPage({ locale, messages }: AboutPageProps) {
 
       <footer className="about-footer">
         <div className="about-shell about-footer__content">
-          <p>{messages.footer.lineage}</p>
+          <p>{serviceMessages
+            ? <FoundationAttribution text={messages.footer.lineage} />
+            : messages.footer.lineage}</p>
           <nav aria-label={messages.footer.legalLabel}>
             <a href={docsPath('/governance/terms')}>
               {messages.footer.terms}

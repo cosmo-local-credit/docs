@@ -1,5 +1,9 @@
 # Muhtasari mkuu
 
+**Cosmo-Local Credit tayari inafanya kazi** kwenye [cosmolocal.credit](https://cosmolocal.credit). [Grassroots Economics Foundation](https://grassecon.org) (GEF) huunda, hudumisha na kuendesha CLC App, inamiliki hakimiliki ya programu asili ya CLC na husimamia mtandao wa huduma hii inayopatikana kwa umma. Watoaji na Wasimamizi wa Vikundi wanabaki na majukumu yao; programu za wahusika wengine zinabaki na haki na leseni zao.
+
+Waraka huu unaeleza huduma inayofanya kazi na kuainisha kando mapendekezo ya baadaye. Vipengele vinavyopendekezwa ni miundo ya baadaye. Vipengele vinavyotegemea utekelezaji vinatumika tu pale masharti yake yaliyotajwa yanapotimizwa.
+
 **Itifaki ya Kuunganisha Ahadi (CPP)** inaeleza jinsi Vikundi vya Ahadi vinavyosimamiwa kwa kujitegemea vinaweza kuchagua ahadi zinazoweza kukombolewa, kuchapisha mbinu na mipaka ya viwango vya ubadilishaji, kuhifadhi mali, na kuwezesha ubadilishaji unaowajibika. Watoaji hubaki kuwajibika kwa ahadi za vocha zao. Wasimamizi wa Vikundi hubaki kuwajibika kwa sheria za Vikundi na dhamana yoyote wanayokubali wazi. CLC App wala GEF si mdhamini wa kila kitu.
 
 Protocol v1.1.0 hutoa vipengele vya sasa vya ubadilishaji wa moja kwa moja: `GiftableToken`, `SwapPool`, rejista na moduli za tathmini za hiari, vikomo vya salio la tokeni la Kikundi, ada za Kikundi, ada ya ziada ya itifaki, na mkataba wa Solidity `SwapRouter` unaotoa nukuu pekee. CLC App na CLC Core za uzalishaji sasa hugundua njia kwenye mnyororo mmoja kupitia hadi Vikundi vitatu, hutoa nukuu kutoka block iliyowekwa, huiga na kuandaa makundi atomiki ya miamala ya Mkoba yatakayotiwa sahihi, huyawasilisha, na kukusanya rekodi zake za malipo. Mikataba bado hairekodi utekelezaji wa ulimwengu halisi, haiundi hisa za watoa ukwasi kiotomatiki, haitekelezi uelekezaji kati ya minyororo au ulinganishaji wa kundi, wala haitoi akiba, dhamana, au bima kwa wote.

@@ -1,10 +1,14 @@
 # Mecanismos de governação
 
-A governação no Cosmo-Local Credit (CLC) é dividida entre funções distintas, em vez de ser atribuída a uma autoridade universal. Esta página descreve as opções de governação para redes compatíveis com CLC; não prescreve uma única forma jurídica, sistema de votação ou organização.
+A [Grassroots Economics Foundation](https://grassecon.org) (**GEF**) desenvolve, mantém e opera a **[CLC App em funcionamento](https://cosmolocal.credit)** e assegura a supervisão e a coordenação da rede deste serviço aberto ao público. A sua função operacional abrange o software partilhado, os serviços de apoio, as normas da plataforma, a moderação dos catálogos e a coordenação.
 
-A Grassroots Economics Foundation (GEF) opera a aplicação web progressiva pública na `cosmolocal.credit` e os seus serviços de apoio. Nessa função, a GEF pode manter interfaces e catálogos, aplicar normas mínimas de listagem ou de segurança, moderar conteúdo, restringir as funcionalidades da aplicação e coordenar operações técnicas. A menos que aceite expressamente outro papel para um determinado acordo, o GEF não é o emissor de um vale criado pelo utilizador, o administrador de um fundo criado pelo utilizador, garante, segurador, custodiador, credor, mutuário, redentor ou parte numa transação entre utilizadores.
+Esta supervisão complementa a responsabilidade local: os Emissores respondem pelas promessas dos seus Vales e os Gestores dos Fundos pelos seus Fundos e pelas regras publicadas. As redes compatíveis e os Fundos com governação independente podem adotar diferentes formas jurídicas, sistemas de votação e organizações responsáveis.
+
+A GEF pode aplicar normas mínimas de inclusão ou segurança, moderar conteúdos, restringir funcionalidades da aplicação e coordenar as operações técnicas. Salvo se assumir expressamente outra função num acordo específico, a GEF não é o Emissor de um Vale criado por um utilizador, o Gestor de um Fundo criado por um utilizador, nem garante, seguradora, custodiante, mutuante, mutuária, responsável pelo resgate junto do emissor ou parte numa transação entre utilizadores.
 
 Os [Termos de Serviço](/pt/governance/terms) regem a utilização da aplicação pública e explicam estas responsabilidades em detalhe.
+
+**Direitos de autor do software.** A Grassroots Economics Foundation detém os direitos de autor do software original de CLC. O código-fonte da CLC App é publicado sob a licença [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). O código e os materiais de terceiros mantêm os respetivos direitos e licenças. Os direitos de autor do software, a operação da plataforma e o controlo de um Fundo específico são responsabilidades distintas.
 
 [Conceitos e vocabulário](/pt/introduction/concepts) mapeia esses papéis públicos para a propriedade de contratos, administração por procuração, controle de dependência, moderação do catálogo e receção de taxas.
 

@@ -1,10 +1,14 @@
 # Taratibu za utawala
 
-Utawala katika Cosmo-Local Credit (CLC) hugawanywa kati ya majukumu tofauti badala ya kukabidhiwa mamlaka moja ya jumla. Ukurasa huu unaeleza chaguo za utawala kwa mitandao inayolingana na CLC; hauagizi mfumo mmoja wa kisheria, mfumo wa kupiga kura au aina ya shirika.
+[Grassroots Economics Foundation](https://grassecon.org) (**GEF**) huunda, hudumisha na kuendesha **[CLC App inayofanya kazi](https://cosmolocal.credit)** na husimamia na kuratibu mtandao wa huduma hii inayopatikana kwa umma. Jukumu lake la uendeshaji linahusu programu zinazotumika pamoja, huduma za usaidizi, viwango vya jukwaa, usimamizi wa maudhui ya katalogi na uratibu.
 
-Grassroots Economics Foundation (GEF) huendesha programu ya umma ya wavuti inayoendelea kwenye `cosmolocal.credit` na huduma zake saidizi. Katika jukumu hilo, GEF inaweza kudumisha violeshura na katalogi, kutumia viwango vya chini vya kuorodhesha au usalama, kusimamia maudhui, kuzuia vipengele vya programu na kuratibu shughuli za kiufundi. Isipokuwa ikubali wazi jukumu jingine katika mpango fulani, GEF si Mtoaji wa Vocha iliyoundwa na mtumiaji, Msimamizi wa Kikundi kilichoundwa na mtumiaji, mdhamini, mtoa bima, mtunza mali, mkopeshaji, mkopaji, mkombozi au upande wa muamala kati ya watumiaji.
+Usimamizi huo unaenda pamoja na wajibu wa eneo husika: Watoaji wanawajibika kwa ahadi za Vocha zao, na Wasimamizi wa Vikundi kwa Vikundi vyao na sheria walizochapisha. Mitandao inayooana na Vikundi vyenye utawala huru vinaweza kutumia miundo tofauti ya kisheria, mifumo ya kupiga kura na mashirika yanayowajibika.
+
+GEF inaweza kuweka viwango vya chini vya kuorodhesha au usalama, kusimamia maudhui, kuzuia vipengele vya Programu na kuratibu shughuli za kiufundi. Isipokuwa ikubali wazi jukumu jingine katika mpangilio maalumu, GEF si Mtoaji wa Vocha iliyoundwa na mtumiaji, Msimamizi wa Kikundi kilichoundwa na mtumiaji, mdhamini, mtoa bima, mtunza mali, mkopeshaji, mkopaji, mhusika anayetimiza vocha kwa kuipokea, wala mhusika katika muamala kati ya watumiaji.
 
 [Masharti ya Huduma](/sw/governance/terms) yanaongoza matumizi ya programu ya umma na yanaeleza majukumu haya kwa undani.
+
+**Hakimiliki ya programu.** Grassroots Economics Foundation inamiliki hakimiliki ya programu asili ya CLC. Msimbo chanzo wa CLC App unachapishwa chini ya [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). Msimbo na nyenzo za wahusika wengine zinabaki na haki na leseni zao. Hakimiliki ya programu, uendeshaji wa jukwaa na udhibiti wa Kikundi fulani ni majukumu tofauti.
 
 [Dhana na msamiati](/sw/introduction/concepts) yanaunganisha majukumu haya ya umma na umiliki wa mkataba, usimamizi wa proksi, udhibiti wa vitegemezi, usimamizi wa katalogi na upokeaji wa ada.
 
