@@ -335,7 +335,11 @@ type AboutPageProps = {
 
 export function AboutPage({ locale, messages }: AboutPageProps) {
   const serviceMessages = liveServiceMessages[locale]
-  const numberFormatter = new Intl.NumberFormat(LOCALE_BY_CODE[locale].intlLocale)
+  // Chromium may lack Dzongkha ICU data and silently fall back to English,
+  // unlike the prerendering Node runtime. Preserve Tibetan digits and the
+  // locale's Indian grouping with a locale both runtimes support.
+  const statisticsLocale = locale === 'dz' ? 'en-IN-u-nu-tibt' : LOCALE_BY_CODE[locale].intlLocale
+  const numberFormatter = new Intl.NumberFormat(statisticsLocale)
   const supportSection = messages.sections[3]
   const docsPath = (path: string) => localizedPath(path, locale)
   const hasTranslatedDocs = hasLocalizedDocumentation(locale)

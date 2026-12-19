@@ -1,0 +1,855 @@
+{
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "reviewDate": "19 December 2026",
+  "scope": "Dated explanatory note outside the preserved White Paper text and PDFs; web and machine-readable documentation use the same reviewed units.",
+  "locales": {
+    "fr": {
+      "locale": "fr",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Précision sur le fonctionnement actuel",
+          "backTranslation": "Precision on the current operation of the system.",
+          "similarity": 0.4235,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Les limites de crédit encadrent les échanges entrants, plutôt que toute réception de bons. Les envois directs peuvent porter le solde au-dessus de la limite. Lorsque le solde atteint ou dépasse cette limite, aucun bon du même type ne peut entrer par échange tant qu’une capacité suffisante ne s’est pas libérée. Les échanges sortants autorisés peuvent encore réduire le solde. Le rapport entre le solde et la limite peut dépasser 100 % ; un rapport à une limite nulle est indéfini. L’absence de module Limiter constitue un état distinct. Cette précision datée se situe en dehors de la publication conservée.",
+          "backTranslation": "Credit limits govern incoming trades, rather than any receipt of vouchers. Direct shipments may bring the balance above the limit. When the balance reaches or exceeds this limit, no voucher of the same type can enter by exchange until sufficient capacity has been released. Allowed outgoing trades may further reduce the balance. The ratio between the balance and the limit can be greater than 100%; a ratio to a zero limit is undefined.",
+          "similarity": 0.5923,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Lire l’explication actuelle des limites de crédit",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Consulter la référence logicielle faisant autorité (en anglais)",
+          "backTranslation": "See the authoritative software reference.",
+          "similarity": 0.6742,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 décembre 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 1,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "es": {
+      "locale": "es",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Aclaración sobre la implementación actual",
+          "backTranslation": "Clarification on current implementation.",
+          "similarity": 0.5789,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Los límites de crédito controlan los intercambios de entrada, no toda recepción de vales. Los envíos directos pueden elevar el saldo por encima del límite. Si el saldo alcanza o supera ese límite, no pueden entrar más vales del mismo tipo mediante intercambio hasta que haya capacidad suficiente. Los intercambios de salida permitidos aún pueden reducir el saldo. La relación entre el saldo y el límite puede superar el 100 %; una relación con un límite de cero no está definida. La ausencia del módulo Limiter es un estado distinto. Esta aclaración fechada queda fuera de la publicación conservada.",
+          "backTranslation": "Credit limits control incoming exchanges, not all receipt of vouchers. Direct shipments may raise the balance above the limit. If the balance reaches or exceeds that limit, no more voucher of the same type can enter by exchange until there is sufficient capacity. Permitted outgoing exchanges may still reduce the balance. The ratio between the balance and the limit can exceed 100%; a ratio with a zero limit is undefined. The absence of the Limiter module is a different state. This dated clarification is outside the preserved publication.",
+          "similarity": 0.7098,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Leer la explicación actual de los límites de crédito",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Consultar la referencia definitiva del software (en inglés)",
+          "backTranslation": "See the definitive software reference.",
+          "similarity": 0.814,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 de diciembre de 2026",
+          "backTranslation": "December 19, 2026",
+          "similarity": 0.7879,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "pt": {
+      "locale": "pt",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Esclarecimento sobre a implementação atual",
+          "backTranslation": "Clarification on current implementation.",
+          "similarity": 0.5789,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Os limites de crédito controlam as trocas de entrada, e não todo recebimento de vales. Os envios diretos podem elevar o saldo acima do limite. Quando o saldo atinge ou ultrapassa esse limite, não podem entrar mais vales do mesmo tipo por troca até haver capacidade suficiente. As trocas de saída permitidas ainda podem reduzir o saldo. A relação entre o saldo e o limite pode ultrapassar 100%; uma relação com um limite igual a zero é indefinida. A ausência do módulo Limiter é um estado distinto. Este esclarecimento datado fica fora da publicação preservada.",
+          "backTranslation": "Credit limits control incoming exchanges, not all receipt of vouchers. Direct sending may raise the balance above the limit. When the balance reaches or exceeds this limit, no more voucher of the same type can enter per exchange until there is enough capacity. Outgoing exchanges allowed may still reduce the balance. The ratio between the balance and the limit can exceed 100%; a ratio with a zero limit is undefined. The absence of the Limiter module is a distinct state. This dated clarification is outside the preserved publication.",
+          "similarity": 0.6923,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Ler a explicação atual dos limites de crédito",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Consultar a referência definitiva do software (em inglês)",
+          "backTranslation": "See the definitive software reference.",
+          "similarity": 0.814,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 de dezembro de 2026",
+          "backTranslation": "December 19, 2026",
+          "similarity": 0.7879,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "it": {
+      "locale": "it",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Chiarimento sull’implementazione attuale",
+          "backTranslation": "Clarification on current implementation.",
+          "similarity": 0.5789,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "I limiti di credito regolano gli scambi in entrata, anziché ogni ricezione di buoni. Gli invii diretti possono portare il saldo oltre il limite. Quando il saldo raggiunge o supera quel limite, non possono entrare altri buoni dello stesso tipo tramite scambio finché non si libera capacità sufficiente. Gli scambi in uscita consentiti possono ancora ridurre il saldo. Il rapporto tra saldo e limite può superare il 100%; un rapporto con un limite pari a zero non è definito. L’assenza del modulo Limiter è uno stato distinto. Questo chiarimento datato si trova al di fuori della pubblicazione conservata.",
+          "backTranslation": "Credit limits regulate incoming trades, rather than every receipt of vouchers. Direct sending can bring the balance above the limit. When the balance reaches or exceeds that limit, no more voucher of the same type can enter through exchange until sufficient capacity is released. Allowed outgoing trades can still reduce the balance. The ratio between balance and limit may exceed 100%; a ratio with a zero limit is not defined. The absence of the Limiter module is a distinct state. This dated clarification is outside the preserved publication.",
+          "similarity": 0.7363,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Leggere la spiegazione attuale dei limiti di credito",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Consultare il riferimento definitivo del software (in inglese)",
+          "backTranslation": "See the definitive software reference.",
+          "similarity": 0.814,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 dicembre 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "sw": {
+      "locale": "sw",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Ufafanuzi wa utekelezaji wa sasa",
+          "backTranslation": "A description of the current implementation.",
+          "similarity": 0.55,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Vikomo vya mkopo vinadhibiti ubadilishaji unaoingiza vocha kwenye Pool, si kila namna ya kupokea vocha. Kutuma moja kwa moja kunaweza kufanya salio lizidi kikomo. Salio likifikia au kuzidi kikomo hicho, vocha nyingine za aina hiyo haziwezi kuingizwa kwa ubadilishaji hadi kuwe na nafasi ya kutosha. Ubadilishaji unaoruhusiwa kutoa vocha bado unaweza kupunguza salio. Uwiano wa salio kwa kikomo unaweza kuzidi 100%; uwiano wenye kikomo cha sifuri hauna thamani iliyofafanuliwa. Kutokuwepo kwa moduli ya Limiter ni hali tofauti. Ufafanuzi huu wenye tarehe uko nje ya chapisho lililohifadhiwa.",
+          "backTranslation": "Credit limits control exchanges that put vouchers into the Pool, not every form of receiving voucher. Direct sending may cause balance to exceed a limit. If the balance reaches or exceeds this limit, other voucher of this type cannot be entered for exchange until there is enough space. Exchanges allowed to give voucher can still reduce the balance. The ratio of balance to limit can exceed 100%; the ratio with zero-limit has no defined value.",
+          "similarity": 0.4334,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Soma maelezo ya sasa ya vikomo vya mkopo",
+          "backTranslation": "Read the current description of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Soma rejea rasmi ya programu (kwa Kiingereza)",
+          "backTranslation": "Read the official software reference (in English)",
+          "similarity": 0.8454,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 Desemba 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 1,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "de": {
+      "locale": "de",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Klarstellung zur aktuellen Implementierung",
+          "backTranslation": "Clarification on current implementation.",
+          "similarity": 0.5789,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Kreditlimits steuern eingehende Tausche, nicht jeden Empfang von Gutscheinen. Direkte Sendungen können den Bestand über das Limit erhöhen. Erreicht oder überschreitet der Bestand dieses Limit, können keine weiteren Gutscheine derselben Art eingetauscht werden, bis genügend Kapazität frei wird. Zulässige ausgehende Tausche können den Bestand weiterhin verringern. Das Verhältnis von Bestand zu Limit kann über 100 % liegen; bei einem Limit von null ist das Verhältnis nicht definiert. Ein fehlendes Limiter-Modul ist ein eigener Zustand. Diese datierte Klarstellung steht außerhalb der unverändert bewahrten Veröffentlichung.",
+          "backTranslation": "Credit limits control incoming exchanges, not every receipt of vouchers. Direct shipments may increase the stock above the limit. If the stock reaches or exceeds this limit, no more voucher of the same type can be exchanged until sufficient capacity is released. Permitted outgoing exchanges may continue to reduce the stock. The ratio of stock to limit can be greater than 100%; with a zero limit, the ratio is undefined. A missing limiter module is a separate state. This dated clarification is outside of the unchanged release.",
+          "similarity": 0.6766,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Die aktuelle Erklärung zu Kreditlimits lesen",
+          "backTranslation": "Read the current statement on credit limits.",
+          "similarity": 0.6588,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Die maßgebliche Softwaredokumentation lesen (Englisch)",
+          "backTranslation": "Read the relevant software documentation Read the applicable software documentations",
+          "similarity": 0.4394,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19. Dezember 2026",
+          "backTranslation": "December 19, 2026",
+          "similarity": 0.7879,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 1,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "uk": {
+      "locale": "uk",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Уточнення щодо поточної реалізації",
+          "backTranslation": "Clarification regarding the current implementation.",
+          "similarity": 0.5057,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Кредитні ліміти контролюють вхідні обміни, а не всі надходження ваучерів. Прямі перекази можуть збільшити баланс понад ліміт. Якщо баланс дорівнює цьому ліміту або перевищує його, додаткові ваучери того самого типу не можна ввести через обмін, доки не звільниться достатньо місткості. Дозволені вихідні обміни й далі можуть зменшувати баланс. Відношення балансу до ліміту може перевищувати 100%; за нульового ліміту це відношення не визначене. Відсутність модуля Limiter є окремим станом. Це датоване уточнення міститься поза збереженою публікацією.",
+          "backTranslation": "Credit limits control incoming exchanges, not all voucher inflows. Direct transfers may increase the balance above the limit. If the balance is equal to or exceeds this limit, additional vouchers of the same type cannot be entered through the exchange until sufficient capacity is released. Allowed outgoing exchanges can continue to reduce the balance. The ratio of balance to limit can exceed 100%; for a zero limit, this ratio is undefined.",
+          "similarity": 0.5429,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Прочитати поточне пояснення кредитних лімітів",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Прочитати основну документацію програмного забезпечення (англійською)",
+          "backTranslation": "Read the basic software documentation (in English)",
+          "similarity": 0.6531,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 грудня 2026 року",
+          "backTranslation": "December 19, 2026.",
+          "similarity": 0.7647,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "sr": {
+      "locale": "sr",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Појашњење тренутне имплементације",
+          "backTranslation": "Explanation of the current implementation.",
+          "similarity": 0.5641,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Кредитна ограничења контролишу улазне размене, а не сваки пријем ваучера. Директно слање може повећати стање изнад ограничења. Када стање достигне или премаши то ограничење, додатни ваучери исте врсте не могу да се унесу разменом док се не ослободи довољно капацитета. Дозвољене излазне размене и даље могу да смање стање. Однос стања и ограничења може прећи 100%; ако је ограничење нула, тај однос није дефинисан. Одсуство модула Limiter је посебно стање. Ово датирано појашњење налази се изван сачуване публикације.",
+          "backTranslation": "Credit limits control incoming exchanges, not every receipt of vouchers. Direct sending can increase the balance above the limit. When the balance reaches or exceeds that limit, additional voucher of the same type cannot be entered by exchange until enough capacity is released. Allowed outgoing exchanges can still reduce the balance. The ratio of status to limit may exceed 100%; if the limit is zero, the ratio is undefined. The absence of a Limiter module is a special condition. This dated explanation is outside of the preserved publication.",
+          "similarity": 0.6771,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Прочитајте тренутно објашњење кредитних ограничења",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Прочитајте меродавну софтверску документацију (на енглеском)",
+          "backTranslation": "Read the authoritative software documentation.",
+          "similarity": 0.5745,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19. децембар 2026.",
+          "backTranslation": "December 19, 2026.",
+          "similarity": 0.7647,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "ar": {
+      "locale": "ar",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "توضيح بشأن التنفيذ الحالي",
+          "backTranslation": "Clarification on current implementation.",
+          "similarity": 0.5789,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "تضبط حدود الائتمان المبادلات الواردة، ولا تضبط كل استلام للقسائم. قد ترفع التحويلات المباشرة الرصيد فوق الحد. إذا بلغ الرصيد ذلك الحد أو تجاوزه، فلن يمكن إدخال مزيد من القسائم من النوع نفسه عبر المبادلة حتى تتوفر سعة كافية. ويمكن للمبادلات الصادرة المسموح بها أن تواصل خفض الرصيد. قد تتجاوز نسبة الرصيد إلى الحد 100%؛ وتكون هذه النسبة غير معرّفة عندما يكون الحد صفراً. وغياب وحدة Limiter حالة منفصلة. يقع هذا التوضيح المؤرخ خارج نص المنشور المحفوظ.",
+          "backTranslation": "If the balance reaches or exceeds that limit, no more vouchers of the same type can be entered through the exchange until sufficient capacity is available. Permitted outgoing exchanges may continue to reduce the balance. The ratio of balance to limit may exceed 100%; this ratio is undefined when the limit is zero.",
+          "similarity": 0.5195,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "اقرأ الشرح الحالي لحدود الائتمان",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "اقرأ المرجع المعتمد للبرمجيات (بالإنجليزية)",
+          "backTranslation": "Read the Software Authoritative Reference (SARA).",
+          "similarity": 0.6392,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 ديسمبر 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "dz": {
+      "locale": "dz",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "ད་ལྟོའི་ལག་བསྟར་གྱི་གསལ་བཤད།",
+          "backTranslation": "Presentation of current implementation.",
+          "similarity": 0.5867,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "ཡིད་རྟོན་ཚད་ (Credit limit) གིས་ Pool ནང་བརྗེ་སོར་འབད་དེ་འཛུལ་མི་འཛིན་ཤོག་ཚུ་ཚད་འཛིན་འབདཝ་ཨིན། འཛིན་ཤོག་ཐོབ་ཐངས་ག་ར་ལུ་ཚད་འཛིན་མི་འབད། ཐད་ཀར་གཏང་མི་ལས་བརྟེན་ ལྷག་ལུས་ཚད་གཞི་ལས་ལྷག་ཚུགས། ལྷག་ལུས་འདི་ཚད་གཞི་དང་མཉམ་པ་ཡང་ན་ལྷག་པ་ཅིན་ ས་སྟོང་ལངམ་སྦེ་མ་ཐོབ་ཚུན་ འཛིན་ཤོག་དབྱེ་བ་གཅིག་པ་དེ་བརྗེ་སོར་ཐོག་ལས་ད་རུང་ནང་བཙུགས་མི་ཚུགས། ཕྱི་ཁར་བཏོན་པའི་བརྗེ་སོར་ཆོག་པ་ཚུ་གིས་ ལྷག་ལུས་མར་ཕབ་འབད་ཚུགས། ལྷག་ལུས་དང་ཚད་གཞིའི་དཔྱ་ཚད་འདི་ 100% ལས་ལྷག་ཚུགས། ཚད་གཞི་ཀླད་ཀོར་ཨིན་པ་ཅིན་ དཔྱ་ཚད་འདི་གི་གནས་གོང་ངེས་འཛིན་འབད་མི་ཚུགས། Limiter མེད་པའི་གནས་སྟངས་འདི་སོ་སོ་ཅིག་ཨིན། ཚེས་གྲངས་ཅན་གྱི་གསལ་བཤད་འདི་ ཉར་བཞག་ཡོད་པའི་དཔེ་སྐྲུན་གྱི་ཕྱི་ཁར་ཡོད།",
+          "backTranslation": "A credit limit restricts the number of bonds that can be exchanged into a pool. The credit limit is not limited to all available bonds; a direct deposit may exceed the balance limit; a balance cannot be transferred from one class of bond to another until it is equal to or below the limit, or until there is enough space left; an external exchanger can reduce the balance; the balance and the baseline ratio can exceed 100%; if the ratio is zero, the value of the ratio cannot be guaranteed.",
+          "similarity": 0.3612,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly. Used App འཛིན་ཤོག and ཡིད་རྟོན་ཚད vocabulary; checked at-or-above, zero denominator and absent Limiter directly. Checker bonds/ratio-zero reversals are not the target."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "ད་ལྟོའི་ཡིད་རྟོན་ཚད་ཀྱི་གསལ་བཤད་ལྷག།",
+          "backTranslation": "Over the present-day discourse of confidence.",
+          "similarity": 0.3256,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "མཉེན་ཆས་ཀྱི་གཞི་བཟུང་ཡིག་ཆ་ལྷག་ (ཨིང་སྐད)།",
+          "backTranslation": "Software basic documentation remains (in English).",
+          "similarity": 0.449,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "༡༩ ཟླ་ ༡༢ པ་ ༢༠༢༦",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 3,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "nl": {
+      "locale": "nl",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Toelichting bij de huidige implementatie",
+          "backTranslation": "Explanation of the current implementation.",
+          "similarity": 0.5641,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Kredietlimieten sturen inkomende swaps, niet elke ontvangst van waardebonnen. Rechtstreekse verzendingen kunnen het saldo boven de limiet brengen. Als het saldo die limiet bereikt of overschrijdt, kunnen er geen extra waardebonnen van hetzelfde type via een swap binnenkomen totdat er voldoende capaciteit vrijkomt. Toegestane uitgaande swaps kunnen het saldo nog steeds verlagen. De verhouding tussen saldo en limiet kan boven 100% liggen; bij een limiet van nul is die verhouding niet gedefinieerd. Een ontbrekende Limiter-module is een aparte toestand. Deze gedateerde toelichting staat buiten de bewaarde publicatie.",
+          "backTranslation": "Credit limits send incoming swaps, not every receipt of vouchers. Direct transfers may bring the balance above the limit. If the balance reaches or exceeds that limit, no additional voucher of the same type can enter through a swap until sufficient capacity is released. Allowed outgoing swaps may still reduce the balance. The ratio between balance and limit can be over 100%; with a zero limit, that ratio is undefined. A missing Limiter module is a separate condition. This dated explanation is outside the retained publication.",
+          "similarity": 0.6858,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Lees de huidige uitleg over kredietlimieten",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Lees de gezaghebbende softwarereferentie (Engels)",
+          "backTranslation": "Read the authoritative software reference.",
+          "similarity": 0.7333,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 december 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "hi": {
+      "locale": "hi",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "वर्तमान कार्यान्वयन का स्पष्टीकरण",
+          "backTranslation": "Explanation of the current implementation.",
+          "similarity": 0.5641,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "क्रेडिट सीमाएँ पूल में आने वाले स्वैप को नियंत्रित करती हैं, वाउचर मिलने के हर तरीके को नहीं। सीधे भेजे गए वाउचर शेष राशि को सीमा से ऊपर ले जा सकते हैं। शेष राशि उस सीमा तक पहुँचने या उससे ऊपर होने पर, पर्याप्त क्षमता खाली होने तक उसी प्रकार के और वाउचर स्वैप के ज़रिए पूल में नहीं आ सकते। अनुमत बाहर जाने वाले स्वैप अब भी शेष राशि कम कर सकते हैं। शेष राशि और सीमा का अनुपात 100% से अधिक हो सकता है; शून्य सीमा के लिए यह अनुपात परिभाषित नहीं है। Limiter मॉड्यूल का न होना एक अलग स्थिति है। तारीख के साथ दिया गया यह स्पष्टीकरण सुरक्षित रखे गए प्रकाशन के बाहर है।",
+          "backTranslation": "Credit limits control the swaps that enter the pool, not every way vouchers are received. Vouchers sent directly can bring the balance above the limit. When the balance reaches or exceeds that limit, they cannot enter the Pool through the same type and voucher swap until sufficient capacity is freed. Allowed outgoing swaps can still reduce the balance. The ratio of balance to limit may be greater than 100%; for a zero limit this ratio is not defined.",
+          "similarity": 0.5536,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "क्रेडिट सीमाओं का वर्तमान स्पष्टीकरण पढ़ें",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "सॉफ़्टवेयर का आधिकारिक संदर्भ पढ़ें (अंग्रेज़ी में)",
+          "backTranslation": "Read the official reference of the software (in English)",
+          "similarity": 0.6538,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 दिसंबर 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "zh": {
+      "locale": "zh",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "当前实现的说明",
+          "backTranslation": "The description of the current implementation is given.",
+          "similarity": 0.5714,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "信用限额控制的是换入操作，而非所有接收代金券的方式。直接发送可使持有余额超过限额。当余额达到或超过限额时，在释放足够容量之前，不能再通过交换转入同一种代金券。符合条件的换出操作仍可减少余额。余额与限额的比值可以超过 100%；限额为零时，该比值没有定义。未配置 Limiter 模块是另一种状态。本项注明日期的说明位于保留的出版物正文之外。",
+          "backTranslation": "The credit limit controls the way vouchers are exchanged, not how they are received. Direct sending can cause a balance to be held over the limit. When the balance reaches or exceeds the limit, it cannot be transferred by exchange to the same type of voucher until sufficient capacity is released. Qualifying exchanges can still reduce the balance. The difference between the balance and the limit can be more than 100%; when the limit is zero, this margin is undefined. Unconfigured Limiter module is another state.",
+          "similarity": 0.5292,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "阅读当前的信用限额说明",
+          "backTranslation": "Read the current credit limit statement.",
+          "similarity": 0.7901,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "阅读权威软件参考文档（英文）",
+          "backTranslation": "Read the authoritative software reference documentation.",
+          "similarity": 0.7115,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "2026 年 12 月 19 日",
+          "backTranslation": "December 19, 2026",
+          "similarity": 0.7879,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "zh-Hant": {
+      "locale": "zh-Hant",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "目前實作的說明",
+          "backTranslation": "The description of the current implementation is given.",
+          "similarity": 0.5714,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "信用額度控制的是換入操作，而非所有接收代金券的方式。直接發送可使持有餘額超過額度。當餘額達到或超過額度時，在釋出足夠容量之前，不能再透過交換轉入同一種代金券。符合條件的換出操作仍可減少餘額。餘額與額度的比值可以超過 100%；額度為零時，該比值沒有定義。未設定 Limiter 模組是另一種狀態。本項註明日期的說明位於保留的出版物正文之外。",
+          "backTranslation": "The credit limit controls the exchange operations, not the way all vouchers are received. Direct sending can cause a balance to be held over the limit. When the balance reaches or exceeds the limit, it cannot be transferred through exchange to the same type of voucher until sufficient capacity is released. Qualifying exchange operations can still reduce the balance. The ratio of the balance to the limit can be more than 100%; when the limit is zero, the ratio is undefined.",
+          "similarity": 0.511,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "閱讀目前的信用額度說明",
+          "backTranslation": "Read the current credit line statement.",
+          "similarity": 0.725,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "閱讀權威軟體參考文件（英文）",
+          "backTranslation": "Read the authoritative software reference documentation.",
+          "similarity": 0.7115,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "2026 年 12 月 19 日",
+          "backTranslation": "December 19, 2026",
+          "similarity": 0.7879,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "fil": {
+      "locale": "fil",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Paglilinaw sa kasalukuyang implementasyon",
+          "backTranslation": "Clarification on current implementation.",
+          "similarity": 0.5789,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Kinokontrol ng mga limitasyon sa kredito ang mga papasok na swap, hindi ang bawat pagtanggap ng voucher. Maaaring lumampas sa limitasyon ang balanse dahil sa direktang pagpapadala. Kapag umabot o lumampas ang balanse sa limitasyong iyon, wala nang voucher ng parehong uri ang maaaring ipasok sa pamamagitan ng swap hangga’t walang sapat na bakanteng kapasidad. Maaari pa ring magpababa ng balanse ang mga pinapayagang palabas na swap. Maaaring lumampas sa 100% ang ratio ng balanse sa limitasyon; hindi depinido ang ratio kapag zero ang limitasyon. Hiwalay na kalagayan ang kawalan ng Limiter module. Ang paglilinaw na ito na may petsa ay nasa labas ng pinanatiling publikasyon.",
+          "backTranslation": "Credit limits control incoming swaps, not each receipt of vouchers. The balance may exceed the limit due to direct dispatch. When the balance reaches or exceeds that limit, no more voucher of the same type can be entered through swap as long as there is sufficient free capacity. Allowed outgoing swaps may still lower the balance. The ratio of balance to limit may exceede 100%; the ratio is undefined when the limit is zero. A separate situation is the lack of a Limiter module. This dated clarification is outside of the current publication.",
+          "similarity": 0.6536,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. hangga’t walang means while there is no capacity, not while capacity exists; hindi depinido states mathematical undefinedness, not a missing configuration."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Basahin ang kasalukuyang paliwanag sa mga limitasyon sa kredito",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Basahin ang opisyal na sanggunian sa software (Ingles)",
+          "backTranslation": "Read the official software reference.",
+          "similarity": 0.7294,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 Disyembre 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    },
+    "nl-BE": {
+      "locale": "nl-BE",
+      "status": "review-complete",
+      "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+      "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+      "units": [
+        {
+          "key": "label",
+          "source": "Current implementation clarification",
+          "translation": "Toelichting bij de huidige implementatie",
+          "backTranslation": "Explanation of the current implementation.",
+          "similarity": 0.5641,
+          "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+        },
+        {
+          "key": "body",
+          "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+          "translation": "Kredietlimieten sturen inkomende swaps, niet elke ontvangst van waardebonnen. Rechtstreekse verzendingen kunnen het saldo boven de limiet brengen. Als het saldo die limiet bereikt of overschrijdt, kunnen er geen extra waardebonnen van hetzelfde type via een swap binnenkomen totdat er voldoende capaciteit vrijkomt. Toegestane uitgaande swaps kunnen het saldo nog steeds verlagen. De verhouding tussen saldo en limiet kan boven 100% liggen; bij een limiet van nul is die verhouding niet gedefinieerd. Een ontbrekende Limiter-module is een aparte toestand. Deze gedateerde toelichting staat buiten de bewaarde publicatie.",
+          "backTranslation": "Credit limits send incoming swaps, not every receipt of vouchers. Direct transfers may bring the balance above the limit. If the balance reaches or exceeds that limit, no additional voucher of the same type can enter through a swap until sufficient capacity is released. Allowed outgoing swaps may still reduce the balance. The ratio between balance and limit can be over 100%; with a zero limit, that ratio is undefined. A missing Limiter module is a separate condition. This dated explanation is outside the retained publication.",
+          "similarity": 0.6858,
+          "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+        },
+        {
+          "key": "conceptsLink",
+          "source": "Read the current credit-limit explanation",
+          "translation": "Lees de huidige uitleg over kredietlimieten",
+          "backTranslation": "Read the current explanation of credit limits.",
+          "similarity": 0.6437,
+          "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+        },
+        {
+          "key": "softwareLink",
+          "source": "Read the definitive software reference (English)",
+          "translation": "Lees de gezaghebbende softwarereferentie (Engels)",
+          "backTranslation": "Read the authoritative software reference.",
+          "similarity": 0.7333,
+          "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+        },
+        {
+          "key": "date",
+          "source": "19 December 2026",
+          "translation": "19 december 2026",
+          "backTranslation": "19 December 2026",
+          "similarity": 1.0,
+          "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+        }
+      ],
+      "manualReview": {
+        "unitsReviewed": 5,
+        "lowConfidenceUnitsReviewed": 0,
+        "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+      }
+    }
+  }
+}

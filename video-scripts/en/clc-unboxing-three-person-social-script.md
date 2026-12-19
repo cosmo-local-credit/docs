@@ -37,7 +37,7 @@ What happens when a farmer needs dental care, a mechanic needs food, and a denti
 
 In this Cosmo-Local Credit Unboxing, three people create Vouchers for what they can provide. A dentist connects those Vouchers in a Pool called **Health Market**. The farmer exchanges Food Basket Vouchers for dental care. The mechanic exchanges Repair Vouchers for food. The dentist then uses the Repair Vouchers to have his car fixed.
 
-Each Voucher has a clear issuer and terms. The Pool shows which Vouchers it accepts, how they are valued, and how much it can hold. Everyone receives something useful through what they can offer, without needing cash for these exchanges.
+Each Voucher has a clear issuer and terms. The Pool shows which Vouchers it accepts, how they are valued, and how much can enter through swaps. Everyone receives something useful through what they can offer, without needing cash for these exchanges.
 
 What could your community exchange? Explore `cosmolocal.credit`.
 
@@ -48,7 +48,7 @@ Introduce only the ideas needed for the story:
 - A **Voucher** works much like a gift card from the person who provides the good or service.
 - An **Offering** explains what the Voucher can be used for.
 - A **Pool** is a curated place where approved Vouchers can be exchanged under clear rules.
-- A Pool **credit limit** is how much of a Voucher the Pool can accept. It is not a personal loan.
+- A Pool **credit limit** sets how much of a Voucher can enter through swaps. It is not a personal loan.
 
 Use short chapter cards: **OFFER**, **CONNECT**, **EXCHANGE**, **USE**. Highlight only the account acting in each shot. Avoid coins, loans, trading charts, and unexplained financial language.
 
@@ -154,3 +154,10 @@ Use short chapter cards: **OFFER**, **CONNECT**, **EXCHANGE**, **USE**. Highligh
 - **Withdraw liquidity** is an owner action. It moves available Vehicle Repair Vouchers from Health Market to the dentist's Wallet.
 - **Redeem** sends a Voucher back to its verified issuer. The actual dental care, food delivery, and car repair take place directly between the people involved.
 - “Without needing cash” describes the three exchanges shown. It is not a promise that every participant, service, fee, or Pool will operate without cash.
+
+## Current credit limits and contributions — 19 December 2026
+
+- A **Credit limit** is an incoming swap threshold for one Voucher in one Pool. The swap checks the Pool's current holding plus the proposed input. If a direct send takes the holding to or above the limit, no more of that Voucher can be swapped in until there is capacity again. An otherwise eligible swap that takes that Voucher out can still proceed.
+- In the current CLC App, **Deposit** opens **Send** with the Pool as recipient. Show the ordinary Send confirmation and receipt. This transfer can take the balance above the credit limit; do not present the limit as an absolute holding cap or as a deposit limit.
+- Sending Vouchers into a Pool creates no automatic shares, repayment, withdrawal or governance rights. Pool-owner withdrawals and multisig approvals remain separate actions.
+- Focused factual baseline: CLC App `master` `a0d24a870cd16dd1f2601453fe503baa1e98d57d`, CLC Core `master` `3544fcbcc44211633e24d60510994beca9afbdac`, and Protocol v1.1.0 `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`. See [the current Pool software reference](https://software.cosmolocal.credit/contracts/pools) and [the participant Concepts guide](https://docs.cosmolocal.credit/introduction/concepts).

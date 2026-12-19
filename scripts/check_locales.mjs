@@ -287,7 +287,7 @@ function validateTranslation(source, route, english, locale) {
     return
   }
   const translated = readFileSync(translatedPath, 'utf8')
-  if (!previousSource && (softwareDocsRollout.source.routes[route] || whitePaperRelease.source.routes[route])) {
+  if (!previousSource && (route === '/governance/terms' || softwareDocsRollout.source.routes[route] || whitePaperRelease.source.routes[route])) {
     for (const { line } of literalStrongMarkers(translated)) {
       errors.push(`${route}: ${locale} has unrendered emphasis at line ${line}`)
     }
@@ -328,9 +328,9 @@ function validateTranslation(source, route, english, locale) {
     }
   }
   if (route === '/governance/terms') {
-    const sourceLink = translated.includes('](/governance/terms)') || (
-      translated.includes('data-english-source="true"') && translated.includes('hrefLang="en"')
-    )
+    // Raw HTML anchors are stripped from these Markdown blockquotes by Vocs.
+    // Require the Markdown form that the SSR EnglishSourceLinks wrapper marks.
+    const sourceLink = translated.includes('](/governance/terms)')
     if (!sourceLink) {
       errors.push(`${route}: ${locale} is missing the controlling-English notice`)
     }

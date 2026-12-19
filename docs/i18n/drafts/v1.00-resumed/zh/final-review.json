@@ -1,0 +1,302 @@
+{
+  "locale": "zh",
+  "version": "1.00",
+  "status": "review-complete",
+  "translationPublicationDate": "19 December 2026",
+  "paperOnly": true,
+  "forwardMethod": "AI-assisted curated semantic draft",
+  "model": null,
+  "fullPagesRegenerated": [],
+  "sourceBaselines": {
+    "/white-paper": {
+      "commit": "1a55c1b",
+      "sha256": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69",
+      "recordedSourceSha256": "91a55686f4a7fc1d2540bd5fcbe5acc03481c04c8a3bf8b9c581e0956d24bd69"
+    },
+    "/white-paper/executive-summary": {
+      "commit": "1a55c1b",
+      "sha256": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f",
+      "recordedSourceSha256": "0f150ea2091498f6627c69b8926757aef07aa1ee120f423b8592b1e044d2446f"
+    },
+    "/white-paper/chapter-17-legal-compliance-note": {
+      "commit": "1a55c1b",
+      "sha256": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751",
+      "recordedSourceSha256": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751"
+    }
+  },
+  "sources": {
+    "/white-paper": "white-paper/index.mdx",
+    "/white-paper/executive-summary": "white-paper/executive-summary.md",
+    "/white-paper/chapter-17-legal-compliance-note": "white-paper/chapter-17-legal-compliance-note.md",
+    "/white-paper/archive": "white-paper/archive.md"
+  },
+  "units": [
+    {
+      "route": "/white-paper",
+      "source": "**Version:** 1.00",
+      "translation": "**版本：**  1.00",
+      "backTranslation": "Version:  1.00",
+      "similarity": 0.963,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper",
+      "source": "**Date:** 3 December 2026",
+      "translation": "**日期：**  2026 年 12 月 3 日",
+      "backTranslation": "Date: 3 December 2026",
+      "similarity": 1.0,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper",
+      "source": "**Service status:** The CLC App is live at [cosmolocal.credit](https://cosmolocal.credit). People can create Vouchers and Offerings, publish Wants, and exchange supported Vouchers through Commitment Pools.",
+      "translation": "**服务状态：**  CLC App 已在 [cosmolocal.credit](https://cosmolocal.credit) 运行。人们可以创建代金券和商品或服务项目，发布需求，并通过承诺资金池交换受支持的代金券。",
+      "backTranslation": "Status of service: The CLC App is running on cosmolocal.credit. People can create vouchers and goods or services, post demands, and exchange supported voucher through the pledge pool.",
+      "similarity": 0.7831,
+      "reviewDecision": "商品或服务项目 is the established App label for an Offering record; the checker drops 项目 but the Chinese retains the record distinction and Demand/需求 vocabulary."
+    },
+    {
+      "route": "/white-paper",
+      "source": "**Operator and network steward:** [Grassroots Economics Foundation](https://grassecon.org) (GEF) builds, maintains and operates the public CLC service. Its network-level oversight covers shared software, supporting services, platform standards, catalog moderation and coordination. Issuers remain responsible for their Voucher promises, and Pool Stewards for their Pools and published rules.",
+      "translation": "**运营方与网络管护方：**  [Grassroots Economics Foundation](https://grassecon.org)（GEF）开发、维护并运营公共 CLC 服务。其网络层面的监督涵盖共享软件、支持服务、平台标准、目录内容审核和协调。发行方仍对其代金券的承诺负责，资金池管理者仍对各自的资金池和已公布的规则负责。",
+      "backTranslation": "Its network-level oversight covers shared software, support services, platform standards, catalog content review and coordination. Issuers remain responsible for their voucher commitments, and pool managers remain responsive to their respective pools and published rules. Operators and Network Stewards:  Grassroots Economics Foundation (GEF) develops, maintains and operates the public CLC service.",
+      "similarity": 0.5729,
+      "reviewDecision": "All six network-oversight areas and the separate issuer/Pool-manager duties checked. The checker changes sentence order; the Chinese does not equate network stewardship with Pool ownership."
+    },
+    {
+      "route": "/white-paper",
+      "source": "**Software copyright:** Grassroots Economics Foundation holds copyright in the original CLC software. Repository licences continue to apply; third-party code and materials retain their respective rights and licences.",
+      "translation": "**软件著作权：**  Grassroots Economics Foundation 持有原始 CLC 软件的著作权。代码仓库的许可证继续适用；第三方代码和资料保留其各自的权利与许可证。",
+      "backTranslation": "Software Copyright: Grassroots Economics Foundation holds the copyright to the original CLC software. The license of the code repository continues to apply; third-party code and material retain their respective rights and licenses.",
+      "similarity": 0.8984,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper",
+      "source": "**Download:** <a href=\"/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00.pdf\">CLC White Paper v1.00 PDF</a>",
+      "translation": "**下载：**  <a href=\"/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00.pdf\">CLC 白皮书 v1.00 PDF</a>",
+      "backTranslation": "Download:  CLC White Paper v1.00 PDF",
+      "similarity": 0.9859,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper",
+      "source": "The **CLC App is an existing, live service**, built and operated by [Grassroots Economics Foundation](https://grassecon.org) at [cosmolocal.credit](https://cosmolocal.credit). This paper explains that working service and separately identifies proposals for future development. Deployment-dependent capabilities apply only where their stated conditions are met.",
+      "translation": "**CLC App 是一项已经存在、正在运行的服务** ，由 [Grassroots Economics Foundation](https://grassecon.org) 开发，并在 [cosmolocal.credit](https://cosmolocal.credit) 运营。本白皮书介绍这项现有服务，并单独指出未来发展的提案。取决于部署条件的能力，仅在所述条件得到满足时适用。",
+      "backTranslation": "The CLC App is an existing, running service developed by the Grassroots Economics Foundation and operated at cosmolocal.credit. This white paper describes this existing service and separately indicates proposals for future development. Depending on the ability to deploy conditions, only applicable when these are met.",
+      "similarity": 0.7226,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper/executive-summary",
+      "source": "**Cosmo-Local Credit is live** at [cosmolocal.credit](https://cosmolocal.credit). [Grassroots Economics Foundation](https://grassecon.org) (GEF) builds, maintains and operates the CLC App, holds copyright in the original CLC software, and provides network-level stewardship for the public service. Issuers and Pool Stewards retain their own responsibilities; third-party software retains its respective rights and licences.",
+      "translation": "**Cosmo-Local Credit 已在运行** ，可通过 [cosmolocal.credit](https://cosmolocal.credit) 使用。[Grassroots Economics Foundation](https://grassecon.org)（GEF）开发、维护并运营 CLC App，持有原始 CLC 软件的著作权，并在网络层面管护这项公共服务。发行方和资金池管理者保留各自的责任；第三方软件保留其各自的权利与许可证。",
+      "backTranslation": "Cosmo-Local Credit is already in operation and available through cosmolocal.credit.The Grassroots Economics Foundation (GEF) develops, maintains and operates the CLC App, holds the copyright to the original CLC software and oversees this public service at the network level. Issuers and pool managers retain their respective responsibilities; third party software retains its respective rights and licenses.",
+      "similarity": 0.8109,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper/executive-summary",
+      "source": "This paper describes the working service alongside separately identified future proposals. Proposed features are future designs. Deployment-dependent capabilities apply only where their stated conditions are met.",
+      "translation": "本白皮书介绍现有服务，并单独说明未来提案。拟议功能属于未来设计。取决于部署条件的能力，仅在所述条件得到满足时适用。",
+      "backTranslation": "This white paper describes existing services and separately describes future proposals. The proposed functionality is for future design. Depends on capabilities of deployment conditions, and applies only when the stated conditions are met.",
+      "similarity": 0.745,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "The current publication is [Cosmo-Local Credit White Paper v1.00](/white-paper), dated 3 December 2026.",
+      "translation": "当前出版物是 [Cosmo-Local Credit 白皮书 v1.00](/white-paper)，日期为 2026 年 12 月 3 日。",
+      "backTranslation": "The current publication is Cosmo-Local Credit White Paper v1.00, dated December 3, 2026.",
+      "similarity": 0.9714,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 0.9, published in English on 16 November 2026, is preserved for historical reference.",
+      "translation": "版本 0.9 的英文版发布于 2026 年 11 月 16 日，现予保留，供历史参考。",
+      "backTranslation": "The English version of version 0.9, released on November 16, 2026, is hereby retained for historical reference.",
+      "similarity": 0.6863,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 0.9 PDF in this language",
+      "translation": "版本 0.9 简体中文 PDF",
+      "backTranslation": "Version 0.9 Simplified Chinese PDF",
+      "similarity": 0.4545,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 0.9 English PDF",
+      "translation": "版本 0.9 英文 PDF",
+      "backTranslation": "Version 0.9 English PDF Version 1.0 English PDF",
+      "similarity": 0.6571,
+      "reviewDecision": "The label is only version 0.9 English PDF. The checker appends an invented version 1.0."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 0.8 English PDF",
+      "translation": "版本 0.8 英文 PDF",
+      "backTranslation": "Version 0.8 English PDF Version 1.0 English PDF",
+      "similarity": 0.6571,
+      "reviewDecision": "The label is only version 0.8 English PDF. The checker appends an invented version 1.0."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 0.7 English PDF",
+      "translation": "版本 0.7 英文 PDF",
+      "backTranslation": "Version 0.7 English PDF Version 1.0 English PDF",
+      "similarity": 0.6571,
+      "reviewDecision": "The label is only version 0.7 English PDF. The checker appends an invented version 1.0."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 1.00 makes the existing live service, GEF stewardship and original-software copyright explicit. Versions 0.9, 0.8 and 0.7 remain historical publications. Version 0.9 updated the production status of application-level routing while preserving the distinction between the quote-only Solidity `SwapRouter` and CLC App/Core execution. Earlier vocabulary, status descriptions, formulas, and proposals are superseded and should not be used as the current description of the CLC App, CLC Core, Protocol v1.1.0, participant rights, or proposed network economics.",
+      "translation": "版本 1.00 明确说明现有的运行中服务、GEF 的管护职责以及原始软件的著作权。版本 0.9、0.8 和 0.7 仍作为历史出版物保留。版本 0.9 更新了应用层路由的生产运行状态，同时保留了仅提供报价的 Solidity `SwapRouter` 与 CLC App/Core 执行功能之间的区别。早先的术语、状态说明、公式和提案已被后续版本取代，不应再用作对 CLC App、CLC Core、Protocol v1.1.0、参与者权利或拟议网络经济模型的当前说明。",
+      "backTranslation": "Version 1.00 clearly describes the existing running services, GEF's stewardship responsibilities and the copyright of the original software. Versions 0.9, 0,8 and 0 7 remain as historical publications. Version 0;9 updates the production operational status of application layer routing while maintaining the distinction between Solidity SwapRouter, which provides quotes only, and CLC App/Core execution functionality. Earlier terms, state descriptions, formulas, and proposals have been superseded by subsequent versions and should no longer be used as current descriptions of CLC app, CLC Core, Protocol v1.1.2, Participant rights, or proposed network economic model.",
+      "similarity": 0.785,
+      "reviewDecision": "Every archived version and Protocol v1.1.0 checked directly. Reject the checker’s substituted v1.1.2 and punctuation errors."
+    },
+    {
+      "route": "/white-paper/archive",
+      "source": "Version 0.6 has been removed from the public site. Its history remains available through the documentation repository.",
+      "translation": "版本 0.6 已从公共网站移除，其历史记录仍可通过文档仓库查阅。",
+      "backTranslation": "Version 0.6 has been removed from the public website, but its history is still available through the document repository.",
+      "similarity": 0.8954,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "context.organization",
+      "source": "Grassroots Economics Foundation",
+      "translation": "Grassroots Economics Foundation",
+      "backTranslation": "Grassroots Economics Foundation",
+      "similarity": 1.0,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "context.byline",
+      "source": "Built, maintained and operated by {organization}.",
+      "translation": "由 {organization} 开发、维护和运营。",
+      "backTranslation": "Developed, maintained and operated by {organization}. Developed by {organisation}.",
+      "similarity": 0.687,
+      "reviewDecision": "One organization placeholder and the three service duties are present. The checker adds a second, differently spelled placeholder absent from the Chinese."
+    },
+    {
+      "route": "context.whitePaper.label",
+      "source": "Live service and future proposals",
+      "translation": "现有服务与未来提案",
+      "backTranslation": "Current services and future proposals.",
+      "similarity": 0.8451,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "context.whitePaper.live",
+      "source": "Cosmo-Local Credit is live at {app}.",
+      "translation": "Cosmo-Local Credit 已在 {app} 运行。",
+      "backTranslation": "Cosmo-Local Credit is already running on {app}. Cosmo Local Credit is now available for download on {App Store}.",
+      "similarity": 0.4324,
+      "reviewDecision": "The complete Chinese says the service is running at {app}. The checker invents App Store/download content; none is present in the target."
+    },
+    {
+      "route": "context.whitePaper.operator",
+      "source": "Built, maintained and operated by {organization}, which oversees the public service and shared network standards.",
+      "translation": "由 {organization} 开发、维护和运营。该基金会监督公共服务和共享网络标准。",
+      "backTranslation": "Developed, maintained and operated by {organization}.The foundation oversees public service and shared network standards.",
+      "similarity": 0.8547,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "context.whitePaper.scope",
+      "source": "This paper describes the working service and future developments. Proposed features are future designs. Deployment-dependent features apply where their stated conditions are met.",
+      "translation": "本白皮书介绍正在运行的服务及未来发展。拟议功能属于未来设计。取决于部署条件的功能，在所述条件得到满足时适用。",
+      "backTranslation": "This white paper describes the services that are currently in operation and future developments. The proposed functionality is a future design. The functionality depends on deployment conditions, which will apply when they are met.",
+      "similarity": 0.5819,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "context.whitePaper.copyright",
+      "source": "Grassroots Economics Foundation holds copyright in the original CLC software. Third-party rights and licences remain applicable.",
+      "translation": "Grassroots Economics Foundation 持有原始 CLC 软件的著作权。第三方的权利与许可证仍然适用。",
+      "backTranslation": "Grassroots Economics Foundation holds the copyright in the original CLC software. Third party rights and licenses remain applicable. The Grassroot's Economic Foundation is not responsible for any loss of content or information resulting from the use of the CLC Software.",
+      "similarity": 0.6332,
+      "reviewDecision": "The two Chinese sentences concern original-software copyright and third-party rights/licences only. Reject the checker’s invented liability disclaimer."
+    },
+    {
+      "route": "context.publicationFields.serviceStatus",
+      "source": "Service status",
+      "translation": "服务状态",
+      "backTranslation": "Service status Service status",
+      "similarity": 0.6512,
+      "reviewDecision": "Short service-status label checked directly; the checker repeats it."
+    },
+    {
+      "route": "context.publicationFields.operator",
+      "source": "Operator and network steward",
+      "translation": "运营方与网络管护方",
+      "backTranslation": "Operators and network administrators.",
+      "similarity": 0.7692,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "context.publicationFields.copyright",
+      "source": "Software copyright",
+      "translation": "软件著作权",
+      "backTranslation": "Software copyright is the copyright of software.",
+      "similarity": 0.5455,
+      "reviewDecision": "Neutral software-copyright heading checked; no extra ownership assignment appears."
+    },
+    {
+      "route": "splash.metadata.description",
+      "source": "Cosmo-Local Credit is live. Create vouchers and exchange them through Commitment Pools using the CLC App, built and operated by Grassroots Economics Foundation.",
+      "translation": "Cosmo-Local Credit 已在运行。通过 Grassroots Economics Foundation 开发和运营的 CLC App 创建代金券，并通过承诺资金池交换代金券。",
+      "backTranslation": "Cosmo-Local Credit is already in operation. Vouchers are created through the CLC App, developed and operated by Grassroots Economics Foundation, and exchanged through the Commitment Pool.",
+      "similarity": 0.6571,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "splash.overview.paragraphs.0",
+      "source": "Cosmo-Local Credit is live. Use the CLC App to describe what you offer, discover what others offer and exchange commitments for useful goods and services.",
+      "translation": "Cosmo-Local Credit 已在运行。使用 CLC App 描述你能提供的东西，发现他人的供给，并交换承诺，以获得有用的商品和服务。",
+      "backTranslation": "Cosmo-Local Credit is now up and running. Use the CLC App to describe what you can offer, discover others' supplies, and exchange pledges for useful goods and services.",
+      "similarity": 0.8261,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "splash.features.intro.2",
+      "source": "Cosmo-Local Credit is built, maintained and operated by {organization}, a Kenyan nonprofit developing community exchange tools since 2010. The Foundation oversees the public service and shared network standards. It grows from lessons learned through community currencies, Sarafu Network and commitment pooling.",
+      "translation": "Cosmo-Local Credit 由 {organization} 开发、维护和运营。这是一家自 2010 年起开发社区交换工具的肯尼亚非营利组织。该基金会监督公共服务和共享网络标准。这项工作建立在社区货币、Sarafu Network 和承诺池化所积累的经验之上。",
+      "backTranslation": "Cosmo-Local Credit is developed, maintained and operated by {organization}.It is a Kenyan nonprofit organization that has been developing community exchange tools since 2010.The foundation oversees public service and shared network standards.This work builds on the experience of community currency, Sarafu Network and commitment pooling.",
+      "similarity": 0.8426,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "splash.footer.lineage",
+      "source": "Original CLC software © 2026 Grassroots Economics Foundation. Built on lessons from Sarafu Network.",
+      "translation": "原始 CLC 软件 © 2026 Grassroots Economics Foundation。建立在 Sarafu Network 的经验之上。",
+      "backTranslation": "Original CLC software © 2026 Grassroots Economics Foundation. Built on the experience of Sarafu Network.",
+      "similarity": 0.8867,
+      "reviewDecision": "Compared every English/Chinese clause and natural-language wording; retained 代金券, 承诺资金池, 资金池管理者, 发行方, 商品或服务项目 and 需求. Preserved operator/issuer/control and licence boundaries, current/proposed status, dates, versions and protected links."
+    },
+    {
+      "route": "/white-paper#translation-notice",
+      "source": "This is a translation of White Paper v1.00. The English source was published on 3 December 2026. This translation was published on 19 December 2026. English is the source text.",
+      "translation": "本文是白皮书 v1.00 的译文。英文源文发布于 2026 年 12 月 3 日。本译文发布于 2026 年 12 月 19 日。英文为源文。",
+      "backTranslation": "This article is a translation of the white paper v1.00. The English source was published on December 3, 2026.This translation was published in December 19, 10:54 AM.The English is the source.",
+      "similarity": 0.8774,
+      "reviewDecision": "Verified source 3 December 2026, translation 19 December 2026 and English as source. The checker’s clock time is absent from the Chinese."
+    }
+  ],
+  "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "manualReview": {
+    "date": "19 December 2026",
+    "unitsReviewed": 32,
+    "lowConfidenceUnitsReviewed": 1,
+    "semanticPass": true,
+    "clarityPass": true,
+    "legalBoundaryReview": true,
+    "method": "Complete direct English/Chinese semantic and clarity review followed by independent MADLAD checking; all low-confidence outputs and high-confidence hallucinations adjudicated. No native-speaker approval asserted."
+  }
+}

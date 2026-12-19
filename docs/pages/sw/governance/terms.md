@@ -1,6 +1,6 @@
 # Masharti ya Huduma ya Cosmo-Local Credit
 
-> **Tafsiri ya kwanza kwa ajili ya ukaguzi.** Tafsiri hii imetolewa ili kurahisisha usomaji. Masharti ya Kiingereza ndiyo maandishi asili na yanatawala, isipokuwa sheria inayotumika ihitaji vinginevyo. <a data-english-source="true" href="/governance/terms" hrefLang="en">Soma Masharti ya Kiingereza</a>.
+> **Tafsiri ya urahisi.** Tafsiri hii imetolewa ili kurahisisha usomaji. Masharti ya Kiingereza ndiyo maandishi asili na yanatawala, isipokuwa sheria inayotumika ihitaji vinginevyo. [Soma Masharti ya Kiingereza](/governance/terms).
 
 **Toleo 1.1**
 
@@ -8,7 +8,7 @@
 
 **Tarehe ya kuanza kutumika: 1 Oktoba 2026**
 
-Masharti haya ya Huduma (**Masharti **) ni makubaliano ya kisheria kati yako na Grassroots Economics Foundation (** GEF **, ** sisi **, ** kwetu ** au ** yetu **) kuhusu ufikiaji na matumizi yako ya programu ya wavuti inayoendelea ya Cosmo-Local Credit inayopatikana kwenye `cosmolocal.credit`, pamoja na huduma zinazohusiana zinazoendeshwa na GEF (kwa pamoja, ** Programu**).
+Masharti haya ya Huduma (**Masharti**) ni makubaliano yanayofunga kisheria kati yako na Grassroots Economics Foundation (**GEF**, **sisi**, **kwetu** au **yetu**) kuhusu ufikiaji na matumizi yako ya programu ya wavuti ya aina ya progressive ya Cosmo-Local Credit inayopatikana kwenye `cosmolocal.credit`, pamoja na huduma zinazohusiana zinazoendeshwa na GEF (kwa pamoja, **Programu**).
 
 Masharti haya yanatumika kwa kila mtu au shirika linalounda au kutumia Akaunti, kumiliki au kutumia Token au Vocha kupitia Programu, kuunda au kuendesha Kikundi, kuchangia mali kwa Kikundi au kufanya Swap. Yasome kwa makini kabla ya kuyakubali au kutumia Programu.
 
@@ -45,7 +45,7 @@ Katika Masharti haya:
 - **Masharti ya Muamala** inamaanisha vigezo na kanuni mahususi zinazowasilishwa au kupatikana kwa ajili ya muamala, kama vile mali, kiasi, Kikundi, njia, mbinu ya kiwango cha ubadilishaji, ada, mipaka, muda wa mwisho, masharti ya mtoa huduma au masharti ya ukombozi.
 - **Uwasilishaji kwa Ukombozi** inamaanisha Mmiliki kurudisha au kuwasilisha vitengo vya Vocha kwa Mtoaji kupitia mchakato uliotajwa wa ukombozi. Uwasilishaji pekee hauthibitishi Utekelezaji au Ukomo.
 - **Ada ya Huduma** inamaanisha ada iliyoelezwa kando kwa uelekezaji, kiolesura, mtoa huduma, malipo, ufuatiliaji au huduma nyingine iliyotambuliwa.
-- **Mtumiaji ** au ** wewe** inamaanisha mtu anayekubali Masharti haya na shirika lolote ambalo mtu huyo analiwakilisha kihalali.
+- **Mtumiaji** au **wewe** maana yake ni mtu anayekubali Masharti haya na shirika lolote ambalo mtu huyo analiwakilisha kihalali.
 - **Vocha** inamaanisha Token au rekodi ambayo Mtoaji anaiwakilisha kama ahadi, dai lililolipiwa mapema au haki ya kupokea bidhaa, huduma, manufaa, utendaji au thamani nyingine iliyotajwa chini ya masharti ya ukombozi yaliyochapishwa.
 - **Mkoba** inamaanisha akaunti ya blockchain, anwani, vitambulisho vya kusaini, passkey, ufunguo wa Mkoba wa karatasi, smart account au utaratibu mwingine unaohusiana unaotumiwa kuidhinisha miamala.
 

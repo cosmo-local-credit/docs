@@ -8,7 +8,7 @@ operated by [Grassroots Economics Foundation](https://grassecon.org), which
 provides stewardship of the public service and holds copyright in the original
 CLC software. Issuers and Pool Stewards retain their own responsibilities.
 
-The current publication rollout is **White Paper v1.00**. `PLAN.md` records
+The current publication is **White Paper v1.00** in all 17 languages. `PLAN.md` records
 each language's reviewed web/PDF checkpoint; earlier editions remain archived.
 
 The definitive software reference is [CLC Developer Docs](https://software.cosmolocal.credit/),
@@ -18,10 +18,11 @@ operation instead of duplicating those instructions here.
 
 ## Prerequisites
 
-- Node.js (use [nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating): `nvm install node && nvm use node`)
+- Node.js 22.23.4 and npm 10.9.9, matching the verified production build.
 - To generate every White Paper PDF on Debian or Ubuntu: `latexmk`,
   `texlive-latex-base`, `texlive-latex-recommended`, `texlive-luatex`,
-  and `fonts-noto-core`.
+  `fonts-noto-core`, `fonts-noto-cjk`, and `qpdf`.
+  PDF inspection also uses `pdftotext`, `pdffonts`, `pdfinfo`, and `mutool`.
 
 ## Installation
 

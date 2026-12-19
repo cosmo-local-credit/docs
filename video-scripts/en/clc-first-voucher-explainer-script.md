@@ -22,7 +22,7 @@ date: 26 October 2026
 
 Dr. Amina offers medical consultations and wants fresh local food. Kofi offers food baskets and needs a consultation. In this step-by-step Cosmo-Local Credit explainer, both people create Vouchers and Offerings, Amina publishes a Want, and Kofi discovers an exchange that can help them both.
 
-The walkthrough shows the App's **Create voucher**, **Add offering**, **Create Want**, **Approve voucher**, **Deposit**, **Swap**, and **Redeem** flows. It also explains that a Pool credit limit controls how much of a Voucher the Pool may hold—it is not a personal loan.
+The walkthrough shows the App's **Create voucher**, **Add offering**, **Create Want**, **Approve voucher**, **Deposit**, **Swap**, and **Redeem** flows. It also explains how a Pool credit limit controls incoming swaps rather than personal borrowing.
 
 Explore Cosmo-Local Credit at `https://cosmolocal.credit`.
 
@@ -41,7 +41,7 @@ Both people first create a Voucher and an Offering. Amina then prepares the Heal
 - An **Offering** is a listing that explains what the Voucher can be used for and its price.
 - A **Want** is a public request for something a person needs.
 - A **Commitment Pool** connects selected Vouchers under clear exchange rules.
-- A Pool's **Credit limit** is the maximum value of a Voucher the Pool may hold at one time. **Available credit** is the unused part of that limit. Neither is a personal loan.
+- A Pool's **Credit limit** sets its incoming swap capacity for a Voucher. **Available credit** is the remaining capacity after accounting for what the Pool already holds. Neither is a personal loan.
 
 After each definition, prefer the shorter terms Voucher, listing, request, Pool, limit, and available capacity.
 
@@ -183,7 +183,7 @@ These figures make the story easy to follow. They are not default settings, reco
 
 **Time:** 3:22–3:53
 
-**Visuals:** In Kofi's **Wallet**, open Health Care Voucher and select its public **Call** action to arrange an appointment outside the App. Use a simple caption instead of showing private health information. After a brief visit shot, open Health Care Voucher and select **Redeem**. Show Amina prefilled as **Recipient**, enter `120 MED`, select **Send**, review **Confirm send**, select **Confirm and send**, and show the **Sent** receipt.
+**Visuals:** In Kofi's **Wallet**, open Health Care Voucher and select its **Call** contact action to arrange an appointment outside the App. Use a simple caption instead of showing private health information. After a brief visit shot, open Health Care Voucher and select **Redeem**. Show Amina prefilled as **Recipient**, enter `120 MED`, select **Send**, review **Confirm send**, select **Confirm and send**, and show the **Sent** receipt.
 
 **Voiceover:**
 
@@ -313,7 +313,7 @@ These figures make the story easy to follow. They are not default settings, reco
 - Kofi opens the Pool's separate **Credit** tab to see the available credit for his Food Basket Voucher.
 - Amina must be the actual Pool contract owner to see **Approve voucher**. She may also be described publicly as its Pool Steward.
 - The Pool must approve Health Care Voucher and hold enough `MED` before Kofi's swap. Approval alone adds no inventory.
-- The `USD 200` **Credit limit** caps how much Food Basket Voucher value the Pool may hold at one time. With no `FOOD` yet held, the **Credit** tab may show `200.00 of 200.00 USD available credit`. This is Pool exchange capacity, not cash, a personal loan, a grant, a debt, or guaranteed purchasing power.
+- The `USD 200` **Credit limit** limits incoming FOOD swaps using the amount already in the Pool. With no `FOOD` yet held, the **Credit** tab may show `200.00 of 200.00 USD available credit`. This is Pool exchange capacity, not cash, a personal loan, a grant, a debt, or guaranteed purchasing power.
 - The Offering price states what a good or service costs. The Pool exchange rate measures Vouchers for a swap. Neither makes a Voucher cash, legal tender, a bank deposit, or a CLC-guaranteed claim.
 - Show the live quote and fees. Even with both rates set to `1`, fees may require Kofi to send more than `120 FOOD` to receive `120 MED`, and Amina to send more than `60 MED` to receive `60 FOOD`.
 - Kofi's swap moves `FOOD` into the Pool and `MED` out. Amina's later swap moves returned `MED` into the Pool and `FOOD` out.
@@ -325,3 +325,10 @@ These figures make the story easy to follow. They are not default settings, reco
 - The Map can display Wants when that resource type is selected. **Market** → **Wants** → **Search Wants** is the clearest path for this walkthrough.
 - A Voucher's location creates the Market-map resource. The Offering is published separately and becomes visible when someone opens the Voucher; do not imply that creating an Offering creates a separate map pin.
 - Recheck all visible labels, permissions, Pool limits, inventory, and fees against the filming build immediately before recording.
+
+## Current credit limits and contributions — 19 December 2026
+
+- A **Credit limit** is an incoming swap threshold for one Voucher in one Pool. The swap checks the Pool's current holding plus the proposed input. If a direct send takes the holding to or above the limit, no more of that Voucher can be swapped in until there is capacity again. An otherwise eligible swap that takes that Voucher out can still proceed.
+- In the current CLC App, **Deposit** opens **Send** with the Pool as recipient. Show the ordinary Send confirmation and receipt. This transfer can take the balance above the credit limit; do not present the limit as an absolute holding cap or as a deposit limit.
+- Sending Vouchers into a Pool creates no automatic shares, repayment, withdrawal or governance rights. Pool-owner withdrawals and multisig approvals remain separate actions.
+- Focused factual baseline: CLC App `master` `a0d24a870cd16dd1f2601453fe503baa1e98d57d`, CLC Core `master` `3544fcbcc44211633e24d60510994beca9afbdac`, and Protocol v1.1.0 `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`. See [the current Pool software reference](https://software.cosmolocal.credit/contracts/pools) and [the participant Concepts guide](https://docs.cosmolocal.credit/introduction/concepts).

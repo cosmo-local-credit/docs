@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { relative, resolve } from 'node:path'
 import { headingData } from './heading_data.mjs'
+import { reviewedTermsSuccessor } from './terms_reviews.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 export const productionAlignment = JSON.parse(readFileSync(resolve(root, 'docs/i18n/production-alignment.json'), 'utf8'))
@@ -155,13 +156,50 @@ export function supersedesProductionSource(route, expectedHash) {
     digest(read(`docs/pages/${entry.source}`)) === entry.sha256
 }
 
+// The production audit remains an immutable record of its own scope. A later,
+// explicitly reviewed publication may supersede only its own paper, TeX and
+// splash artifacts, with the exact predecessor hash retained in its report.
+// This never exempts Terms, policies, archived editions or production guides.
+export function reviewedPublicationSuccessor(name, predecessor, actual) {
+  const publication = JSON.parse(read('docs/i18n/white-paper-release.json'))
+  for (const [locale, state] of Object.entries(publication.locales)) {
+    if (locale === 'en' || state.status !== 'current' || !state.reviewReport) continue
+    const report = JSON.parse(read(`docs/i18n/${state.reviewReport}`))
+    if (report.previousArtifacts?.[name] !== predecessor || report.status !== 'review-complete' ||
+        report.version !== state.version || report.manualReview?.unitsReviewed !== report.units?.length ||
+        !report.units?.length || report.units.some(unit => !unit.backTranslation || !unit.reviewDecision?.trim())) continue
+    if (name === `docs/i18n/messages/${locale}.json`) return actual === report.splashSha256
+    if (name === `white-paper/clc_white_paper_${locale}.tex`) return actual === report.texSha256
+    for (const [route, source] of Object.entries(publication.source.allPaperSources)) {
+      if (name === `docs/pages/${locale}/${source.source}`) {
+        return report.pages?.[route]?.sha256 === actual &&
+          report.pages[route].sourceSha256 === source.sha256
+      }
+    }
+  }
+  return false
+}
+
+export function reviewedTrainingSuccessor(name, predecessor, actual) {
+  if (!/^video-scripts\/(?:README\.md|en\/clc-[a-z-]+\.(?:md|docx))$/.test(name)) return false
+  const path = 'video-scripts/review.2026-12-19.json'
+  if (!existsSync(resolve(root, path))) return false
+  const report = JSON.parse(read(path)), entry = report.files?.[name]
+  if (report.status !== 'review-complete' || entry?.previousSha256 !== predecessor || entry.sha256 !== actual || !entry.reviewDecision) return false
+  if (!name.endsWith('.docx')) return true
+  const source = name.replace(/\.docx$/, '.md'), reviewed = report.files[source]
+  return entry.markdown === source && entry.sourceSha256 === digest(read(source)) &&
+    entry.plainTextSha256 === reviewed?.plainTextSha256 && Boolean(entry.plainTextSha256)
+}
+
 export function validateProductionAlignment(registry = productionAlignment) {
   const errors = []
   const check = (condition, message) => { if (!condition) errors.push(message) }
   check(registry.status === 'english-review-ready', 'Production revision is not ready for English review')
   check(registry.locales.en?.status === 'review-ready', 'English production review is incomplete')
   for (const [name, hash] of Object.entries(registry.frozenFiles)) {
-    check(digest(readFileSync(resolve(root, name))) === hash, `${name}: frozen publication, legal text, script, or splash changed`)
+    const actual = digest(readFileSync(resolve(root, name)))
+    check(actual === hash || reviewedPublicationSuccessor(name, hash, actual) || reviewedTrainingSuccessor(name, hash, actual) || reviewedTermsSuccessor(name, hash, actual), `${name}: frozen publication, legal text, script, or splash changed without a reviewed successor`)
   }
   for (const [route, entry] of Object.entries(registry.source.routes)) {
     check(digest(read(`docs/pages/${entry.source}`)) === entry.sha256, `${route}: English production source changed after review`)

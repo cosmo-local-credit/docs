@@ -1,0 +1,89 @@
+{
+  "reviewDate": "19 December 2026",
+  "status": "complete-locally",
+  "docsBaseCommit": "972bc8b4cf03827ee99160d9ecd1d009bcfe6ae7",
+  "scope": "Repository-owned PLAN.md work. New commit, push, deployment and App/runtime implementation remain owner-managed external handoffs.",
+  "build": {
+    "status": "passed",
+    "node": "22.23.4",
+    "npm": "10.9.9",
+    "splashRoutes": 17,
+    "documentationRoutes": 680,
+    "totalRoutes": 697,
+    "legacyHeadingAliases": 254,
+    "emittedFilesChecked": 1539,
+    "largestAssetMiB": 6.2,
+    "cloudflareLimitMiB": 25,
+    "searchFingerprint": "483cbd51ec88",
+    "maximumResidentKiB": 4414808
+  },
+  "gates": {
+    "typecheck": "passed in normal build",
+    "i18n": "passed in normal build",
+    "headingParity": "passed in normal build",
+    "themeContrast": "passed in normal build",
+    "softwareReferences": "passed in normal build",
+    "publicationNotices": "17 catalogs / 80 reviewed units; emitted chapters and llms passed",
+    "productionProtection": "638 originals or explicitly reviewed successors",
+    "focusedPolicyLocales": 16,
+    "currentPdfArtifacts": 17,
+    "exactMarkdownDocxPairs": 5,
+    "gitDiffCheck": "passed",
+    "newTextWhitespaceCheck": "passed"
+  },
+  "browser": {
+    "report": "candidate-browser-review.2026-12-19.json",
+    "routes": 51,
+    "isolatedSearches": 17,
+    "keyboardEnglishSourceVisits": 16,
+    "narrowMobileChecks": 54,
+    "softwareDestinations": 19,
+    "errors": 0,
+    "mobileLocales": [
+      "ar",
+      "dz",
+      "hi",
+      "zh-Hant",
+      "de",
+      "uk",
+      "fr",
+      "fil",
+      "nl-BE"
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "narrowWidth": 320,
+    "selectorTriggerEscapeRegression": "passed"
+  },
+  "artifactReport": "publication-artifacts-review.2026-12-19.json",
+  "trainingReport": "../../video-scripts/review.2026-12-19.json",
+  "preservedEnglishLegalSources": {
+    "docs/pages/governance/terms.md": "620ac4e8ee95ed5d8ddfaf2dbd615ed0e3211e723044bbfe602340bce9d4c2c4",
+    "docs/pages/governance/privacy.md": "40ac75e4873025e248614696449d8529376339c3de76e5f75a6426e6e81d56e2",
+    "docs/pages/governance/data-protection.md": "3e31a2af80b23e44910fcd703bdfcba1098c4020e5e3518163a19759306d0b61",
+    "docs/pages/governance/child-safeguarding.md": "13855e3b1566af3b5c2cde361e1a324c3ab2dd8d76bcd6314c3a36df579b86b6",
+    "docs/pages/governance/policies.md": "bc7166238635901abb3fb8fec32a919968db53752b17b3113eea9b270a73c75c"
+  },
+  "englishPublicationPreserved": true,
+  "archivedPublicationsPreserved": "Verified by normal publication/frozen-artifact guards",
+  "visualInspection": [
+    "Arabic light mobile clarification",
+    "Dzongkha dark mobile Privacy table",
+    "Hindi light mobile clarification",
+    "Traditional Chinese dark mobile Privacy table",
+    "Traditional Chinese, Filipino and Flemish PDF cover layouts"
+  ],
+  "appRegistryAndLinkHandoff": "app-link-handoff.2026-12-19.json",
+  "runtimeRepositoriesModified": false,
+  "remainingRepositoryItems": [],
+  "externalHandoffs": [
+    "Owner commit, push and deploy, then verify production",
+    "Implement selected-App-locale About/Terms/Privacy URLs with App-side checks",
+    "Maintain operator inventories and separately authorized recommendations in PRODUCTION_FOLLOWUPS.md"
+  ],
+  "sourceReviewMarkers": {
+    "productionEnglish": "The original initial-audit review-ready label is preserved. Approved source hashes, deployed revision evidence and final release gates verify the current English source."
+  }
+}

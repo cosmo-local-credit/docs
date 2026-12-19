@@ -24,7 +24,7 @@ What changes when a Commitment Pool is controlled by a community instead of one 
 
 In this Cosmo-Local Credit Unboxing, the dentist transfers control of **Health Market** to a multisig wallet shared by the farmer, mechanic, and dentist. Any two of the three signers must approve contract-level Pool changes, including approving a Voucher or changing its credit limit.
 
-Each participant can still deposit Vouchers into the Pool from their own Wallet. Depositing does not require two signatures. The Pool's credit limits apply to the Vouchers it can hold—not to personal borrowing.
+Each participant can still deposit Vouchers into the Pool from their own Wallet. Depositing does not require two signatures. The Pool's credit limits apply to incoming swaps—not to personal borrowing.
 
 Shared technical control gives the three signers a clear way to approve important Pool changes together. Each Voucher issuer remains responsible for the goods or services promised in that Voucher's terms.
 
@@ -44,7 +44,7 @@ Before filming, prepare a supported multisig wallet with all three demonstration
 
 - A **multisig wallet** shares technical control among several signers.
 - **2 of 3 approvals required** means any two of the three signers must approve a queued contract transaction before it can execute.
-- A Pool **credit limit** is the maximum value of one Voucher that the Pool can hold. It is not credit given to a person and is not a personal loan.
+- A Pool **credit limit** limits incoming swaps using the amount of that Voucher already in the Pool. It is not credit given to a person and is not a personal loan.
 - A **deposit** sends Vouchers from one participant's Wallet into the Pool. It is the participant's transaction, so it does not require Pool-owner quorum.
 
 ## Script
@@ -99,7 +99,7 @@ Before filming, prepare a supported multisig wallet with all three demonstration
 >
 > The proposal waits in Multisig transactions. The mechanic reviews it and provides the second approval. With two of three approvals, the transaction can execute and the Voucher becomes approved in Health Market.
 >
-> The credit limit controls how much of that Voucher the Pool may hold. It is not a loan or a personal spending limit.
+> The credit limit controls how much of that Voucher can enter through swaps. It is not a loan or a personal spending limit.
 
 **On-screen callouts:** `Approve voucher` · `Credit limit` · `Multisig transactions` · `2 of 3 approvals`
 
@@ -123,9 +123,9 @@ Before filming, prepare a supported multisig wallet with all three demonstration
 
 **Voiceover:**
 
-> The three people can each add their own Vouchers to Health Market. A deposit sends Vouchers from that person's Wallet into the Pool. It does not change the Pool contract, so it does not require two multisig approvals.
+> The three people can each add their own Vouchers to Health Market. The Deposit button opens Send with the Pool as the recipient. Each person signs their own transfer. This does not change the Pool's owner-controlled settings, so it does not require two multisig approvals.
 >
-> The Pool's approved-Voucher rules and credit limits still apply to every deposit and swap.
+> Credit limits apply when swapping Vouchers in. A direct send can take the balance above the limit. Then no more of that Voucher can be swapped in until the balance falls below the limit.
 
 **On-screen callouts:** `Deposit` · `Individual transaction` · `Pool rules still apply`
 
@@ -169,13 +169,13 @@ Before filming, prepare a supported multisig wallet with all three demonstration
 >
 > The proposal waits in Multisig transactions. The mechanic reviews it and provides the second approval. With two of three approvals, the transaction can execute and the Voucher becomes approved in Health Market.
 >
-> The credit limit controls how much of that Voucher the Pool may hold. It is not a loan or a personal spending limit.
+> The credit limit controls how much of that Voucher can enter through swaps. It is not a loan or a personal spending limit.
 >
 > The same shared approval applies when the signers change an approved Voucher's contract settings. Any signer may make the proposal, but the two-of-three threshold must be met before the change executes.
 >
-> The three people can each add their own Vouchers to Health Market. A deposit sends Vouchers from that person's Wallet into the Pool. It does not change the Pool contract, so it does not require two multisig approvals.
+> The three people can each add their own Vouchers to Health Market. The Deposit button opens Send with the Pool as the recipient. Each person signs their own transfer. This does not change the Pool's owner-controlled settings, so it does not require two multisig approvals.
 >
-> The Pool's approved-Voucher rules and credit limits still apply to every deposit and swap.
+> Credit limits apply when swapping Vouchers in. A direct send can take the balance above the limit. Then no more of that Voucher can be swapped in until the balance falls below the limit.
 >
 > Health Market can continue connecting food, dental care, and vehicle repair. Important Pool-contract decisions require two signers, while each person remains free to deposit and exchange their own Vouchers.
 >
@@ -189,8 +189,15 @@ Before filming, prepare a supported multisig wallet with all three demonstration
 - Use the App's visible labels: **Transfer ownership**, **Signers and approvals**, **Approvals required**, **Multisig transactions**, **Approve voucher**, **Manage voucher**, **Credit limit**, and **Deposit**.
 - The transfer changes the owner address of the Pool and its connected owner-controlled contracts. Do not describe it as transferring the legal ownership of participants' businesses, Vouchers, or obligations.
 - A two-of-three threshold governs queued Safe transactions. It does not mean that every catalog edit, message, deposit, or swap needs two approvals.
-- Deposits use the participant's own Wallet authority. The Pool must already approve the Voucher, and its remaining capacity must allow the deposit.
+- The current App's Deposit button opens an ordinary Send to the Pool. It uses the participant's Wallet authority and does not enforce the Pool's swap admission or credit-limit checks. Approval and remaining capacity matter for incoming Pool swaps, not for this direct transfer.
 - A credit limit is attached to an approved Voucher in one Pool. Never show or describe it as USD 200 lent to a person.
 - Multisig signers may have separately authorized backend catalog-management powers. State those powers separately from contract ownership and quorum.
 - Each Voucher issuer remains responsible for the real-world goods or services described in that Voucher's terms.
 - Show live transaction details and fees from the filming build. Never expose private keys, passkeys, card secrets, recovery information, or real personal data.
+
+## Current credit limits and contributions — 19 December 2026
+
+- A **Credit limit** is an incoming swap threshold for one Voucher in one Pool. The swap checks the Pool's current holding plus the proposed input. If a direct send takes the holding to or above the limit, no more of that Voucher can be swapped in until there is capacity again. An otherwise eligible swap that takes that Voucher out can still proceed.
+- In the current CLC App, **Deposit** opens **Send** with the Pool as recipient. Show the ordinary Send confirmation and receipt. This transfer can take the balance above the credit limit; do not present the limit as an absolute holding cap or as a deposit limit.
+- Sending Vouchers into a Pool creates no automatic shares, repayment, withdrawal or governance rights. Pool-owner withdrawals and multisig approvals remain separate actions.
+- Focused factual baseline: CLC App `master` `a0d24a870cd16dd1f2601453fe503baa1e98d57d`, CLC Core `master` `3544fcbcc44211633e24d60510994beca9afbdac`, and Protocol v1.1.0 `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`. See [the current Pool software reference](https://software.cosmolocal.credit/contracts/pools) and [the participant Concepts guide](https://docs.cosmolocal.credit/introduction/concepts).

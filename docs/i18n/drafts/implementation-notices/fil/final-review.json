@@ -1,0 +1,53 @@
+{
+  "locale": "fil",
+  "status": "review-complete",
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "units": [
+    {
+      "key": "label",
+      "source": "Current implementation clarification",
+      "translation": "Paglilinaw sa kasalukuyang implementasyon",
+      "backTranslation": "Clarification on current implementation.",
+      "similarity": 0.5789,
+      "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+    },
+    {
+      "key": "body",
+      "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "translation": "Kinokontrol ng mga limitasyon sa kredito ang mga papasok na swap, hindi ang bawat pagtanggap ng voucher. Maaaring lumampas sa limitasyon ang balanse dahil sa direktang pagpapadala. Kapag umabot o lumampas ang balanse sa limitasyong iyon, wala nang voucher ng parehong uri ang maaaring ipasok sa pamamagitan ng swap hangga’t walang sapat na bakanteng kapasidad. Maaari pa ring magpababa ng balanse ang mga pinapayagang palabas na swap. Maaaring lumampas sa 100% ang ratio ng balanse sa limitasyon; hindi depinido ang ratio kapag zero ang limitasyon. Hiwalay na kalagayan ang kawalan ng Limiter module. Ang paglilinaw na ito na may petsa ay nasa labas ng pinanatiling publikasyon.",
+      "backTranslation": "Credit limits control incoming swaps, not each receipt of vouchers. The balance may exceed the limit due to direct dispatch. When the balance reaches or exceeds that limit, no more voucher of the same type can be entered through swap as long as there is sufficient free capacity. Allowed outgoing swaps may still lower the balance. The ratio of balance to limit may exceede 100%; the ratio is undefined when the limit is zero. A separate situation is the lack of a Limiter module. This dated clarification is outside of the current publication.",
+      "similarity": 0.6536,
+      "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. hangga’t walang means while there is no capacity, not while capacity exists; hindi depinido states mathematical undefinedness, not a missing configuration."
+    },
+    {
+      "key": "conceptsLink",
+      "source": "Read the current credit-limit explanation",
+      "translation": "Basahin ang kasalukuyang paliwanag sa mga limitasyon sa kredito",
+      "backTranslation": "Read the current explanation of credit limits.",
+      "similarity": 0.6437,
+      "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+    },
+    {
+      "key": "softwareLink",
+      "source": "Read the definitive software reference (English)",
+      "translation": "Basahin ang opisyal na sanggunian sa software (Ingles)",
+      "backTranslation": "Read the official software reference.",
+      "similarity": 0.7294,
+      "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+    },
+    {
+      "key": "date",
+      "source": "19 December 2026",
+      "translation": "19 Disyembre 2026",
+      "backTranslation": "19 December 2026",
+      "similarity": 1.0,
+      "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+    }
+  ],
+  "manualReview": {
+    "unitsReviewed": 5,
+    "lowConfidenceUnitsReviewed": 0,
+    "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+  }
+}

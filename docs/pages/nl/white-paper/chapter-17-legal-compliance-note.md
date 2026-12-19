@@ -29,7 +29,7 @@ Een Fondsbeheerder moet het volgende publiceren:
 - toegelaten activa en regels voor opschorting of verwijdering;
 - waarderingsmethoden, offertebronnen, kosten, tokensaldoplafonds, voorraad en opnamebevoegdheden van de eigenaar;
 - rechten bij bijdragen en uitstappen;
-- iedere reserve, garantie, borgstelling, verzekering en regel voor verliesverdeling; en
+- iedere reserve, garantie, garant, verzekeringspolis en regel voor verliesverdeling; en
 - procedures voor bestuur, upgrades, noodsituaties, klachten, migratie en beëindiging.
 
 Een vermelding is geen goedkeuring, waardering, verzekering of garantie door GEF.

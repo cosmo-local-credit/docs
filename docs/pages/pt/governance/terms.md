@@ -1,6 +1,6 @@
 # Termos de Serviço da Cosmo-Local Credit
 
-> **Tradução de conveniência.** Esta tradução é fornecida para facilitar a leitura. Os Termos em inglês são o texto original e prevalecem, salvo se a lei aplicável exigir o contrário. <a data-english-source="true" href="/governance/terms" hrefLang="en">Ler os Termos em inglês</a>.
+> **Primeira tradução para revisão.** Esta tradução é fornecida para facilitar a leitura. Os Termos em inglês são o texto original e prevalecem, salvo se a lei aplicável exigir o contrário. [Ler os Termos em inglês](/governance/terms).
 
 **Versão 1.1**
 

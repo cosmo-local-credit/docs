@@ -1,0 +1,124 @@
+{
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "locales": {
+    "en": {
+      "label": "Current implementation clarification",
+      "body": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "conceptsLink": "Read the current credit-limit explanation",
+      "softwareLink": "Read the definitive software reference (English)",
+      "date": "19 December 2026"
+    },
+    "fr": {
+      "label": "Précision sur le fonctionnement actuel",
+      "body": "Les limites de crédit encadrent les échanges entrants, plutôt que toute réception de bons. Les envois directs peuvent porter le solde au-dessus de la limite. Lorsque le solde atteint ou dépasse cette limite, aucun bon du même type ne peut entrer par échange tant qu’une capacité suffisante ne s’est pas libérée. Les échanges sortants autorisés peuvent encore réduire le solde. Le rapport entre le solde et la limite peut dépasser 100 % ; un rapport à une limite nulle est indéfini. L’absence de module Limiter constitue un état distinct. Cette précision datée se situe en dehors de la publication conservée.",
+      "conceptsLink": "Lire l’explication actuelle des limites de crédit",
+      "softwareLink": "Consulter la référence logicielle faisant autorité (en anglais)",
+      "date": "19 décembre 2026"
+    },
+    "es": {
+      "label": "Aclaración sobre la implementación actual",
+      "body": "Los límites de crédito controlan los intercambios de entrada, no toda recepción de vales. Los envíos directos pueden elevar el saldo por encima del límite. Si el saldo alcanza o supera ese límite, no pueden entrar más vales del mismo tipo mediante intercambio hasta que haya capacidad suficiente. Los intercambios de salida permitidos aún pueden reducir el saldo. La relación entre el saldo y el límite puede superar el 100 %; una relación con un límite de cero no está definida. La ausencia del módulo Limiter es un estado distinto. Esta aclaración fechada queda fuera de la publicación conservada.",
+      "conceptsLink": "Leer la explicación actual de los límites de crédito",
+      "softwareLink": "Consultar la referencia definitiva del software (en inglés)",
+      "date": "19 de diciembre de 2026"
+    },
+    "pt": {
+      "label": "Esclarecimento sobre a implementação atual",
+      "body": "Os limites de crédito controlam as trocas de entrada, e não todo recebimento de vales. Os envios diretos podem elevar o saldo acima do limite. Quando o saldo atinge ou ultrapassa esse limite, não podem entrar mais vales do mesmo tipo por troca até haver capacidade suficiente. As trocas de saída permitidas ainda podem reduzir o saldo. A relação entre o saldo e o limite pode ultrapassar 100%; uma relação com um limite igual a zero é indefinida. A ausência do módulo Limiter é um estado distinto. Este esclarecimento datado fica fora da publicação preservada.",
+      "conceptsLink": "Ler a explicação atual dos limites de crédito",
+      "softwareLink": "Consultar a referência definitiva do software (em inglês)",
+      "date": "19 de dezembro de 2026"
+    },
+    "it": {
+      "label": "Chiarimento sull’implementazione attuale",
+      "body": "I limiti di credito regolano gli scambi in entrata, anziché ogni ricezione di buoni. Gli invii diretti possono portare il saldo oltre il limite. Quando il saldo raggiunge o supera quel limite, non possono entrare altri buoni dello stesso tipo tramite scambio finché non si libera capacità sufficiente. Gli scambi in uscita consentiti possono ancora ridurre il saldo. Il rapporto tra saldo e limite può superare il 100%; un rapporto con un limite pari a zero non è definito. L’assenza del modulo Limiter è uno stato distinto. Questo chiarimento datato si trova al di fuori della pubblicazione conservata.",
+      "conceptsLink": "Leggere la spiegazione attuale dei limiti di credito",
+      "softwareLink": "Consultare il riferimento definitivo del software (in inglese)",
+      "date": "19 dicembre 2026"
+    },
+    "sw": {
+      "label": "Ufafanuzi wa utekelezaji wa sasa",
+      "body": "Vikomo vya mkopo vinadhibiti ubadilishaji unaoingiza vocha kwenye Pool, si kila namna ya kupokea vocha. Kutuma moja kwa moja kunaweza kufanya salio lizidi kikomo. Salio likifikia au kuzidi kikomo hicho, vocha nyingine za aina hiyo haziwezi kuingizwa kwa ubadilishaji hadi kuwe na nafasi ya kutosha. Ubadilishaji unaoruhusiwa kutoa vocha bado unaweza kupunguza salio. Uwiano wa salio kwa kikomo unaweza kuzidi 100%; uwiano wenye kikomo cha sifuri hauna thamani iliyofafanuliwa. Kutokuwepo kwa moduli ya Limiter ni hali tofauti. Ufafanuzi huu wenye tarehe uko nje ya chapisho lililohifadhiwa.",
+      "conceptsLink": "Soma maelezo ya sasa ya vikomo vya mkopo",
+      "softwareLink": "Soma rejea rasmi ya programu (kwa Kiingereza)",
+      "date": "19 Desemba 2026"
+    },
+    "de": {
+      "label": "Klarstellung zur aktuellen Implementierung",
+      "body": "Kreditlimits steuern eingehende Tausche, nicht jeden Empfang von Gutscheinen. Direkte Sendungen können den Bestand über das Limit erhöhen. Erreicht oder überschreitet der Bestand dieses Limit, können keine weiteren Gutscheine derselben Art eingetauscht werden, bis genügend Kapazität frei wird. Zulässige ausgehende Tausche können den Bestand weiterhin verringern. Das Verhältnis von Bestand zu Limit kann über 100 % liegen; bei einem Limit von null ist das Verhältnis nicht definiert. Ein fehlendes Limiter-Modul ist ein eigener Zustand. Diese datierte Klarstellung steht außerhalb der unverändert bewahrten Veröffentlichung.",
+      "conceptsLink": "Die aktuelle Erklärung zu Kreditlimits lesen",
+      "softwareLink": "Die maßgebliche Softwaredokumentation lesen (Englisch)",
+      "date": "19. Dezember 2026"
+    },
+    "uk": {
+      "label": "Уточнення щодо поточної реалізації",
+      "body": "Кредитні ліміти контролюють вхідні обміни, а не всі надходження ваучерів. Прямі перекази можуть збільшити баланс понад ліміт. Якщо баланс дорівнює цьому ліміту або перевищує його, додаткові ваучери того самого типу не можна ввести через обмін, доки не звільниться достатньо місткості. Дозволені вихідні обміни й далі можуть зменшувати баланс. Відношення балансу до ліміту може перевищувати 100%; за нульового ліміту це відношення не визначене. Відсутність модуля Limiter є окремим станом. Це датоване уточнення міститься поза збереженою публікацією.",
+      "conceptsLink": "Прочитати поточне пояснення кредитних лімітів",
+      "softwareLink": "Прочитати основну документацію програмного забезпечення (англійською)",
+      "date": "19 грудня 2026 року"
+    },
+    "sr": {
+      "label": "Појашњење тренутне имплементације",
+      "body": "Кредитна ограничења контролишу улазне размене, а не сваки пријем ваучера. Директно слање може повећати стање изнад ограничења. Када стање достигне или премаши то ограничење, додатни ваучери исте врсте не могу да се унесу разменом док се не ослободи довољно капацитета. Дозвољене излазне размене и даље могу да смање стање. Однос стања и ограничења може прећи 100%; ако је ограничење нула, тај однос није дефинисан. Одсуство модула Limiter је посебно стање. Ово датирано појашњење налази се изван сачуване публикације.",
+      "conceptsLink": "Прочитајте тренутно објашњење кредитних ограничења",
+      "softwareLink": "Прочитајте меродавну софтверску документацију (на енглеском)",
+      "date": "19. децембар 2026."
+    },
+    "ar": {
+      "label": "توضيح بشأن التنفيذ الحالي",
+      "body": "تضبط حدود الائتمان المبادلات الواردة، ولا تضبط كل استلام للقسائم. قد ترفع التحويلات المباشرة الرصيد فوق الحد. إذا بلغ الرصيد ذلك الحد أو تجاوزه، فلن يمكن إدخال مزيد من القسائم من النوع نفسه عبر المبادلة حتى تتوفر سعة كافية. ويمكن للمبادلات الصادرة المسموح بها أن تواصل خفض الرصيد. قد تتجاوز نسبة الرصيد إلى الحد 100%؛ وتكون هذه النسبة غير معرّفة عندما يكون الحد صفراً. وغياب وحدة Limiter حالة منفصلة. يقع هذا التوضيح المؤرخ خارج نص المنشور المحفوظ.",
+      "conceptsLink": "اقرأ الشرح الحالي لحدود الائتمان",
+      "softwareLink": "اقرأ المرجع المعتمد للبرمجيات (بالإنجليزية)",
+      "date": "19 ديسمبر 2026"
+    },
+    "dz": {
+      "label": "ད་ལྟོའི་ལག་བསྟར་གྱི་གསལ་བཤད།",
+      "body": "ཡིད་རྟོན་ཚད་ (Credit limit) གིས་ Pool ནང་བརྗེ་སོར་འབད་དེ་འཛུལ་མི་འཛིན་ཤོག་ཚུ་ཚད་འཛིན་འབདཝ་ཨིན། འཛིན་ཤོག་ཐོབ་ཐངས་ག་ར་ལུ་ཚད་འཛིན་མི་འབད། ཐད་ཀར་གཏང་མི་ལས་བརྟེན་ ལྷག་ལུས་ཚད་གཞི་ལས་ལྷག་ཚུགས། ལྷག་ལུས་འདི་ཚད་གཞི་དང་མཉམ་པ་ཡང་ན་ལྷག་པ་ཅིན་ ས་སྟོང་ལངམ་སྦེ་མ་ཐོབ་ཚུན་ འཛིན་ཤོག་དབྱེ་བ་གཅིག་པ་དེ་བརྗེ་སོར་ཐོག་ལས་ད་རུང་ནང་བཙུགས་མི་ཚུགས། ཕྱི་ཁར་བཏོན་པའི་བརྗེ་སོར་ཆོག་པ་ཚུ་གིས་ ལྷག་ལུས་མར་ཕབ་འབད་ཚུགས། ལྷག་ལུས་དང་ཚད་གཞིའི་དཔྱ་ཚད་འདི་ 100% ལས་ལྷག་ཚུགས། ཚད་གཞི་ཀླད་ཀོར་ཨིན་པ་ཅིན་ དཔྱ་ཚད་འདི་གི་གནས་གོང་ངེས་འཛིན་འབད་མི་ཚུགས། Limiter མེད་པའི་གནས་སྟངས་འདི་སོ་སོ་ཅིག་ཨིན། ཚེས་གྲངས་ཅན་གྱི་གསལ་བཤད་འདི་ ཉར་བཞག་ཡོད་པའི་དཔེ་སྐྲུན་གྱི་ཕྱི་ཁར་ཡོད།",
+      "conceptsLink": "ད་ལྟོའི་ཡིད་རྟོན་ཚད་ཀྱི་གསལ་བཤད་ལྷག།",
+      "softwareLink": "མཉེན་ཆས་ཀྱི་གཞི་བཟུང་ཡིག་ཆ་ལྷག་ (ཨིང་སྐད)།",
+      "date": "༡༩ ཟླ་ ༡༢ པ་ ༢༠༢༦"
+    },
+    "nl": {
+      "label": "Toelichting bij de huidige implementatie",
+      "body": "Kredietlimieten sturen inkomende swaps, niet elke ontvangst van waardebonnen. Rechtstreekse verzendingen kunnen het saldo boven de limiet brengen. Als het saldo die limiet bereikt of overschrijdt, kunnen er geen extra waardebonnen van hetzelfde type via een swap binnenkomen totdat er voldoende capaciteit vrijkomt. Toegestane uitgaande swaps kunnen het saldo nog steeds verlagen. De verhouding tussen saldo en limiet kan boven 100% liggen; bij een limiet van nul is die verhouding niet gedefinieerd. Een ontbrekende Limiter-module is een aparte toestand. Deze gedateerde toelichting staat buiten de bewaarde publicatie.",
+      "conceptsLink": "Lees de huidige uitleg over kredietlimieten",
+      "softwareLink": "Lees de gezaghebbende softwarereferentie (Engels)",
+      "date": "19 december 2026"
+    },
+    "hi": {
+      "label": "वर्तमान कार्यान्वयन का स्पष्टीकरण",
+      "body": "क्रेडिट सीमाएँ पूल में आने वाले स्वैप को नियंत्रित करती हैं, वाउचर मिलने के हर तरीके को नहीं। सीधे भेजे गए वाउचर शेष राशि को सीमा से ऊपर ले जा सकते हैं। शेष राशि उस सीमा तक पहुँचने या उससे ऊपर होने पर, पर्याप्त क्षमता खाली होने तक उसी प्रकार के और वाउचर स्वैप के ज़रिए पूल में नहीं आ सकते। अनुमत बाहर जाने वाले स्वैप अब भी शेष राशि कम कर सकते हैं। शेष राशि और सीमा का अनुपात 100% से अधिक हो सकता है; शून्य सीमा के लिए यह अनुपात परिभाषित नहीं है। Limiter मॉड्यूल का न होना एक अलग स्थिति है। तारीख के साथ दिया गया यह स्पष्टीकरण सुरक्षित रखे गए प्रकाशन के बाहर है।",
+      "conceptsLink": "क्रेडिट सीमाओं का वर्तमान स्पष्टीकरण पढ़ें",
+      "softwareLink": "सॉफ़्टवेयर का आधिकारिक संदर्भ पढ़ें (अंग्रेज़ी में)",
+      "date": "19 दिसंबर 2026"
+    },
+    "zh": {
+      "label": "当前实现的说明",
+      "body": "信用限额控制的是换入操作，而非所有接收代金券的方式。直接发送可使持有余额超过限额。当余额达到或超过限额时，在释放足够容量之前，不能再通过交换转入同一种代金券。符合条件的换出操作仍可减少余额。余额与限额的比值可以超过 100%；限额为零时，该比值没有定义。未配置 Limiter 模块是另一种状态。本项注明日期的说明位于保留的出版物正文之外。",
+      "conceptsLink": "阅读当前的信用限额说明",
+      "softwareLink": "阅读权威软件参考文档（英文）",
+      "date": "2026 年 12 月 19 日"
+    },
+    "zh-Hant": {
+      "label": "目前實作的說明",
+      "body": "信用額度控制的是換入操作，而非所有接收代金券的方式。直接發送可使持有餘額超過額度。當餘額達到或超過額度時，在釋出足夠容量之前，不能再透過交換轉入同一種代金券。符合條件的換出操作仍可減少餘額。餘額與額度的比值可以超過 100%；額度為零時，該比值沒有定義。未設定 Limiter 模組是另一種狀態。本項註明日期的說明位於保留的出版物正文之外。",
+      "conceptsLink": "閱讀目前的信用額度說明",
+      "softwareLink": "閱讀權威軟體參考文件（英文）",
+      "date": "2026 年 12 月 19 日"
+    },
+    "fil": {
+      "label": "Paglilinaw sa kasalukuyang implementasyon",
+      "body": "Kinokontrol ng mga limitasyon sa kredito ang mga papasok na swap, hindi ang bawat pagtanggap ng voucher. Maaaring lumampas sa limitasyon ang balanse dahil sa direktang pagpapadala. Kapag umabot o lumampas ang balanse sa limitasyong iyon, wala nang voucher ng parehong uri ang maaaring ipasok sa pamamagitan ng swap hangga’t walang sapat na bakanteng kapasidad. Maaari pa ring magpababa ng balanse ang mga pinapayagang palabas na swap. Maaaring lumampas sa 100% ang ratio ng balanse sa limitasyon; hindi depinido ang ratio kapag zero ang limitasyon. Hiwalay na kalagayan ang kawalan ng Limiter module. Ang paglilinaw na ito na may petsa ay nasa labas ng pinanatiling publikasyon.",
+      "conceptsLink": "Basahin ang kasalukuyang paliwanag sa mga limitasyon sa kredito",
+      "softwareLink": "Basahin ang opisyal na sanggunian sa software (Ingles)",
+      "date": "19 Disyembre 2026"
+    },
+    "nl-BE": {
+      "label": "Toelichting bij de huidige implementatie",
+      "body": "Kredietlimieten sturen inkomende swaps, niet elke ontvangst van waardebonnen. Rechtstreekse verzendingen kunnen het saldo boven de limiet brengen. Als het saldo die limiet bereikt of overschrijdt, kunnen er geen extra waardebonnen van hetzelfde type via een swap binnenkomen totdat er voldoende capaciteit vrijkomt. Toegestane uitgaande swaps kunnen het saldo nog steeds verlagen. De verhouding tussen saldo en limiet kan boven 100% liggen; bij een limiet van nul is die verhouding niet gedefinieerd. Een ontbrekende Limiter-module is een aparte toestand. Deze gedateerde toelichting staat buiten de bewaarde publicatie.",
+      "conceptsLink": "Lees de huidige uitleg over kredietlimieten",
+      "softwareLink": "Lees de gezaghebbende softwarereferentie (Engels)",
+      "date": "19 december 2026"
+    }
+  }
+}

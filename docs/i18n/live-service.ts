@@ -9,6 +9,13 @@ import messages6 from './live-service.de.json'
 import messages7 from './live-service.uk.json'
 import messages8 from './live-service.sr.json'
 import messages9 from './live-service.ar.json'
+import messages10 from './live-service.dz.json'
+import messages11 from './live-service.nl.json'
+import messages12 from './live-service.hi.json'
+import messages13 from './live-service.zh.json'
+import messages14 from './live-service.zh-Hant.json'
+import messages15 from './live-service.fil.json'
+import messages16 from './live-service.nl-BE.json'
 
 export type LiveServiceMessages = typeof messages0
 
@@ -23,4 +30,11 @@ export const liveServiceMessages: Partial<Record<SupportedLocale, LiveServiceMes
   'uk': messages7,
   'sr': messages8,
   'ar': messages9,
+  'dz': messages10,
+  'nl': messages11,
+  'hi': messages12,
+  'zh': messages13,
+  'zh-Hant': messages14,
+  'fil': messages15,
+  'nl-BE': messages16,
 }

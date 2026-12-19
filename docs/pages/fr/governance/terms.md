@@ -1,6 +1,6 @@
 # Conditions d’utilisation de Cosmo-Local Credit
 
-> **Première traduction pour relecture.** Cette traduction est fournie à titre pratique. La version anglaise des Conditions constitue le texte source et prévaut, sauf disposition contraire de la loi applicable. <a data-english-source="true" href="/governance/terms" hrefLang="en">Lire les Conditions en anglais</a>.
+> **Traduction fournie à titre pratique.** Cette traduction est fournie à titre pratique. La version anglaise des Conditions constitue le texte source et prévaut, sauf disposition contraire de la loi applicable. [Lire les Conditions en anglais](/governance/terms).
 
 **Version 1.1**
 
@@ -8,7 +8,7 @@
 
 **Date d’entrée en vigueur : 1er octobre 2026**
 
-Ces conditions d'utilisation (les **Conditions générales **) est un accord contraignant entre vous et Grassroots Economics Foundation (** GEF **, ** Nous **, ** Nous **, ou ** Nous **) concernant votre accès et votre utilisation de l'application web progressive Cosmo-Local Credit mise à disposition à `cosmolocal.credit` et des services connexes exploités par GEF (ensemble, le ** Application**).
+Les présentes Conditions d’utilisation (les **Conditions générales**) constituent un accord contraignant entre vous et Grassroots Economics Foundation (**GEF**, **nous** ou **notre**) concernant votre accès et votre utilisation de l’application web progressive Cosmo-Local Credit disponible à `cosmolocal.credit` et des services connexes exploités par GEF (ensemble, l’**Application**).
 
 Les présentes conditions s'appliquent à toute personne ou organisation qui crée ou utilise un compte, détient ou utilise un jeton ou un bon d’échange via l'application, crée ou exploite un bassin, apporte des actifs à un bassin ou effectue un swap. Lisez-les attentivement avant de les accepter ou de les utiliser.
 
@@ -45,7 +45,7 @@ Dans les présentes conditions:
 - **Conditions de l'opération** désigne les paramètres et les règles spécifiques présentés ou mis à disposition pour une transaction, tels que les actifs, les montants, le bassin, la route, la méthode de taux de change, les frais, les limites, les délais, les conditions du fournisseur ou les conditions de remboursement.
 - **Présentation pour utilisation** désigne le retour ou la présentation, par un Titulaire, d’unités d’un bon d’échange à l’émetteur dans le cadre du processus publié. La présentation ne prouve pas à elle seule l’exécution ou la décharge.
 - **Frais de service** désigne une redevance indiquée séparément pour le routage, l'interface, le fournisseur, le paiement, la surveillance ou un autre service identifié.
-- **Nom de l'utilisateur ** ou à ** Vous !** désigne la personne qui accepte les présentes Conditions et toute organisation qu'elle représente validement.
+- **Utilisateur** ou **vous** désigne la personne qui accepte les présentes Conditions générales et toute organisation qu’elle représente valablement.
 - **bon d’échange de crédit** désigne un jeton ou un enregistrement qu'un émetteur représente comme un engagement, une réclamation prépayée ou un droit de recevoir des biens, des services, des avantages, des performances ou une autre valeur spécifiés en vertu de conditions de rachat publiées.
 - **Mon portefeuille** désigne le compte blockchain, l'adresse, les informations d'identification de signature, la clé d'accès, la clé du portefeuille papier, le compte intelligent ou le mécanisme connexe utilisé pour autoriser les transactions.
 

@@ -1,14 +1,19 @@
 # དཀར་ཤོག་གི་ཡིག་སྣོད་
 
-> **སྐད་བསྒྱུར་འདི་གི་སྐོར།** འདི་ Cosmo-Local Credit White Paper v0.9 ཡིག་སྣོད་ཀྱི་རྫོང་ཁའི་སྐད་བསྒྱུར་ཨིན། དབྱིན་ཡིག་གི་འབྱུང་ཁུངས་འདི་ 16 November 2026 ལུ་དཔེ་བསྐྲུན་འབད་ཡོདཔ་དང་ སྐད་བསྒྱུར་འདི་ 17 November 2026 ལུ་དཔེ་བསྐྲུན་འབད་ཡོད། དབྱིན་ཡིག་འདི་འབྱུང་ཁུངས་ཡིག་ཆ་ཨིན། <a data-english-source="true" href="/white-paper/archive" hrefLang="en">དབྱིན་ཡིག་འབྱུང་ཁུངས་ཀློག</a>.
+> **སྐད་བསྒྱུར་འདི་གི་སྐོར།.** འདི་ White Paper v1.00 གི་སྐད་སྒྱུར་ཨིན། ཨིང་སྐད་ཀྱི་ཐོན་ཁུངས་འདི་ 2026 ལོའི་སྤྱི་ཟླ་ 12 པའི་ཚེས་ 3 ལུ་དཔར་སྐྲུན་འབད་ཡོད། སྐད་སྒྱུར་འདི་ 2026 ལོའི་སྤྱི་ཟླ་ 12 པའི་ཚེས་ 19 ལུ་དཔར་སྐྲུན་འབད་ཡོད། ཨིང་སྐད་འདི་ཐོན་ཁུངས་ཀྱི་ཡིག་ཆ་ཨིན། [དབྱིན་ཡིག་འབྱུང་ཁུངས་ཀློག](/white-paper/archive).
 
-ད་ལྟོའི་པར་བསྐྲུན་འདི་ [Cosmo-Local Credit White Paper v0.9 ཟེར་མི་ལས་རིམ་འདི་ ལག་ལེན་འཐབ་ཡོདཔ་ཨིན།](/dz/white-paper)སྤྱི་ལོ་ ༢༠༢༦ སྤྱི་ཟླ་ ༡༡ པའི་ཚེས་ ༡༦ ལུ་
+ད་ལྟོའི་དཔར་བསྐྲུན་འདི་ [Cosmo-Local Credit White Paper v1.00](/dz/white-paper) ཨིནམ་དང་ ཚེས་གྲངས་ 2026 ལོའི་སྤྱི་ཟླ་ 12 པའི་ཚེས་ 3 ཨིན།
 
 ## བསྒྱུར་བཅོས་འབད་ཚར་བའི་ ལེའུ་
 
-- <a href="/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v8.pdf">ཤོག་གྲངས་ ༠.༨ ཕིཌི་ཨེམ་</a>སྤྱི་ལོ་༢༠༢༦ སྤྱི་ཟླ་༩ པའི་ཚེས་༣༠ ལུ་
-- <a href="/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v7.pdf">དཔར་གཞི་ ༠.༧ PDF</a>སྤྱི་ལོ་ ༢༠༢༦ སྤྱི་ཟླ་ ༩ པའི་ཚེས་ ༢༤ ལུ་
+2026 ལོའི་སྤྱི་ཟླ་ 11 པའི་ཚེས་ 16 ལུ་ཨིང་སྐད་ནང་དཔར་སྐྲུན་འབད་བའི་ཐོན་རིམ་ 0.9 འདི་ ལོ་རྒྱུས་ཁུངས་གཏུགས་སྦེ་བཞག་ཡོད།
 
-ཤོག་གྲངས་ ༠.༨ དང་༠.༧ འདི་ལོ་རྒྱུས་ཀྱི་དོན་ལས་ སྲུང་བཞག་འབད་ཡོདཔ་ཨིན། ཤོག་གྲངས་ ༠.༩ གིས་ ལག་ལེན་གྱི་གནས་ཚད་ཀྱི་ལམ་སྟོན་ལུ་ ད་ལྟོའི་བཟོ་སྐྲུན་གི་ གནས་སྟངས་འདི་གསརཔ་བཏང་ཡོདཔ་དང་ དེ་བསྒང་ Solidity གི་བར་ནའི་ཁྱད་པར་དེ་ བཞག་ཡོདཔ་ཨིན། `SwapRouter` དེ་ལས་ CLC App/Core ལག་ལེན་འཐབ་ཚུགསཔ་ཨིན། ཧེ་མའི་ཚིག་མཛོད་དང་ གནས་རིམ་གྱི་འགྲེལ་བཤད་ དེ་ལས་ གྲོས་འཆར་ཚུ་ ཆ་མེད་བཏང་ཡོདཔ་ལས་ ད་ལྟོ་ཡོད་པའི་ CLC App,CLC Core,Protocol v1.1.0 དང་ བཅའ་མར་གཏོགས་མི་ཚུ་གི་ཐོབ་ཐངས་ ཡང་ན་ འབྲེལ་མཐུད་ཀྱི་དཔལ་འབྱོར་ལུ་ ལག་ལེན་འཐབ་ནི་མི་འོང་།
+[རྫོང་ཁའི་ཐོན་རིམ་ 0.9 PDF](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-dz.pdf) · [ཨིང་སྐད་ཀྱི་ཐོན་རིམ་ 0.9 PDF](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9.pdf)
 
-ཤོག་ལེབ་ ༠.༦ འདི་ ཡོངས་འབྲེལ་ས་ཁོངས་ནང་ལས་ བཏོན་བཏང་ཡོདཔ་ཨིན། ད་ལྟོའི་ལོ་རྒྱུས་འདི་ ཡིག་ཐོག་བཀོད་བཞག་ཁང་གི་ཐོག་ལས་ ཐོབ་ཚུགསཔ་ཨིན།
+[ཨིང་སྐད་ཀྱི་ཐོན་རིམ་ 0.8 PDF](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v8.pdf) · [ཨིང་སྐད་ཀྱི་ཐོན་རིམ་ 0.7 PDF](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v7.pdf)
+
+ཐོན་རིམ་ 1.00 གིས་ ད་ལྟོ་ཡོད་ལག་ལེན་འཐབ་བཞིན་པའི་ཞབས་ཏོག་དང་ GEF གི་ལྟ་རྟོག་ ཐོག་མའི་མཉེན་ཆས་འདྲ་བཤུས་དབང་ཆ་ཚུ་གསལ་ཏོག་ཏོ་བཟོཝ་ཨིན། ཐོན་རིམ་ 0.9, 0.8 དང་ 0.7 འདི་ཚུ་ལོ་རྒྱུས་དཔར་བསྐྲུན་སྦེ་གནསཔ་ཨིན། ཐོན་རིམ་ 0.9 གིས་ ལམ་སྟོན་ཞབས་ཏོག་ལག་ལེན་གནས་སྟངས་བསྐྱར་བཀོད་འབད་ཡོད། གོང་ཚད་རྐྱངམ་ཅིག་བཏོན་མི་ Solidity `SwapRouter` དང་ CLC App/Core གི་ལག་ལེན་སོ་སོ་སྦེ་བཞག་ཡོད། ཧེ་མའི་ཐ་སྙད་དང་ གནས་སྟངས་གསལ་བཤད་ རྩིས་སྦྱོར་ གྲོས་འཆར་ཚུ་ད་ལྟོའི་ཚབ་མེན། CLC App, CLC Core, Protocol v1.1.0 ཡང་ན་བཅའ་མར་གཏོགས་མིའི་དབང་ཆ་དང་གྲོས་འཆར་དྲ་བ་དཔལ་འབྱོར་གི་ད་ལྟོའི་གསལ་བཤད་སྦེ་ལག་ལེན་མ་འཐབ།
+
+ཐོན་རིམ་ 0.6 འདི་མི་དམངས་ཝེབ་ས་ཁོངས་ལས་བཏོན་ཡོད། འདིའི་ལོ་རྒྱུས་ཡིག་ཆ་ཀོཌ་མཛོད་ནང་འཐོབ་ཚུགས།
+
+[English](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9.pdf) · [Français](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-fr.pdf) · [Español](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-es.pdf) · [Português](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-pt.pdf) · [Italiano](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-it.pdf) · [Kiswahili](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-sw.pdf) · [Deutsch](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-de.pdf) · [Українська](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-uk.pdf) · [Српски](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-sr.pdf) · [العربية](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-ar.pdf) · [རྫོང་ཁ](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-dz.pdf) · [Nederlands](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-nl.pdf) · [हिन्दी](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-hi.pdf) · [中文（简体）](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-zh.pdf) · [中文（繁體）](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-zh-Hant.pdf) · [Filipino](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-fil.pdf) · [Vlaams](https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-nl-BE.pdf)

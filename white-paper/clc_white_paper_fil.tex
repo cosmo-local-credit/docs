@@ -29,32 +29,46 @@
   citecolor=blue,
   urlcolor=blue,
   pdflang={fil-PH},
-  pdftitle={Cosmo-Local Credit (CLC) White Paper v0.9},
+  pdftitle={Cosmo-Local Credit (CLC) White Paper v1.00},
   pdfauthor={William O. Ruddick and Mohamed Sohail}
 }
 
 \title{Cosmo-Local Credit (CLC)\\Isang network para sa pag-route ng credit, pag-uugnay ng mga pangako, at pagpopondo sa isang malusog na cosmo-local na ekonomiya}
 \author{William O. Ruddick \\ Mohamed Sohail \\ Grassroots Economics Foundation \\ \texttt{info@grassecon.org}}
-\date{White Paper v0.9 translation: 17 November 2026}
+\date{White Paper v1.00 translation: 19 December 2026}
 
 \begin{document}
 \maketitle
+\noindent \textbf{Kalagayan ng serbisyo:}  Magagamit na ang CLC App sa \href{https://cosmolocal.credit}{cosmolocal.credit}. Maaaring gumawa ng mga Voucher at Alok, maglathala ng mga Pangangailangan, at magpalitan ng mga suportadong Voucher sa mga Pool ng Pangako.
+
+\noindent \textbf{Operator at tagapangasiwa ng network:}  Binubuo, pinananatili at pinapatakbo ng \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) ang pampublikong serbisyo ng CLC. Saklaw ng pangangasiwa nito sa antas ng network ang ibinahaging software, mga serbisyong sumusuporta rito, mga pamantayan ng platform, pagmoderate ng catalog at koordinasyon. Nananatiling responsable ang mga tagapag-isyu sa mga pangako ng kanilang Voucher, at ang mga Tagapangasiwa ng Pool sa kanilang mga Pool at inilathalang tuntunin.
+
+\noindent \textbf{Copyright ng software:}  Hawak ng Grassroots Economics Foundation ang copyright sa orihinal na software ng CLC. Patuloy na naaangkop ang mga lisensiya sa repository; nananatili ang kani-kanilang karapatan at lisensiya ng code at materyal ng mga ikatlong partido.
+
 \tableofcontents
 \newpage
 \sloppy
 \RaggedRight
 
-\textbf{Tungkol sa saling ito.} Ito ay isang pagsasalin ng White Paper v0.9. Ang Ingles na pinagmulan ay inilathala noong 16 Nobyembre 2026. Ang salin na ito ay inilathala noong 17 Nobyembre 2026. Ang Ingles ang pinagmulan ng teksto. \href{https://docs.cosmolocal.credit/white-paper}{Basahin ang Ingles na pinagmulan}.
+\textbf{Tungkol sa saling ito.} Ito ay salin ng White Paper v1.00. Inilathala ang orihinal sa Ingles noong 3 Disyembre 2026. Inilathala ang saling ito noong 19 Disyembre 2026. Ingles ang pinagmulang teksto. \href{https://docs.cosmolocal.credit/white-paper}{Basahin ang Ingles na pinagmulan}.
 
-\textbf{Bersyon:} 0.9
+\textbf{Bersiyon:}  1.00
 
-\textbf{Petsa:} 16 Nobyembre 2026
+\textbf{Petsa:}  3 Disyembre 2026
 
 \textbf{Mga may-akda:} William O. Ruddick at Mohamed Sohail
 
 \textbf{Makipag-ugnayan:} \href{mailto:info@grassecon.org}{info@grassecon.org}
 
-\textbf{I-download:} \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-fil.pdf}{CLC White Paper v0.9 PDF sa Filipino}
+\textbf{Kalagayan ng serbisyo:}  Magagamit na ang CLC App sa \href{https://cosmolocal.credit}{cosmolocal.credit}. Maaaring gumawa ng mga Voucher at Alok, maglathala ng mga Pangangailangan, at magpalitan ng mga suportadong Voucher sa mga Pool ng Pangako.
+
+\textbf{Operator at tagapangasiwa ng network:}  Binubuo, pinananatili at pinapatakbo ng \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) ang pampublikong serbisyo ng CLC. Saklaw ng pangangasiwa nito sa antas ng network ang ibinahaging software, mga serbisyong sumusuporta rito, mga pamantayan ng platform, pagmoderate ng catalog at koordinasyon. Nananatiling responsable ang mga tagapag-isyu sa mga pangako ng kanilang Voucher, at ang mga Tagapangasiwa ng Pool sa kanilang mga Pool at inilathalang tuntunin.
+
+\textbf{Copyright ng software:}  Hawak ng Grassroots Economics Foundation ang copyright sa orihinal na software ng CLC. Patuloy na naaangkop ang mga lisensiya sa repository; nananatili ang kani-kanilang karapatan at lisensiya ng code at materyal ng mga ikatlong partido.
+
+\textbf{I-download:}  \href{https://docs.cosmolocal.credit/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-fil.pdf}{CLC White Paper v1.00 PDF}
+
+\textbf{Bersiyong madaling ma-access:}  Ang mga HTML na kabanata sa seksiyong ito ang web na bersiyon para sa accessible na pagbasa. Ang nada-download na PDF ay isang nakapirming publikasyon at wala pa itong mga tag para sa pag-navigate gamit ang assistive na teknolohiya sa dokumento.
 
 \textbf{Publikasyon:} Pinal at may bersyong pampublikong publikasyon. Hindi payo sa pamumuhunan ang papel na ito at hindi ito alok na magbenta o paanyayang bumili ng anumang security o financial instrument. Maaaring baguhin ng mga susunod na bersyon ang mga disenyong inilalarawan dito.
 
@@ -81,6 +95,8 @@ Kasama sa kasalukuyang Protocol v1.1.0 ang direktang \texttt{SwapPool} execution
 
 \section*{Buod}
 \addcontentsline{toc}{section}{Buod}
+
+Ang  \textbf{CLC App ay isang umiiral at gumaganang serbisyo} , na binuo at pinapatakbo ng \href{https://grassecon.org}{Grassroots Economics Foundation} sa \href{https://cosmolocal.credit}{cosmolocal.credit}. Ipinapaliwanag ng dokumentong ito ang gumaganang serbisyo at hiwalay na tinutukoy ang mga panukala para sa susunod na pag-unlad. Naaangkop lamang ang mga kakayahang nakadepende sa deployment kapag natutugunan ang mga nakasaad na kondisyon.
 
 Ang Cosmo-Local Credit ay isang pamilya ng produkto na binuo sa paligid ng \textbf{Commitment Pooling Protocol (CPP)}. Inilalarawan ng CPP kung paano makakapag-curate ng mga pangakong maaaring tubusin, makapaglalathala ng paraan ng exchange rate at limitasyon, makapaghawak ng inventory, at makapagbigay-daan sa may-pananagutang palitan ang mga Pool ng Pangako na malayang pinamamahalaan.
 
@@ -175,8 +191,12 @@ Walang awtomatikong Pool share, repayment, withdrawal, reward, o governance righ
 \end{itemize}
 Ang \href{https://docs.cosmolocal.credit/fil/white-paper/archive}{mga nakaraang bersyon ng White Paper} ay pinananatili lamang bilang malinaw na napalitang makasaysayang publikasyon.
 
-\section*{Executive summary}
-\addcontentsline{toc}{section}{Executive summary}
+\section*{Buod}
+\addcontentsline{toc}{section}{Buod}
+
+\textbf{Gumagana na ang Cosmo-Local Credit}  sa \href{https://cosmolocal.credit}{cosmolocal.credit}. Binubuo, pinananatili at pinapatakbo ng \href{https://grassecon.org}{Grassroots Economics Foundation} (GEF) ang CLC App. Hawak nito ang copyright sa orihinal na software ng CLC at pinangangasiwaan nito ang pampublikong serbisyo sa antas ng network. Nananatili ang sariling pananagutan ng mga tagapag-isyu at Tagapangasiwa ng Pool; nananatili rin ang kani-kanilang karapatan at lisensiya ng software ng mga ikatlong partido.
+
+Inilalarawan ng dokumentong ito ang gumaganang serbisyo at hiwalay na tinutukoy ang mga panukala sa hinaharap. Ang mga iminungkahing feature ay mga disenyo para sa hinaharap. Naaangkop lamang ang mga kakayahang nakadepende sa deployment kapag natutugunan ang mga nakasaad na kondisyon.
 
 Inilalarawan ng \textbf{Commitment Pooling Protocol (CPP)} kung paano maaaring mag-curate ng mga pangakong maaaring tubusin, maglathala ng paraan ng exchange rate at limitasyon, humawak ng inventory, at magbigay-daan sa may-pananagutang palitan ang mga Pool ng Pangako na malayang pinamamahalaan. Nananatiling responsable ang mga tagapag-isyu sa mga pangako ng kanilang voucher. Nananatiling responsable ang mga Tagapangasiwa ng Pool sa mga tuntunin ng Pool at anumang garantiyang hayagang inaako nila. Hindi pangkalahatang guarantor ang CLC App o GEF.
 
@@ -198,7 +218,9 @@ Ginamit ng makasaysayang \textbf{Sarafu Network} ang mga konsepto ng commitment 
 \end{itemize}
 Makasaysayang ebidensiya ang mga bilang na ito, hindi bilang ng kasalukuyang paggamit ng CLC.
 
-Ang mas malawak na disenyo ng CLC ay pinagsasama ang kasalukuyang pag-routing sa mga panukala kung paano maaaring maging compatible ang mga network:
+Ginagamit ng mga bilang na ito ang inilathalang mga label ng dashboard para sa iisang magkakatugmang panahon ng pagsukat. Nakadepende sa mga query at paraan ng valuation ng dashboard ang mga kahulugang ``User,'' ``active,'' at ``exchange,'' pati ang pag-convert sa USD ng volume ng palitan sa Pool. Hindi dapat ituring ang mga ito na pangkalahatang kahulugan ng KPI para sa CLC. Hindi muling kinalkula nang hiwalay ng repository na ito ang dataset. Sa muling paggamit ng datos, dapat panatilihin ang mga petsa, link sa source, label at paglilinaw na makasaysayan ang mga bilang. Mas mahigpit ang iminungkahing mga kinakailangan sa pagsukat sa \href{https://docs.cosmolocal.credit/fil/white-paper/appendix-c-kpi-definitions}{Apendise C} para sa pag-uulat sa hinaharap.
+
+Pinagsasama ng mas malawak na disenyo ng CLC ang kasalukuyang routing at mga panukala kung paano magagawa ng magkakatugmang network ang sumusunod:
 
 \begin{enumerate}[leftmargin=*]
 \item palawakin ang mga serbisyong may pananagutan sa ruta sa iba pang mga profile ng rehistro o patakaran at mga domain;
@@ -1270,17 +1292,17 @@ Ang isang registry, pool, o future liquidity program ay maaaring umangkop sa tem
 Ang output ay hindi dapat ilarawan ang curation, limitasyon, reserbasyon, o pag-verify bilang endorsement, kapasidad ng tagapag-isyu, seguro, o garantiya sa pagtupad maliban kung malinaw na itinatag ng responsable na partido ang proteksyon.
 
 
-\section*{17. Paalala tungkol sa batas at compliance}
-\addcontentsline{toc}{section}{17. Paalala tungkol sa batas at compliance}
+\section*{17. Paalala tungkol sa batas at pagsunod dito}
+\addcontentsline{toc}{section}{17. Paalala tungkol sa batas at pagsunod dito}
 
 Maaaring pag-ugnayin ng CPP ang mga token, voucher, Pool, at palitan na ang legal na pagtrato ay nakadepende sa disenyo, marketing, paggamit, mga responsableng partido, at hurisdiksyon. Walang bahagi ng White Paper na ito ang legal, tax, investment, credit, o financial advice.
 
-Ang paggamit ng CLC App ay pinamamahalaan ng \href{https://docs.cosmolocal.credit/fil/governance/terms}{Mga Tuntunin ng Serbisyo}. Pinapatakbo ng GEF ang App at sumusuportang imprastraktura. Maliban kung hayagang umako ang GEF ng ibang tungkulin, hindi ito tagapag-isyu, Tagapangasiwa ng Pool, custodian, lender, borrower, broker, guarantor, tagatubos, adviser, insurer, o partido sa mga obligasyon ng mga kalahok.
+Saklaw ng \href{https://docs.cosmolocal.credit/fil/governance/terms}{Mga Tuntunin ng Serbisyo} ang paggamit ng CLC App. Nasa \href{https://docs.cosmolocal.credit/fil/governance/policies}{sentro ng mga patakaran at abiso} ang mga link sa kasalukuyang Abiso sa Pagkapribado, Patakaran sa Proteksiyon ng Datos at Patakaran sa Pangangalaga sa Bata. Pinapatakbo ng GEF ang App at ang sumusuportang imprastraktura. Maliban kung hayagang umako ang GEF ng ibang tungkulin, hindi ito tagapag-isyu, Tagapangasiwa ng Pool, custodian, nagpapautang, nangungutang, broker, guarantor, tagatubos, tagapayo, insurer o partido sa mga obligasyon sa pagitan ng mga kalahok.
 
 Dapat tukuyin ng bawat payment service na depende sa deployment ang responsableng provider, mga hurisdiksyon, eligibility, bayarin, limitasyon, custody model, at tuntunin nito. Ang pagkakaroon ng connector ay hindi nangangahulugang pinapatakbo ng GEF o ng isang Pool ang pinagbabatayang regulated service.
 
-\subsection*{17.1 Mga pagsisiwalat tungkol sa Voucher at Offering}
-\addcontentsline{toc}{subsection}{17.1 Mga pagsisiwalat tungkol sa Voucher at Offering}
+\subsection*{17.1 Mga pagsisiwalat tungkol sa Voucher at Alok}
+\addcontentsline{toc}{subsection}{17.1 Mga pagsisiwalat tungkol sa Voucher at Alok}
 
 Dapat ilathala at panatilihing napapanahon ng tagapag-isyu ang sumusunod:
 
@@ -1318,12 +1340,12 @@ Ipinagpapalit ng karaniwang \textbf{palitan sa Pool} ang mga suportadong asset s
 
 Sa \textbf{paghaharap para tubusin}, ibinabalik o inihaharap ang mga yunit ng voucher sa tagapag-isyu. Ang \textbf{pagtupad} ay ang ipinangakong performance ng tagapag-isyu. Itinatala ng \textbf{discharge} ang natupad na mga yunit upang hindi na magamit muli. Kasalukuyang naghahanda ang kilos na \textbf{``Tubusin''} sa App ng paglilipat sa may-ari ng token; hindi pinatutunayan ng paglilipat lamang ang pagtupad.
 
-Ang kilos na \textbf{``Retire voucher''} sa App ay reversible na pag-aalis ng listing sa catalog. Hindi nito sinusunog ang balanse, kinakansela ang claim, o dini-discharge ang obligasyon.
+Ang  \textbf{``Request retirement''}  sa App ay nagpapadala ng kahilingan ng may-ari para sa pagsusuri ng administrator. Nananatiling aktibo ang Voucher o Pool habang nakabinbin ang kahilingan, at maaari itong aprubahan, tanggihan o kanselahin. Kapag naaprubahan ang pag-aalis sa aktibong paggamit ng Voucher, inaalis ang tala nito sa aktibong catalog nang hindi binubura ang mga balanse, kontrata, kasaysayan, claim o obligasyon. Kapag naaprubahan ang pag-aalis sa aktibong paggamit ng Pool, hinaharang ang mga bagong swap at deposito ngunit pinapayagan pa rin ang mga available na withdrawal. Wala sa dalawang kilos na ito ang pagsunog, pagtupad o discharge.
 
 Mangangailangan ang isang pautang o ibang credit product sa hinaharap ng hiwalay na supplemental at transaction terms bago gamitin. Walang karaniwang pagpapadala, contribution, deposito sa Pool, palitan sa Pool, paghaharap, pagtupad, o discharge na lumilikha ng pautang dahil lamang sa direksiyon o uri ng asset nito.
 
-\subsection*{17.4 Mga proteksiyon, ebidensiya, at lokal na batas}
-\addcontentsline{toc}{subsection}{17.4 Mga proteksiyon, ebidensiya, at lokal na batas}
+\subsection*{17.4 Mga proteksiyon, ebidensiya at lokal na batas}
+\addcontentsline{toc}{subsection}{17.4 Mga proteksiyon, ebidensiya at lokal na batas}
 
 Ang limitasyon, reserba, registry entry, listing sa App, o blockchain transaction ay hindi awtomatikong garantiya o insurance policy. Dapat tukuyin ng anumang proteksiyon ang responsableng partido, sakop na pangyayari, pondo, cap, exclusion, tagal, ebidensiya, proseso ng claim, at naaangkop na tuntunin.
 

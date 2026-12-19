@@ -1,6 +1,6 @@
 # Termini di servizio di Cosmo-Local Credit
 
-> **Traduzione di cortesia.** Questa traduzione è fornita per agevolare la lettura. I Termini in inglese sono il testo originale e prevalgono, salvo ove diversamente richiesto dalla legge applicabile. <a data-english-source="true" href="/governance/terms" hrefLang="en">Leggi i Termini in inglese</a>.
+> **Traduzione di cortesia.** Questa traduzione è fornita per agevolare la lettura. I Termini in inglese sono il testo originale e prevalgono, salvo ove diversamente richiesto dalla legge applicabile. [Leggi i Termini in inglese](/governance/terms).
 
 **Versione 1.1**
 
@@ -8,7 +8,7 @@
 
 **Data di entrata in vigore: 1 ottobre 2026**
 
-I presenti Termini di servizio (i **Termini **) costituiscono un accordo vincolante tra lei e Grassroots Economics Foundation (** GEF **, ** noi **, ** ci ** o ** nostro **) relativo all'accesso e all'uso dell'applicazione web progressiva Cosmo-Local Credit disponibile su `cosmolocal.credit` e dei servizi correlati gestiti da GEF (congiuntamente, l'** App**).
+I presenti Termini di servizio (i **Termini**) costituiscono un accordo vincolante tra lei e Grassroots Economics Foundation (**GEF**, **noi**, **ci** o **nostro**) relativo all’accesso e all’uso dell’applicazione web progressiva Cosmo-Local Credit disponibile su `cosmolocal.credit` e dei servizi correlati gestiti da GEF (congiuntamente, l’**App**).
 
 Questi Termini si applicano a ogni persona o organizzazione che crea o usa un Account, detiene o usa un Token o un Buono tramite l'App, crea o gestisce un Fondo, conferisce asset a un Fondo o effettua uno Swap. Li legga attentamente prima di accettarli o usare l'App.
 
@@ -45,7 +45,7 @@ Nei presenti Termini:
 - **Condizioni della transazione** indica i parametri e le regole specifici presentati o messi a disposizione per una transazione, come asset, importi, Fondo, percorso, metodo per il tasso di cambio, commissioni, limiti, scadenza, condizioni del fornitore o condizioni di riscatto.
 - **Presentazione per il riscatto** indica la restituzione o presentazione all'Emittente, da parte del Titolare, delle unità del Buono tramite il processo di riscatto indicato. La presentazione non dimostra da sola l'Adempimento o l'Estinzione.
 - **Commissione di servizio** indica una commissione comunicata separatamente per routing, interfaccia, fornitore, pagamento, monitoraggio o altro servizio identificato.
-- **Utente ** o ** lei** indica la persona che accetta questi Termini e ogni organizzazione che tale persona rappresenta validamente.
+- **Utente** o **lei** indica la persona che accetta questi Termini e ogni organizzazione che tale persona rappresenta validamente.
 - **Buono** indica un Token o record che l'Emittente presenta come impegno, diritto prepagato o diritto a ricevere beni, servizi, prestazioni o altro valore specificato secondo condizioni di riscatto pubblicate.
 - **Portafoglio** indica l'account blockchain, l'indirizzo, le credenziali di firma, la passkey, la chiave del portafoglio cartaceo, lo smart account o altro meccanismo correlato usato per autorizzare le transazioni.
 

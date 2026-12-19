@@ -1,0 +1,53 @@
+{
+  "locale": "de",
+  "status": "review-complete",
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "units": [
+    {
+      "key": "label",
+      "source": "Current implementation clarification",
+      "translation": "Klarstellung zur aktuellen Implementierung",
+      "backTranslation": "Clarification on current implementation.",
+      "similarity": 0.5789,
+      "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+    },
+    {
+      "key": "body",
+      "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "translation": "Kreditlimits steuern eingehende Tausche, nicht jeden Empfang von Gutscheinen. Direkte Sendungen können den Bestand über das Limit erhöhen. Erreicht oder überschreitet der Bestand dieses Limit, können keine weiteren Gutscheine derselben Art eingetauscht werden, bis genügend Kapazität frei wird. Zulässige ausgehende Tausche können den Bestand weiterhin verringern. Das Verhältnis von Bestand zu Limit kann über 100 % liegen; bei einem Limit von null ist das Verhältnis nicht definiert. Ein fehlendes Limiter-Modul ist ein eigener Zustand. Diese datierte Klarstellung steht außerhalb der unverändert bewahrten Veröffentlichung.",
+      "backTranslation": "Credit limits control incoming exchanges, not every receipt of vouchers. Direct shipments may increase the stock above the limit. If the stock reaches or exceeds this limit, no more voucher of the same type can be exchanged until sufficient capacity is released. Permitted outgoing exchanges may continue to reduce the stock. The ratio of stock to limit can be greater than 100%; with a zero limit, the ratio is undefined. A missing limiter module is a separate state. This dated clarification is outside of the unchanged release.",
+      "similarity": 0.6766,
+      "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+    },
+    {
+      "key": "conceptsLink",
+      "source": "Read the current credit-limit explanation",
+      "translation": "Die aktuelle Erklärung zu Kreditlimits lesen",
+      "backTranslation": "Read the current statement on credit limits.",
+      "similarity": 0.6588,
+      "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+    },
+    {
+      "key": "softwareLink",
+      "source": "Read the definitive software reference (English)",
+      "translation": "Die maßgebliche Softwaredokumentation lesen (Englisch)",
+      "backTranslation": "Read the relevant software documentation Read the applicable software documentations",
+      "similarity": 0.4394,
+      "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+    },
+    {
+      "key": "date",
+      "source": "19 December 2026",
+      "translation": "19. Dezember 2026",
+      "backTranslation": "December 19, 2026",
+      "similarity": 0.7879,
+      "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+    }
+  ],
+  "manualReview": {
+    "unitsReviewed": 5,
+    "lowConfidenceUnitsReviewed": 1,
+    "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+  }
+}

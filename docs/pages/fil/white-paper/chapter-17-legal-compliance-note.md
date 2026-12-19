@@ -1,12 +1,12 @@
-# 17. Paalala tungkol sa batas at compliance
+# 17. Paalala tungkol sa batas at pagsunod dito
 
 Maaaring pag-ugnayin ng CPP ang mga token, voucher, Pool, at palitan na ang legal na pagtrato ay nakadepende sa disenyo, marketing, paggamit, mga responsableng partido, at hurisdiksyon. Walang bahagi ng White Paper na ito ang legal, tax, investment, credit, o financial advice.
 
-Ang paggamit ng CLC App ay pinamamahalaan ng [Mga Tuntunin ng Serbisyo](/fil/governance/terms). Pinapatakbo ng GEF ang App at sumusuportang imprastraktura. Maliban kung hayagang umako ang GEF ng ibang tungkulin, hindi ito tagapag-isyu, Tagapangasiwa ng Pool, custodian, lender, borrower, broker, guarantor, tagatubos, adviser, insurer, o partido sa mga obligasyon ng mga kalahok.
+Saklaw ng [Mga Tuntunin ng Serbisyo](/fil/governance/terms) ang paggamit ng CLC App. Nasa [sentro ng mga patakaran at abiso](/fil/governance/policies) ang mga link sa kasalukuyang Abiso sa Pagkapribado, Patakaran sa Proteksiyon ng Datos at Patakaran sa Pangangalaga sa Bata. Pinapatakbo ng GEF ang App at ang sumusuportang imprastraktura. Maliban kung hayagang umako ang GEF ng ibang tungkulin, hindi ito tagapag-isyu, Tagapangasiwa ng Pool, custodian, nagpapautang, nangungutang, broker, guarantor, tagatubos, tagapayo, insurer o partido sa mga obligasyon sa pagitan ng mga kalahok.
 
 Dapat tukuyin ng bawat payment service na depende sa deployment ang responsableng provider, mga hurisdiksyon, eligibility, bayarin, limitasyon, custody model, at tuntunin nito. Ang pagkakaroon ng connector ay hindi nangangahulugang pinapatakbo ng GEF o ng isang Pool ang pinagbabatayang regulated service.
 
-## **17.1 Mga pagsisiwalat tungkol sa Voucher at Offering**
+## **17.1 Mga pagsisiwalat tungkol sa Voucher at Alok**
 
 Dapat ilathala at panatilihing napapanahon ng tagapag-isyu ang sumusunod:
 
@@ -40,11 +40,11 @@ Ipinagpapalit ng karaniwang **palitan sa Pool** ang mga suportadong asset sa ila
 
 Sa **paghaharap para tubusin**, ibinabalik o inihaharap ang mga yunit ng voucher sa tagapag-isyu. Ang **pagtupad** ay ang ipinangakong performance ng tagapag-isyu. Itinatala ng **discharge** ang natupad na mga yunit upang hindi na magamit muli. Kasalukuyang naghahanda ang kilos na **“Tubusin”** sa App ng paglilipat sa may-ari ng token; hindi pinatutunayan ng paglilipat lamang ang pagtupad.
 
-Ang kilos na **“Retire voucher”** sa App ay reversible na pag-aalis ng listing sa catalog. Hindi nito sinusunog ang balanse, kinakansela ang claim, o dini-discharge ang obligasyon.
+Ang  **“Request retirement”**  sa App ay nagpapadala ng kahilingan ng may-ari para sa pagsusuri ng administrator. Nananatiling aktibo ang Voucher o Pool habang nakabinbin ang kahilingan, at maaari itong aprubahan, tanggihan o kanselahin. Kapag naaprubahan ang pag-aalis sa aktibong paggamit ng Voucher, inaalis ang tala nito sa aktibong catalog nang hindi binubura ang mga balanse, kontrata, kasaysayan, claim o obligasyon. Kapag naaprubahan ang pag-aalis sa aktibong paggamit ng Pool, hinaharang ang mga bagong swap at deposito ngunit pinapayagan pa rin ang mga available na withdrawal. Wala sa dalawang kilos na ito ang pagsunog, pagtupad o discharge.
 
 Mangangailangan ang isang pautang o ibang credit product sa hinaharap ng hiwalay na supplemental at transaction terms bago gamitin. Walang karaniwang pagpapadala, contribution, deposito sa Pool, palitan sa Pool, paghaharap, pagtupad, o discharge na lumilikha ng pautang dahil lamang sa direksiyon o uri ng asset nito.
 
-## **17.4 Mga proteksiyon, ebidensiya, at lokal na batas**
+## **17.4 Mga proteksiyon, ebidensiya at lokal na batas**
 
 Ang limitasyon, reserba, registry entry, listing sa App, o blockchain transaction ay hindi awtomatikong garantiya o insurance policy. Dapat tukuyin ng anumang proteksiyon ang responsableng partido, sakop na pangyayari, pondo, cap, exclusion, tagal, ebidensiya, proseso ng claim, at naaangkop na tuntunin.
 

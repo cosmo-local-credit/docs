@@ -1,0 +1,7 @@
+{
+  "label": "Klarstellung zur aktuellen Implementierung",
+  "body": "Kreditlimits steuern eingehende Tausche, nicht jeden Empfang von Gutscheinen. Direkte Sendungen können den Bestand über das Limit erhöhen. Erreicht oder überschreitet der Bestand dieses Limit, können keine weiteren Gutscheine derselben Art eingetauscht werden, bis genügend Kapazität frei wird. Zulässige ausgehende Tausche können den Bestand weiterhin verringern. Das Verhältnis von Bestand zu Limit kann über 100 % liegen; bei einem Limit von null ist das Verhältnis nicht definiert. Ein fehlendes Limiter-Modul ist ein eigener Zustand. Diese datierte Klarstellung steht außerhalb der unverändert bewahrten Veröffentlichung.",
+  "conceptsLink": "Die aktuelle Erklärung zu Kreditlimits lesen",
+  "softwareLink": "Die maßgebliche Softwaredokumentation lesen (Englisch)",
+  "date": "19. Dezember 2026"
+}

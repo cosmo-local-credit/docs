@@ -1,0 +1,53 @@
+{
+  "locale": "zh",
+  "status": "review-complete",
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "units": [
+    {
+      "key": "label",
+      "source": "Current implementation clarification",
+      "translation": "当前实现的说明",
+      "backTranslation": "The description of the current implementation is given.",
+      "similarity": 0.5714,
+      "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+    },
+    {
+      "key": "body",
+      "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "translation": "信用限额控制的是换入操作，而非所有接收代金券的方式。直接发送可使持有余额超过限额。当余额达到或超过限额时，在释放足够容量之前，不能再通过交换转入同一种代金券。符合条件的换出操作仍可减少余额。余额与限额的比值可以超过 100%；限额为零时，该比值没有定义。未配置 Limiter 模块是另一种状态。本项注明日期的说明位于保留的出版物正文之外。",
+      "backTranslation": "The credit limit controls the way vouchers are exchanged, not how they are received. Direct sending can cause a balance to be held over the limit. When the balance reaches or exceeds the limit, it cannot be transferred by exchange to the same type of voucher until sufficient capacity is released. Qualifying exchanges can still reduce the balance. The difference between the balance and the limit can be more than 100%; when the limit is zero, this margin is undefined. Unconfigured Limiter module is another state.",
+      "similarity": 0.5292,
+      "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+    },
+    {
+      "key": "conceptsLink",
+      "source": "Read the current credit-limit explanation",
+      "translation": "阅读当前的信用限额说明",
+      "backTranslation": "Read the current credit limit statement.",
+      "similarity": 0.7901,
+      "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+    },
+    {
+      "key": "softwareLink",
+      "source": "Read the definitive software reference (English)",
+      "translation": "阅读权威软件参考文档（英文）",
+      "backTranslation": "Read the authoritative software reference documentation.",
+      "similarity": 0.7115,
+      "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+    },
+    {
+      "key": "date",
+      "source": "19 December 2026",
+      "translation": "2026 年 12 月 19 日",
+      "backTranslation": "December 19, 2026",
+      "similarity": 0.7879,
+      "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+    }
+  ],
+  "manualReview": {
+    "unitsReviewed": 5,
+    "lowConfidenceUnitsReviewed": 0,
+    "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+  }
+}

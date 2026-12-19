@@ -1,6 +1,6 @@
 # Nutzungsbedingungen von Cosmo-Local Credit
 
-> **Übersetzung zur leichteren Lesbarkeit.** Diese Übersetzung dient der leichteren Lesbarkeit. Die englischen Nutzungsbedingungen sind der Ausgangstext und maßgeblich, soweit das anwendbare Recht nichts anderes verlangt. <a data-english-source="true" href="/governance/terms" hrefLang="en">Englische Nutzungsbedingungen lesen</a>.
+> **Übersetzung zur leichteren Lesbarkeit.** Diese Übersetzung dient der leichteren Lesbarkeit. Die englischen Nutzungsbedingungen sind der Ausgangstext und maßgeblich, soweit das anwendbare Recht nichts anderes verlangt. [Englische Nutzungsbedingungen lesen](/governance/terms).
 
 **Version 1.1**
 

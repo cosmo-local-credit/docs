@@ -67,7 +67,13 @@ export function LocaleSelector({ locale, label, onLocaleChange }: LocaleSelector
   }
 
   function handleTriggerKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
-    if (event.key === 'ArrowDown') {
+    if (event.key === 'Escape' && open) {
+      // Focus moves into the list on the next animation frame. Escape must
+      // also close the menu before that move (or after focus returns here).
+      event.preventDefault()
+      event.stopPropagation()
+      closeMenu()
+    } else if (event.key === 'ArrowDown') {
       event.preventDefault()
       openMenu(currentIndex)
     } else if (event.key === 'ArrowUp') {
@@ -100,6 +106,7 @@ export function LocaleSelector({ locale, label, onLocaleChange }: LocaleSelector
       chooseLocale(activeOption.code)
     } else if (event.key === 'Escape') {
       event.preventDefault()
+      event.stopPropagation()
       closeMenu()
     } else if (event.key === 'Tab') {
       setOpen(false)

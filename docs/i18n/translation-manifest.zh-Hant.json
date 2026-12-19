@@ -136,15 +136,18 @@
     },
     "/governance/terms": {
       "source": "governance/terms.md",
-      "sourceSha256": "fee15fcb695f11875a50703cda0eeceab57cdd7c475d7bea39fd71e065e74d1d",
+      "sourceSha256": "620ac4e8ee95ed5d8ddfaf2dbd615ed0e3211e723044bbfe602340bce9d4c2c4",
       "locales": {
         "zh-Hant": {
-          "sha256": "64dba6093886e7c579ac724f60f5503fc71863679b1f069c4d956adb627a792b",
+          "sha256": "11ac5b5bb4bb03698a77cda6ffebd840da8dfaa71d426ce35ef10c06848b974c",
           "review": {
-            "units": 307,
-            "meanBackTranslationSimilarity": 0.5622,
-            "unitsBelow0_35": 79
-          }
+            "status": "review-complete",
+            "date": "19 December 2026",
+            "report": "terms-review.zh-Hant.json",
+            "units": 6,
+            "scope": "Only the listed implementation/definition units; other body lines unchanged"
+          },
+          "noticeReview": "terms-review.zh-Hant.json"
         }
       }
     },
@@ -234,14 +237,17 @@
     },
     "/white-paper/archive": {
       "source": "white-paper/archive.md",
-      "sourceSha256": "cf1f56338868f997a0d6038cdc7cfa441c5686a1719173fc7a1400d71221c2ef",
+      "sourceSha256": "9123854ea20fecf90aec473da5c40fb7e0ef134f4102fd7dfe93ea3592c6eeb5",
       "locales": {
         "zh-Hant": {
-          "sha256": "ac2d531fd14479919e479e569e143f101eade600a1b2a082dabf9c00c9e095a1",
+          "sha256": "5bc3d7559a435e331c35756e2286b87b7fd74469072831e3b7515b9ec5be9e79",
           "review": {
-            "units": 9,
-            "meanBackTranslationSimilarity": 0.7119,
-            "unitsBelow0_35": 1
+            "status": "review-complete",
+            "date": "19 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 8,
+            "lowConfidenceUnits": 1,
+            "report": "publication-review.zh-Hant.json"
           }
         }
       }
@@ -472,14 +478,17 @@
     },
     "/white-paper/chapter-17-legal-compliance-note": {
       "source": "white-paper/chapter-17-legal-compliance-note.md",
-      "sourceSha256": "dd18e711224203ad9caf9695aba24868114e8fa11515418479825eb66e7b4ed5",
+      "sourceSha256": "5b350a304f2e2af49b5ffddd22fb36813eff2cf5b0cb2239c0f6ccc47c02f751",
       "locales": {
         "zh-Hant": {
-          "sha256": "b2ed2ec6320a31d5f821b47f915de67fb22ceeeb2bc9ce26085831da0d7bcf93",
+          "sha256": "9c0ff7099671563d337d3e5218d699970c14fe7d5ecbfef1098465839135579e",
           "review": {
-            "units": 46,
-            "meanBackTranslationSimilarity": 0.5597,
-            "unitsBelow0_35": 9
+            "status": "review-complete",
+            "date": "19 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 33,
+            "lowConfidenceUnits": 5,
+            "report": "publication-review.zh-Hant.json"
           }
         }
       }
@@ -500,28 +509,34 @@
     },
     "/white-paper/executive-summary": {
       "source": "white-paper/executive-summary.md",
-      "sourceSha256": "0ea6749f959a98aef81f15e20f9385688758614efb3a81896af2079355b33175",
+      "sourceSha256": "75df97afdf533d1105d00b897c0d823efa8ec77de22f0b049610cddb3a20bb0d",
       "locales": {
         "zh-Hant": {
-          "sha256": "960e85c312303c90e2bc850568b2c3c426a14228c0b99d2a4f8c640dd08424f1",
+          "sha256": "e5b30381c0360cad70f8e1892834078b7c47b32dd8015f8a22a44b536129b086",
           "review": {
-            "units": 35,
-            "meanBackTranslationSimilarity": 0.6751,
-            "unitsBelow0_35": 5
+            "status": "review-complete",
+            "date": "19 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 27,
+            "lowConfidenceUnits": 1,
+            "report": "publication-review.zh-Hant.json"
           }
         }
       }
     },
     "/white-paper": {
       "source": "white-paper/index.mdx",
-      "sourceSha256": "dfba309365534fa5271db0c53356428084c398f47024400c4857e7ab72e38aaf",
+      "sourceSha256": "ed0766fe5c354bb42728d9dbd2542eeac6328d04a822ef3e781f6806df5cd23c",
       "locales": {
         "zh-Hant": {
-          "sha256": "476c1818840fe24887ffcc75af8eebe614371d19ff2ad44fa0fc2a11aa60cdc9",
+          "sha256": "a73623cf371e018553f7979cb40d79b76380e9a6997e889888a55bbc37a24862",
           "review": {
-            "units": 115,
-            "meanBackTranslationSimilarity": 0.6183,
-            "unitsBelow0_35": 25
+            "status": "review-complete",
+            "date": "19 December 2026",
+            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
+            "units": 82,
+            "lowConfidenceUnits": 10,
+            "report": "publication-review.zh-Hant.json"
           }
         }
       }

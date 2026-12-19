@@ -1,4 +1,8 @@
-# Executive summary
+# Buod
+
+**Gumagana na ang Cosmo-Local Credit**  sa [cosmolocal.credit](https://cosmolocal.credit). Binubuo, pinananatili at pinapatakbo ng [Grassroots Economics Foundation](https://grassecon.org) (GEF) ang CLC App. Hawak nito ang copyright sa orihinal na software ng CLC at pinangangasiwaan nito ang pampublikong serbisyo sa antas ng network. Nananatili ang sariling pananagutan ng mga tagapag-isyu at Tagapangasiwa ng Pool; nananatili rin ang kani-kanilang karapatan at lisensiya ng software ng mga ikatlong partido.
+
+Inilalarawan ng dokumentong ito ang gumaganang serbisyo at hiwalay na tinutukoy ang mga panukala sa hinaharap. Ang mga iminungkahing feature ay mga disenyo para sa hinaharap. Naaangkop lamang ang mga kakayahang nakadepende sa deployment kapag natutugunan ang mga nakasaad na kondisyon.
 
 Inilalarawan ng **Commitment Pooling Protocol (CPP)** kung paano maaaring mag-curate ng mga pangakong maaaring tubusin, maglathala ng paraan ng exchange rate at limitasyon, humawak ng inventory, at magbigay-daan sa may-pananagutang palitan ang mga Pool ng Pangako na malayang pinamamahalaan. Nananatiling responsable ang mga tagapag-isyu sa mga pangako ng kanilang voucher. Nananatiling responsable ang mga Tagapangasiwa ng Pool sa mga tuntunin ng Pool at anumang garantiyang hayagang inaako nila. Hindi pangkalahatang guarantor ang CLC App o GEF.
 
@@ -19,7 +23,9 @@ Ginamit ng makasaysayang **Sarafu Network** ang mga konsepto ng commitment pooli
 
 Makasaysayang ebidensiya ang mga bilang na ito, hindi bilang ng kasalukuyang paggamit ng CLC.
 
-Ang mas malawak na disenyo ng CLC ay pinagsasama ang kasalukuyang pag-routing sa mga panukala kung paano maaaring maging compatible ang mga network:
+Ginagamit ng mga bilang na ito ang inilathalang mga label ng dashboard para sa iisang magkakatugmang panahon ng pagsukat. Nakadepende sa mga query at paraan ng valuation ng dashboard ang mga kahulugang “User,” “active,” at “exchange,” pati ang pag-convert sa USD ng volume ng palitan sa Pool. Hindi dapat ituring ang mga ito na pangkalahatang kahulugan ng KPI para sa CLC. Hindi muling kinalkula nang hiwalay ng repository na ito ang dataset. Sa muling paggamit ng datos, dapat panatilihin ang mga petsa, link sa source, label at paglilinaw na makasaysayan ang mga bilang. Mas mahigpit ang iminungkahing mga kinakailangan sa pagsukat sa [Apendise C](/fil/white-paper/appendix-c-kpi-definitions) para sa pag-uulat sa hinaharap.
+
+Pinagsasama ng mas malawak na disenyo ng CLC ang kasalukuyang routing at mga panukala kung paano magagawa ng magkakatugmang network ang sumusunod:
 
 1. palawakin ang mga serbisyong may pananagutan sa ruta sa iba pang mga profile ng rehistro o patakaran at mga domain;
 2. mag-ugnay ng mga serbisyo sa network na may pananagutan nang hindi pinapalitan ang lokal na pananagutan;

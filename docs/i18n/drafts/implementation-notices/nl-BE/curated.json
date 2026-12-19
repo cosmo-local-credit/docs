@@ -1,0 +1,7 @@
+{
+  "label": "Toelichting bij de huidige implementatie",
+  "body": "Kredietlimieten sturen inkomende swaps, niet elke ontvangst van waardebonnen. Rechtstreekse verzendingen kunnen het saldo boven de limiet brengen. Als het saldo die limiet bereikt of overschrijdt, kunnen er geen extra waardebonnen van hetzelfde type via een swap binnenkomen totdat er voldoende capaciteit vrijkomt. Toegestane uitgaande swaps kunnen het saldo nog steeds verlagen. De verhouding tussen saldo en limiet kan boven 100% liggen; bij een limiet van nul is die verhouding niet gedefinieerd. Een ontbrekende Limiter-module is een aparte toestand. Deze gedateerde toelichting staat buiten de bewaarde publicatie.",
+  "conceptsLink": "Lees de huidige uitleg over kredietlimieten",
+  "softwareLink": "Lees de gezaghebbende softwarereferentie (Engels)",
+  "date": "19 december 2026"
+}

@@ -1,0 +1,53 @@
+{
+  "locale": "fr",
+  "status": "review-complete",
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "units": [
+    {
+      "key": "label",
+      "source": "Current implementation clarification",
+      "translation": "Précision sur le fonctionnement actuel",
+      "backTranslation": "Precision on the current operation of the system.",
+      "similarity": 0.4235,
+      "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+    },
+    {
+      "key": "body",
+      "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "translation": "Les limites de crédit encadrent les échanges entrants, plutôt que toute réception de bons. Les envois directs peuvent porter le solde au-dessus de la limite. Lorsque le solde atteint ou dépasse cette limite, aucun bon du même type ne peut entrer par échange tant qu’une capacité suffisante ne s’est pas libérée. Les échanges sortants autorisés peuvent encore réduire le solde. Le rapport entre le solde et la limite peut dépasser 100 % ; un rapport à une limite nulle est indéfini. L’absence de module Limiter constitue un état distinct. Cette précision datée se situe en dehors de la publication conservée.",
+      "backTranslation": "Credit limits govern incoming trades, rather than any receipt of vouchers. Direct shipments may bring the balance above the limit. When the balance reaches or exceeds this limit, no voucher of the same type can enter by exchange until sufficient capacity has been released. Allowed outgoing trades may further reduce the balance. The ratio between the balance and the limit can be greater than 100%; a ratio to a zero limit is undefined.",
+      "similarity": 0.5923,
+      "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly."
+    },
+    {
+      "key": "conceptsLink",
+      "source": "Read the current credit-limit explanation",
+      "translation": "Lire l’explication actuelle des limites de crédit",
+      "backTranslation": "Read the current explanation of credit limits.",
+      "similarity": 0.6437,
+      "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+    },
+    {
+      "key": "softwareLink",
+      "source": "Read the definitive software reference (English)",
+      "translation": "Consulter la référence logicielle faisant autorité (en anglais)",
+      "backTranslation": "See the authoritative software reference.",
+      "similarity": 0.6742,
+      "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+    },
+    {
+      "key": "date",
+      "source": "19 December 2026",
+      "translation": "19 décembre 2026",
+      "backTranslation": "19 December 2026",
+      "similarity": 1.0,
+      "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+    }
+  ],
+  "manualReview": {
+    "unitsReviewed": 5,
+    "lowConfidenceUnitsReviewed": 1,
+    "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+  }
+}

@@ -33,8 +33,11 @@ English was accepted for commit/push. All 16 sequential production revisions
 are now complete locally; `production-alignment.json`, each locale's review
 report and the root plan record their build/browser checkpoints. Exact earlier
 sources and translations remain available as review history. Production
-deployment and App-link verification remain external handoffs.
-This does not resume the paused White Paper/PDF rollout.
+App-link implementation remains an external handoff. The previous production
+revision is verified live; the resumed White Paper/Terms corrections have their
+own candidate build/browser evidence and still need the owner's deployment.
+The v1.00 publication and focused English clarity reconciliation now cover all
+17 locales; see the current root ledger rather than older checkpoint prose.
 
 The registry owns eight current source hashes: seven guides and Privacy v1.1.
 Exact older English sources are retained under `revisions/production-2026-12-19/`
@@ -173,6 +176,13 @@ all v0.9 PDFs and their exact archived TeX sources remain immutable.
 For each language, use the existing translation Python environment and
 machine-local model/cache, outside Git:
 
+For the resumed queue from 19 December, add `--paper-only --translation-date
+'19 December 2026'` to the preparation command. The eight production-reviewed
+guides/Privacy pages are newer than the original publication candidates and
+must remain untouched. The promoter rejects an older candidate that would
+overwrite them. Preserve the actual translation date independently of the
+English source's 3 December date.
+
 1. Inventory candidate units with
    `python scripts/reconcile_service_publication.py --locale fr --workspace docs/i18n/drafts/v1.00/fr --cache /tmp/clc-v1-fr-cache.json --prepare-only`.
 2. Prepare a complete semantic draft as `curated.json`, keyed by unit index.
@@ -195,10 +205,85 @@ machine-local model/cache, outside Git:
 7. Record the passed checkpoint in `PLAN.md` before the next language. Commit,
    push and deploy remain user-managed.
 
+The production audit's original frozen hashes remain unchanged. A resumed
+publication records exact predecessor hashes in `previousArtifacts`; its
+completed review and matching web/TeX/PDF hashes authorize only the named
+paper, TeX and splash successors. Archived editions, legal texts and current
+participant guides receive no publication exemption. The separate dated video
+review authorizes only its five Markdown/DOCX pairs and README, with exact
+export-text verification.
+
 The current workflow checks all 27 paper sources, including the archive, for
 each promoted edition. It does not retranslate unchanged reviewed chapters.
 Historic routing generators and their v0.9 instructions below are retained
 for provenance; use this workflow for the v1.00 publication.
+
+The reconciler finds each page's exact recorded English predecessor in Git
+before retaining any old translated lines. A different preferred base is not
+evidence for unchanged prose. Reports retain the chosen commit and source hash;
+if no exact source or line alignment can be established, the complete page
+requires translation and review.
+
+### Final Terms notices and targeted source reconciliations
+
+Terms use Markdown links to their unprefixed English source. Vocs strips the
+older raw HTML anchors in these Markdown blockquotes. The release preflight
+requires the Markdown form; the built gate verifies the actual English-source
+anchor in every locale. Existing reviewed UI catalogs supply the convenience
+title, replacing old review-draft labels without changing the legal body.
+
+`terms-review.<locale>.json` and the exact source/target snapshots under
+`reviewed-sources/terms-finalization/` distinguish a notice-only correction
+from a substantive translation reconciliation. Notice-only validation requires
+the complete legal body to remain byte-identical after removing the notice.
+
+Traditional Chinese, Filipino and Flemish additionally reconcile four approved
+English changes: acceptance controls, Voucher retirement, Pool retirement and
+Privacy/Data Protection links. Their candidate workflow is:
+
+```bash
+/path/to/translation/python scripts/reconcile_terms_completion.py zh-Hant --phase render
+/path/to/translation/python scripts/reconcile_terms_completion.py zh-Hant --phase verify --cache /tmp/clc-terms-zh-Hant-cache.json
+```
+
+Prepare reviewed translations in the candidate's `curated.json` first. The
+tool writes only to the non-public draft directory. Every changed unit needs
+independent back-translation and direct legal-meaning review before promotion.
+The final report proves every unchanged source/target line against the exact
+previous editions. It does not amend the approved English text or its dates.
+
+That reconciliation is complete for all three locales. Targeted broken
+emphasis/User-definition corrections in French, Italian, Kiswahili, Dzongkha,
+Dutch and Hindi are recorded in the same reports; Dzongkha's four affected
+implementation paragraphs were also repaired. The rest of each legal body is
+preserved exactly. `scripts/promote_terms_completion.py <locale>` checks every
+retained line and every reviewed unit before changing a public translation.
+
+### Dated implementation notes and publication inspection
+
+`production-publication-notices.json` contains the English clarification and
+all 16 reviewed translations. Its review file records every one of the 80
+changed units, independent back-translations and checking-model decisions.
+The website and locale-specific `llms` files use that same catalog.
+`production-publication-links.json` maps to the equivalent Concepts heading;
+the release gate checks that mapping and the actual emitted text/direction.
+Run `npm run check:publication-notices` for the focused source checks.
+
+For maintainers with TeX and PDF tools installed, run:
+
+```bash
+python3 scripts/check_current_publication_artifacts.py --report /tmp/clc-publication-artifacts.json
+python3 scripts/check_video_scripts.py
+```
+
+The artifact audit regenerates TeX in memory, compares every public PDF with
+its final build output, and checks syntax, text, metadata and embedded fonts.
+It never rewrites a published file. Dzongkha compilation uses qpdf's documented
+JSON recovery to repair an unsorted LuaLaTeX named-destination index when
+necessary. Only navigation dictionaries change; the resulting PDF must pass a
+fresh strict check and preserve extracted text exactly. The original compiler
+file and repair evidence remain in the ignored build directory. No new Node
+package or browser dependency is required.
 
 `readingNoteStatus` is independent of guide revision status. Previously approved
 localized software-reference notes remain visible and their original review
@@ -380,13 +465,16 @@ Every release applies:
 
 The English Terms are controlling; every localized Terms page is a convenience
 translation and links prominently to English. English is also the source text
-for the White Paper. All locales publish the reviewed v0.9 routing edition.
+for the White Paper. All locales have the reviewed v1.00 edition; v0.9 remains
+an explicitly superseded, preserved archive.
 When a later English review changes a route, a pending locale remains pinned
 to its last reviewed page, hash, search/LLM output, and PDF text until its
 focused update passes the sequential release gate.
 
-The English Policy hub, Privacy Notice, Data Protection Policy, and Child
-Safeguarding Policy are the controlling Version 1.0 source. Their product audit
+The English Policy hub, Data Protection Policy, and Child Safeguarding Policy
+remain Version 1.0. The current Privacy Notice is Version 1.1, with its factual
+production revision recorded in `production-alignment.json`; the earlier
+Version 1.0 evidence is retained in the policy registry. Their product audit
 commits, publication metadata, and frozen source hashes are recorded in
 `policy-locales.json`. The same registry owns localized notices, metadata,
 navigation labels, and release state. No translated policy becomes an App

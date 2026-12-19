@@ -1,0 +1,53 @@
+{
+  "locale": "pt",
+  "status": "review-complete",
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "units": [
+    {
+      "key": "label",
+      "source": "Current implementation clarification",
+      "translation": "Esclarecimento sobre a implementação atual",
+      "backTranslation": "Clarification on current implementation.",
+      "similarity": 0.5789,
+      "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+    },
+    {
+      "key": "body",
+      "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "translation": "Os limites de crédito controlam as trocas de entrada, e não todo recebimento de vales. Os envios diretos podem elevar o saldo acima do limite. Quando o saldo atinge ou ultrapassa esse limite, não podem entrar mais vales do mesmo tipo por troca até haver capacidade suficiente. As trocas de saída permitidas ainda podem reduzir o saldo. A relação entre o saldo e o limite pode ultrapassar 100%; uma relação com um limite igual a zero é indefinida. A ausência do módulo Limiter é um estado distinto. Este esclarecimento datado fica fora da publicação preservada.",
+      "backTranslation": "Credit limits control incoming exchanges, not all receipt of vouchers. Direct sending may raise the balance above the limit. When the balance reaches or exceeds this limit, no more voucher of the same type can enter per exchange until there is enough capacity. Outgoing exchanges allowed may still reduce the balance. The ratio between the balance and the limit can exceed 100%; a ratio with a zero limit is undefined. The absence of the Limiter module is a distinct state. This dated clarification is outside the preserved publication.",
+      "similarity": 0.6923,
+      "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication."
+    },
+    {
+      "key": "conceptsLink",
+      "source": "Read the current credit-limit explanation",
+      "translation": "Ler a explicação atual dos limites de crédito",
+      "backTranslation": "Read the current explanation of credit limits.",
+      "similarity": 0.6437,
+      "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+    },
+    {
+      "key": "softwareLink",
+      "source": "Read the definitive software reference (English)",
+      "translation": "Consultar a referência definitiva do software (em inglês)",
+      "backTranslation": "See the definitive software reference.",
+      "similarity": 0.814,
+      "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+    },
+    {
+      "key": "date",
+      "source": "19 December 2026",
+      "translation": "19 de dezembro de 2026",
+      "backTranslation": "December 19, 2026",
+      "similarity": 0.7879,
+      "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+    }
+  ],
+  "manualReview": {
+    "unitsReviewed": 5,
+    "lowConfidenceUnitsReviewed": 0,
+    "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+  }
+}

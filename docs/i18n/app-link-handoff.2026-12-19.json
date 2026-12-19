@@ -1,0 +1,125 @@
+{
+  "reviewDate": "19 December 2026",
+  "status": "documentation URL handoff prepared; App implementation remains external",
+  "appMaster": "a0d24a870cd16dd1f2601453fe503baa1e98d57d",
+  "appDevelop": "3ece6dd6445cdc39450f67224025e819a9ce51de",
+  "localeSetMatches": true,
+  "sourceRegistry": "packages/i18n/src/locales.ts",
+  "sourceRegistrySha256": "f5e18c0cf87c24cc3067dea480ab6b03accc7ce2ddab9789817588688d82d72e",
+  "observedAppLinks": {
+    "source": "apps/web/src/lib/legal.ts",
+    "content": "export const PLATFORM_ABOUT_URL = \"https://docs.cosmolocal.credit/\";\nexport const PLATFORM_TERMS_URL = \"https://docs.cosmolocal.credit/governance/terms\";\n",
+    "dedicatedPrivacyRouteReferences": []
+  },
+  "requiredBehavior": [
+    "Use the selected App locale explicitly for About, Terms and Privacy links after the corresponding documentation revision is deployed.",
+    "English remains unprefixed; no /en/ alias.",
+    "Keep clc.locale and clc.docs.locale independent; do not depend on cross-origin storage.",
+    "Verify App-side link tests and checks in the App repository; no App source is modified here."
+  ],
+  "deploymentPrerequisite": "Deploy the completed candidate before enabling links to its revised Terms and newly updated publications. The prior Privacy v1.1 rollout is already live in all 17 locales.",
+  "destinations": [
+    {
+      "locale": "en",
+      "about": "https://docs.cosmolocal.credit/",
+      "terms": "https://docs.cosmolocal.credit/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/governance/privacy"
+    },
+    {
+      "locale": "ar",
+      "about": "https://docs.cosmolocal.credit/ar/",
+      "terms": "https://docs.cosmolocal.credit/ar/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/ar/governance/privacy"
+    },
+    {
+      "locale": "zh",
+      "about": "https://docs.cosmolocal.credit/zh/",
+      "terms": "https://docs.cosmolocal.credit/zh/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/zh/governance/privacy"
+    },
+    {
+      "locale": "zh-Hant",
+      "about": "https://docs.cosmolocal.credit/zh-Hant/",
+      "terms": "https://docs.cosmolocal.credit/zh-Hant/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/zh-Hant/governance/privacy"
+    },
+    {
+      "locale": "dz",
+      "about": "https://docs.cosmolocal.credit/dz/",
+      "terms": "https://docs.cosmolocal.credit/dz/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/dz/governance/privacy"
+    },
+    {
+      "locale": "de",
+      "about": "https://docs.cosmolocal.credit/de/",
+      "terms": "https://docs.cosmolocal.credit/de/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/de/governance/privacy"
+    },
+    {
+      "locale": "es",
+      "about": "https://docs.cosmolocal.credit/es/",
+      "terms": "https://docs.cosmolocal.credit/es/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/es/governance/privacy"
+    },
+    {
+      "locale": "fil",
+      "about": "https://docs.cosmolocal.credit/fil/",
+      "terms": "https://docs.cosmolocal.credit/fil/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/fil/governance/privacy"
+    },
+    {
+      "locale": "fr",
+      "about": "https://docs.cosmolocal.credit/fr/",
+      "terms": "https://docs.cosmolocal.credit/fr/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/fr/governance/privacy"
+    },
+    {
+      "locale": "hi",
+      "about": "https://docs.cosmolocal.credit/hi/",
+      "terms": "https://docs.cosmolocal.credit/hi/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/hi/governance/privacy"
+    },
+    {
+      "locale": "it",
+      "about": "https://docs.cosmolocal.credit/it/",
+      "terms": "https://docs.cosmolocal.credit/it/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/it/governance/privacy"
+    },
+    {
+      "locale": "nl",
+      "about": "https://docs.cosmolocal.credit/nl/",
+      "terms": "https://docs.cosmolocal.credit/nl/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/nl/governance/privacy"
+    },
+    {
+      "locale": "nl-BE",
+      "about": "https://docs.cosmolocal.credit/nl-BE/",
+      "terms": "https://docs.cosmolocal.credit/nl-BE/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/nl-BE/governance/privacy"
+    },
+    {
+      "locale": "pt",
+      "about": "https://docs.cosmolocal.credit/pt/",
+      "terms": "https://docs.cosmolocal.credit/pt/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/pt/governance/privacy"
+    },
+    {
+      "locale": "sr",
+      "about": "https://docs.cosmolocal.credit/sr/",
+      "terms": "https://docs.cosmolocal.credit/sr/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/sr/governance/privacy"
+    },
+    {
+      "locale": "uk",
+      "about": "https://docs.cosmolocal.credit/uk/",
+      "terms": "https://docs.cosmolocal.credit/uk/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/uk/governance/privacy"
+    },
+    {
+      "locale": "sw",
+      "about": "https://docs.cosmolocal.credit/sw/",
+      "terms": "https://docs.cosmolocal.credit/sw/governance/terms",
+      "privacy": "https://docs.cosmolocal.credit/sw/governance/privacy"
+    }
+  ]
+}

@@ -78,9 +78,9 @@ Use short chapter cards: **CREATE**, **PREPARE**, **POST**, **FIND**, **EXCHANGE
 
 **Voiceover:**
 
-> Amina prepares her Health Care Pool. She approves and deposits Health Care Vouchers. Then she reviews Kofi's Food Basket Voucher and approves it with a limit on how much the Pool may hold.
+> Amina prepares her Health Care Pool. She approves and deposits Health Care Vouchers. Then she reviews Kofi's Food Basket Voucher and approves it with a limit on what can come in through swaps.
 
-**On-screen text:** `Credit limit: USD 200` · `Maximum FOOD value the Pool may hold`
+**On-screen text:** `Credit limit: USD 200` · `Limit on FOOD entering through swaps`
 
 ### Scene 4 — Amina publishes what she needs
 
@@ -110,7 +110,7 @@ Use short chapter cards: **CREATE**, **PREPARE**, **POST**, **FIND**, **EXCHANGE
 
 **Time:** 1:27–1:43
 
-**Visuals:** In Kofi's **Wallet**, open Health Care Voucher and use its public **Call** or other contact action to arrange an appointment. After the visit, select **Redeem**, enter `120 MED`, complete **Send** and **Confirm and send**, and show the **Sent** receipt.
+**Visuals:** In Kofi's **Wallet**, open Health Care Voucher and use its **Call** or other contact action to arrange an appointment. After the visit, select **Redeem**, enter `120 MED`, complete **Send** and **Confirm and send**, and show the **Sent** receipt.
 
 **Voiceover:**
 
@@ -148,7 +148,7 @@ Use short chapter cards: **CREATE**, **PREPARE**, **POST**, **FIND**, **EXCHANGE
 >
 > Amina creates a Health Care Voucher, and Kofi creates a Food Basket Voucher. Each works much like a gift card from its provider. They also add Offerings that explain what their Vouchers can be used for.
 >
-> Amina prepares her Health Care Pool. She approves and deposits Health Care Vouchers. Then she reviews Kofi's Food Basket Voucher and approves it with a limit on how much the Pool may hold.
+> Amina prepares her Health Care Pool. She approves and deposits Health Care Vouchers. Then she reviews Kofi's Food Basket Voucher and approves it with a limit on what can come in through swaps.
 >
 > Amina then publishes a Want. This public request says that she is looking for fresh, locally grown food.
 >
@@ -167,7 +167,7 @@ Use short chapter cards: **CREATE**, **PREPARE**, **POST**, **FIND**, **EXCHANGE
 - Amina must own the demonstration Pool to see **Approve voucher**.
 - Amina reviews the public Food Basket Voucher, its issuer, terms, and Offering before approving it. This can be shown as an earlier local connection or a Market discovery; the Want is what later tells Kofi that Amina currently needs food.
 - The Pool must approve Health Care Voucher and hold enough `MED` before Kofi swaps. Approval alone adds no inventory.
-- The `USD 200` **Credit limit** caps how much Food Basket Voucher value the Pool may hold at one time. The **Credit** tab may show `200.00 of 200.00 USD available credit` before any `FOOD` enters the Pool. This is exchange capacity, not cash, a personal loan, or guaranteed purchasing power.
+- The `USD 200` **Credit limit** limits incoming FOOD swaps using the amount already in the Pool. The **Credit** tab may show `200.00 of 200.00 USD available credit` before any `FOOD` enters the Pool. This is exchange capacity, not cash, a personal loan, or guaranteed purchasing power.
 - Amina's Want can show her public **Vouchers** and **Creditable pools**. Kofi opens the Pool and checks its **Credit** tab to see the separate available credit for his Food Basket Voucher.
 - Let the App display its live rate and fees. Adjust Kofi's input until **You receive** is at least `120 MED`; do not promise a one-for-one result after fees.
 - **Redeem** prefills the verified issuer as **Recipient** in the ordinary send flow. The holder selects **Send**, reviews **Confirm send**, completes **Confirm and send**, and reaches the **Sent** receipt.
@@ -176,3 +176,10 @@ Use short chapter cards: **CREATE**, **PREPARE**, **POST**, **FIND**, **EXCHANGE
 - The private message requests delivery; it does not confirm that Kofi accepted or completed it.
 - Appointment booking, medical care, and food delivery happen directly between Amina and Kofi. Do not present the App as a medical provider, seller, guarantor, or delivery service.
 - Keep visible App labels in the language of the finished video. The spoken lines are short and self-contained for later translation.
+
+## Current credit limits and contributions — 19 December 2026
+
+- A **Credit limit** is an incoming swap threshold for one Voucher in one Pool. The swap checks the Pool's current holding plus the proposed input. If a direct send takes the holding to or above the limit, no more of that Voucher can be swapped in until there is capacity again. An otherwise eligible swap that takes that Voucher out can still proceed.
+- In the current CLC App, **Deposit** opens **Send** with the Pool as recipient. Show the ordinary Send confirmation and receipt. This transfer can take the balance above the credit limit; do not present the limit as an absolute holding cap or as a deposit limit.
+- Sending Vouchers into a Pool creates no automatic shares, repayment, withdrawal or governance rights. Pool-owner withdrawals and multisig approvals remain separate actions.
+- Focused factual baseline: CLC App `master` `a0d24a870cd16dd1f2601453fe503baa1e98d57d`, CLC Core `master` `3544fcbcc44211633e24d60510994beca9afbdac`, and Protocol v1.1.0 `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`. See [the current Pool software reference](https://software.cosmolocal.credit/contracts/pools) and [the participant Concepts guide](https://docs.cosmolocal.credit/introduction/concepts).

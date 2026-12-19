@@ -13,11 +13,29 @@ def save(path,value):path.write_text(json.dumps(value,ensure_ascii=False,indent=
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--workspace',type=Path,required=True);args=ap.parse_args();w=args.workspace;r=read(w/'final-review.json');locale=r['locale']
+ if (w/'superseded-by.json').exists():raise ValueError('This candidate is superseded; use the complete reviewed successor workspace')
  if r['status']!='review-complete' or r.get('manualReview',{}).get('unitsReviewed')!=len(r['units']):raise ValueError('Every final unit needs manual meaning/clarity review before promotion')
  if any(not u.get('source') or not u.get('translation') or not u.get('backTranslation') for u in r['units']):raise ValueError('Independent back-translation must cover every final unit before promotion')
  low=sum(u['similarity']<.45 for u in r['units'])
  if r['manualReview'].get('lowConfidenceUnitsReviewed')!=low:raise ValueError('Low-confidence review is incomplete')
- release=read(I18N/'white-paper-release.json');software=read(I18N/'software-docs-rollout.json');manifest=read(I18N/f'translation-manifest.{locale}.json');date='3 December 2026'
+ release=read(I18N/'white-paper-release.json');software=read(I18N/'software-docs-rollout.json');manifest=read(I18N/f'translation-manifest.{locale}.json');date=r.get('translationPublicationDate','3 December 2026')
+ production=read(I18N/'production-alignment.json')
+ if production['locales'][locale]['status']=='current' and any(route in production['source']['routes'] for route in r['sources']):
+  raise ValueError('Preserve newer production-reviewed guides: regenerate this publication candidate with --paper-only')
+ changed_paths=[f'docs/pages/{locale}/{source}' for source in r['sources'].values()]+[f'docs/i18n/messages/{locale}.json',f'white-paper/clc_white_paper_{locale}.tex']
+ previous_artifacts={path:digest(ROOT/path) for path in changed_paths if (ROOT/path).exists()}
+ prior_report=I18N/f'publication-review.{locale}.json'
+ if prior_report.exists():
+  prior=read(prior_report)
+  # Repeated review in the same release must retain the original protected
+  # predecessor, after proving the actual files still match the prior review.
+  proofs={f'docs/pages/{locale}/{r["sources"][route]}':entry['sha256'] for route,entry in prior.get('pages',{}).items() if route in r['sources']}
+  proofs.update({f'docs/i18n/messages/{locale}.json':prior['splashSha256'],f'white-paper/clc_white_paper_{locale}.tex':prior['texSha256']})
+  for path,original in prior.get('previousArtifacts',{}).items():
+   if path not in previous_artifacts:continue
+   if previous_artifacts[path]!=proofs.get(path):raise ValueError(f'{path}: actual predecessor differs from prior publication review')
+   previous_artifacts[path]=original
+  save(w/'previous-publication-review.json',prior)
  subprocess.run(['node',str(ROOT/'scripts/record_publication_aliases.mjs'),str(w.resolve())],cwd=ROOT,check=True)
  for route,source in r['sources'].items():shutil.copyfile(w/'pages'/source,PAGES/locale/source)
  for source,target in [('live-service.json',I18N/f'live-service.{locale}.json'),('splash.json',I18N/'messages'/f'{locale}.json'),('ui.json',I18N/'ui'/f'{locale}.json')]:shutil.copyfile(w/source,target)
@@ -29,15 +47,18 @@ def main():
   e['locales'][locale]['review']={'status':'review-complete','date':date,'method':r['method'],'units':len(units),'lowConfidenceUnits':sum(u['similarity']<.45 for u in units),'report':report_name}
  # Carry unchanged prior review evidence; replace hashes only for guides with
  # actual reviewed changes, retaining their earlier record as history.
- previous=read(I18N/f'software-review.{locale}.json')
- history=previous.setdefault('followUpReviews',[])
- if not any(e['report']==report_name for e in history):
-  history.append({'date':date,'report':report_name,'scope':'Live-service and GEF attribution; final units were independently back-translated and reviewed.','previousPages':{route:previous['pages'][route] for route in GUIDES}})
- for route in GUIDES:
-  source=software['source']['routes'][route]['source'];previous['pages'][route]={'sourceSha256':digest(PAGES/source),'sha256':digest(PAGES/locale/source)}
- save(I18N/f'software-review.{locale}.json',previous)
- software['locales'][locale]['status']='current';software['locales'][locale]['readingNoteStatus']='current'
- save(I18N/'software-docs-rollout.json',software);save(I18N/f'translation-manifest.{locale}.json',manifest)
+ reviewed_guides=[route for route in GUIDES if route in r['sources']]
+ if reviewed_guides:
+  previous=read(I18N/f'software-review.{locale}.json')
+  history=previous.setdefault('followUpReviews',[])
+  if not any(e['report']==report_name for e in history):
+   history.append({'date':date,'report':report_name,'scope':'Live-service and GEF attribution; final units were independently back-translated and reviewed.','previousPages':{route:previous['pages'][route] for route in reviewed_guides}})
+  for route in reviewed_guides:
+   source=software['source']['routes'][route]['source'];previous['pages'][route]={'sourceSha256':digest(PAGES/source),'sha256':digest(PAGES/locale/source)}
+  save(I18N/f'software-review.{locale}.json',previous)
+  software['locales'][locale]['status']='current';software['locales'][locale]['readingNoteStatus']='current'
+  save(I18N/'software-docs-rollout.json',software)
+ save(I18N/f'translation-manifest.{locale}.json',manifest)
  release['locales'][locale].update(status='current',version='1.00',sourcePublicationDate=release['source']['publicationDate'],translationPublicationDate=date,reviewReport=report_name)
  save(I18N/'white-paper-release.json',release)
  # Export only the catalogs whose complete publication is promoted.
@@ -46,7 +67,7 @@ def main():
  (I18N/'live-service.ts').write_text(module)
  subprocess.run([sys.executable,str(ROOT/'scripts/build_white_paper_tex.py'),'--locale',locale],cwd=ROOT,check=True)
  subprocess.run([sys.executable,str(ROOT/'scripts/build_white_paper_pdfs.py'),'--locale',locale],cwd=ROOT,check=True)
- pub_report={k:v for k,v in r.items() if k not in ['sources','status']};pub_report.update(status='review-complete',reviewDate=date,contextSha256=digest(I18N/f'live-service.{locale}.json'),splashSha256=digest(I18N/'messages'/f'{locale}.json'),pages={},fullPaperSources={})
+ pub_report={k:v for k,v in r.items() if k not in ['sources','status']};pub_report.update(status='review-complete',reviewDate=date,previousArtifacts=previous_artifacts,contextSha256=digest(I18N/f'live-service.{locale}.json'),splashSha256=digest(I18N/'messages'/f'{locale}.json'),pages={},fullPaperSources={})
  for route,source in r['sources'].items():pub_report['pages'][route]={'sourceSha256':digest(PAGES/source),'sha256':digest(PAGES/locale/source)}
  for route,e in release['source']['allPaperSources'].items():
   if manifest['pages'][route]['sourceSha256']!=e['sha256']:raise ValueError(f'{route}: stale source in complete publication')

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { readFileSync } from 'node:fs'
-import { currentProductionPage, localizedProductionLinks, productionAlignment, reviewedEnglishSource, reviewedProductionHeadingPairs, reviewedSnapshot, supersedesProductionSource, validateProductionAlignment, validateProductionLocale } from './production_alignment.mjs'
+import { currentProductionPage, digest, localizedProductionLinks, productionAlignment, reviewedEnglishSource, reviewedProductionHeadingPairs, reviewedPublicationSuccessor, reviewedTrainingSuccessor, reviewedSnapshot, supersedesProductionSource, validateProductionAlignment, validateProductionLocale } from './production_alignment.mjs'
 
 test('current English and preserved pending translations are independently validated', () => {
   assert.deepEqual(validateProductionAlignment(), [])
@@ -91,4 +91,23 @@ test('published artifacts and legal texts remain hash protected', () => {
   const changed = structuredClone(productionAlignment)
   changed.frozenFiles['docs/pages/governance/terms.md'] = '0'.repeat(64)
   assert.ok(validateProductionAlignment(changed).some((error) => error.includes('frozen publication, legal text')))
+})
+
+test('a resumed publication requires its exact recorded predecessor and reviewed successor', () => {
+  const path = 'docs/pages/dz/white-paper/index.mdx'
+  const original = productionAlignment.frozenFiles[path], actual = digest(readFileSync(new URL('../'+path, import.meta.url)))
+  assert.ok(reviewedPublicationSuccessor(path, original, actual))
+  assert.equal(reviewedPublicationSuccessor(path, '0'.repeat(64), actual), false)
+  assert.equal(reviewedPublicationSuccessor(path, original, '0'.repeat(64)), false)
+  assert.equal(reviewedPublicationSuccessor('docs/pages/governance/terms.md', original, actual), false)
+  assert.equal(reviewedPublicationSuccessor('docs/public/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v9-dz.pdf', original, actual), false)
+})
+
+test('training follow-ups cannot exempt legal text or an unmatched export', () => {
+  const path = 'video-scripts/en/clc-social-video-script.docx'
+  const original = productionAlignment.frozenFiles[path], actual = digest(readFileSync(new URL('../'+path, import.meta.url)))
+  assert.ok(reviewedTrainingSuccessor(path, original, actual))
+  assert.equal(reviewedTrainingSuccessor(path, '0'.repeat(64), actual), false)
+  assert.equal(reviewedTrainingSuccessor(path, original, '0'.repeat(64)), false)
+  assert.equal(reviewedTrainingSuccessor('docs/pages/governance/terms.md', original, actual), false)
 })

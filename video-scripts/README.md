@@ -23,7 +23,7 @@ Every script includes a runtime, voiceover, screen directions, visible App label
 
 ## Product baseline
 
-The scripts were last reconciled with CLC App `origin/develop` commit `704480cf2173dd9d95f3feadda3748999df2b072` on 11 November 2026. The current desktop interface retains the scripted action labels. Recheck permissions, account allowances, Pool configuration, balances, rates, fees, and the exact filming build before final editing.
+The original filming baseline is CLC App `origin/develop` commit `704480cf2173dd9d95f3feadda3748999df2b072` (11 November 2026). A focused factual review on 19 December checked credit limits, direct contributions, Deposit-to-Send behavior, and the relevant desktop labels against App production commit `a0d24a870cd16dd1f2601453fe503baa1e98d57d`. Each script records the Core/Protocol baselines and the current distinctions. Recheck permissions, account allowances, configuration, balances, rates, fees, and the exact filming build before editing.
 
 ## Filming convention
 
@@ -40,3 +40,11 @@ done
 ```
 
 Regenerate the corresponding DOCX whenever its Markdown source changes.
+
+Verify all five exports after regeneration:
+
+```bash
+python3 scripts/check_video_scripts.py
+```
+
+The checker compares the complete Pandoc plain-text rendering of each Markdown source and DOCX export. `--build` regenerates the exports before checking. Review evidence is in [review.2026-12-19.json](review.2026-12-19.json).

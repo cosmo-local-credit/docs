@@ -29,8 +29,10 @@ Source snapshots and website decisions are recorded in
 - Keep localized documentation handoffs tied to deployed, reviewed revisions.
   A locale's older Privacy translation is not automatically v1.1 because its
   URL exists. All 16 translations are now reconciled and validated locally
-  against Privacy v1.1; production deployment and App-link verification remain
-  outstanding. Future pending revisions use a marked English-update notice.
+  against Privacy v1.1. The 19 December live audit verified that revision in all
+  17 languages. The new publication/Terms repairs still need deployment, and
+  App-link integration remains external. See the exact URL handoff in
+  `docs/i18n/app-link-handoff.2026-12-19.json`.
 - Correct the Dzongkha App catalog's `Want` and `Wants` entries: production
   commit `a0d24a870cd16dd1f2601453fe503baa1e98d57d`,
   `packages/i18n/src/catalogs/dz/messages.po`, currently contains Arabic
@@ -52,8 +54,9 @@ Source snapshots and website decisions are recorded in
 - Distinguish ordinary transfers, checked `Deposit` events, swap inputs and
   derived `deposited` activity. Preserve de-duplication; do not infer missing
   activity solely from the absence of a raw Pool event.
-- The Markdown tracker/indexer data-guide corrections are prepared as recorded
-  above. Source-comment changes remain a separate follow-up. Recognized-contract
+- The Markdown tracker/indexer data-guide corrections are pushed; Tracker PR 12
+  and Core PR 91 are also merged to master. Source-comment changes remain a
+  separate follow-up. Recognized-contract
   coverage is not detection of every arbitrary asset.
 
 ## Protocol
@@ -71,9 +74,10 @@ Source snapshots and website decisions are recorded in
 - Confirm the historical public-profile rollout and applicable notice/consent
   handling, particularly enabled-by-default avatar/resource aggregation.
   Current documentation is not retrospective authorization.
-- Publish Privacy Notice v1.1 on its actual release date. If later than
-  19 December 2026, move publication/effective dates together and update its
-  English review hash. Preserve the earlier notice through Git history.
+- Privacy Notice v1.1, dated 19 December 2026, is verified live in all 17
+  languages. Preserve its exact release evidence and earlier versions through
+  the registered snapshots and Git history. Future substantive revisions need
+  their own approval, publication dates and reviewed translations.
 - Repository review does not certify live processors, transfer arrangements,
   retention operations, individual Pool configuration, or every deployed
   service setting. Maintain the operator's separate operational inventory.
@@ -85,9 +89,10 @@ Source snapshots and website decisions are recorded in
 - Keep simulation rolling-volume limits identified as a research profile,
   distinct from the deployed balance-based incoming threshold. Disclose
   omitted direct transfers before interpreting simulated inventory caps.
-- Correct the five English video scripts' absolute holding-cap language and
-  Deposit explanations, then regenerate matching DOCX files. This pass leaves
-  all scripts and exports unchanged, as selected.
+- The five English video scripts' holding-cap and Deposit explanations are
+  corrected, and their regenerated DOCX exports match the complete Markdown
+  text. Evidence: `video-scripts/review.2026-12-19.json`. Filming, publishing and
+  translating the videos are separate future work.
 
 ## Release order
 
@@ -96,7 +101,8 @@ Source snapshots and website decisions are recorded in
 3. Reconcile and validate documentation translations one language at a time.
 4. Verify the App's localized deep links against the deployed revision.
 
-The owner authorized the signed Git handoff on 19 December 2026. Production
-deployment verification remains outstanding. Further source-code or operational
+The owner authorized the signed Git handoff on 19 December 2026. The previous
+website revisions are verified live; this completion candidate has a separate
+user-managed deployment. Further source-code or operational
 changes outside the documentation correction require their own implementation
 scope; the Markdown-only corrections above do not authorize them.

@@ -36,6 +36,17 @@ SPLASH_FIELDS = [('metadata','description'), ('overview','paragraphs',0), ('feat
 def digest(value): return hashlib.sha256(value.encode()).hexdigest()
 def baseline(path, ref):
  return subprocess.check_output(['git','show',f'{ref}:{path}'],cwd=ROOT,text=True)
+
+def reviewed_baseline(path, preferred_ref, expected_hash):
+ """Find the exact reviewed English edition before retaining target lines."""
+ preferred=baseline(path,preferred_ref)
+ if digest(preferred)==expected_hash:return preferred,preferred_ref
+ commits=subprocess.check_output(['git','log','--format=%H','--',path],cwd=ROOT,text=True).splitlines()
+ for commit in commits:
+  value=baseline(path,commit)
+  if digest(value)==expected_hash:return value,commit
+ # The caller retranslates the complete page when provenance cannot match.
+ return preferred,preferred_ref
 def strip_notice(text):
  lines=text.splitlines()
  if len(lines)>2 and lines[2].startswith('> **'):
@@ -48,6 +59,8 @@ def main():
  ap.add_argument('--base-ref',default='1a55c1b');ap.add_argument('--model',type=Path,default=Path('/home/wor/.cache/clc-translation-models/madlad400-3b-mt-ct2-int8'))
  ap.add_argument('--cache',type=Path,required=True);ap.add_argument('--threads',type=int,default=12)
  ap.add_argument('--prepare-only',action='store_true',help='Write the exact source-unit inventory without running a model')
+ ap.add_argument('--paper-only',action='store_true',help='Preserve the newer production-reviewed guides; prepare only publication, context and splash units')
+ ap.add_argument('--translation-date',default='3 December 2026',help='Actual date of the translated edition, independently of the English publication date')
  ap.add_argument('--curated',type=Path,help='Use a complete, curated semantic draft keyed by source-unit index; independent verification is still required')
  ap.add_argument('--full-page',action='append',default=[],choices=[*GUIDES,*PAPER],help='Retranslate a complete controlled page with known material defects; all units still require review')
  args=ap.parse_args();locale=args.locale;work=args.workspace;work.mkdir(parents=True,exist_ok=True)
@@ -56,9 +69,10 @@ def main():
  renderer=CandidateRenderer(locale,None,None,canonical,glossary)
  manifest=json.loads((I18N/f'translation-manifest.{locale}.json').read_text())
  release=json.loads((I18N/'white-paper-release.json').read_text())
- templates={};sources={};full_pages=[]
- for route,source in {**GUIDES,**PAPER}.items():
-  english=(PAGES/source).read_text();before=baseline('docs/pages/'+source,args.base_ref)
+ templates={};sources={};full_pages=[];source_baselines={}
+ for route,source in ({**PAPER} if args.paper_only else {**GUIDES,**PAPER}).items():
+  english=(PAGES/source).read_text();before,baseline_ref=reviewed_baseline('docs/pages/'+source,args.base_ref,manifest['pages'][route]['sourceSha256'])
+  source_baselines[route]={'commit':baseline_ref,'sha256':digest(before),'recordedSourceSha256':manifest['pages'][route]['sourceSha256']}
   translated=(PAGES/locale/source).read_text()
   en_old=before.splitlines();en_new=english.splitlines();local=strip_notice(translated) if route=='/white-paper' else translated.splitlines()
   full=route in args.full_page or manifest['pages'][route]['sourceSha256']!=digest(before) or len(local)!=len(en_old)
@@ -94,7 +108,7 @@ def main():
   for key in keys[:-1]:source=source[key];target=target[key]
   target[keys[-1]]=renderer.add_unit('splash.'+'.'.join(map(str,keys)),source[keys[-1]])
  ui=json.loads((I18N/'ui'/f'{locale}.json').read_text())
- notice=renderer.add_unit('/white-paper#translation-notice','This is a translation of White Paper v1.00. The English source was published on 3 December 2026. This translation was published on 3 December 2026. English is the source text.')
+ notice=renderer.add_unit('/white-paper#translation-notice',f'This is a translation of White Paper v1.00. The English source was published on 3 December 2026. This translation was published on {args.translation_date}. English is the source text.')
  if args.prepare_only:
   inventory=[{'index':i,'route':u.route,'source':u.source} for i,u in enumerate(renderer.units)]
   (work/'source-units.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n')
@@ -135,7 +149,7 @@ def main():
  (work/'live-service.json').write_text(json.dumps(context,ensure_ascii=False,indent=2)+'\n')
  (work/'splash.json').write_text(json.dumps(splash,ensure_ascii=False,indent=2)+'\n')
  (work/'ui.json').write_text(json.dumps(ui,ensure_ascii=False,indent=2)+'\n')
- report={'locale':locale,'version':'1.00','status':'awaiting-manual-review','forwardMethod':'AI-assisted curated semantic draft' if args.curated else 'Machine-local translation draft','model':None if args.curated else args.model.name,'fullPagesRegenerated':full_pages,'sources':sources,'units':review}
+ report={'locale':locale,'version':'1.00','status':'awaiting-manual-review','translationPublicationDate':args.translation_date,'paperOnly':args.paper_only,'forwardMethod':'AI-assisted curated semantic draft' if args.curated else 'Machine-local translation draft','model':None if args.curated else args.model.name,'fullPagesRegenerated':full_pages,'sourceBaselines':source_baselines,'sources':sources,'units':review}
  (work/'candidate-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(f'{locale}: prepared {len(review)} draft units. Final independent back-translation and manual meaning/clarity review remain required. No public files promoted.',flush=True)
 

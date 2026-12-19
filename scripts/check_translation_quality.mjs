@@ -2,6 +2,7 @@
 
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { extname, join, relative, resolve } from 'node:path'
+import { withoutArchiveLanguageChoices } from './archive_language_choices.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const pages = join(root, 'docs/pages')
@@ -25,7 +26,10 @@ function readablePath(path) {
 }
 
 function inspect(locale, path) {
-  const value = readFileSync(path, 'utf8')
+  const original = readFileSync(path, 'utf8')
+  const archive = path.endsWith('/white-paper/archive.md')
+  const chooser = archive ? readFileSync(join(pages, 'white-paper/archive.md'), 'utf8').split('\n').find(line => line.startsWith('[English](')) : null
+  const value = archive ? withoutArchiveLanguageChoices(original, chooser) : original
   const display = readablePath(path)
 
   value.split('\n').forEach((line, index) => {

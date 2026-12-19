@@ -2,6 +2,11 @@
 
 Review date: 19 December 2026. Status: English review checkpoint; translations have not been reconciled.
 
+This is the preserved initial audit checkpoint. Subsequent translation,
+publication, training and deployment evidence is recorded in [PLAN.md](PLAN.md)
+and the dated review registries. Statements below about work not yet performed
+describe that original checkpoint, not the current repository state.
+
 ## Evidence and limits
 
 - Production App `master`: `a0d24a870cd16dd1f2601453fe503baa1e98d57d`.

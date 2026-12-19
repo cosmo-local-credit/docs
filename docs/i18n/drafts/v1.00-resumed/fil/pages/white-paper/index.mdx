@@ -1,0 +1,127 @@
+# White Paper ng Cosmo-Local Credit
+
+> **Tungkol sa saling ito.** Ito ay salin ng White Paper v1.00. Inilathala ang orihinal sa Ingles noong 3 Disyembre 2026. Inilathala ang saling ito noong 19 Disyembre 2026. Ingles ang pinagmulang teksto. <a data-english-source="true" href="/white-paper" hrefLang="en">Basahin ang Ingles na pinagmulan</a>.
+
+## Isang network para sa pag-route ng credit, pag-uugnay ng mga pangako, at pagpopondo sa isang malusog na cosmo-local na ekonomiya
+
+**Bersiyon:**  1.00
+
+**Petsa:**  3 Disyembre 2026
+
+**Mga may-akda:** William O. Ruddick at Mohamed Sohail
+
+**Makipag-ugnayan:** [info@grassecon.org](mailto:info@grassecon.org)
+
+**Kalagayan ng serbisyo:**  Magagamit na ang CLC App sa [cosmolocal.credit](https://cosmolocal.credit). Maaaring gumawa ng mga Voucher at Alok, maglathala ng mga Pangangailangan, at magpalitan ng mga suportadong Voucher sa mga Pool ng Pangako.
+
+**Operator at tagapangasiwa ng network:**  Binubuo, pinananatili at pinapatakbo ng [Grassroots Economics Foundation](https://grassecon.org) (GEF) ang pampublikong serbisyo ng CLC. Saklaw ng pangangasiwa nito sa antas ng network ang ibinahaging software, mga serbisyong sumusuporta rito, mga pamantayan ng platform, pagmoderate ng catalog at koordinasyon. Nananatiling responsable ang mga tagapag-isyu sa mga pangako ng kanilang Voucher, at ang mga Tagapangasiwa ng Pool sa kanilang mga Pool at inilathalang tuntunin.
+
+**Copyright ng software:**  Hawak ng Grassroots Economics Foundation ang copyright sa orihinal na software ng CLC. Patuloy na naaangkop ang mga lisensiya sa repository; nananatili ang kani-kanilang karapatan at lisensiya ng code at materyal ng mga ikatlong partido.
+
+**I-download:**  <a href="/white-paper/Cosmo-Local-Credit-CLC-White-Paper-v1.00-fil.pdf">CLC White Paper v1.00 PDF</a>
+
+**Bersiyong madaling ma-access:**  Ang mga HTML na kabanata sa seksiyong ito ang web na bersiyon para sa accessible na pagbasa. Ang nada-download na PDF ay isang nakapirming publikasyon at wala pa itong mga tag para sa pag-navigate gamit ang assistive na teknolohiya sa dokumento.
+
+**Publikasyon:** Pinal at may bersyong pampublikong publikasyon. Hindi payo sa pamumuhunan ang papel na ito at hindi ito alok na magbenta o paanyayang bumili ng anumang security o financial instrument. Maaaring baguhin ng mga susunod na bersyon ang mga disenyong inilalarawan dito.
+
+## Paano basahin ang papel na ito
+
+Pinagsasama ng papel na ito ang apat na uri ng materyal. Nalalapat ang status sa buong papel kahit hindi ito inuulit sa bawat kabanata.
+
+| Status | Kahulugan |
+| --- | --- |
+| **Kasalukuyan** | Gawi na napatunayan sa CLC App o sa pampublikong mga contract ng Protocol v1.1.0. Ang [sanggunian ng Protocol](/fil/protocol/overview) ang batayang sanggunian para sa mga contract na iyon. |
+| **Depende sa deployment** | Kakayahang umiiral lamang kapag pinagana ito ng isang partikular na Pool, provider, hurisdiksyon, governance body, o inilathalang patakaran. |
+| **Makasaysayan** | Ebidensiya o functionality mula sa naunang serbisyo ng Sarafu Network. Hindi ito kasalukuyang paggamit ng CLC o patunay na lumipat ang isang user, asset, record, o obligasyon. |
+| **Iminungkahi** | Disenyo, economic model, governance mechanism, o roadmap item na hindi ipinapakitang deployed na. |
+
+Kasama sa kasalukuyang Protocol v1.1.0 ang direktang `SwapPool` execution, opsyonal na curation at valuation, mga token-balance cap ng Pool, mga bayarin sa Pool, karagdagang bayarin sa protocol, at quote-only na Solidity `SwapRouter`. Nagbibigay ang production CLC App at CLC Core ng same-chain route discovery, pinned-block quote, simulation, pinirmahang atomic Wallet-batch execution sa hanggang tatlong Pool, at grouped receipt. Nananatiling iminungkahi o nakadepende sa deployment ang cross-chain HTLC o escrow routing, awtomatikong Pool rebalancing, batch netting, shared insurance, iminungkahing CLC governance token, iminungkahing CLC Network Pool, fee-credit mechanism, at network liquidity program.
+
+**Nilalayong mambabasa:** mga tagabuo at Tagapangasiwa ng Pool, protocol engineer at auditor, mga nagpopondo ng liquidity at mandato, governance designer, at legal o compliance reviewer.
+
+## Buod
+
+Ang  **CLC App ay isang umiiral at gumaganang serbisyo** , na binuo at pinapatakbo ng [Grassroots Economics Foundation](https://grassecon.org) sa [cosmolocal.credit](https://cosmolocal.credit). Ipinapaliwanag ng dokumentong ito ang gumaganang serbisyo at hiwalay na tinutukoy ang mga panukala para sa susunod na pag-unlad. Naaangkop lamang ang mga kakayahang nakadepende sa deployment kapag natutugunan ang mga nakasaad na kondisyon.
+
+Ang Cosmo-Local Credit ay isang pamilya ng produkto na binuo sa paligid ng **Commitment Pooling Protocol (CPP)**. Inilalarawan ng CPP kung paano makakapag-curate ng mga pangakong maaaring tubusin, makapaglalathala ng paraan ng exchange rate at limitasyon, makapaghawak ng inventory, at makapagbigay-daan sa may-pananagutang palitan ang mga Pool ng Pangako na malayang pinamamahalaan.
+
+Ang **Pool ng Pangako** ang pinamamahalaang kaayusan. Isang contract component ang kasalukuyang **`SwapPool`** ng Protocol v1.1.0: token vault at direct-swap engine. Maaaring ikonekta ng isang deployment ang contract na iyon sa registry, quoter, cap sa balanse ng token ng Pool, fee policy, at ibang serbisyo.
+
+Ang cosmo-local ay nangangahulugang pagbabahagi ng open standard, software, at kaalaman sa buong mundo habang nananatiling lokal ang pag-isyu, pagtupad, pamamahala, at pananagutan sa totoong buhay. Nananatiling responsable ang tagapag-isyu sa voucher nito. Nananatiling responsable ang Tagapangasiwa ng Pool sa mga tuntunin ng Pool at anumang garantiya na hayagang inaako nito. Hindi awtomatikong ginagarantiya ng CLC App o GEF ang isang voucher, Pool, halaga, ruta, liquidity position, o resulta.
+
+## Kasalukuyang deployment
+
+Pinapatakbo ng GEF ang CLC App sa [cosmolocal.credit](https://cosmolocal.credit). Nagbibigay ito ng account at Wallet access, pampublikong catalog ng Pamilihan, at suportadong interface para sa token, Voucher, Offering, Want, Pool ng Pangako, transfer, direktang palitan sa Pool, at application-level routed exchange. Sinusuportahan ng CLC Core ang route discovery, may-awtoridad na quote, transaction simulation, relay coordination, on-chain reconciliation, at grouped receipt. Nakadepende ang availability sa interface, contract, inventory, naka-configure na limitasyon at bayarin, uri ng Wallet, network state, eligibility, provider, hurisdiksiyon, at inilathalang tuntunin ng tagapag-isyu o Pool.
+
+Hindi ginagawang tagapag-isyu, Tagapangasiwa ng Pool, custodian, lender, borrower, broker, guarantor, tagatubos, adviser, insurer, o partido sa obligasyon ng mga kalahok ang GEF dahil lamang pinapatakbo nito ang interface. Ang paggamit ng App ay pinamamahalaan ng [Mga Tuntunin ng Serbisyo](/fil/governance/terms).
+
+Pinaghihiwalay ng Protocol v1.1.0 ang mga tungkuling may pananagutan mula sa teknikal na kontrol. Maaaring magkakaibang partido ang Tagapangasiwa ng Pool, may-ari ng `SwapPool`, proxy administrator, dependency controller, catalog moderator, at fee recipient. Tingnan ang [Mga konsepto at bokabularyo](/fil/introduction/concepts) para sa iisang terminolohiyang ginagamit dito.
+
+## Makasaysayang pinagmulan
+
+Nauna sa CLC App ang makasaysayang Sarafu Network at nagbigay ito ng ebidensiya tungkol sa community currency at commitment pooling. Hindi inilipat ng pagbabago ng serbisyo tungo sa Cosmo-Local Credit ang bawat makasaysayang account, Wallet, token, voucher, Pool, balanse, report, kalahok, o obligasyon.
+
+Gumagamit ang papel na ito ng isang may-petsa at internally coherent na Sarafu dataset para sa makasaysayang metrics. Hindi ito bilang ng kasalukuyang paggamit ng CLC. Tingnan ang [Executive summary](/fil/white-paper/executive-summary) para sa source at panahon ng pagsukat.
+
+## Modelo ng disenyo
+
+Gumagamit ang CPP ng apat na malawak na function:
+
+- **Curation:** magpasya kung aling voucher o ibang asset ang tatanggapin.
+- **Valuation:** ilathala ang paraang ginagamit upang gumawa ng exchange rate o quote ng Pool.
+- **Limitation:** ilapat ang kasalukuyang cap sa balanse ng token ng Pool o ibang hiwalay na ipinatutupad na risk control.
+- **Exchange:** humawak ng inventory at magsagawa ng palitan sa Pool sa ilalim ng isiniwalat na bayarin at bound.
+
+Maaari lamang magdagdag ang isang deployment ng routing, monitoring, liquidity support, garantiya, reserba, insurance, o governance service sa ilalim ng hiwalay na inilathalang patakaran. Ang listing, curation, limitasyon, reserba, o blockchain record ay hindi, sa sarili lamang, nagpapatunay ng kakayahan ng tagapag-isyu, pagtupad, pag-endorso, garantiya, o insurance.
+
+## Mga pagpapahalaga at prinsipyo ng disenyo
+
+- **Pangangalaga sa tao:** suportahan ang kapakanan ng bawat tao at ng sama-sama.
+- **Pangangalaga sa kapaligiran:** bawasan ang pinsala sa ekolohiya at suportahan ang regenerative practice.
+- **Pagiging patas:** itaguyod ang ligtas at makatarungang access sa resources, kaalaman, at pangangalaga.
+- **Pagkakasuklian:** ibahagi ang risk, gastos, pananagutan, at surplus sa ilalim ng isiniwalat na tuntunin.
+- **Hindi pangingibabaw:** labanan ang sobrang pagkonsentra ng kontrol sa tao, data, pananalapi, kaalaman, at materyal na resources.
+- **Katatagan:** tulungan ang mga komunidad na maghanda at umangkop sa economic, political, at climate disruption.
+- **Lokal na pananagutan:** panatilihin ang pagtupad sa totoong buhay at legal na pananagutan sa mga nakikilalang partido.
+- **Forkability:** payagan ang mga compatible na komunidad at deployment na umalis sa shared registry o serbisyo nang hindi binubura ang wastong balanse o obligasyon.
+
+Ang digital layer ay shared memory at imprastraktura sa koordinasyon. Hindi nito pinapalitan ang ugnayan, pagtupad ng tagapag-isyu, lokal na pamamahala, o legal na pananagutan.
+
+## Kasalukuyan at iminungkahing mga daloy
+
+### Kasalukuyang direkta o routed na flow sa Pool
+
+1. Sinusuri ng may-hawak ang Voucher, tagapag-isyu, mga tuntunin, at kaugnay na Offering.
+2. Tinatanggap ng Pool ang mga suportadong asset at inilalathala ang configuration at mga responsableng awtoridad nito.
+3. Maaaring gamitin ng may-hawak ang view na **Kredito** upang maghanap ng direktang palitan o ruta sa ilang Pool na magkakahiwalay ang pamamahala.
+4. Binabasa ng CLC Core ang mga napiling Pool sa iisang pinned block, gumagawa ng time-bounded quote, inililista ang bayarin sa Pool at protocol sa bawat hop, sini-simulate ang buong batch, at inihahanda ang mga call para sa Wallet ng may-hawak.
+5. Sinusuri at pinipirmahan ng may-hawak. Nire-relay ng App ang isang same-chain transaction kung saan babalik ang buong batch kapag may call na nabigo.
+6. Isinasagawa ng bawat `SwapPool` ang sarili nitong on-chain settlement. Pinagsasama ng App ang transaction status, mga hop, settled na halaga, at bayarin sa isang routed-exchange receipt.
+7. Kung piliin ng may-hawak ang **“Tubusin”** sa App, naghahanda ang App ng transfer sa may-ari ng token bilang redemption presentment.
+8. Hiwalay na tinutupad ng tagapag-isyu ang ipinangakong obligasyon at nagtatala ng discharge upang hindi magamit muli ang natupad na unit.
+
+Palitan ang pagkuha ng inventory mula sa Pool. Redemption lamang ito kung hiwalay na ginagampanan ng Pool ang tungkulin ng tagapag-isyu at tinutupad ang naaangkop na tuntunin ng Voucher.
+
+Hanggang tatlong palitan sa Pool ang hinahanap ng kasalukuyang pampublikong route configuration, at sinusuportahan nito ang mga EOA/Calibur Wallet na katugma sa App. Hindi ito naghahanda ng routed exchange para sa Safe o ibang contract Wallet. Nananatiling quote-only ang Solidity `SwapRouter`; ang CLC Core at pinirmahang Wallet batch ang nag-uugnay ng execution sa ibabaw ng mga contract.
+
+### Mas malawak na iminungkahing disenyo
+
+Ang iminungkahing disenyo ay nagsasaliksik sa cross-domain HTLC o escrow routing, opt-in Pool rebalancing, batch netting, karagdagang ibinahaging serbisyo, mga programa ng network liquidity, mga patakaran sa seguro, at mga ari-arian sa pamamahala. Ang bawat isa ay mangangailangan ng pagpapatupad, mga may pananagutan na partido, pinagtibay na mga patakaran, pagpopondo, mga kontrol, at pampublikong pagsisiwalat bago ito magamit.
+
+Maaaring gumamit ang iminungkahing fee model ng network rake mula sa Pool fees at hiwalay na routing o service fee. Iba ang panukalang iyon sa Protocol v1.1.0, kung saan karagdagan sa Pool fee ang opsyonal na protocol fee.
+
+Walang awtomatikong Pool share, repayment, withdrawal, reward, o governance right na natatanggap ang supporter o liquidity provider mula sa kasalukuyang `SwapPool`. Dapat hiwalay na isiwalat ng anumang kasalukuyan o hinaharap na programa ang uri ng paglilipat, responsableng partido, kontrol, karapatan sa pagbawi o withdrawal, pagkalugi, reward, bayarin, at governance right.
+
+## Gabay para sa mambabasa
+
+- Kasalukuyang terminolohiya at lifecycle ng mga kilos: [Mga konsepto at bokabularyo](/fil/introduction/concepts)
+- Napatunayang deployed na mga contract: [Protocol v1.1.0](/fil/protocol/overview)
+- Makasaysayang ebidensiya: [Executive summary](/fil/white-paper/executive-summary)
+- Confederation at interoperability: Kabanata 5, 8, at 11
+- Mga hangganan ng iminungkahing garantiya at insurance: Kabanata 10 at 11
+- Mga iminungkahing modelo ng liquidity at bayad: Kabanata 7, 9, at 12
+- Iminungkahing measurement framework: Kabanata 14 at Appendix A–C
+- Iminungkahing roadmap: Kabanata 15
+- Mga legal at compliance na konsiderasyon: Kabanata 17
+
+Ang [mga nakaraang bersyon ng White Paper](/fil/white-paper/archive) ay pinananatili lamang bilang malinaw na napalitang makasaysayang publikasyon.

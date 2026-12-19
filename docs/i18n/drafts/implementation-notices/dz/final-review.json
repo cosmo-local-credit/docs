@@ -1,0 +1,53 @@
+{
+  "locale": "dz",
+  "status": "review-complete",
+  "sourceSha256": "0e882e0bee6a1652046b334f6964272c65f5d15094094d0879fac8bf3640f123",
+  "backTranslationModel": "madlad400-3b-mt-ct2-int8",
+  "units": [
+    {
+      "key": "label",
+      "source": "Current implementation clarification",
+      "translation": "ད་ལྟོའི་ལག་བསྟར་གྱི་གསལ་བཤད།",
+      "backTranslation": "Presentation of current implementation.",
+      "similarity": 0.5867,
+      "reviewDecision": "Verified a concise, natural heading for a clarification of current implementation, not a change to the preserved publication."
+    },
+    {
+      "key": "body",
+      "source": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+      "translation": "ཡིད་རྟོན་ཚད་ (Credit limit) གིས་ Pool ནང་བརྗེ་སོར་འབད་དེ་འཛུལ་མི་འཛིན་ཤོག་ཚུ་ཚད་འཛིན་འབདཝ་ཨིན། འཛིན་ཤོག་ཐོབ་ཐངས་ག་ར་ལུ་ཚད་འཛིན་མི་འབད། ཐད་ཀར་གཏང་མི་ལས་བརྟེན་ ལྷག་ལུས་ཚད་གཞི་ལས་ལྷག་ཚུགས། ལྷག་ལུས་འདི་ཚད་གཞི་དང་མཉམ་པ་ཡང་ན་ལྷག་པ་ཅིན་ ས་སྟོང་ལངམ་སྦེ་མ་ཐོབ་ཚུན་ འཛིན་ཤོག་དབྱེ་བ་གཅིག་པ་དེ་བརྗེ་སོར་ཐོག་ལས་ད་རུང་ནང་བཙུགས་མི་ཚུགས། ཕྱི་ཁར་བཏོན་པའི་བརྗེ་སོར་ཆོག་པ་ཚུ་གིས་ ལྷག་ལུས་མར་ཕབ་འབད་ཚུགས། ལྷག་ལུས་དང་ཚད་གཞིའི་དཔྱ་ཚད་འདི་ 100% ལས་ལྷག་ཚུགས། ཚད་གཞི་ཀླད་ཀོར་ཨིན་པ་ཅིན་ དཔྱ་ཚད་འདི་གི་གནས་གོང་ངེས་འཛིན་འབད་མི་ཚུགས། Limiter མེད་པའི་གནས་སྟངས་འདི་སོ་སོ་ཅིག་ཨིན། ཚེས་གྲངས་ཅན་གྱི་གསལ་བཤད་འདི་ ཉར་བཞག་ཡོད་པའི་དཔེ་སྐྲུན་གྱི་ཕྱི་ཁར་ཡོད།",
+      "backTranslation": "A credit limit restricts the number of bonds that can be exchanged into a pool. The credit limit is not limited to all available bonds; a direct deposit may exceed the balance limit; a balance cannot be transferred from one class of bond to another until it is equal to or below the limit, or until there is enough space left; an external exchanger can reduce the balance; the balance and the baseline ratio can exceed 100%; if the ratio is zero, the value of the ratio cannot be guaranteed.",
+      "similarity": 0.3612,
+      "reviewDecision": "Directly checked every clause: incoming-swap control differs from all receipts; direct sends may exceed the limit; at/above cap blocks same-voucher incoming swaps until sufficient capacity; eligible outgoing swaps remain possible; utilization may exceed 100%; zero denominator is undefined; absent Limiter is separate; this dated note is outside the preserved publication. The checking model truncates or mistranslates clauses; the complete target retains the absent-limiter and publication boundaries. The target, not checker paraphrase, was compared directly. Used App འཛིན་ཤོག and ཡིད་རྟོན་ཚད vocabulary; checked at-or-above, zero denominator and absent Limiter directly. Checker bonds/ratio-zero reversals are not the target."
+    },
+    {
+      "key": "conceptsLink",
+      "source": "Read the current credit-limit explanation",
+      "translation": "ད་ལྟོའི་ཡིད་རྟོན་ཚད་ཀྱི་གསལ་བཤད་ལྷག།",
+      "backTranslation": "Over the present-day discourse of confidence.",
+      "similarity": 0.3256,
+      "reviewDecision": "Verified the current credit-limit explanation label, distinct from personal borrowing; destination is the equivalent localized Concepts anchor."
+    },
+    {
+      "key": "softwareLink",
+      "source": "Read the definitive software reference (English)",
+      "translation": "མཉེན་ཆས་ཀྱི་གཞི་བཟུང་ཡིག་ཆ་ལྷག་ (ཨིང་སྐད)།",
+      "backTranslation": "Software basic documentation remains (in English).",
+      "similarity": 0.449,
+      "reviewDecision": "Verified this is the definitive software reference and explicitly identifies its English-language destination."
+    },
+    {
+      "key": "date",
+      "source": "19 December 2026",
+      "translation": "༡༩ ཟླ་ ༡༢ པ་ ༢༠༢༦",
+      "backTranslation": "19 December 2026",
+      "similarity": 1.0,
+      "reviewDecision": "Verified this locale’s static rendering of 19 December 2026, including Tibetan numerals, without browser-dependent date formatting."
+    }
+  ],
+  "manualReview": {
+    "unitsReviewed": 5,
+    "lowConfidenceUnitsReviewed": 3,
+    "completeMeaningClarityAndTechnicalBoundariesReviewed": true
+  }
+}

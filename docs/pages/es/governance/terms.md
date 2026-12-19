@@ -1,6 +1,6 @@
 # Cosmo-Local Credit Términos de servicio
 
-> **Primera traducción para revisión.** Esta traducción se ofrece para facilitar la lectura. Las Condiciones en inglés son el texto original y prevalecen, salvo que la legislación aplicable exija lo contrario. <a data-english-source="true" href="/governance/terms" hrefLang="en">Leer las Condiciones en inglés</a>.
+> **Primera traducción para revisión.** Esta traducción se ofrece para facilitar la lectura. Las Condiciones en inglés son el texto original y prevalecen, salvo que la legislación aplicable exija lo contrario. [Leer las Condiciones en inglés](/governance/terms).
 
 **Versión 1.1**
 

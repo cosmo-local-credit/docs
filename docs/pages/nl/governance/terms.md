@@ -1,6 +1,6 @@
 # Gebruiksvoorwaarden van Cosmo-Local Credit
 
-> **Vertaling voor het leesgemak.** Deze vertaling wordt voor het leesgemak aangeboden. De Engelse Voorwaarden zijn de brontekst en zijn bepalend, tenzij het toepasselijke recht anders vereist. <a data-english-source="true" href="/governance/terms" hrefLang="en">Lees de Engelse Voorwaarden</a>.
+> **Vertaling voor het leesgemak.** Deze vertaling wordt voor het leesgemak aangeboden. De Engelse Voorwaarden zijn de brontekst en zijn bepalend, tenzij het toepasselijke recht anders vereist. [Lees de Engelse Voorwaarden](/governance/terms).
 
 **Versie 1.1**
 
@@ -8,7 +8,7 @@
 
 **Datum van inwerkingtreding: 1 oktober 2026**
 
-Deze Gebruiksvoorwaarden (de **Voorwaarden **) vormen een bindende overeenkomst tussen jou en Grassroots Economics Foundation (** GEF **, ** wij **, ** ons ** of ** onze **) over je toegang tot en gebruik van de progressieve webapp Cosmo-Local Credit op `cosmolocal.credit` en de bijbehorende diensten die GEF beheert (samen de ** App**).
+Deze Gebruiksvoorwaarden (de **Voorwaarden**) vormen een bindende overeenkomst tussen jou en Grassroots Economics Foundation (**GEF**, **wij**, **ons** of **onze**) over je toegang tot en gebruik van de progressieve webapp Cosmo-Local Credit op `cosmolocal.credit` en de bijbehorende diensten die GEF beheert (samen de **App**).
 
 Deze Voorwaarden gelden voor iedere persoon of organisatie die een Account maakt of gebruikt, via de App een Token of waardebon bezit of gebruikt, een Fonds maakt of beheert, activa aan een Fonds bijdraagt of een Swap uitvoert. Lees ze zorgvuldig voordat je ze aanvaardt of de App gebruikt.
 
@@ -45,7 +45,7 @@ In deze voorwaarden:
 - **Transactievoorwaarden** betekent de parameters en specifieke regels die voor een transactie worden aangeboden of beschikbaar gesteld, zoals de activa, bedragen, het Fonds, de route, wisselkoersmethode, kosten, limieten, deadline, voorwaarden van een aanbieder of inwisselvoorwaarden.
 - **Aanbieding ter inwisseling** betekent dat een Houder eenheden van een waardebon via het vermelde inwisselproces aan de Uitgever teruggeeft of aanbiedt. De aanbieding bewijst op zichzelf geen Nakoming of Afboeking.
 - **Servicekosten** betekent afzonderlijk bekendgemaakte kosten voor routing, de interface, een aanbieder, betaling, monitoring of een andere geïdentificeerde dienst.
-- **Gebruiker ** of ** jij** betekent de persoon die deze Voorwaarden aanvaardt en iedere organisatie die deze persoon geldig vertegenwoordigt.
+- **Gebruiker** of **jij** betekent de persoon die deze Voorwaarden aanvaardt en iedere organisatie waarvoor deze persoon rechtsgeldig als vertegenwoordiger optreedt.
 - **Waardebon** betekent een Token of registratie die een Uitgever voorstelt als een toezegging, voorafbetaalde aanspraak of recht op bepaalde goederen, diensten, voordelen, prestaties of andere waarde onder gepubliceerde inwisselvoorwaarden.
 - **Portemonnee** betekent het blockchainaccount, adres, de ondertekeningsgegevens, passkey, sleutel van een papieren portemonnee, smart account of ander mechanisme waarmee transacties worden goedgekeurd.
 

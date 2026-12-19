@@ -23,7 +23,17 @@
       "branch": "develop",
       "signed": true,
       "pushed": true,
-      "verifiedRemoteCommit": "ece66953a6674c8af012bd36f740dede8b67545f"
+      "verifiedRemoteCommit": "ece66953a6674c8af012bd36f740dede8b67545f",
+      "masterPromotion": {
+        "status": "merged",
+        "pullRequest": "https://github.com/cosmo-local-credit/clc-core/pull/91",
+        "mergeCommit": "56e1ac7c2cfb8d09e3d590ffe6ee060ef7a43df8",
+        "changedFiles": [
+          "docs/API.md"
+        ],
+        "runtimeChanges": false,
+        "verified": "19 December 2026"
+      }
     },
     "eth-tracker": {
       "commit": "7448d70dea4acdf99271a3040bf39fabec9c80dd",
@@ -34,7 +44,17 @@
       "branch": "develop",
       "signed": true,
       "pushed": true,
-      "verifiedRemoteCommit": "f426e0af78ee1abe0e735ff019a46d543e6a31d0"
+      "verifiedRemoteCommit": "f426e0af78ee1abe0e735ff019a46d543e6a31d0",
+      "masterPromotion": {
+        "status": "merged",
+        "pullRequest": "https://github.com/cosmo-local-credit/eth-tracker/pull/12",
+        "mergeCommit": "20bf1736c5d366bd96029afaae7bb258d1660a34",
+        "changedFiles": [
+          "docs/NATS.md"
+        ],
+        "runtimeChanges": false,
+        "verified": "19 December 2026"
+      }
     },
     "eth-indexer": {
       "commit": "de07cc43610199410380e3f21b4284c6421e697c",
@@ -60,5 +80,5 @@
       "verifiedRemoteCommit": "27a4d727d1b6919527f1e400e50fe0ba128db541"
     }
   },
-  "gitHandoff": "Signed Markdown-only commits pushed and remote branch tips verified on 19 December 2026. The original commit fields retain the pre-change source checkouts."
+  "gitHandoff": "Signed Markdown-only commits were pushed and their remote tips verified. Tracker PR 12 and Core PR 91 are merged to master with only the listed Markdown paths changed. All runtime source and contracts remain outside this handoff."
 }

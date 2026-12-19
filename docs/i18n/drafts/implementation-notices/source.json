@@ -1,0 +1,7 @@
+{
+  "label": "Current implementation clarification",
+  "body": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+  "conceptsLink": "Read the current credit-limit explanation",
+  "softwareLink": "Read the definitive software reference (English)",
+  "date": "19 December 2026"
+}

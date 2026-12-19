@@ -26,7 +26,7 @@ In this **Cosmo-Local Credit Unboxing**, each person creates a Voucher for somet
 
 The farmer exchanges Food Basket Vouchers for Dental Services Vouchers and uses them for care. The mechanic exchanges Vehicle Repair Vouchers for the Food Basket Vouchers and uses them for a delivery. Finally, the dentist withdraws the Vehicle Repair Vouchers from the Pool and uses them to have his car fixed.
 
-Each Voucher has an identifiable issuer and published terms. The Pool shows which Vouchers it accepts, how they are valued, and how much it can hold. Everyone receives something useful through what they can offer, without needing cash for the exchanges shown.
+Each Voucher has an identifiable issuer and published terms. The Pool shows which Vouchers it accepts, how they are valued, and how much can enter through swaps. Everyone receives something useful through what they can offer, without needing cash for the exchanges shown.
 
 Explore Cosmo-Local Credit at `https://cosmolocal.credit`.
 
@@ -49,7 +49,7 @@ The Pool moves the Vouchers in a circle:
 - A **Voucher** works much like a gift card from the person who provides the good or service.
 - An **Offering** explains the specific good or service available and how the Voucher can be used.
 - A **Pool** is a curated place where approved Vouchers can be exchanged under published rules.
-- A Pool **credit limit** is the maximum value of a Voucher that the Pool can hold. It is not a personal loan.
+- A Pool **credit limit** sets how much of a Voucher can enter through swaps. It is not a personal loan.
 - **Redeem** sends a Voucher back to its issuer. The issuer then provides the good or service according to the Voucher's terms.
 
 After each definition, prefer the shorter words Voucher, offer, Pool, limit, exchange, and use.
@@ -112,7 +112,7 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 
 > Next, the dentist creates a Pool called Health Market. A Pool is a curated place where selected Vouchers can be exchanged under clear rules.
 >
-> The dentist is the Pool owner and Steward. He chooses which Vouchers Health Market accepts, how the Pool values them, and how much of each it can hold.
+> The dentist is the Pool owner and Steward. He chooses which Vouchers Health Market accepts, how the Pool values them, and how much of each can enter through swaps.
 
 **On-screen text:** `Health Market` · `A curated place to exchange approved Vouchers`
 
@@ -128,7 +128,7 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 >
 > He then reviews and approves the farmer's Food Basket Voucher and the mechanic's Vehicle Repair Voucher. For each one, he sets an exchange rate and a credit limit.
 >
-> The credit limit says how much of that Voucher the Pool can accept. It is a limit for the Pool, not a personal loan to the farmer or mechanic.
+> The credit limit says how much of that Voucher can enter through swaps. It is a limit for the Pool, not a personal loan to the farmer or mechanic.
 
 **On-screen callouts:** `Approve voucher` · `Deposit` · `Exchange rate` · `Credit limit`
 
@@ -186,7 +186,7 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 
 **Voiceover:**
 
-> The exchange stays understandable because each promise has an issuer and terms. Health Market shows which Vouchers it accepts, how they are valued, and how much it can hold. Each swap and transfer has a record.
+> The exchange stays understandable because each promise has an issuer and terms. Health Market shows which Vouchers it accepts, how they are valued, and how much can enter through swaps. Each swap and transfer has a record.
 >
 > The people remain responsible for providing the food, dental care, and repair they promised.
 
@@ -218,13 +218,13 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 >
 > Next, the dentist creates a Pool called Health Market. A Pool is a curated place where selected Vouchers can be exchanged under clear rules.
 >
-> The dentist is the Pool owner and Steward. He chooses which Vouchers Health Market accepts, how the Pool values them, and how much of each it can hold.
+> The dentist is the Pool owner and Steward. He chooses which Vouchers Health Market accepts, how the Pool values them, and how much of each can enter through swaps.
 >
 > First, the dentist approves his Dental Services Voucher and deposits some into Health Market. These are the Vouchers the farmer will be able to receive.
 >
 > He then reviews and approves the farmer's Food Basket Voucher and the mechanic's Vehicle Repair Voucher. For each one, he sets an exchange rate and a credit limit.
 >
-> The credit limit says how much of that Voucher the Pool can accept. It is a limit for the Pool, not a personal loan to the farmer or mechanic.
+> The credit limit says how much of that Voucher can enter through swaps. It is a limit for the Pool, not a personal loan to the farmer or mechanic.
 >
 > The farmer opens Health Market and starts a swap. Under You send, she chooses Food Basket Vouchers. Under You receive, she chooses Dental Services Vouchers.
 >
@@ -242,7 +242,7 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 >
 > He redeems them with the mechanic and has his car repaired. The dentist's dental commitment helped the farmer. The farmer's food helped the mechanic. The mechanic's repair helped the dentist.
 >
-> The exchange stays understandable because each promise has an issuer and terms. Health Market shows which Vouchers it accepts, how they are valued, and how much it can hold. Each swap and transfer has a record.
+> The exchange stays understandable because each promise has an issuer and terms. Health Market shows which Vouchers it accepts, how they are valued, and how much can enter through swaps. Each swap and transfer has a record.
 >
 > The people remain responsible for providing the food, dental care, and repair they promised.
 >
@@ -289,7 +289,7 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 
 - This script was checked against CLC App `origin/develop` commit `704480cf2173dd9d95f3feadda3748999df2b072`. Recheck labels, permissions, rates, fees, balances, and limits against the filming build before final editing.
 - Use fictional accounts, Wallets, contact details, locations, dental information, and vehicle details. Do not show passkeys, recovery information, private keys, real phone numbers, or precise home locations.
-- A Pool **credit limit** caps how much value of a Voucher the Pool may hold. It is Pool exchange capacity, not cash, a personal credit line, a debt, or a promise that a swap will always be available.
+- A Pool **credit limit** limits incoming swaps using the value of that Voucher already in the Pool. It is Pool exchange capacity, not cash, a personal credit line, a debt, or a promise that a swap will always be available.
 - Approval alone adds no inventory. Health Market must hold enough Dental Services Vouchers before the farmer can receive them.
 - The farmer's swap moves Food Basket Vouchers into Health Market and Dental Services Vouchers out. The mechanic's swap moves Vehicle Repair Vouchers in and Food Basket Vouchers out.
 - Let the App show its live rate and fees. Use the final quoted amounts from the recording rather than implying a one-for-one exchange.
@@ -300,3 +300,10 @@ Use the actual quantities, prices, rates, fees, and symbols visible in the recor
 - “Accountability” in this video means identifiable issuers, published Voucher terms, visible Pool rules, and recorded exchanges. It does not mean that the App guarantees performance.
 - “Without needing cash” refers to the three exchanges shown. Participants may still have other costs, taxes, fees, or needs outside this example.
 - Keep every spoken sentence short and self-contained so the script can be translated later.
+
+## Current credit limits and contributions — 19 December 2026
+
+- A **Credit limit** is an incoming swap threshold for one Voucher in one Pool. The swap checks the Pool's current holding plus the proposed input. If a direct send takes the holding to or above the limit, no more of that Voucher can be swapped in until there is capacity again. An otherwise eligible swap that takes that Voucher out can still proceed.
+- In the current CLC App, **Deposit** opens **Send** with the Pool as recipient. Show the ordinary Send confirmation and receipt. This transfer can take the balance above the credit limit; do not present the limit as an absolute holding cap or as a deposit limit.
+- Sending Vouchers into a Pool creates no automatic shares, repayment, withdrawal or governance rights. Pool-owner withdrawals and multisig approvals remain separate actions.
+- Focused factual baseline: CLC App `master` `a0d24a870cd16dd1f2601453fe503baa1e98d57d`, CLC Core `master` `3544fcbcc44211633e24d60510994beca9afbdac`, and Protocol v1.1.0 `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`. See [the current Pool software reference](https://software.cosmolocal.credit/contracts/pools) and [the participant Concepts guide](https://docs.cosmolocal.credit/introduction/concepts).

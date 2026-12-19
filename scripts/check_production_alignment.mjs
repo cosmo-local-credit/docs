@@ -28,10 +28,17 @@ if (process.argv.includes('--built')) {
   for (const name of ['white-paper', 'white-paper/chapter-13-jargon-plain-language-glossary']) {
     assert.ok(read(name).includes('data-production-update="publication"'), `${name}: dated publication clarification missing`)
   }
+  for (const locale of Object.keys(productionAlignment.locales).filter(code => code !== 'en')) {
+    const html = read(`${locale}/governance/terms`)
+    const anchors = html.match(/<a\b[^>]*>/g) ?? []
+    assert.ok(anchors.some(anchor => anchor.includes('href="/governance/terms"') &&
+      anchor.includes('data-english-source="true"') && /hreflang="en"/i.test(anchor)),
+    `${locale}: emitted controlling-English Terms link is missing`)
+  }
   for (const filename of ['llms.txt', 'llms-full.txt']) {
     const text = readFileSync(resolve('docs/dist', filename), 'utf8')
     assert.ok(text.includes('Current implementation clarification'), `${filename}: current implementation guidance missing`)
   }
 }
 const current = Object.values(productionAlignment.locales).filter(state => state.status === 'current').length
-console.log(`Verified production alignment: ${Object.keys(productionAlignment.source.routes).length} English revisions; ${current} reviewed translations; ${16 - current} explicitly pending; ${Object.keys(productionAlignment.frozenFiles).length} frozen artifacts preserved.`)
+console.log(`Verified production alignment: ${Object.keys(productionAlignment.source.routes).length} English revisions; ${current} reviewed translations; ${16 - current} explicitly pending; ${Object.keys(productionAlignment.frozenFiles).length} protected artifacts checked against originals or explicit reviewed successors.`)

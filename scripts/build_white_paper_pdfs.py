@@ -10,6 +10,7 @@ import shutil
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
+from normalize_pdf_navigation import repair_navigation
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,6 +64,10 @@ def compile_pdf(locale: str) -> None:
     )
 
     built = build_dir / f"{stem}.pdf"
+    if locale == "dz":
+        # LuaLaTeX may emit an unsorted name tree when page destinations use
+        # Tibetan numerals. Repair its index, retaining all page content.
+        repair_navigation(built)
     suffix = "" if locale == "en" else f"-{locale}"
     version = PUBLICATION_RELEASE["locales"][locale]["version"]
     version = version.removeprefix("0.")

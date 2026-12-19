@@ -1,6 +1,6 @@
 # Mga Tuntunin ng Serbisyo ng Cosmo-Local Credit
 
-> **Salin para sa kaginhawaan.** Ibinibigay ang saling ito para sa kaginhawaan. Ang Ingles na Mga Tuntunin ang pinagmulang teksto at siyang masusunod, maliban kung iba ang hinihingi ng naaangkop na batas. <a data-english-source="true" href="/governance/terms" hrefLang="en">Basahin ang Mga Tuntunin sa Ingles</a>.
+> **Salin para sa kaginhawaan.** Ibinibigay ang saling ito para sa kaginhawaan. Ang Ingles na Mga Tuntunin ang pinagmulang teksto at siyang masusunod, maliban kung iba ang hinihingi ng naaangkop na batas. [Basahin ang Mga Tuntunin sa Ingles](/governance/terms).
 
 **Bersyon 1.1**
 
@@ -51,7 +51,7 @@ Sa Mga Tuntuning ito:
 
 ## 2. Pagtanggap at saklaw
 
-Hindi nagtatala ang kasalukuyang App ng affirmative acceptance sa Mga Tuntuning ito habang gumagawa ng Account. Sa lawak na pinapayagan ng naaangkop na batas, tinatanggap mo ang Mga Tuntuning ito sa paggawa o paggamit ng Account o sa patuloy na paggamit ng App pagkatapos magkabisa ang isang naabisuhang update. Kapag hinihingi ng naaangkop na batas ang affirmative acceptance o muling pagtanggap, magpapakita ang GEF ng acceptance control bago payagan ang patuloy na paggamit ng mga apektadong feature ng Account. Ang pagbasa lamang sa Mga Tuntuning ito nang hindi gumagawa o gumagamit ng Account ay hindi, sa sarili nito, lumilikha ng kasunduan.
+Nagpapakita ang kasalukuyang App ng tahasang kontrol sa pagtanggap habang gumagawa ng Account sa mga sinusuportahang proseso at bago maglathala ang isang User ng Voucher o Pool. Ang pagpili sa kontrol na iyon at pagpapatuloy sa kaugnay na proseso ay nangangahulugan ng pagtanggap sa Mga Tuntuning ito. Maaaring hingin ng App ang pagtanggap o muling pagtanggap sa kasalukuyang Mga Tuntunin bago payagang ipagpatuloy ang paggamit ng mga apektadong feature. Kung hindi nagtatago ang isang proseso ng pangmatagalang tala ng pagtanggap na tumutukoy sa partikular na bersiyon, tinatanggap mo rin ang Mga Tuntuning ito, sa lawak na pinapayagan ng naaangkop na batas, sa pamamagitan ng paggawa o paggamit ng Account o pagpapatuloy sa paggamit ng App matapos magkabisa ang isang pagbabagong naipabatid na. Ang pagtingin lamang sa Mga Tuntuning ito nang hindi gumagawa o gumagamit ng Account ay hindi sa sarili nito bumubuo ng kasunduan.
 
 Kung hindi ka sumasang-ayon, huwag gumawa ng Account o gumamit ng App. Kung tumatanggap ka para sa isang organisasyon, ipinapahayag mong may awtoridad kang itali ito sa kasunduan. Sa ganoong kaso, kabilang sa **ikaw** ang sarili mo at ang organisasyon kapag pinapayagan ng konteksto.
 
@@ -152,7 +152,7 @@ Ang may-ari ay dapat basahin ang mga tuntunin ng Voucher, suriin ang Tagapag-isy
 
 Kung ang tumatanggap ay nagbabago, nag-repackage, o nagbabahagi muli ng isang alok kung pinapayagan ito ng mga tuntunin ng Emitent, dapat tumpak na makilala ng tumanggap ang mga mahalagang pagbabago, panatilihin ang kinakailangang patunay sa pinagmulan at pinagmumulan, ipasa ang mga naaangkop na kundisyon, at maiwasan ang pagpapaliwanag na inamin ng orihinal na Emiter o GEF ang baguhin na alok.
 
-Ang label ng App **“Retire voucher”** nangangahulugang reversible catalog unlisting. Hindi nito susunugin o i-cancel ang mga saldo, kumpleto ang Pagpapayagan o Discharge, o tanggalin ang mga outstanding commitments ng Tagapag-isyu.
+Sa label na **“Request retirement”** sa App, maaaring hilingin ng kasalukuyang may-ari sa isang administrator na alisin sa aktibong paggamit ang isang Voucher. Nananatiling aktibo ang Voucher habang nakabinbin ang kahilingan. Maaaring kanselahin ng may-ari ang nakabinbing kahilingan, at maaaring aprubahan o tanggihan ito ng administrator. Kapag naaprubahan, inaalis ang Voucher sa aktibong paggamit sa catalog, ngunit hindi nito binubura ang kontrata, mga balanse, kasaysayan ng transaksiyon o hindi pa natutupad na pangako; hindi nito kinukumpleto ang Pagtupad o Discharge; at hindi nito sinusunog o kinakansela ang mga balanse. Maaaring ibalik ng administrator ang tala sa catalog kung pinapayagan ng naaangkop na proseso.
 
 ## 10. Paglikha at pagpapatakbo ng isang Pool
 
@@ -176,6 +176,8 @@ Ang Tagapangasiwa ay dapat panatilihin ang mga disclosures na ito accurate, sund
 Ang isang Tagapangasiwa ay hindi dapat gumamit ng isang Pool upang gumawa ng maling mga claim sa pagbabalik, i-disguise ang mga ilegal na serbisyo sa pananalapi, ililigtas ang mga proteksyon sa suweldo o trabaho, manipulihan ang mga presyo o aktibidad, itago ang pinagmulan o paggamit ng mga kabtangan, gawing posible ang ipinagbabawal na paggawi, o pangako sa pampublikong cash out, convertibility, likididad, o proteksiyon sa pagkawala na hindi niya maihatid.
 
 GEF maaaring magtakda ng minimum na mga pamantayan sa pag-list, seguridad, pagpapahayag o teknikal at maaaring tumanggi, isuspend, flag, o alisin ang isang pool mula sa isang registry na pinapatakbo ng App.GEF garantiya.
+
+Nalalapat din sa isang Pool ang prosesong **“Request retirement”** ng App. Nananatiling aktibo ang Pool habang nakabinbin ang kahilingan. Pagkatapos ng pag-apruba, hinaharang ng App at ng sumusuportang serbisyo ang mga bagong swap at deposito, habang pinapayagan pa rin ang mga available na withdrawal. Hindi binubura ng pag-aalis sa aktibong paggamit ang kontrata ng Pool, mga naunang settlement, balanse, hindi pa natutupad na obligasyon o anumang hiwalay na karapatan at tungkulin sa ilalim ng mga tuntunin ng Pool.
 
 Ang Tagapangasiwa, may-ari ng Pool, proxy administrator, dependence controllers, catalog moderator, at mga tumatanggap ng bayad ay maaaring iba't ibang partido.
 
@@ -273,6 +275,8 @@ Ang pampublikong aktibidad ng blockchain ay maaaring magpahayag ng isang address
 GEF ang impormasyon ay pinapanatili hanggang sa sapat na kinakailangan para sa mga layunin sa itaas, kabilang ang seguridad, pag-iwas sa panliligaw, katibayan ng transaksyon, legal na tungkulin, limitasyon ng panahon, backup, at dispute resolution.GEF maaaring tanggalin ang impormasyon na inaalagaan ng isang pampublikong network o ng third party.
 
 Alinsunod sa naaangkop na batas, maaari kang humiling ng access, pagwawasto, pagtanggal, paghihigpit, objection, portability, o iba pang available na karapatan sa data sa pamamagitan ng pakikipag-ugnayan sa `privacy@grassecon.org`. Gumagamit ang GEF ng makatuwirang safeguard ngunit hindi magagarantiyahan ang ganap na seguridad o pagiging kumpidensiyal, lalo na para sa pampublikong blockchain activity at impormasyong inilalathala mo.
+
+Ipinapaliwanag ng [Abiso sa Pagkapribado ng CLC App](/fil/governance/privacy) ang mga field na partikular sa App at ang hangganan ng pampubliko at pribadong impormasyon. Inilalarawan ng [Patakaran sa Proteksiyon ng Datos](/fil/governance/data-protection) ang mas malawak na pamantayan ng GEF sa pamamahala ng datos.
 
 ## 18. Pagbabago ng serbisyo, pag-suspension, at pagtatapos
 
