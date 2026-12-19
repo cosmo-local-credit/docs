@@ -14,13 +14,17 @@ Each participant creates a Voucher with clear terms and publishes an Offering:
 - the mechanic's Voucher can be used for repair services; and
 - the dentist's Voucher can be used for dental care.
 
-The dentist creates a **Health Market** Commitment Pool, publishes its rules, admits all three Vouchers, and deposits some dental-care Vouchers. The Pool's configured token-balance caps define how many farmer and mechanic Vouchers it may hold. These App **“Credit limits”** are Pool capacity controls, not personal loans.
+The dentist creates a **Health Market** Commitment Pool, publishes its rules, admits all three Vouchers, and contributes some dental-care Vouchers using **Deposit**, which opens **Send** to the Pool. The dentist sets a **“Credit limit”** for incoming swaps of each Voucher. These limits control exchange capacity in the Pool; they are not personal loans.
 
 The farmer sees the dentist's Want for local food, reviews the dentist's Voucher and Pool terms, and exchanges food-basket Vouchers for dental-care Vouchers. The farmer then books an appointment, presents the dental-care Vouchers, receives the promised care, and the dentist records discharge.
 
 The mechanic exchanges repair-service Vouchers for the food-basket Vouchers now held by the Pool and uses them for food delivery. The dentist can exchange dental-care Vouchers for the mechanic's repair Vouchers and use them to repair a vehicle.
 
 Each Pool swap settles Voucher balances. Each Issuer remains separately responsible for providing the promised food, repair, or dental care. The Pool makes multilateral exchange possible without requiring each pair to want exactly the same thing at the same time.
+
+**When a direct contribution takes holdings above the credit limit:** suppose the food Voucher's limit is 100 and the Pool holds 80. With plain tokens and zero fees, a swap bringing in 20 fits, while one bringing in 21 fails. Starting again at 80, a direct send of 50 instead brings holdings to 130 and returns no dental-care Voucher. No further positive amount of food Vouchers can be swapped in. An otherwise eligible swap taking 40 food Vouchers out reduces holdings to 90 and leaves 10 of incoming capacity. The other input Voucher and all remaining swap conditions still need to qualify.
+
+The farmer's Offering price, the stated value of one food Voucher, and Health Market's exchange rate are separate. Participants agree on what is being supplied and the Voucher amount to send. A private delivery or order message records instructions; it does not recalculate a completed transfer.
 
 ## Advanced example: a routed exchange
 
@@ -60,7 +64,7 @@ Each Pool Steward reviews the assets and publishes that Pool's own rules, includ
 - the current `SwapPool` owner, proxy administrator, and material dependency controllers;
 - admitted vouchers and other supported assets;
 - exchange-rate or quote methods;
-- token-balance caps, called **“Credit limits”** in the App;
+- incoming-swap thresholds, called **“Credit limits”** in the App;
 - Pool and protocol fees;
 - inventory and liquidity-withdrawal powers; and
 - any separately funded guarantee, reserve, or support arrangement.
@@ -73,13 +77,15 @@ The mobility Pool holds maize vouchers that can be exchanged for transport vouch
 
 A deposit increases available Pool inventory, but it does not automatically create a Pool share, repayment claim, withdrawal right, reward, or governance power. Any such right must come from a separate disclosed arrangement.
 
+The current App contributes inventory through an ordinary send. Direct receipts can arrive before exchange admission and can take holdings above the incoming-swap threshold. The Steward reviews unexpected inventory separately; receiving it is not automatic endorsement, approval, or an agreement to repay.
+
 ### 5. The App discovers and quotes a route
 
 The school's wallet opens the **Credit** view and selects the meal voucher. CLC Core estimates a possible path:
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-This discovery result is not yet a promise that the exchange will succeed. Every hop depends on current admission, Pool token-balance caps, available inventory, quote and fee configuration, supported token behavior, and service freshness.
+This discovery result is not yet a promise that the exchange will succeed. Every hop depends on current admission, incoming credit capacity, available inventory, quote and fee configuration, supported token behavior, and service freshness. Actual balances include direct contributions. A Voucher at or above its credit limit cannot be swapped into that Pool, while an eligible exchange can still take it out.
 
 The school chooses how much it wants to **Get** or **Spend**. The App presents a quote for the complete exchange. **Route details** show both swaps, the amounts, and each step's Pool and protocol fees. The school reviews the minimum received and quote expiry before proceeding.
 
@@ -117,7 +123,7 @@ Choosing **“Request retirement”** is different: the current owner asks an ad
 
 ## When a route is unavailable
 
-The App may find no route, or a quote may fail, when inventory is insufficient, a Pool cap would be exceeded, a voucher is not admitted, a token or quoter is unsupported, the wallet lacks enough input, the route data is stale, or the final batch simulation fails. A quote can also expire or become invalid before submission as Pool state changes.
+The App may find no route, or a quote may fail, when inventory is insufficient, the incoming swap would exceed a Voucher's remaining credit capacity, a voucher is not admitted, a token or quoter is unsupported, the wallet lacks enough input, the route data is stale, or the final batch simulation fails. A quote can also expire or become invalid before submission as Pool state changes.
 
 That outcome does not change the Want, the Offering, or the Issuer's existing Voucher obligations. The participant can refresh the route, choose a smaller amount, use another eligible input Voucher, or wait for Pool conditions to change.
 

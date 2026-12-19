@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { resolve } from 'node:path'
 import { headingData } from './heading_data.mjs'
 import { keepsPreviousPaperSource, paperReviewEntry, supersedesPaperSource, whitePaperRelease } from './white_paper_release.mjs'
+import { reviewedEnglishSource } from './production_alignment.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const registry = JSON.parse(readFileSync(resolve(root, 'docs/i18n/heading-aliases.json')))
@@ -22,14 +23,17 @@ for (const [path, aliases] of Object.entries(registry)) {
   assert.ok(source, `${path}: aliases require a controlled, completed review`)
   if (publicationReview) {
     const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex')
-    assert.equal(sha256(resolve(root, 'docs/pages', source)), publicationReview.sourceSha256, `${path}: publication source changed`)
+    const prior = reviewedEnglishSource(resolve(root, 'docs/pages', source), publicationReview.sourceSha256)
+    assert.deepEqual(headingData(readFileSync(resolve(root, 'docs/pages', source), 'utf8')), headingData(prior), `${path}: current English heading correspondence changed`)
     assert.equal(sha256(resolve(root, 'docs/pages', locale, source)), publicationReview.sha256, `${path}: publication translation changed`)
   }
   if (reviewed) {
     const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex')
     const publication = supersedesPaperSource(route, reviewed.sourceSha256)
     const current = publication && !keepsPreviousPaperSource(locale, route) ? paperReviewEntry(locale, route) : null
-    assert.equal(sha256(resolve(root, 'docs/pages', source)), publication ? whitePaperRelease.source.routes[route].sha256 : reviewed.sourceSha256, `${path}: reviewed source changed`)
+    const expected = publication ? whitePaperRelease.source.routes[route].sha256 : reviewed.sourceSha256
+    const prior = reviewedEnglishSource(resolve(root, 'docs/pages', source), expected)
+    assert.deepEqual(headingData(readFileSync(resolve(root, 'docs/pages', source), 'utf8')), headingData(prior), `${path}: current English heading correspondence changed`)
     assert.equal(sha256(resolve(root, 'docs/pages', locale, source)), current ? current.sha256 : reviewed.sha256, `${path}: reviewed translation changed`)
   }
   const ids = new Set(headingData(readFileSync(resolve(root, 'docs/pages', locale, source), 'utf8')).map(h => h.slug))

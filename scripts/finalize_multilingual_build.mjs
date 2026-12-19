@@ -6,6 +6,7 @@ import { mkdir } from 'node:fs/promises'
 import { join, relative, resolve, sep } from 'node:path'
 import { runInNewContext } from 'node:vm'
 import MiniSearch from 'minisearch'
+import productionNotices from '../docs/i18n/production-notices.json' with { type: 'json' }
 import {
   policyDocumentationLocales,
   policyRouteSet as policyDocumentationPathSet,
@@ -358,6 +359,11 @@ async function buildLlmsFiles() {
       `- [${messages.metadata.title}](${pathForLocale('/', locale)}): ${messages.metadata.description}`,
     ]
     const full = [`# ${messages.metadata.title}`, '', `> ${messages.metadata.description}`, '']
+    const implementationNote = locale === 'en'
+      ? `> Current implementation clarification — ${productionNotices.date}. ${productionNotices.publication.body} [Current guidance](/introduction/concepts#values-credit-limits-and-fees).`
+      : `> English guidance updated — ${productionNotices.date}. The production revision is awaiting translation in this locale. [Current English guidance](https://docs.cosmolocal.credit/introduction/concepts#values-credit-limits-and-fees).`
+    listing.splice(4, 0, implementationNote, '')
+    full.push(implementationNote, '')
     const routes = policyDocumentationLocales.includes(locale)
       ? documentationPaths
       : coreDocumentationPaths

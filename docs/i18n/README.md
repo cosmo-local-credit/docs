@@ -23,6 +23,49 @@ Its materially changed routes and per-locale status are recorded in
 `english-review-rollout.json`; a pending locale remains pinned to its last
 reviewed source until that focused reconciliation is complete.
 
+## Production alignment revision (19 December 2026)
+
+The current English correction follows production App `a0d24a8` and Core
+`3544fcb`, independently of the older baselines above. Consult the root
+`PLAN.md`, `PRODUCTION_ALIGNMENT_AUDIT.md`, and `production-alignment.json`.
+English is review-ready; all 16 translations of this revision are pending.
+This does not resume the paused White Paper/PDF rollout.
+
+The registry owns eight current source hashes: seven guides and Privacy v1.1.
+Exact older English sources are retained under `revisions/production-2026-12-19/`
+so a historical review can still prove what was actually translated. Pending
+manifest and target hashes stay unchanged. A source-owned, English-labelled
+notice links readers to the new English text. Paper context sits outside the
+frozen edition and is excluded from print.
+
+Sources with intentional Markdown hard-break spaces are stored as JSON text
+payloads. Decoding must reproduce the original source hash exactly; do not trim
+or normalize those preserved legal sources to pass a whitespace check.
+
+Run `npm run check:production` for current English, pending-source and frozen
+artifact checks. Run `npm run build` for the complete release gate. Historical
+review checks use only exact registered predecessor snapshots; they never
+substitute old files into public routes. New source text has a separate current
+review and hash check.
+
+`node scripts/check_policy_translation.mjs <locale>` verifies the exact
+retained source edition while a translation is pending; passing it does not
+claim that Privacy v1.1 has been translated. Browser checks use
+`node scripts/check_production_browser.mjs` with local previews on ports 4173
+and 4174 and the existing Playwright/Chrome setup. The publication smoke test
+continues to check the preserved PDFs and English search.
+
+After English acceptance, prepare each locale in
+`drafts/production-2026-12-19/<locale>/`. Translate the changed units on all eight
+routes, preserving technical meaning, UI labels and the controlling-English
+Privacy notice. Only Privacy advances to v1.1; the other policies stay v1.0.
+Complete semantic, clarity and independent back-translation review. Preserve
+previous reports as history. Before promoting the first language, extend the
+production review/promotion checks to validate its completed per-locale report
+and revised source/target hashes. The current gate intentionally rejects an
+unsupported promotion. Do not use the publication promoter: this revision
+does not authorize White Paper, TeX or PDF changes.
+
 ## Release gate
 
 Run `npm run build` and `git diff --check` against the complete proposed commit.

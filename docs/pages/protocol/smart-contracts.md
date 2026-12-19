@@ -14,6 +14,8 @@ For creation, minting, burning, and expiry mechanics, read [Vouchers](https://so
 
 A Commitment Pool brings selected Vouchers together under published rules. Its contract holds inventory and exchanges supported assets. A deposit does not automatically give the depositor Pool shares, repayment, withdrawal, reward, or governance rights; any such rights need separately disclosed terms.
 
+The current App's **Deposit** action is a direct send to the Pool address. The retained contract `deposit()` function is a different, checked entry point. The [software reference](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) compares both with an incoming swap.
+
 ### Composition and optional dependencies
 
 Check which Vouchers a Pool accepts, how it sets exchange rates, its limits and fees, and who can change them. The software reference documents [Pool configuration and sealing](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ A Pool's exchange rate is separate from a Voucher's stated value and the Issuer'
 
 ## Fee policy and limits
 
-The App's **“Credit limit”** is the maximum balance of a particular Voucher that a Pool may hold. It describes exchange capacity rather than personal borrowing or a guarantee of fulfillment. Review the [Pool rules and configuration](https://software.cosmolocal.credit/contracts/pools) for how limits and fees are applied.
+The App's **“Credit limit”** controls incoming swaps of a particular Voucher into one Pool. The check uses the actual balance already held plus the incoming amount. It describes exchange capacity rather than personal borrowing or a guarantee of fulfillment.
+
+Direct sends can increase holdings above that threshold without receiving swap output. **At or above the limit, no more of that Voucher can be swapped in.** An otherwise eligible outgoing swap can reduce the balance and restore incoming capacity. “Deposit limit” is deprecated App-documentation terminology, not a token-wide receiving restriction. Review [Credit limits and direct contributions](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) for exact checks and the retained deposit API.
 
 ## Protocol fee controller
 

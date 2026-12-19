@@ -393,3 +393,21 @@ body:has(.landing-container) .vocs_Layout_headerSpacer {
     justify-content: center;
   }
 }
+/* Current implementation guidance stays outside frozen paper/legal sources. */
+.production-update-note {
+  background: var(--clc-gold-soft);
+  color: var(--vocs-color_text);
+  border: 1px solid var(--clc-border, var(--vocs-color_border));
+  border-inline-start: 4px solid var(--clc-accent-text);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-block: 1rem 1.5rem;
+  overflow-wrap: anywhere;
+  font-size: 0.9375rem;
+}
+
+.production-update-note p { margin-block: 0.35rem; }
+.production-update-note a { text-decoration: underline; text-underline-offset: 0.15em; }
+.production-update-note a:focus-visible { outline: 2px solid var(--clc-focus, currentColor); outline-offset: 3px; }
+
+@media print { .production-update-note { display: none; } }

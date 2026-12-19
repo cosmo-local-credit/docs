@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
+import { productionAlignment } from './production_alignment.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 export const softwareDocsRollout = JSON.parse(
@@ -63,7 +64,9 @@ export function validateSoftwareReferenceRollout(locales, registry = softwareDoc
     if (locale === 'en') continue
     const manifest = JSON.parse(readFileSync(join(root, `docs/i18n/translation-manifest.${locale}.json`), 'utf8'))
     for (const [route, source] of Object.entries(registry.source.routes)) {
-      const prior = revision?.routes[route]
+      const prior = registry.source.productionRevision
+        ? productionAlignment.locales[locale]?.pages[route]?.sourceSha256
+        : revision?.routes[route]
       if (state.status === 'pending' && prior && state.reviewedSources[route] !== prior) {
         errors.push(`${route}: ${locale} pending live-service translation must retain its reviewed source`)
       }

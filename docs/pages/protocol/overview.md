@@ -8,6 +8,8 @@ This site explains those concepts and how to use the CLC App. The [CLC software 
 
 Start with [Concepts and vocabulary](/introduction/concepts) for the shared terms. The [White Paper](/white-paper) describes the existing service alongside separately identified proposals for future development.
 
+For current account access, profile visibility, listing permissions, and messaging, use the software guides to [Authentication](https://software.cosmolocal.credit/core-api/authentication), [Resources and visibility](https://software.cosmolocal.credit/core-api/resources-and-visibility), and [Messaging](https://software.cosmolocal.credit/core-api/messaging). Current credit limits restrict incoming swaps; ordinary contributions can take holdings above the threshold. The [Pool reference](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) explains the distinction.
+
 ## Deployment pattern
 
 Different communities and organizations can run compatible software under their own rules. Grassroots Economics Foundation operates the [public CLC App](https://cosmolocal.credit). Each deployment should identify its operators, contracts, and responsible authorities.

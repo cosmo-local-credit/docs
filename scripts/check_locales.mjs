@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { extname, join, relative, resolve } from 'node:path'
 import { literalStrongMarkers } from './heading_data.mjs'
+import { keepsPreviousProductionSource, supersedesProductionSource } from './production_alignment.mjs'
 import { keepsPreviousPaperSource, paperPdfName, supersedesPaperSource, validateWhitePaperRelease, whitePaperRelease } from './white_paper_release.mjs'
 import {
   keepsPreviousSoftwareSource,
@@ -86,6 +87,7 @@ function keepsPreviousEnglishReviewSource(locale, route) {
 }
 
 function keepsPreviousSource(locale, route) {
+  if (keepsPreviousProductionSource(locale, route)) return true
   if (whitePaperRelease.source.routes[route]) return keepsPreviousPaperSource(locale, route)
   if (softwareDocsRollout.source.routes[route]) return keepsPreviousSoftwareSource(locale, route)
   return keepsPreviousRoutingSource(locale, route) ||
@@ -111,7 +113,8 @@ for (const [route, entry] of Object.entries(englishReviewRollout.source.routes))
     .find(existsSync)
   if (!sourcePath) errors.push(`English review rollout references missing route ${route}`)
   else if (sha256(readFileSync(sourcePath, 'utf8')) !== entry.sha256 &&
-      !supersedesEnglishReviewSource(route, entry.sha256) && !supersedesPaperSource(route, entry.sha256)) {
+      !supersedesEnglishReviewSource(route, entry.sha256) && !supersedesPaperSource(route, entry.sha256) &&
+      !supersedesProductionSource(route, entry.sha256)) {
     errors.push(`${route}: English review rollout hash is stale`)
   }
 }
@@ -373,13 +376,15 @@ for (const route of policyRoutes) {
   const policySource = readFileSync(join(pages, sourceEntry.source), 'utf8')
   const currentPolicyHash = sha256(policySource)
   const reviewedPolicyHash = englishReviewRollout.source.routes[route]?.sha256
-  if (currentPolicyHash !== sourceEntry.sha256 && currentPolicyHash !== reviewedPolicyHash) {
+  const currentEdition = policyRegistry.source.revisions?.[route] ?? policyRegistry.source
+  if (currentPolicyHash !== sourceEntry.sha256 && currentPolicyHash !== reviewedPolicyHash &&
+      currentPolicyHash !== currentEdition.sha256) {
     errors.push(`${policy}: English policy source changed without updating the policy registry`)
   }
   for (const required of [
-    '**Version: 1.0**',
-    `**Publication date: ${policyRegistry.source.publicationDate}**`,
-    `**Effective date: ${policyRegistry.source.effectiveDate}**`,
+    `**Version: ${currentEdition.version}**`,
+    `**Publication date: ${currentEdition.publicationDate}**`,
+    `**Effective date: ${currentEdition.effectiveDate}**`,
   ]) {
     if (!policySource.includes(required)) errors.push(`${policy}: missing ${required}`)
   }

@@ -12,7 +12,7 @@ Exact App labels appear in quotation marks where the interface uses a shorter or
 | **Issuer** | The person or organization that creates the Voucher and remains responsible for what it promises. |
 | **Offering** | A catalog record describing goods or services associated with a Voucher. It helps people discover the offer but does not prove availability or fulfillment. |
 | **Want** | A published expression of something a participant is looking for. It does not by itself accept an Offering, reserve goods, authorize an exchange, or create an obligation. |
-| **Market** | The App's discovery catalog for Vouchers, Pools, Offerings, Wants, and other public information. It is not automatically an exchange venue, seller, endorsement, or guarantee. |
+| **Market (Marketplace)** | The App's discovery catalog for Vouchers, Pools, Offerings, Wants, and other public information. It is not automatically an exchange venue, seller, endorsement, or guarantee. |
 | **Commitment Pool** | A governed arrangement that selects supported Vouchers, publishes exchange rules, holds inventory, and enables exchange. **Pool** is the ordinary shorthand. |
 | **Pool Steward** | The accountable person, cooperative, public agency, federation, multisig, service, or other structure that publishes and administers a Pool's rules. |
 | **Holder** | A participant controlling a Voucher balance. Holding it does not prove fulfillment, cash value, or a guarantee. |
@@ -34,6 +34,12 @@ A participant can publish a Want and can contact another participant through the
 
 Reviews are public feedback about a Voucher or Pool. They are not the same as private eligibility evidence, operator due diligence, a guarantee, or a finding that fulfillment occurred.
 
+The App's **Public profile** controls let you choose which personal fields and resource lists appear together. Public profiles are enabled by default, with a profile photo and selected resource sections. Name, biography, website, country, and other personal fields have separate sharing choices. Shared email, phone, location name, and map pin are available to signed-in users through the profile's details view. Turning off a profile does not remove independently published resources or public transaction records. See the [Privacy Notice](/governance/privacy).
+
+Email and phone are optional profile details and can be shared by more than one account. Use a username, Wallet address, saved recipient, or receiving QR code to identify a recipient. Contact details are not recipient identifiers. The permissioned **Holders** view is separate from a public profile: an authorized owner, multisig signer, or administrator can inspect indexed holdings under the service's access rules. Public blockchain balances remain independently visible.
+
+Messaging supports requests, conversations, blocking, reports, and Helpdesk contact. Removing a conversation from your inbox does not erase the other participant's copy or every retained operational record. The [software reference](https://software.cosmolocal.credit/core-api/messaging) explains these controls and their limits.
+
 ## Vouchers, tokens, and Offerings
 
 A **token** is an on-chain balance or digital asset. Token mechanics can record supply, transfers, expiry, and burning, but they do not by themselves promise goods, services, cash conversion, or redemption.
@@ -41,6 +47,8 @@ A **token** is an on-chain balance or digital asset. Token mechanics can record 
 A **Voucher** is a token or record that an Issuer represents as a redeemable commitment under published terms. Those terms should identify what is promised, who is responsible, where and when it can be presented, material limits, and the fulfillment and complaint process.
 
 An **Offering** is the catalog record for goods or services associated with a Voucher. In ordinary prose, “offer” simply means something a participant proposes; **Offering** is the named App record.
+
+The interface also uses **Offers** for these listings. An Offer price describes the listed goods or services; it is separate from the value of a Voucher unit and the rate used by a Pool.
 
 Keep these four layers separate:
 
@@ -77,7 +85,7 @@ Keep these four layers separate:
 | **Discharge** | Record fulfilled units so they cannot be presented again, for example by receiving, burning, cancelling, or otherwise disabling them under the published terms. |
 | **“Request retirement”** | The current owner asks an administrator to retire a Voucher or Pool. The resource remains active while the request is pending, and the request may be approved, rejected, or cancelled. |
 | **Retire a Voucher** | After approval, remove the Voucher from active catalog use. Contracts, balances, obligations, and history remain; retirement is not burning or discharge. |
-| **Retire a Pool** | After approval, stop new Pool swaps and deposits while allowing available withdrawals. Prior settlement records remain. |
+| **Retire a Pool** | After approval, remove the Pool from active App discovery and new supported exchange workflows. Contracts, balances, prior records, and available owner withdrawal powers remain. Ordinary token receipts are not globally blocked. |
 | **Pool deposit or contribution** | Transfer assets into a `SwapPool`. Repayment, withdrawal, reward, or governance rights exist only when separately disclosed. |
 | **Pool swap** | Exchange supported assets through one `SwapPool`. This is neither Issuer fulfillment nor automatically a loan. |
 | **Route discovery** | Find possible paths through configured Pool relationships. Discovery is an estimate, not an executable promise. |
@@ -88,6 +96,10 @@ Keep these four layers separate:
 | **Fee collection** | Send accrued Pool fees to the configured recipient. |
 
 Use **swap settlement** for the on-chain transfers and fee accounting that complete a Pool swap. Use **redemption presentment**, **fulfillment**, and **discharge** for the separate real-world Voucher lifecycle.
+
+In the current App, **Deposit** opens the ordinary **Send** flow with the Pool as recipient. It contributes inventory without receiving another Voucher. This differs from the retained contract `deposit()` function, whose checked behavior is documented in the [software reference](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions).
+
+Retirement and listing controls govern the App's catalog and supported workflows. They do not impose a token-wide transfer block or destroy a contract. Replacing a sign-in card also leaves public history intact; assets and control must be moved successfully, and an old card's multisig signer role needs a separate signer change.
 
 ## Product and protocol layers
 
@@ -114,9 +126,15 @@ Keep these value terms separate:
 - **oracle reference:** external data used by a configured valuation module; and
 - **redemption terms:** what the Issuer promises and under what conditions.
 
+An Offering's **Price** is seller-entered text per sales unit, shown in the Voucher's current unit of account. It can describe a price such as “from 20” or “ask for a quote.” It is separate from **Voucher value** and a Pool's exchange rate. Changing the displayed unit does not by itself convert a seller's price or authorize payment. An optional order message describes goods or services; it does not change the Voucher amount already sent.
+
 **Credit** in the App refers to reachable commitments and exchange capacity. It is not automatically personal borrowing, a loan, an Issuer-capacity assessment, or a guarantee.
 
-The label **“Credit limit”** means the Pool's configured token-balance cap: the maximum amount of that token the Pool may hold after a deposit. Proposed rolling, account, and network-wide limits in the White Paper are different mechanisms.
+The label **“Credit limit”** means a per-voucher threshold controlling incoming swaps in one Pool. Before accepting a swap, the Pool checks its existing balance of that Voucher plus the incoming amount against the configured limit. The App can display the limit in the Pool's unit of account; the contract checks voucher base units. Proposed rolling, account, and network-wide limits in the White Paper are different mechanisms.
+
+**If a Pool already holds a Voucher at or above its credit limit, no more of that Voucher can be swapped in.** A direct send can cause this. Incoming swaps need enough room below the limit, which can become available when holdings decrease or the Steward raises the limit. Eligible swaps taking that Voucher out can still proceed.
+
+A direct send contributes inventory without another Voucher being returned. It can increase holdings beyond the credit limit, subject to the Voucher's own transfer rules, and that actual balance affects subsequent incoming swaps. It does not automatically approve the Voucher for exchange. “Deposit limit” is deprecated wording for current App guidance; it must not imply an enforced receiving ceiling. For the checked contract API, zero versus missing limits, and the exact calculation, see [Credit limits and direct contributions](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions).
 
 Protocol v1.1.0 can charge a **Pool fee** and an additional **protocol fee** on each Pool swap. A routed exchange itemizes both for every hop. The current App adds no separate routing-service fee. The proposed White Paper model separately describes a future network rake and possible service fees.
 

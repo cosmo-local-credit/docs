@@ -8,6 +8,8 @@ import { WhitePaperReadingContext, type SoftwareReadingNote } from './components
 import { englishPath, routeLocale } from './i18n/routes'
 import softwareDocsRollout from './i18n/software-docs-rollout.json'
 import { liveServiceMessages } from './i18n/live-service'
+import { ProductionUpdateNotice } from './components/ProductionUpdateNotice'
+import productionNotices from './i18n/production-notices.json'
 
 // MDX's wrapper adds web context inside the article without changing the paper
 // source used for publication, search/LLM text, or PDF generation.
@@ -32,10 +34,22 @@ export default function Layout({ children, path }: { children: ReactNode; path: 
         <WhitePaperReadingContext liveService={liveService} note={note}>{children}</WhitePaperReadingContext>,
     }
     : {}
+  const needsUpdateNotice = (sourcePath === '/white-paper' || (
+    sourcePath.startsWith('/white-paper/') && sourcePath !== '/white-paper/archive'
+  )) || (locale !== 'en' && productionNotices.routes.includes(sourcePath))
+  const ContextWrapper = (components as Partial<typeof englishComponents>).wrapper
+  const withUpdates = needsUpdateNotice ? {
+    wrapper: ({ children }: { children: ReactNode }) => (
+      <>
+        <ProductionUpdateNotice locale={locale} sourcePath={sourcePath} />
+        {ContextWrapper ? <ContextWrapper>{children}</ContextWrapper> : children}
+      </>
+    ),
+  } : components
   return (
     <>
       <SiteControls initialPath={path} />
-      <MDXProvider components={components}>
+      <MDXProvider components={withUpdates}>
         <EnglishSourceLinks path={path}>
           <HeadingAliases path={path}>{children}</HeadingAliases>
         </EnglishSourceLinks>

@@ -3,6 +3,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
+import { keepsPreviousProductionSource, productionAlignment, reviewedEnglishSource } from './production_alignment.mjs'
 import {
   policyLocale,
   policyRegistry,
@@ -73,16 +74,19 @@ for (const route of policyRoutes) {
   const sourceEntry = policyRegistry.source.routes[route]
   const reviewedSourceEntry = englishReviewRollout.source.routes[route]
   const localeIsCurrent = englishReviewRollout.locales[locale]?.status === 'current'
-  const expectedSourceHash = localeIsCurrent && reviewedSourceEntry
+  const retainedProductionHash = keepsPreviousProductionSource(locale, route)
+    ? productionAlignment.locales[locale].pages[route].sourceSha256
+    : null
+  const expectedSourceHash = retainedProductionHash ?? (localeIsCurrent && reviewedSourceEntry
     ? reviewedSourceEntry.sha256
-    : sourceEntry.sha256
+    : sourceEntry.sha256)
   const englishPath = join(sourceRoot, sourceEntry.source)
   const translatedPath = join(translatedRoot, locale, sourceEntry.source)
   if (!existsSync(translatedPath)) {
     errors.push(`${route}: missing translated file ${translatedPath}`)
     continue
   }
-  const english = readFileSync(englishPath, 'utf8')
+  const english = reviewedEnglishSource(englishPath, expectedSourceHash)
   const translated = readFileSync(translatedPath, 'utf8')
   if (digest(english) !== expectedSourceHash) {
     errors.push(`${route}: English source hash differs from the policy registry`)

@@ -5,6 +5,7 @@ import { resolve } from 'node:path'
 import { literalStrongMarkers } from './heading_data.mjs'
 import { keepsPreviousSoftwareSource, softwareDocsRollout } from './software_reference_rollout.mjs'
 import { keepsPreviousPaperSource, paperReviewEntry, supersedesPaperSource, whitePaperRelease } from './white_paper_release.mjs'
+import { reviewedEnglishSource, supersedesProductionSource } from './production_alignment.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const read = (path) => readFileSync(resolve(root, path), 'utf8')
@@ -30,7 +31,9 @@ for (const unit of report.units) {
   assert.ok(report.pages[unit.route] && unit.source && unit.translation && unit.backTranslation, 'Incomplete review unit')
 }
 for (const [route, entry] of Object.entries(report.pages)) {
-  const source = read(`docs/pages/${entry.source}`)
+  const source = supersedesProductionSource(route, entry.sourceSha256)
+    ? reviewedEnglishSource(`docs/pages/${entry.source}`, entry.sourceSha256)
+    : read(`docs/pages/${entry.source}`)
   const translated = read(`docs/pages/zh/${entry.source}`)
   if (supersedesPaperSource(route, entry.sourceSha256)) {
     assert.equal(hash(source), whitePaperRelease.source.routes[route].sha256, `${route}: new publication source changed`)

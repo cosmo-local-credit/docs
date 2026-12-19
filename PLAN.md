@@ -1,14 +1,115 @@
 # Repository completion ledger
 
-Last updated: 3 December 2026
+Last updated: 19 December 2026
 
 This ledger records work that belongs to this documentation repository. The
 technical localization workflow and commands live in the
 [documentation localization guide](docs/i18n/README.md).
 
-## White Paper v1.00 and multilingual completion goal
+## Active work: production documentation alignment
 
-Active goal: complete the live-service and GEF attribution update in the
+Goal: bring the current English participant docs and definitive software
+reference into agreement with verified production App/Core behavior, including
+older releases. Complete the English build/browser checkpoint, then stop for
+English review. Reconcile translations one language at a time after acceptance.
+Do not resume the paused White Paper publication rollout during this work.
+
+Evidence and all 40 English participant routes are inventoried in
+[PRODUCTION_ALIGNMENT_AUDIT.md](PRODUCTION_ALIGNMENT_AUDIT.md). Changes outside
+the two websites are suggestions in
+[PRODUCTION_FOLLOWUPS.md](PRODUCTION_FOLLOWUPS.md).
+
+Verified production refs on 19 December 2026:
+
+- App `master`: `a0d24a870cd16dd1f2601453fe503baa1e98d57d`.
+- Core `master`: `3544fcbcc44211633e24d60510994beca9afbdac`.
+- Protocol v1.1.0: `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`.
+
+The owner confirmed the current features are live. Source history, current
+handlers/forms, authorization and tests supply the evidence; individual Pool
+configuration and external operational compliance are not independently
+certified. Existing App/Core checkouts and staged App work remain untouched.
+
+### English implementation checkpoint
+
+- [x] Compare earlier production histories with current behavior and each old
+  documentation baseline, including reversals/restored regional features.
+- [x] Correct seven participant guides: credit limits/direct contributions,
+  accounts, values/prices, public profiles, holders, governance and lifecycle.
+- [x] Prepare factual Privacy Notice v1.1; preserve legal positions and Terms.
+- [x] Add three software reference guides, exact current upstream OpenAPI and
+  explicit schema omissions; correct contract/routing/event explanations.
+- [x] Preserve all published White Paper sources/TeX/PDFs, other legal texts,
+  splash catalogs, media, and training scripts. Add web-only current context.
+- [x] Pin earlier translated files and their true review sources; show a
+  marked English-update notice without claiming translation completion.
+- [x] Complete actual-tree builds, focused checks and browser review.
+- [x] User accepted the English checkpoint on 19 December 2026 by requesting
+  final checks, commit, and push of both repositories. French remains next.
+- [ ] Verify production deployment after software-docs `main` and docs
+  `master` are pushed in that order.
+
+Privacy v1.1 is prepared with publication/effective date 19 December 2026. If
+production deployment occurs later, move those dates together and re-review
+its source hash. The other three policies remain v1.0 and Terms remains v1.1.
+No deployment or new legal approval is asserted by this preparation.
+
+### Sequential production revision translations
+
+Existing translations remain published against their recorded previous sources;
+this table concerns only the new production corrections and Privacy revision.
+The technical guide is [docs/i18n/README.md](docs/i18n/README.md). Existing
+White Paper translation/PDF progress below is a separate paused project.
+
+| Order | Locale | Seven guide revisions | Privacy v1.1 | Review / release |
+| ---: | --- | --- | --- | --- |
+| — | English (`en`) | Prepared | Prepared | English review checkpoint |
+| 1 | French (`fr`) | Pending | Pending | Prior sources retained |
+| 2 | Spanish (`es`) | Pending | Pending | Prior sources retained |
+| 3 | Portuguese (`pt`) | Pending | Pending | Prior sources retained |
+| 4 | Italian (`it`) | Pending | Pending | Prior sources retained |
+| 5 | Kiswahili (`sw`) | Pending | Pending | Prior sources retained |
+| 6 | German (`de`) | Pending | Pending | Prior sources retained |
+| 7 | Ukrainian (`uk`) | Pending | Pending | Prior sources retained |
+| 8 | Serbian (`sr`) | Pending | Pending | Prior sources retained |
+| 9 | Arabic (`ar`) | Pending | Pending | Prior sources retained |
+| 10 | Dzongkha (`dz`) | Pending | Pending | Prior sources retained |
+| 11 | Dutch (`nl`) | Pending | Pending | Prior sources retained |
+| 12 | Hindi (`hi`) | Pending | Pending | Prior sources retained |
+| 13 | Simplified Chinese (`zh`) | Pending | Pending | Prior sources retained |
+| 14 | Traditional Chinese (`zh-Hant`) | Pending | Pending | Prior sources retained |
+| 15 | Filipino (`fil`) | Pending | Pending | Prior sources retained |
+| 16 | Flemish (`nl-BE`) | Pending | Pending | Prior sources retained |
+
+For each locale: [ ] semantic reconciliation; [ ] clarity; [ ] independent
+back-translation and factual/legal distinctions; [ ] reviewed promotion and
+heading/link checks; [ ] complete build/browser checkpoint; [ ] deployment;
+[ ] external App-link verification. Extend the production revision's promotion
+validation to accept a genuine completed locale report before the first
+promotion; never remove pending-source protection merely to make it pass.
+
+### Current validation record
+
+Source preflight passes on production Node 22.23.4/npm 10.9.9. The first complete
+docs build passed 697 routes, 192 heading aliases, locale checks and the 25 MiB
+asset guard (largest file 6.2 MiB). The actual software-docs build also passed with its pinned pnpm 11.25.0 and
+Node 24 (largest file 0.83 MiB). Existing English smoke tests passed 32
+page/theme/viewport checks with search and PDF links. Focused production tests
+passed 96 page/locale/theme/viewport combinations plus 20 software destinations,
+including keyboard English-source visits that preserve the saved language.
+All 16 focused policy checks pass against their exact retained English editions;
+this is preservation evidence, not completion of the v1.1 translations.
+
+Final regression checks include the expanded KPI clarification and archived
+source checks for the three older Privacy translations. The additional 320px/complex-script checks cover Privacy tables and the dated
+paper clarification, including measured notice contrast above 4.5:1. Historical
+source payloads preserve Markdown hard breaks without newly tracked trailing
+whitespace. Final actual-tree builds and whitespace checks are required before
+handoff; their logs are machine-local under `/tmp/clc-production-*`.
+
+## Paused: White Paper v1.00 and multilingual completion goal
+
+Paused goal: complete the live-service and GEF attribution update in the
 website and current PDFs for all 17 languages, one language at a time. Stop
 only when all current artifacts are reviewed, consistent and release-validated,
 or when the user pauses the work. Deployment remains user-managed.

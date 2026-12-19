@@ -22,7 +22,7 @@ For exact definitions, see [Concepts and vocabulary](/introduction/concepts).
 
 ### 1. Explore the Market and Wants
 
-Browse the [CLC App](https://cosmolocal.credit) before creating anything. The **Market** is a discovery catalog, not automatically a seller, exchange venue, endorsement, or guarantee.
+Browse the [CLC App](https://cosmolocal.credit) before creating anything. The **Marketplace** is a discovery catalog, not automatically a seller, exchange venue, endorsement, or guarantee. These docs also call it the Market.
 
 When reviewing a Voucher, check:
 
@@ -40,6 +40,10 @@ The App uses an account for profile and session access and a **Wallet** for bloc
 
 The interface asks you to confirm the Terms during onboarding and before publishing a Voucher or Pool. Read the [Terms of Service](/governance/terms) and [Privacy Notice](/governance/privacy) before continuing.
 
+Email and phone are optional profile details. Keep your sign-in card or passkey safe: an email address or phone number is not a replacement for your Wallet credentials. The App signs you out after two hours without qualifying activity. On a shared device, sign out when you finish and keep a safe copy of your access information. See [Accounts and authentication](https://software.cosmolocal.credit/core-api/authentication) for the technical behavior.
+
+Review **Public profile** settings before sharing personal information. A basic profile and selected resource lists are enabled by default; contact and location fields have separate sharing controls. The Privacy Notice explains what visitors, signed-in people, and authorized staff can see.
+
 ### 3. Create a Voucher and Offering
 
 Create a Voucher for something you can reasonably provide. Think of it as making your own gift card: you describe what it represents and the conditions for using it.
@@ -52,6 +56,10 @@ A complete Voucher has several separate layers:
 4. the Issuer's real-world fulfillment.
 
 Creating or minting a token does not prove that an Offering exists, that the Issuer has capacity, or that Grassroots Economics Foundation (GEF) guarantees fulfillment.
+
+Keep **Voucher value**, the Offering's **Price** per sales unit, and a Pool's exchange rate separate. An Offer price can be text, such as “from 20” or “ask for a quote,” in the Voucher's current unit of account. Agree on the goods or services and how many Voucher units to send before paying; an order message does not calculate or change that transfer amount.
+
+Publication can depend on regional listing rules. A pending listing or staged edit is not yet the public version. Review the status shown by the App; listing approval is not a guarantee of the Issuer's performance.
 
 ### 4. Publish or respond to a Want
 
@@ -66,7 +74,7 @@ A Commitment Pool curates selected Vouchers and enables their exchange. Before u
 - the accountable **Pool Steward** and current contract owner;
 - admitted Vouchers and other supported assets;
 - exchange-rate or quote methods;
-- the App's **“Credit limit”**, which is a Pool token-balance cap rather than personal credit;
+- the App's **“Credit limit”**, which controls incoming swaps of each Voucher rather than personal borrowing;
 - Pool and protocol fees;
 - available inventory and the Pool owner's liquidity-withdrawal power;
 - proxy, multisig, and dependency controllers; and
@@ -74,9 +82,13 @@ A Commitment Pool curates selected Vouchers and enables their exchange. Before u
 
 Depositing transfers assets into the Pool's `SwapPool`. Protocol v1.1.0 does not automatically give a depositor Pool shares, repayment, withdrawal, reward, or governance rights.
 
+The current **Deposit** button opens **Send** with the Pool as recipient. You contribute vouchers without getting another voucher in exchange. Direct sends can put holdings above the credit limit. **At or above that limit, no more of the same voucher can be swapped in** until enough incoming capacity becomes available. Other eligible swaps can still take that voucher out. See [Concepts and vocabulary](/introduction/concepts#values-credit-limits-and-fees).
+
 ### 6. Send or exchange Vouchers
 
 Use **Send** to transfer a Voucher directly. Use a **Pool swap** to exchange one supported asset for another through one Pool.
+
+Find recipients by username, Wallet address, saved recipient, Pool identity, or receiving QR code. Email and phone are contact information, rather than recipient lookup keys. Check the resolved name, address, Voucher, and amount before confirming.
 
 The App's **Credit** view can also find Vouchers reachable through several independently governed Pools. Choose **Get** for the Voucher you want or **Spend** for the Voucher you want to use. Then review:
 
@@ -114,7 +126,7 @@ Voucher, Pool, Offering, Want, Catalog, Post, and Review information can have di
 | **Routed exchange** | Executes an ordered set of Pool swaps in one bounded, same-chain Wallet transaction. It does not merge the Pools' governance. |
 | **“Redeem”** | Prefills a send to the token owner as redemption presentment. Fulfillment and discharge remain separate. |
 | **“Request retirement”** | Lets the current owner ask an administrator to retire a Voucher or Pool. The resource remains active while the request is pending; the owner can cancel the request, and an administrator can approve or reject it. Retirement does not delete contracts, balances, or history. |
-| **Pool retirement** | After approval, blocks new Pool swaps and deposits while keeping available withdrawals possible. It does not erase prior settlement records. |
+| **Pool retirement** | After approval, removes the Pool from active App discovery and new supported exchange workflows. It does not destroy its contract, prevent every ordinary token receipt, erase prior settlement, or remove available owner withdrawal powers. |
 | **Pool liquidity withdrawal** | Lets the Pool owner transfer available inventory to a selected address. |
 | **Fee collection** | Sends accrued Pool fees to the configured recipient. |
 
@@ -133,3 +145,5 @@ Before transacting, remember:
 The App supports direct and routed Pool exchanges where available. Cross-chain routing, automatic Pool rebalancing, batch netting, shared insurance, proposed governance assets, network liquidity programs, and regulated payment rails remain proposed or deployment-dependent unless a specific deployment identifies them as active.
 
 See the [simple and advanced examples](/introduction/example), the [Protocol overview](/protocol/overview), or [governance mechanics](/governance/mechanics) for more detail.
+
+Use the App's messaging and Helpdesk controls for contact and support. Review **Holders** only when your account has permission; indexed balances can lag the chain. Pool contract changes under multisig control require the configured approvals, while separately authorized catalog edits can have different permissions. See [Resources and visibility](https://software.cosmolocal.credit/core-api/resources-and-visibility).

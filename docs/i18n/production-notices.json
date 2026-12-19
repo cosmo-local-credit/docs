@@ -1,0 +1,24 @@
+{
+  "date": "19 December 2026",
+  "routes": [
+    "/introduction/getting-started",
+    "/introduction/concepts",
+    "/introduction/example",
+    "/protocol/overview",
+    "/protocol/smart-contracts",
+    "/protocol/network",
+    "/governance/mechanics",
+    "/governance/privacy"
+  ],
+  "publication": {
+    "label": "Current implementation clarification",
+    "body": "Credit limits control incoming swaps, rather than every receipt of vouchers. Direct sends can put holdings above the limit. At or above that limit, no more of the same voucher can be swapped in until sufficient capacity becomes available. Eligible outgoing swaps can still reduce the balance. Holdings-to-limit utilization can exceed 100%; a ratio against zero is undefined. An absent limiter is a separate state. This dated clarification sits outside the preserved publication.",
+    "conceptsLink": "Read the current credit-limit explanation",
+    "softwareLink": "Read the definitive software reference (English)"
+  },
+  "pending": {
+    "label": "English guidance updated",
+    "body": "This translation still follows its earlier reviewed source. The current English guidance includes production changes and, where applicable, the revised Privacy Notice. Translation reconciliation is pending.",
+    "link": "Read the current English guidance"
+  }
+}

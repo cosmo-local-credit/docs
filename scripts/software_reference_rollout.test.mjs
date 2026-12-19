@@ -20,11 +20,14 @@ test('the new review pins only its affected pending translations', () => {
   assert.equal(keepsPreviousSoftwareSource('fr', route, reviewed), false)
 })
 
-test('unchanged guides stay strict during the English-first live-service update', () => {
+test('guide revisions stay pinned independently during the English-first production update', () => {
   const changed = structuredClone(softwareDocsRollout)
   changed.locales.fr.status = 'pending'
-  assert.equal(keepsPreviousSoftwareSource('fr', '/protocol/network', changed), false)
+  assert.equal(keepsPreviousSoftwareSource('fr', '/protocol/network', changed), true)
   assert.equal(keepsPreviousSoftwareSource('fr', '/introduction/getting-started', changed), true)
+  assert.equal(keepsPreviousSoftwareSource('fr', '/introduction/history', changed), false)
+  changed.locales.fr.reviewedSources['/protocol/network'] = changed.source.routes['/protocol/network'].sha256
+  assert.equal(keepsPreviousSoftwareSource('fr', '/protocol/network', changed), false)
   changed.source.routes['/protocol/network'].sha256 = '0'.repeat(64)
   changed.locales.fr.reviewedSources['/protocol/network'] = '0'.repeat(64)
   assert.ok(validateSoftwareReferenceRollout(locales, changed).some((error) =>

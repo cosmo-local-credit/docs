@@ -41,6 +41,8 @@ A registry or catalog steward may address incorrect listings, identity and metad
 
 Correcting or removing a listing does not reverse an on-chain settlement, remove a balance, change a Pool's independently governed configuration, or discharge an outstanding commitment. Those outcomes require the authority and process applicable to the relevant contract, Pool, issuer, or legal obligation.
 
+Regional listing policies can require approval for new resources and changes. Pending or denied submissions do not automatically replace a published listing; an administrator's geographic assignment limits their authority. A trusted-account bypass or automatic publication policy is an operational permission, not endorsement or a guarantee. The [resources reference](https://software.cosmolocal.credit/core-api/resources-and-visibility) maintains the current authorization and review behavior.
+
 ## Route evidence and responsibility
 
 A routed exchange preserves the boundaries between its Pools. Each Pool applies its own rules and controls. A combined receipt does not merge Pool governance or transfer an Issuer's responsibility to the route operator. For the technical transaction records, use the [software swap reference](https://software.cosmolocal.credit/contracts/swaps).
@@ -73,3 +75,7 @@ These tools are optional. The public App currently provides participant-initiate
 An App operator or registry steward may hide, flag, suspend, or remove an item from an interface. That action does not necessarily pause a smart contract, reverse a completed transaction, remove a public-blockchain record, eliminate a balance, or discharge an obligation between users. Governance plans should distinguish interface controls from the authorities that exist on-chain and from legal duties that continue off-chain.
 
 For the broader design, see the White Paper's [Governance Mechanics chapter](/white-paper/chapter-11-governance-mechanics).
+
+A Pool's **Credit limit** governs incoming swaps of a Voucher, using actual holdings plus the incoming amount. A direct contribution can put holdings above the limit; no more of that Voucher can then be swapped in until sufficient room becomes available. The Steward should review unexpected or unadmitted holdings without treating receipt as approval, endorsement, or a repayment promise. Eligible outgoing swaps and authorized withdrawals can still reduce inventory.
+
+Multisig control shares contract-level authority according to its signer threshold. A proposal is not completed merely because it was submitted or confirmed: check execution status. Separately authorized catalog edits and direct contributions do not automatically require the same quorum. Issuer responsibility and Steward accountability remain distinct from the address exercising technical control.
