@@ -1,5 +1,20 @@
 @import './brand-theme.css';
 
+/* Wrap long translated prose on phones while preserving readable labels.
+   Wider reference tables retain Vocs' horizontal scrolling. */
+@media (max-width: 720px) {
+  .vocs_Content :is(th, td):first-child:nth-last-child(2) {
+    min-inline-size: 7rem;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  .vocs_Content :is(th, td):nth-child(2):last-child {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}
+
 .legacy-heading-anchor {
   scroll-margin-block-start: 8rem;
 }

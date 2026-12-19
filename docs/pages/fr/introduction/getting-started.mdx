@@ -22,7 +22,7 @@ Pour les définitions exactes, consultez la page [Concepts et vocabulaire](/fr/i
 
 ### 1. Explorer le Marché et les Demandes
 
-Parcourez la [CLC App](https://cosmolocal.credit) avant de créer quoi que ce soit. Le **Marché** est un catalogue de découverte ; il ne constitue pas automatiquement un vendeur, une place d’échange, une approbation ou une garantie.
+Parcourez [CLC App](https://cosmolocal.credit) avant de créer quoi que ce soit. Le **Marché** sert à découvrir des ressources. Ce catalogue n’est pas automatiquement un vendeur ou un lieu d’échange, et le référencement ne vaut ni approbation ni garantie. Le libellé anglais est Marketplace, aussi appelé Market dans ces documents.
 
 Lorsque vous examinez un Bon d’échange, vérifiez :
 
@@ -40,6 +40,10 @@ L’Application utilise un compte pour l’accès au profil et à la session, et
 
 L’interface vous demande de confirmer les Conditions lors de l’inscription et avant la publication d’un Bon d’échange ou d’un Bassin. Lisez les [Conditions d’utilisation](/fr/governance/terms) et l’[Avis de confidentialité](/fr/governance/privacy) avant de continuer.
 
+L’adresse électronique et le téléphone sont des informations de profil facultatives. Conservez votre carte de connexion ou votre clé d’accès en lieu sûr : ces coordonnées ne remplacent pas vos identifiants de Portefeuille. L’Application vous déconnecte après deux heures sans activité prise en compte. Sur un appareil partagé, déconnectez-vous après utilisation et gardez une copie sûre de vos informations d’accès. La page [Comptes et authentification](https://software.cosmolocal.credit/core-api/authentication), en anglais, décrit le fonctionnement technique.
+
+Vérifiez les réglages du **Profil public** avant de partager des informations personnelles. Un profil de base et certaines listes de ressources sont activés par défaut ; les coordonnées de contact et la localisation disposent de réglages distincts. L’Avis de confidentialité précise ce que peuvent voir les visiteurs, les personnes connectées et le personnel autorisé.
+
 ### 3. Créer un Bon d’échange et une Offre
 
 Créez un Bon d’échange pour quelque chose que vous pouvez raisonnablement fournir. Considérez-le comme votre propre carte-cadeau : vous décrivez ce qu’il représente et les conditions de son utilisation.
@@ -52,6 +56,10 @@ Un Bon d’échange complet comporte plusieurs couches distinctes :
 4. l’exécution réelle de la promesse par l’Émetteur.
 
 La création ou la frappe d’un jeton ne prouve ni l’existence d’une Offre, ni la capacité de l’Émetteur, ni que Grassroots Economics Foundation (GEF) garantit l’exécution.
+
+Distinguez la **valeur du Bon d’échange**, le **Prix** de l’Offre par unité de vente et le taux d’échange du Bassin. Le prix d’une Offre peut être un texte, comme « à partir de 20 » ou « demander un devis », dans l’unité de compte actuelle du Bon. Avant de payer, convenez des biens ou services et du nombre d’unités de Bon à envoyer. Un message de commande ne calcule ni ne modifie ce montant.
+
+La publication peut dépendre des règles régionales de référencement. Une inscription en attente ou une modification soumise à examen n’est pas encore la version publique. Vérifiez l’état affiché par l’Application ; l’approbation du référencement ne garantit pas que l’Émetteur tiendra son engagement.
 
 ### 4. Publier une Demande ou y répondre
 
@@ -66,7 +74,7 @@ Un Bassin d’engagements sélectionne certains Bons d’échange et permet de l
 - le **Gestionnaire de Bassin** responsable et le propriétaire actuel du contrat ;
 - les Bons d’échange admis et les autres actifs pris en charge ;
 - les méthodes de taux de change ou de cotation ;
-- la **« Limite de crédit »** de l’Application, qui plafonne le solde d’un jeton dans le Bassin et ne constitue pas un crédit personnel ;
+- la **« Limite de crédit »** de l’Application, qui encadre les échanges faisant entrer chaque Bon dans le Bassin et ne constitue pas un crédit personnel ;
 - les frais du Bassin et du protocole ;
 - l’inventaire disponible et le pouvoir du propriétaire de retirer les liquidités du Bassin ;
 - les contrôleurs du proxy, de la multisignature et des dépendances ; et
@@ -74,9 +82,13 @@ Un Bassin d’engagements sélectionne certains Bons d’échange et permet de l
 
 Un dépôt transfère des actifs dans le contrat `SwapPool` du Bassin. Protocol v1.1.0 n’accorde pas automatiquement au déposant des parts du Bassin ni des droits de remboursement, de retrait, de récompense ou de gouvernance.
 
+Le bouton **Dépôt** actuel ouvre **Envoyer** avec le Bassin comme destinataire. Vous contribuez des Bons sans en recevoir un autre en échange. Les envois directs peuvent porter les avoirs au-delà de la limite de crédit. **Lorsque cette limite est atteinte ou dépassée, aucun montant supplémentaire du même Bon ne peut entrer par échange** tant qu’une capacité suffisante ne se libère pas. D’autres échanges admissibles peuvent encore faire sortir ce Bon. Voir [Concepts et vocabulaire](/fr/introduction/concepts#valeurs-crédit-limites-et-frais).
+
 ### 6. Envoyer ou échanger des Bons d’échange
 
 Utilisez **Envoyer** pour transférer directement un Bon d’échange. Utilisez un **Échange de Bassin** pour échanger un actif pris en charge contre un autre au moyen d’un seul Bassin.
+
+Trouvez un destinataire à l’aide de son nom d’utilisateur, de son adresse de Portefeuille, d’un destinataire enregistré, de l’identité d’un Bassin ou d’un code QR de réception. L’adresse électronique et le téléphone servent au contact, pas à la recherche d’un destinataire. Avant de confirmer, vérifiez le nom et l’adresse obtenus, le Bon et le montant.
 
 La vue **Crédit** de l’Application peut également trouver des Bons d’échange accessibles au moyen de plusieurs Bassins gouvernés de façon indépendante. Choisissez **Obtenir** pour le Bon d’échange que vous souhaitez recevoir, ou **Dépenser** pour celui que vous souhaitez utiliser. Vérifiez ensuite :
 
@@ -114,7 +126,7 @@ Les informations relatives aux Bons d’échange, Bassins, Offres, Demandes, Cat
 | **Échange routé** | Exécute un ensemble ordonné d’échanges de Bassin dans une seule transaction de Portefeuille limitée et sur la même chaîne. Il ne fusionne pas la gouvernance des Bassins. |
 | **« Utiliser »** | Préremplit un envoi au propriétaire du jeton à titre de présentation pour utilisation. L’exécution et l’acquittement restent distincts. |
 | **« Demander le retrait »** | Permet au propriétaire actuel de demander à un administrateur de retirer un Bon d’échange ou un Bassin. La ressource reste active tant que la demande est en attente ; le propriétaire peut annuler la demande et un administrateur peut l’approuver ou la rejeter. Le retrait ne supprime ni les contrats, ni les soldes, ni l’historique. |
-| **Retrait du Bassin** | Après approbation, bloque les nouveaux échanges et dépôts dans le Bassin tout en maintenant possibles les retraits disponibles. Il n’efface pas les règlements antérieurs. |
+| **Retrait d’un Bassin du catalogue** | Après approbation, retire le Bassin de la découverte active dans l’Application et des nouveaux parcours d’échange pris en charge. Cela ne détruit pas son contrat, ne bloque pas toutes les réceptions ordinaires de jetons, n’efface pas les règlements antérieurs et ne supprime pas les pouvoirs de retrait encore disponibles au propriétaire. |
 | **Retrait des liquidités du Bassin** | Permet au propriétaire du Bassin de transférer l’inventaire disponible vers l’adresse de son choix. |
 | **Perception des frais** | Envoie les frais accumulés du Bassin au destinataire configuré. |
 
@@ -133,3 +145,5 @@ Avant d’effectuer une transaction, retenez les points suivants :
 L’Application permet les échanges directs et routés entre Bassins lorsqu’ils sont disponibles. Le routage interchaînes, le rééquilibrage automatique des Bassins, la compensation par lots, l’assurance partagée, les actifs de gouvernance proposés, les programmes de liquidité du réseau et les services de paiement réglementés restent proposés ou dépendants du déploiement, sauf si un déploiement précis les déclare actifs.
 
 Consultez les [exemples simples et avancés](/fr/introduction/example), la [vue d’ensemble du Protocole](/fr/protocol/overview) ou les [mécanismes de gouvernance](/fr/governance/mechanics) pour en savoir plus.
+
+Utilisez les fonctions de messagerie et d’**Assistance** de l’Application pour les contacts et l’aide. Consultez les **Détenteurs** uniquement si votre compte y est autorisé ; les soldes indexés peuvent avoir du retard sur la blockchain. Les modifications du contrat d’un Bassin contrôlé par multisignature exigent les approbations prévues, tandis que des modifications du catalogue autorisées séparément peuvent suivre d’autres règles. Voir [Ressources et visibilité](https://software.cosmolocal.credit/core-api/resources-and-visibility), en anglais.

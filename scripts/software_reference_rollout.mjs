@@ -1,14 +1,15 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { productionAlignment } from './production_alignment.mjs'
+import { currentProductionPage, productionAlignment } from './production_alignment.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 export const softwareDocsRollout = JSON.parse(
   readFileSync(join(root, 'docs/i18n/software-docs-rollout.json'), 'utf8'),
 )
 
-export function keepsPreviousSoftwareSource(locale, route, registry = softwareDocsRollout) {
+export function keepsPreviousSoftwareSource(locale, route, registry = softwareDocsRollout, productionRegistry = productionAlignment) {
+  if (currentProductionPage(locale, route, productionRegistry)) return false
   return locale !== 'en' && Boolean(registry.source.routes[route]) &&
     registry.locales[locale]?.status === 'pending' &&
     registry.locales[locale].reviewedSources[route] !== registry.source.routes[route].sha256
@@ -20,7 +21,7 @@ export function supersedesEnglishReviewSource(route, hash, registry = softwareDo
   return registry.source.routes[route]?.previousSha256 === hash
 }
 
-export function validateSoftwareReferenceRollout(locales, registry = softwareDocsRollout) {
+export function validateSoftwareReferenceRollout(locales, registry = softwareDocsRollout, productionRegistry = productionAlignment) {
   const errors = []
   const digest = (value) => createHash('sha256').update(value).digest('hex')
   const revision = registry.source.liveServiceRevision
@@ -64,8 +65,15 @@ export function validateSoftwareReferenceRollout(locales, registry = softwareDoc
     if (locale === 'en') continue
     const manifest = JSON.parse(readFileSync(join(root, `docs/i18n/translation-manifest.${locale}.json`), 'utf8'))
     for (const [route, source] of Object.entries(registry.source.routes)) {
+      const current = currentProductionPage(locale, route, productionRegistry)
+      if (current) {
+        if (state.status !== 'current') errors.push(`${route}: ${locale} completed production review requires current software-reference status`)
+        if (current.sourceSha256 !== source.sha256 || manifest.pages[route]?.sourceSha256 !== current.sourceSha256 ||
+            manifest.pages[route]?.locales[locale]?.sha256 !== current.sha256) errors.push(`${route}: ${locale} production review differs from software reference`)
+        continue
+      }
       const prior = registry.source.productionRevision
-        ? productionAlignment.locales[locale]?.pages[route]?.sourceSha256
+        ? productionRegistry.locales[locale]?.pages[route]?.sourceSha256
         : revision?.routes[route]
       if (state.status === 'pending' && prior && state.reviewedSources[route] !== prior) {
         errors.push(`${route}: ${locale} pending live-service translation must retain its reviewed source`)
@@ -90,7 +98,12 @@ export function validateSoftwareReferenceRollout(locales, registry = softwareDoc
       errors.push(`${locale}: software-reference reading note changed after review`)
     }
     for (const [route, source] of Object.entries(registry.source.routes)) {
-      if (keepsPreviousSoftwareSource(locale, route, registry)) continue
+      const current = currentProductionPage(locale, route, productionRegistry)
+      if (current) {
+        if (report.pages?.[route]?.sourceSha256 !== current.previousSourceSha256 || report.pages?.[route]?.sha256 !== current.previousSha256) errors.push(`${route}: ${locale} historical software review provenance differs`)
+        continue
+      }
+      if (keepsPreviousSoftwareSource(locale, route, registry, productionRegistry)) continue
       const reviewed = report.pages?.[route]
       const translation = manifest.pages[route]?.locales?.[locale]
       if (reviewed?.sourceSha256 !== source.sha256 || reviewed?.sha256 !== translation?.sha256 ||

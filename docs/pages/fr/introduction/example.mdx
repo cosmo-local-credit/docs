@@ -14,13 +14,17 @@ Chaque participant crée un Bon d’échange assorti de conditions claires et pu
 - le Bon d’échange du mécanicien peut être utilisé pour des services de réparation ; et
 - le Bon d’échange de la dentiste peut être utilisé pour des soins dentaires.
 
-La dentiste crée un Bassin d’engagements appelé **Marché de la santé**, publie ses règles, admet les trois Bons d’échange et dépose une partie de ses bons de soins dentaires. Les plafonds de solde configurés dans le Bassin déterminent combien de bons de l’agricultrice et du mécanicien il peut détenir. Ces **« Limites de crédit »** de l’Application contrôlent la capacité du Bassin ; ce ne sont pas des prêts personnels.
+Le dentiste crée le Bassin d’engagements **Health Market**, publie ses règles, y admet les trois Bons et contribue quelques Bons de soins dentaires à l’aide de **Dépôt**, qui ouvre **Envoyer** vers le Bassin. Il fixe une **« Limite de crédit »** pour les échanges entrants de chaque Bon. Ces limites encadrent la capacité d’échange du Bassin ; ce ne sont pas des prêts personnels.
 
 L’agricultrice voit la Demande de la dentiste pour des produits alimentaires locaux, examine le Bon d’échange de la dentiste et les règles du Bassin, puis échange ses bons de paniers alimentaires contre des bons de soins dentaires. Elle prend ensuite rendez-vous, présente les bons de soins dentaires, reçoit les soins promis, et la dentiste enregistre leur acquittement.
 
 Le mécanicien échange ses bons de services de réparation contre les bons de paniers alimentaires désormais détenus par le Bassin, puis les utilise pour obtenir une livraison de nourriture. La dentiste peut échanger ses bons de soins dentaires contre les bons de réparation du mécanicien et les utiliser pour faire réparer son véhicule.
 
 Chaque échange dans le Bassin règle les soldes des Bons d’échange. Chaque Émetteur reste séparément responsable de fournir la nourriture, la réparation ou les soins dentaires promis. Le Bassin permet un échange multilatéral sans obliger chaque paire de participants à vouloir exactement ce que l’autre propose au même moment.
+
+**Lorsqu’une contribution directe porte les avoirs au-delà de la limite de crédit :** supposons que la limite du Bon alimentaire soit de 100 et que le Bassin en détienne 80. Avec des jetons ordinaires et sans frais, un échange faisant entrer 20 passe, tandis qu’un échange faisant entrer 21 échoue. En repartant de 80, un envoi direct de 50 porte les avoirs à 130 sans rendre de Bon de soins dentaires. Aucun montant positif supplémentaire de Bons alimentaires ne peut alors entrer par échange. Un échange par ailleurs admissible qui fait sortir 40 Bons alimentaires ramène les avoirs à 90 et libère une capacité entrante de 10. L’autre Bon entrant et toutes les autres conditions de l’échange doivent aussi être admissibles.
+
+Le prix de l’Offre de l’agricultrice, la valeur déclarée d’un Bon alimentaire et le taux d’échange de Health Market sont distincts. Les participants conviennent de ce qui sera fourni et du montant de Bons à envoyer. Un message privé de livraison ou de commande enregistre des instructions ; il ne recalcule pas un transfert terminé.
 
 ## Exemple avancé : un échange routé
 
@@ -60,7 +64,7 @@ Chaque Gestionnaire de Bassin examine les actifs et publie les règles propres �
 - le propriétaire actuel du `SwapPool`, l’administrateur du proxy et les contrôleurs des dépendances importantes ;
 - les Bons d’échange admis et les autres actifs pris en charge ;
 - les méthodes de taux de change ou de cotation ;
-- les plafonds de solde des jetons, appelés **« Limites de crédit »** dans l’Application ;
+- les seuils d’échange entrant, appelés **« Limites de crédit »** dans l’Application ;
 - les frais du Bassin et du protocole ;
 - l’inventaire et les pouvoirs de retrait des liquidités ; et
 - toute garantie, réserve ou modalité de soutien financée séparément.
@@ -73,13 +77,15 @@ Le Bassin de mobilité détient des bons de maïs qui peuvent être échangés c
 
 Un dépôt augmente l’inventaire disponible du Bassin, mais il ne crée pas automatiquement de part du Bassin, de créance de remboursement, de droit de retrait, de récompense ou de pouvoir de gouvernance. Tout droit de cette nature doit découler d’un accord distinct et publié.
 
+L’Application actuelle permet de contribuer des avoirs par un envoi ordinaire. Des réceptions directes peuvent arriver avant l’admission du Bon à l’échange et porter les avoirs au-delà du seuil d’échange entrant. Le Gestionnaire examine séparément les avoirs inattendus ; leur réception ne vaut pas automatiquement soutien, approbation ou accord de remboursement.
+
 ### 5. L’Application découvre et cote un itinéraire
 
 Le Portefeuille de l’école ouvre la vue **Crédit** et sélectionne le bon de repas. CLC Core estime un chemin possible :
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-Ce résultat de découverte ne promet pas encore que l’échange réussira. Chaque étape dépend de l’admission actuelle, des plafonds de solde des jetons du Bassin, de l’inventaire disponible, de la configuration des cotations et des frais, du comportement pris en charge des jetons et de l’actualité du service.
+Ce résultat de recherche ne garantit pas encore la réussite de l’échange. Chaque étape dépend de l’admission actuelle, de la capacité de crédit entrante, des avoirs disponibles, de la configuration des cotations et des frais, du comportement des jetons pris en charge et de la fraîcheur des données du service. Les soldes réels comprennent les contributions directes. Un Bon dont la limite de crédit est atteinte ou dépassée ne peut plus entrer dans ce Bassin par échange, mais un échange admissible peut encore le faire sortir.
 
 L’école choisit le montant qu’elle souhaite **Obtenir** ou **Dépenser**. L’Application présente une cotation pour l’ensemble de l’échange. Les **Détails de l’itinéraire** montrent les deux échanges, les montants et les frais du Bassin et du protocole à chaque étape. L’école vérifie le minimum reçu et l’expiration de la cotation avant de poursuivre.
 
@@ -117,7 +123,7 @@ Le choix **« Demander le retrait »** est différent : le propriétaire actuel 
 
 ## Lorsqu’un itinéraire n’est pas disponible
 
-L’Application peut ne trouver aucun itinéraire, ou une cotation peut échouer, si l’inventaire est insuffisant, si le plafond d’un Bassin serait dépassé, si un Bon d’échange n’est pas admis, si un jeton ou un module de cotation n’est pas pris en charge, si le Portefeuille ne dispose pas d’un solde d’entrée suffisant, si les données de l’itinéraire sont obsolètes ou si la simulation finale du lot échoue. Une cotation peut aussi expirer ou devenir invalide avant sa soumission lorsque l’état d’un Bassin change.
+L’Application peut ne trouver aucun itinéraire, ou une cotation peut échouer, si les avoirs sont insuffisants, si l’échange entrant dépasse la capacité de crédit restante d’un Bon, si un Bon n’est pas admis, si un jeton ou un module de cotation n’est pas pris en charge, si le Portefeuille ne dispose pas d’assez d’actifs entrants, si les données d’itinéraire sont périmées ou si la simulation finale du lot échoue. Une cotation peut également expirer ou devenir invalide avant l’envoi si l’état des Bassins change.
 
 Ce résultat ne modifie ni la Demande, ni l’Offre, ni les obligations existantes de l’Émetteur au titre du Bon d’échange. Le participant peut actualiser l’itinéraire, choisir un montant plus faible, utiliser un autre Bon d’échange admissible ou attendre que la situation des Bassins évolue.
 

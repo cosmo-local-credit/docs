@@ -14,6 +14,8 @@ Lees [Waardebonnen](https://software.cosmolocal.credit/contracts/vouchers) voor 
 
 Een Commitmentfonds brengt geselecteerde Waardebonnen samen onder gepubliceerde regels. Het contract houdt voorraad aan en wisselt ondersteunde activa uit. Een storting geeft de storter niet automatisch Fondsaandelen of recht op terugbetaling, opname, beloning of bestuur. Dergelijke rechten vereisen afzonderlijk bekendgemaakte voorwaarden.
 
+De huidige actie **Storten** in de App is een rechtstreekse overboeking naar het Fondsadres. De behouden contractfunctie `deposit()` is een andere ingang met controles. De [softwaredocumentatie](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) vergelijkt beide met een inkomende swap.
+
 ### Samenstelling en optionele afhankelijkheden
 
 Controleer welke Waardebonnen een Fonds aanvaardt, hoe het wisselkoersen bepaalt, welke limieten en kosten gelden en wie deze kan wijzigen. De softwarereferentie beschrijft [Fondsinstellingen en verzegeling](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ De wisselkoers van een Fonds staat los van de vermelde waarde van een Waardebon 
 
 ## Kostenbeleid en limieten
 
-De **‘Kredietlimiet’** in de App is het maximale saldo van een bepaalde Waardebon dat een Fonds mag aanhouden. Dit beschrijft ruilcapaciteit en is geen persoonlijke lening of garantie van nakoming. Bekijk de [Fondsregels en configuratie](https://software.cosmolocal.credit/contracts/pools) om te zien hoe limieten en kosten worden toegepast.
+De **‘Kredietlimiet’** in de App regelt inkomende swaps van een bepaalde Waardebon in één Fonds. De controle gebruikt het daadwerkelijk aanwezige saldo plus de inkomende hoeveelheid. Dit beschrijft uitwisselingscapaciteit, geen persoonlijke lening of garantie op nakoming.
+
+Rechtstreekse overboekingen kunnen het saldo boven die drempel brengen zonder iets via een swap terug te krijgen. **Op of boven de limiet kan geen extra hoeveelheid van die Waardebon via een swap binnenkomen.** Een uitgaande swap die aan de overige voorwaarden voldoet, kan het saldo verlagen en inkomende capaciteit herstellen. ‘Stortingslimiet’ is verouderde App-terminologie, geen algemene ontvangstbeperking voor het token. Zie [Kredietlimieten en rechtstreekse bijdragen](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) voor de exacte controles en de behouden stortings-API.
 
 ## Controller voor protocolkosten
 

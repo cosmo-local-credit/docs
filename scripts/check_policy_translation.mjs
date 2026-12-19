@@ -3,9 +3,10 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { keepsPreviousProductionSource, productionAlignment, reviewedEnglishSource } from './production_alignment.mjs'
+import { currentProductionPage, keepsPreviousProductionSource, productionAlignment, reviewedEnglishSource } from './production_alignment.mjs'
 import {
   policyLocale,
+  policyEdition,
   policyRegistry,
   policyRoutes,
   root,
@@ -77,7 +78,7 @@ for (const route of policyRoutes) {
   const retainedProductionHash = keepsPreviousProductionSource(locale, route)
     ? productionAlignment.locales[locale].pages[route].sourceSha256
     : null
-  const expectedSourceHash = retainedProductionHash ?? (localeIsCurrent && reviewedSourceEntry
+  const expectedSourceHash = currentProductionPage(locale, route)?.sourceSha256 ?? retainedProductionHash ?? (localeIsCurrent && reviewedSourceEntry
     ? reviewedSourceEntry.sha256
     : sourceEntry.sha256)
   const englishPath = join(sourceRoot, sourceEntry.source)
@@ -130,11 +131,12 @@ for (const route of policyRoutes) {
       errors.push(`${route}: unlocalized internal link ${target}`)
     }
   }
+  const edition = policyEdition(locale, route)
   for (const required of [
     `> **${catalog.notice.title}** ${catalog.notice.body} [${catalog.notice.englishSource}](${route})`,
-    `**${catalog.metadata.sourceVersion}${catalog.metadataSeparator ?? ': '}${policyRegistry.source.version}**`,
-    `**${catalog.metadata.englishPublicationDate}${catalog.metadataSeparator ?? ': '}${catalog.sourcePublicationDate}**`,
-    `**${catalog.metadata.translationPublicationDate}${catalog.metadataSeparator ?? ': '}${catalog.translationPublicationDate}**`,
+    `**${catalog.metadata.sourceVersion}${catalog.metadataSeparator ?? ': '}${edition.version}**`,
+    `**${catalog.metadata.englishPublicationDate}${catalog.metadataSeparator ?? ': '}${edition.sourcePublicationDate}**`,
+    `**${catalog.metadata.translationPublicationDate}${catalog.metadataSeparator ?? ': '}${edition.translationPublicationDate}**`,
   ]) {
     if (!translated.includes(required)) errors.push(`${route}: missing policy notice or metadata: ${required}`)
   }

@@ -41,6 +41,8 @@ Um administrador de registro ou catálogo pode abordar listagens incorretas, int
 
 A correção ou a supressão de uma listagem não reverte uma liquidação na cadeia, não elimina um saldo, não altera a configuração de registo independente de um Fundo nem descarta um compromisso pendente. Esses resultados exigem a autoridade e o processo aplicáveis ao contrato, agrupamento, emitente ou obrigação legal em causa.
 
+As regras regionais de inclusão podem exigir aprovação para novos recursos e alterações. As submissões pendentes ou recusadas não substituem automaticamente uma listagem publicada; a atribuição geográfica de um administrador limita a sua autoridade. Uma dispensa para contas de confiança ou uma regra de publicação automática é uma permissão operacional, não uma recomendação nem uma garantia. A [referência dos recursos](https://software.cosmolocal.credit/core-api/resources-and-visibility), em inglês, descreve o funcionamento atual das autorizações e revisões.
+
 ## Provas da rota e responsabilidade
 
 Uma troca encaminhada preserva os limites entre os seus Fundos. Cada Fundo aplica as suas próprias regras e controlos. Um recibo conjunto não reúne a governação dos Fundos nem transfere a responsabilidade de um Emissor para o operador da rota. Para os registos técnicos das transações, consulte a [referência das trocas do software](https://software.cosmolocal.credit/contracts/swaps).
@@ -73,3 +75,7 @@ Estas ferramentas são opcionais. A CLC App pública fornece atualmente encaminh
 Um operador de aplicação ou administrador de registro pode esconder, marcar, suspender ou remover um item de uma interface. Essa ação não impede necessariamente a pausa de um contrato inteligente, a revogação de uma transação concluída, a remoção de um registro público de blockchain, a eliminação de um saldo ou a realização de uma obrigação entre os utilizadores. Os planos de governação devem distinguir os controles de interface das autoridades que existem na cadeia e das obrigações legais que continuam fora da cadeia.
 
 Para um quadro mais amplo, consulte o Livro Branco [Capítulo Mecânica de governação](/pt/white-paper/chapter-11-governance-mechanics).
+
+O **Limite de crédito** de um Fundo regula as trocas de entrada de um Vale, usando os saldos reais acrescidos do montante de entrada. Uma contribuição direta pode elevar os saldos acima do limite; nesse caso não pode entrar mais quantidade desse Vale através de trocas até haver margem suficiente. O Gestor deve analisar saldos inesperados ou não admitidos sem tratar a receção como aprovação, recomendação ou promessa de reembolso. As trocas de saída elegíveis e os levantamentos autorizados ainda podem reduzir o inventário.
+
+O controlo por multissinatura partilha a autoridade sobre o contrato segundo o limiar de assinaturas configurado. Uma proposta não está executada pelo simples facto de ter sido apresentada ou confirmada: verifique o estado de execução. As alterações ao catálogo autorizadas separadamente e as contribuições diretas não exigem automaticamente o mesmo quórum. A responsabilidade do Emissor e a do Gestor continuam distintas do endereço que exerce o controlo técnico.

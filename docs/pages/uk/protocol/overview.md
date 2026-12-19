@@ -8,6 +8,8 @@
 
 Спільні терміни наведено в розділі [Поняття та словник](/uk/introduction/concepts). [Біла книга](/uk/white-paper) описує наявний сервіс і окремо позначає пропозиції щодо майбутніх розробок.
 
+Актуальні відомості про доступ до облікового запису, видимість профілю, дозволи на публікацію й повідомлення дивіться в довідниках [Автентифікація](https://software.cosmolocal.credit/core-api/authentication), [Ресурси й видимість](https://software.cosmolocal.credit/core-api/resources-and-visibility) та [Повідомлення](https://software.cosmolocal.credit/core-api/messaging). Поточні кредитні ліміти обмежують вхідні обміни; звичайні внески можуть збільшити баланс понад поріг. [Довідник Пулів](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) пояснює цю різницю.
+
 ## Схема розгортання
 
 Різні спільноти й організації можуть використовувати сумісне програмне забезпечення за власними правилами. Grassroots Economics Foundation керує [публічним CLC App](https://cosmolocal.credit). Кожне розгортання має зазначати своїх операторів, контракти й відповідальні органи.

@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { extname, join, relative, resolve } from 'node:path'
 import { literalStrongMarkers } from './heading_data.mjs'
-import { keepsPreviousProductionSource, supersedesProductionSource } from './production_alignment.mjs'
+import { currentProductionPage, keepsPreviousProductionSource, supersedesProductionSource } from './production_alignment.mjs'
 import { keepsPreviousPaperSource, paperPdfName, supersedesPaperSource, validateWhitePaperRelease, whitePaperRelease } from './white_paper_release.mjs'
 import {
   keepsPreviousSoftwareSource,
@@ -87,6 +87,7 @@ function keepsPreviousEnglishReviewSource(locale, route) {
 }
 
 function keepsPreviousSource(locale, route) {
+  if (currentProductionPage(locale, route)) return false
   if (keepsPreviousProductionSource(locale, route)) return true
   if (whitePaperRelease.source.routes[route]) return keepsPreviousPaperSource(locale, route)
   if (softwareDocsRollout.source.routes[route]) return keepsPreviousSoftwareSource(locale, route)
@@ -336,15 +337,16 @@ function validateTranslation(source, route, english, locale) {
   }
   if (policyRouteSet.has(route)) {
     const localePolicy = policyRegistry.locales[locale]
+    const edition = { version: policyRegistry.source.version, ...localePolicy, ...localePolicy.revisions?.[route] }
     const separator = localePolicy.metadataSeparator ?? ': '
     if (!translated.includes(`](${route})`)) {
       errors.push(`${route}: ${locale} is missing the controlling-English policy notice`)
     }
     for (const required of [
       `> **${localePolicy.notice.title}** ${localePolicy.notice.body} [${localePolicy.notice.englishSource}](${route})`,
-      `**${localePolicy.metadata.sourceVersion}${separator}${policyRegistry.source.version}**`,
-      `**${localePolicy.metadata.englishPublicationDate}${separator}${localePolicy.sourcePublicationDate}**`,
-      `**${localePolicy.metadata.translationPublicationDate}${separator}${localePolicy.translationPublicationDate}**`,
+      `**${localePolicy.metadata.sourceVersion}${separator}${edition.version}**`,
+      `**${localePolicy.metadata.englishPublicationDate}${separator}${edition.sourcePublicationDate}**`,
+      `**${localePolicy.metadata.translationPublicationDate}${separator}${edition.translationPublicationDate}**`,
     ]) {
       if (!translated.includes(required)) errors.push(`${route}: ${locale} is missing ${required}`)
     }

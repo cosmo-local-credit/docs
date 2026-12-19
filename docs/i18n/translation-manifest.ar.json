@@ -10,53 +10,48 @@
   "pages": {
     "/introduction/concepts": {
       "source": "introduction/concepts.mdx",
-      "sourceSha256": "326e9911c7271c9428e6420a733cfe027d4dd01f17395d13b3949a2433c8018e",
+      "sourceSha256": "5327e7700d09fe403417580d6b2e43912fbcdba49bd2194e530fc3e1990e2bd6",
       "locales": {
         "ar": {
-          "sha256": "b9711ae8f451e9f709c35108291d62b1c39cb7d2947ff70347ee9a2df389c350",
+          "sha256": "4eb79a01e98ef1e208c27ea8e92c3d70cdd936c52db7bbb2ed110c856ecc1576",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
-            "units": 6,
-            "meanBackTranslationSimilarity": 0.6077,
-            "lowConfidenceUnits": 1,
-            "report": "software-review.ar.json"
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 12,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
     },
     "/introduction/example": {
       "source": "introduction/example.mdx",
-      "sourceSha256": "b565b5f99ddad7e097ab14539eb65829cda43ba301dc28e5c2ec998cca28451f",
+      "sourceSha256": "2454b47e8f6dc2c2c5ccd0d40a06e6070039871daab3dedb91132ea6e6480f09",
       "locales": {
         "ar": {
-          "sha256": "8032703ca9fcc26063349c2bcdf6b6e57c75966eecfb857c5e3049ebca04dcb1",
+          "sha256": "a22d5fb75169974fed747eef321e83b2b3afe9f2ec2b45afde114b042852aab0",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
             "units": 7,
-            "meanBackTranslationSimilarity": 0.6302,
-            "lowConfidenceUnits": 1,
-            "report": "software-review.ar.json"
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
     },
     "/introduction/getting-started": {
       "source": "introduction/getting-started.mdx",
-      "sourceSha256": "ddfb5bf624f7c31362e31009241371b86e40d6c54f37f9961bd02af6b99e5a69",
+      "sourceSha256": "955ffe4d6c74acd8ca92453003a927f7505441d5bdf26e85fc313f234de93975",
       "locales": {
         "ar": {
-          "sha256": "c9123608cb8dd467fa8163730bcdd4e920546b67d603e15bf4cc5326e90bb378",
+          "sha256": "1b2dc853232a1c58d057d3d609e1c6a46ea8133577fd0d2aaf555af8b7f19bb0",
           "review": {
             "status": "review-complete",
-            "date": "3 December 2026",
-            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
-            "units": 3,
-            "lowConfidenceUnits": 0,
-            "report": "publication-review.ar.json"
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 10,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
@@ -77,70 +72,64 @@
     },
     "/protocol/network": {
       "source": "protocol/network.mdx",
-      "sourceSha256": "81e6431f4a405cae9f4fa2494c1d0a37088bfd91bfef68e286147a1bb9ab92df",
+      "sourceSha256": "ff7dd9a90d3aa82e33b6ea79dbffd17792a90be78995d436e0396988e0217290",
       "locales": {
         "ar": {
-          "sha256": "633eea991c2d984c319af352fae2a876db35598887413842178f765ace245363",
+          "sha256": "34788992346a56e368fb94938501763fe87074b3e2e9e5117bf6c7832d291e9d",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
-            "units": 15,
-            "meanBackTranslationSimilarity": 0.7337,
-            "lowConfidenceUnits": 2,
-            "report": "software-review.ar.json"
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 1,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
     },
     "/protocol/overview": {
       "source": "protocol/overview.md",
-      "sourceSha256": "5f900a9eb40d766507cc6b6f10b6ad42c057f4e4a6eb2cd519d38ce5bac88c22",
+      "sourceSha256": "3afe7a0b6c5c2ebd089321814832a31cadcb84d81db6c06376f4235d4cc6e592",
       "locales": {
         "ar": {
-          "sha256": "c33a6eab2fa9cc533166ea2e468712a7b4f7d04e6fe81d403232d7fac72767bc",
+          "sha256": "291de28c9715022fd85d12aa26d4fc7c556307243fe8f225f66cfd00cd265f8e",
           "review": {
             "status": "review-complete",
-            "date": "3 December 2026",
-            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
-            "units": 2,
-            "lowConfidenceUnits": 0,
-            "report": "publication-review.ar.json"
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 1,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
     },
     "/protocol/smart-contracts": {
       "source": "protocol/smart-contracts.md",
-      "sourceSha256": "d819e4a8005b8b51f1609ef9c43645ffb4f1584af05a2fb26557f356b6a7d3c8",
+      "sourceSha256": "56e95d7153f5a105561f5e6a914da9e1d838fc983554032631a36cb0574c00a5",
       "locales": {
         "ar": {
-          "sha256": "ddf55b9a905d271ebdb4afa4f4a17b73f30250ca1865ac5d2fb8d5a2339ef468",
+          "sha256": "c32fc3b2b211a1fa96df0fe2e9fb7eb010666e07fca9bd034fdcea46d5c4304c",
           "review": {
             "status": "review-complete",
-            "date": "23 November 2026",
-            "method": "semantic translation, clarity revision, independent MADLAD back-translation, protected-content and source comparison",
-            "units": 14,
-            "meanBackTranslationSimilarity": 0.6371,
-            "lowConfidenceUnits": 1,
-            "report": "software-review.ar.json"
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 3,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
     },
     "/governance/mechanics": {
       "source": "governance/mechanics.md",
-      "sourceSha256": "5b38a59f40cc3bc73a2cb00665ca9e6690b10c53c37b3b205c85c8e345fdd7d6",
+      "sourceSha256": "d1160870a57498ad592106ffe82aed28c81eddecb73d7833c0661df786637d81",
       "locales": {
         "ar": {
-          "sha256": "49c11d180be051448390e9aa2f710cf08ef112cf43975e46c9b69f7cdb3d9a14",
+          "sha256": "64d64e4f71fec5c72e9a9c2c25e146f0581b9184c4ff50330d06bb1bef5f6fc2",
           "review": {
             "status": "review-complete",
-            "date": "3 December 2026",
-            "method": "Curated semantic and clarity revision, followed by independent plain-prose back-translation of all final changed units.",
-            "units": 4,
-            "lowConfidenceUnits": 0,
-            "report": "publication-review.ar.json"
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 3,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }
@@ -564,13 +553,16 @@
     },
     "/governance/privacy": {
       "source": "governance/privacy.md",
-      "sourceSha256": "faaf1517659e9fb1d0fc910f09d3aa960b1d797fa671b879412fb746ae7e1426",
+      "sourceSha256": "40ac75e4873025e248614696449d8529376339c3de76e5f75a6426e6e81d56e2",
       "locales": {
         "ar": {
-          "sha256": "4660c259659c52bbfa7297d13f0f07555c1cf7eaa203a331ec18f90346bee71d",
+          "sha256": "cb3bf6bca81a213f64eb754e18c3259b07ee4e4d83d62b81b35b3532adc218a6",
           "review": {
-            "method": "semantic translation, complete clarity and legal-meaning review, and structural verification",
-            "status": "release-review-complete"
+            "status": "review-complete",
+            "report": "production-review.ar.json",
+            "date": "19 December 2026",
+            "units": 17,
+            "method": "Changed-unit semantic reconciliation, natural-language clarity pass, independent machine back-translation and direct meaning review."
           }
         }
       }

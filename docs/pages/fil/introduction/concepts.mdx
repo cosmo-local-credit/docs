@@ -12,7 +12,7 @@ Nasa panipi ang eksaktong label ng App kapag gumagamit ang interface ng mas maik
 | **Tagapag-isyu** | Ang tao o organisasyong gumagawa ng Voucher at nananatiling responsable sa ipinapangako nito. |
 | **Offering** | Tala sa katalogo na naglalarawan sa produkto o serbisyong kaugnay ng Voucher. Nakatutulong ito upang matuklasan ang alok, ngunit hindi patunay ng availability o pagtupad. |
 | **Pangangailangan (Want)** | Inilathalang pahayag ng hinahanap ng kalahok. Hindi nito, sa sarili nito, tinatanggap ang Offering, inirereserba ang produkto, pinapahintulutan ang palitan, o nililikha ang obligasyon. |
-| **Pamilihan** | Katalogo ng App para sa pagtuklas ng mga Voucher, Pool, Offering, Pangangailangan, at ibang pampublikong impormasyon. Hindi ito awtomatikong lugar ng palitan, nagbebenta, pag-endorso, o garantiya. |
+| **Pamilihan (Market / Marketplace)** | Katalogo ng App para matuklasan ang mga Voucher, Pool, Offering, Pangangailangan at iba pang pampublikong impormasyon. Hindi ito awtomatikong lugar ng palitan o nagbebenta; hindi rin ito pag-endorso o garantiya. |
 | **Pool ng Pangako (Commitment Pool)** | Kaayusang may pamamahala na pumipili ng suportadong Voucher, naglalathala ng mga patakaran sa palitan, humahawak ng imbentaryo, at nagbibigay-daan sa palitan. Karaniwang **Pool** ang pinaikling tawag. |
 | **Tagapangasiwa ng Pool** | Ang tao, kooperatiba, pampublikong ahensiya, pederasyon, multisig, serbisyo, o ibang istrukturang may pananagutan sa paglalathala at pangangasiwa ng mga patakaran ng Pool. |
 | **Mayhawak** | Kalahok na kumokontrol sa balanse ng Voucher. Hindi patunay ng pagtupad, halagang cash, o garantiya ang paghawak nito. |
@@ -34,6 +34,12 @@ Maaaring maglathala ng Pangangailangan ang isang kalahok at makipag-ugnayan sa i
 
 Ang mga Review ay pampublikong puna tungkol sa Voucher o Pool. Iba ang mga ito sa pribadong ebidensiya ng pagiging kwalipikado, due diligence ng operator, garantiya, o pagpapasyang natupad na ang pangako.
 
+Sa mga kontrol ng **Pampublikong profile** sa App, mapipili mo kung aling personal na field at listahan ng resource ang magkakasamang makikita. Naka-enable bilang default ang pampublikong profile, kasama ang larawan at ilang seksyon ng resource. May magkakahiwalay na pagpili para sa pangalan, biography, website, bansa at iba pang personal na field. Ang email, telepono, pangalan ng lokasyon at map pin na piniling ibahagi ay makikita ng mga naka-sign in sa detalye ng profile. Hindi inaalis ng pag-disable sa profile ang mga hiwalay na nailathalang resource o pampublikong tala ng transaksyon. Tingnan ang [Abiso sa Privacy](/fil/governance/privacy).
+
+Opsyonal ang email at telepono sa profile, at maaaring gumamit ng parehong contact detail ang higit sa isang account. Gamitin ang username, Wallet address, naka-save na tatanggap o QR code para sa pagtanggap upang tukuyin ang tatanggap. Hindi mga identifier ng tatanggap ang contact detail. Hiwalay sa pampublikong profile ang view na **Mga may hawak**, na nangangailangan ng pahintulot: maaaring tingnan ng awtorisadong may-ari, signer ng multisig o administrator ang naka-index na hawak ayon sa mga tuntunin ng serbisyo sa pag-access. Makikita pa rin nang hiwalay ang mga balanse sa pampublikong blockchain.
+
+Sinusuportahan ng messaging ang mga request, usapan, pag-block, pag-report at pakikipag-ugnayan sa Helpdesk. Ang pag-alis ng usapan sa sarili mong inbox ay hindi nagbubura sa kopya ng kausap o sa lahat ng pinananatiling tala para sa operasyon. Ipinapaliwanag ng [sangguniang pang-software](https://software.cosmolocal.credit/core-api/messaging) ang mga kontrol na ito at ang mga limitasyon nila.
+
 ## Mga Voucher, token, at Offering
 
 Ang **token** ay balanse sa blockchain o digital na asset. Maaaring itala ng mekanismo ng token ang supply, paglilipat, pag-expire, at pag-burn, ngunit hindi ito, sa sarili nito, pangako ng produkto, serbisyo, cash conversion, o pagtubos.
@@ -41,6 +47,8 @@ Ang **token** ay balanse sa blockchain o digital na asset. Maaaring itala ng mek
 Ang **Voucher** ay token o tala na inilalarawan ng Tagapag-isyu bilang pangakong maaaring tubusin ayon sa inilathalang mga tuntunin. Dapat tukuyin ng mga tuntunin ang ipinapangako, ang responsable, saan at kailan ito maihaharap, mahahalagang limitasyon, at proseso ng pagtupad at reklamo.
 
 Ang **Offering** ay tala sa katalogo ng produkto o serbisyong kaugnay ng Voucher. Sa karaniwang pangungusap, ang “alok” ay isang bagay na iminumungkahi ng kalahok; **Offering** ang pangalan ng tala sa App.
+
+Ginagamit din ng interface ang **Mga alok (Offers)** para sa mga listing na ito. Inilalarawan ng presyo ng Alok ang nakalistang produkto o serbisyo; iba ito sa halaga ng isang yunit ng Voucher at sa rate na ginagamit ng Pool.
 
 Panatilihing magkahiwalay ang apat na bahaging ito:
 
@@ -77,7 +85,7 @@ Panatilihing magkahiwalay ang apat na bahaging ito:
 | **Discharge** | Itala ang mga natupad nang yunit upang hindi maiharap muli, halimbawa sa pagtanggap, pag-burn, pagkansela, o ibang paraan ng pagpapahinto sa paggamit ayon sa inilathalang mga tuntunin. |
 | **“Humiling ng pag-retire”** | Hilingin ng kasalukuyang may-ari sa administrator ang pag-retire ng Voucher o Pool. Aktibo pa rin ang resource habang nakabinbin ang hiling, at maaaring aprubahan, tanggihan, o kanselahin ang hiling. |
 | **I-retire ang Voucher** | Kapag naaprubahan, alisin ang Voucher sa aktibong paggamit sa katalogo. Nananatili ang mga contract, balanse, obligasyon, at kasaysayan; hindi pag-burn o discharge ang pag-retire. |
-| **I-retire ang Pool** | Kapag naaprubahan, ihinto ang mga bagong palitan at deposito sa Pool habang pinapayagan ang available na withdrawal. Nananatili ang mga naunang tala ng settlement. |
+| **Iretiro ang Pool** | Matapos maaprubahan, alisin ang Pool mula sa aktibong pagtuklas sa App at sa mga bagong suportadong proseso ng palitan. Mananatili ang mga contract, balanse, dating tala at mga kapangyarihan ng may-ari na mag-withdraw kapag maaari pa ito. Hindi pangkalahatang hinaharangan ang karaniwang pagtanggap ng token. |
 | **Deposito o kontribusyon sa Pool** | Ilipat ang mga asset sa `SwapPool`. May karapatan lamang sa pagbabayad, withdrawal, reward, o pamamahala kapag hiwalay itong isiniwalat. |
 | **Palitan sa Pool** | Ipagpalit ang suportadong mga asset sa isang `SwapPool`. Hindi ito pagtupad ng Tagapag-isyu o awtomatikong pautang. |
 | **Pagtuklas ng ruta** | Maghanap ng posibleng daan sa mga naka-configure na ugnayan ng Pool. Tantiya ang pagtuklas, hindi pangakong maisasagawa. |
@@ -88,6 +96,10 @@ Panatilihing magkahiwalay ang apat na bahaging ito:
 | **Pagkolekta ng bayarin** | Ipadala ang naipong bayarin sa Pool sa naka-configure na tatanggap. |
 
 Gamitin ang **swap settlement** para sa mga paglilipat sa blockchain at pagtatala ng bayarin na kumukumpleto sa palitan sa Pool. Gamitin ang **paghaharap para sa pagtubos**, **pagtupad**, at **discharge** para sa hiwalay na lifecycle ng Voucher sa aktuwal na buhay.
+
+Sa kasalukuyang App, binubuksan ng **Deposito** ang karaniwang prosesong **Ipadala**, kung saan ang Pool ang tatanggap. Nagdaragdag ito ng imbentaryo nang walang ibang Voucher na natatanggap na kapalit. Iba ito sa nananatiling function na `deposit()` ng contract, na may mga pagsusuri; nakadokumento ito sa [sangguniang pang-software](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions).
+
+Pinamamahalaan ng mga kontrol sa pagretiro at paglilista ang katalogo at mga suportadong proseso ng App. Hindi nila hinaharangan ang lahat ng paglilipat ng token o sinisira ang contract. Nananatili rin ang pampublikong kasaysayan kapag pinalitan ang card sa pag-sign in; dapat matagumpay na mailipat ang mga asset at kontrol, at kailangan ng hiwalay na pagbabago ng signer para alisin ang papel ng lumang card bilang signer ng multisig.
 
 ## Mga layer ng produkto at protokol
 
@@ -114,9 +126,15 @@ Pag-ibahin ang mga terminong ito sa halaga:
 - **Sanggunian ng oracle:** panlabas na datos na ginagamit ng naka-configure na valuation module; at
 - **Mga tuntunin sa pagtubos:** ano ang ipinapangako ng Tagapag-isyu at sa anong mga kondisyon.
 
+Ang **Presyo** ng Offering ay tekstong inilalagay ng nagbebenta sa bawat yunit na ibinebenta, na ipinapakita sa kasalukuyang unit of account ng Voucher. Maaari itong gaya ng “mula 20” o “humingi ng quote.” Iba ito sa **halaga ng Voucher** at sa rate ng palitan ng Pool. Ang pagpapalit ng ipinapakitang yunit ay hindi, sa sarili nito, nagko-convert ng presyo ng nagbebenta o nagpapahintulot sa pagbabayad. Inilalarawan ng opsyonal na mensahe sa order ang produkto o serbisyo; hindi nito binabago ang halaga ng Voucher na naipadala na.
+
 Ang **Kredito** sa App ay tumutukoy sa maaabot na mga pangako at kapasidad sa palitan. Hindi ito awtomatikong personal na pangungutang, pautang, pagtatasa ng kakayahan ng Tagapag-isyu, o garantiya.
 
-Ang label na **“Credit limit”** ay ang naka-configure na token-balance cap ng Pool: ang pinakamataas na dami ng token na maaari nitong hawakan pagkatapos ng deposito. Ibang mekanismo ang iminungkahing rolling limit, account limit, at network-wide limit sa White Paper.
+Ang label na **“Credit limit”** ay hangganan para sa bawat Voucher na kumokontrol sa papasok na palitan sa isang Pool. Bago tanggapin ang palitan, pinagsasama ng Pool ang kasalukuyang balanse nito ng Voucher at ang papasok na halaga, at sinusuri kung pasok ang kabuuan sa itinakdang limitasyon. Maaaring ipakita ng App ang limitasyon sa unit of account ng Pool; batayang yunit ng Voucher ang sinusuri ng contract. Ibang mekanismo ang mga iminungkahing rolling limit, limitasyon sa account at limitasyon sa buong network sa White Paper.
+
+**Kung umabot o lumampas na sa credit limit ang hawak na Voucher ng Pool, wala nang gayong Voucher na maaaring ipasok sa Pool sa pamamagitan ng palitan.** Maaaring mangyari ito dahil sa direktang pagpapadala. Kailangan ng sapat na natitirang kapasidad sa ilalim ng limitasyon para sa papasok na palitan. Maaari itong magkaroon kapag nabawasan ang hawak o itinaas ng Tagapangasiwa ang limitasyon. Maaari pa ring magpatuloy ang kwalipikadong palitan na naglalabas ng Voucher na iyon.
+
+Nagdaragdag ng imbentaryo ang direktang pagpapadala nang walang ibang Voucher na ibinabalik. Maaari nitong pataasin ang hawak lampas sa credit limit, alinsunod sa sariling tuntunin ng Voucher sa paglilipat, at nakaaapekto ang aktuwal na balanseng iyon sa susunod na papasok na palitan. Hindi nito awtomatikong inaaprubahan ang Voucher para sa palitan. Hindi na dapat gamitin ang “Deposit limit” sa gabay para sa kasalukuyang App; hindi nito dapat ipahiwatig na may ipinatutupad na pinakamataas na dami na maaaring matanggap. Para sa contract API na may pagsusuri, sa pagkakaiba ng zero at nawawalang limitasyon, at sa eksaktong kalkulasyon, tingnan ang [Credit limit at direktang kontribusyon](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions).
 
 Maaaring maningil ang Protocol v1.1.0 ng **bayarin sa Pool** at karagdagang **bayarin sa protocol** sa bawat palitan sa Pool. Inililista ng routed exchange ang dalawa sa bawat hop. Walang hiwalay na routing-service fee ang kasalukuyang App. Hiwalay na inilalarawan ng iminungkahing modelo sa White Paper ang bahagi ng bayarin para sa network sa hinaharap at mga posibleng service fee.
 

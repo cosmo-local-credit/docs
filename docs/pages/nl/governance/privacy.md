@@ -2,15 +2,15 @@
 
 > **Vertaling voor het leesgemak.** Deze vertaling wordt voor het leesgemak aangeboden. De Engelse tekst is de brontekst en is bepalend, tenzij het toepasselijke recht anders vereist. [Lees de Engelse brontekst.](/governance/privacy)
 
-**Versie van de brontekst: 1.0**
+**Versie van de brontekst: 1.1**
 
-**Publicatie- en ingangsdatum van de Engelse tekst: 9 november 2026**
+**Publicatie- en ingangsdatum van de Engelse tekst: 19 december 2026**
 
-**Publicatiedatum van de vertaling: 9 november 2026**
+**Publicatiedatum van de vertaling: 19 december 2026**
 
 Deze Privacyverklaring legt uit hoe Grassroots Economics Foundation (**GEF**, **wij**, **ons** of **onze**) persoonsgegevens verwerkt wanneer u de Cosmo-Local Credit App op `cosmolocal.credit` en de bijbehorende diensten van GEF bezoekt of gebruikt (samen: de **App**).
 
-> **Lees dit voordat u publiceert.** Uw privéprofiel is geen openbaar profiel. Informatie die u invoert of kopieert in een Waardebon, Fonds, Aanbod, Verzoek, Catalogus of Bericht kan echter via die resource worden gepubliceerd. De beschrijving, voorwaarden, afbeeldingen, tags, Walletadressen en exacte kaartcoördinaten van een resource kunnen zonder aanmelding zichtbaar zijn. Contactgegevens bij een Waardebon, Fonds of Verzoek worden alleen getoond via resource-informatie of contactfuncties voor aangemelde gebruikers, maar de ontvanger kan ze nog steeds kopiëren of delen.
+> **Controleer uw instellingen voor delen.** De App heeft een openbaar profiel en privégegevens van uw account. Openbare profielen zijn standaard ingeschakeld, met een foto en geselecteerde resourcelijsten. Persoonlijke velden hebben afzonderlijke instellingen voor delen. Informatie die u invoert of kopieert in een gepubliceerde resource kan ook openbaar worden, waaronder beschrijvingen, voorwaarden, afbeeldingen, tags, Portemonneeadressen en exacte kaartcoördinaten. Gedeelde contact- en locatiegegevens van uw profiel en contactvelden bij Waardebonnen, Fondsen en Verzoeken vereisen aangemelde toegang, maar een ontvanger kan ze nog steeds kopiëren of delen.
 
 Deze Verklaring vormt een aanvulling op de [Gebruiksvoorwaarden](/nl/governance/terms) en het [Gegevensbeschermingsbeleid](/nl/governance/data-protection).
 
@@ -45,6 +45,10 @@ Afhankelijk van de functies die u gebruikt, kunnen we het volgende verzamelen:
 
 Uw gebruikersnaam is niet hetzelfde als uw persoonlijke profielnaam. De gebruikersnaam dient als identificatie van de ontvanger en kan samen met uw Walletadres worden teruggegeven aan een aangemelde persoon die de exacte gebruikersnaam invoert. Uw profiel kan worden gebruikt om formulieren vooraf in te vullen, maar een vooraf ingevuld veld wordt pas gepubliceerd wanneer u ervoor kiest de resource te publiceren.
 
+De huidige standaardinstellingen voor openbare profielen schakelen het profiel, de foto en lijsten met Waardebonnen, Aanbiedingen, Verzoeken, Fondsen en Catalogi in. Naam, biografie, website, e-mail, telefoon, land, locatienaam, exacte kaartmarkering, gewenste rekeneenheid en Berichten (Posts) zijn standaard niet geselecteerd. U kunt deze keuzes wijzigen bij **Openbaar profiel**. De openbare identiteit bevat het Portemonneeadres en de gebruikersnaam, indien aanwezig. Geselecteerde persoonlijke velden kunnen op het openbare profiel verschijnen; geselecteerde contact- en locatievelden worden alleen teruggegeven via toegang tot profieldetails na aanmelding. Deze instellingen verbergen geen onafhankelijk gepubliceerde resources of openbare blockchaingegevens.
+
+E-mail en telefoon zijn optioneel en zijn geen unieke accountidentificatoren. Meer dan één account kan dezelfde contactgegevens gebruiken. De huidige ontvangerzoekfunctie gebruikt gebruikersnamen, Portemonneeadressen, opgeslagen ontvangers en Fondsidentiteiten in plaats van e-mail of telefoon. Het openbare profiel uitschakelen wist het account niet en voorkomt niet noodzakelijk toegestane identificatie van ontvangers.
+
 Bevoegde beheerders kunnen in de accountdirectory zoeken op naam, gebruikersnaam, e-mailadres, telefoonnummer of Walletadres. Zij kunnen de identiteits- en contactvelden, rol, status, resourcelimieten en gekoppelde resources van het account bekijken wanneer dat nodig is om de App te beheren, ondersteunen, modereren en beveiligen. Deze directory is niet openbaar.
 
 ### Authenticatie-, Wallet- en transactiegegevens
@@ -52,6 +56,8 @@ Bevoegde beheerders kunnen in de accountdirectory zoeken op naam, gebruikersnaam
 We kunnen Walletadressen, ondertekende berichten, transactieautorisaties, handtekeningen, identificatoren van passkey-referenties en coördinaten van openbare sleutels, de status van referenties, sessie-identificatoren en -rollen, transactieverzoeken, gegevens van relayers, gegevens over vervangende transacties en de transactiestatus verwerken. Als een aanmeldingskaart wordt vervangen, kunnen we de oude en nieuwe Walletadressen, bewijs van de gevraagde wijziging, de status van de gekoppelde passkey en de operationele gegevens bewaren die nodig zijn om de wijziging te hervatten of te verifiëren.
 
 De App bewaart het geheime materiaal van de aanmeldingskaart in de lokale opslag van die browser, zodat de browser kan ondertekenen. GEF-diensten ontvangen handtekeningen en ondertekende transacties, niet de onbewerkte privésleutel. Een passkeyprovider beschermt de privésleutel van de passkey; de App en haar diensten gebruiken de referentie-identificator, het openbare-sleutelmateriaal, de uitdaging en de ondertekende bevestiging die nodig zijn om de passkey te registreren of te verifiëren. Als u een papieren Wallet, aanmeldingskaart, passkey of andere inloggegevens gebruikt, bent u verantwoordelijk voor de bescherming van het apparaat en het geheime materiaal.
+
+Websessies en beheersessies gebruiken afzonderlijke cookies. Huidige sessies verlopen na twee uur zonder activiteit die de sessie verlengt; interactie in het actieve venster kan de huidige sessie vernieuwen. De browser bewaart niet-geheime sessie-identificatoren en vervaltijden om tabbladen af te stemmen. Sessies uitlezen, achtergrondverzoeken en opnieuw verbinden verlengen de termijn op zichzelf niet. Afmelden of het bereiken van de termijn wist de actieve lokale ondertekengegevens en de lokale status van privéquery’s in de App; onderbroken tabbladen ruimen deze op zodra ze worden hervat. Dit verwijdert geen gedownloade kaarten, back-ups, een passkey die bij de aanbieder is opgeslagen of openbare gegevens. Bescherm die afzonderlijk.
 
 Wanneer een Waardebon of Fonds door een compatibele multisig wordt beheerd, kunnen we het multisigadres, de Walletadressen van ondertekenaars, de goedkeuringsdrempel, voorgestelde transacties, bevestigingen, uitvoeringsstatus en machtigingen verwerken die nodig zijn om de multisigbediening te tonen en te gebruiken. Het eigenaarsadres, de groep ondertekenaars en de drempel kunnen via een openbare eigendomscontrole worden teruggegeven en ook op een openbare blockchain zichtbaar zijn.
 
@@ -77,23 +83,29 @@ Publiceer geen persoonsgegevens, afbeeldingen, contactgegevens of nauwkeurige lo
 
 ## 4. Wat wordt openbaar?
 
-De App kent vijf belangrijke zichtbaarheidsniveaus.
+Zichtbaarheid hangt af van de informatie, de instellingen voor delen en de toegang die voor de functie is toegestaan.
 
 | Zichtbaarheid | Wat dit betekent |
 | --- | --- |
-| Privéprofiel- en accountgegevens | Profielnaam, e-mailadres, telefoonnummer, opgeslagen locatie, voorkeuren, authenticatiegegevens en vergelijkbare accountinformatie worden gebruikt om de App te laten werken en worden niet automatisch opgenomen in openbare resource-antwoorden. Bevoegde medewerkers en dienstverleners van GEF kunnen deze gegevens raadplegen wanneer dat nodig is voor hun werk. Bevoegde beheerders kunnen ook in de niet-openbare accountdirectory zoeken en deze beheren. |
-| Exact zoeken naar een ontvanger | Een aangemelde gebruiker die uw exacte gebruikersnaam of volledige telefoonnummer invoert, kan uw openbare gebruikersnaam en Walletadres ontvangen. Een gedeeltelijke gebruikersnaam levert geen gebruiker op. Het voor de zoekopdracht ingevoerde telefoonnummer, uw privéprofielnaam, e-mailadres, telefoonnummer en opgeslagen locatie worden niet in het ontvangerresultaat teruggegeven. |
+| Privéprofiel- en accountgegevens | Niet-gedeelde persoonlijke velden, authenticatiegegevens en vergelijkbare accountinformatie worden gebruikt om de App te laten werken. Ze worden niet automatisch gekopieerd naar antwoorden over openbare resources. Bevoegde GEF-medewerkers en dienstverleners kunnen ze inzien wanneer dat nodig is voor hun werk. Bevoegde beheerders kunnen ook de niet-openbare accountdirectory doorzoeken en beheren. |
+| Ontvangeridentiteit opzoeken | Een aangemelde gebruiker kan een exacte gebruikersnaam of een Portemonneeadres opzoeken en ondersteunde Fondsidentiteiten vinden. Resultaten identificeren de gebruikersnaam of het Fonds, het adres en de blockchain; ze geven geen privéprofielnamen of contactgegevens terug. E-mail en telefoon zijn geen zoeksleutels voor ontvangers. Opgeslagen ontvangers en QR-codes voor ontvangst helpen om een adres te kiezen. |
+| Openbaar profiel | Een ingeschakeld profiel toont het adres, de gebruikersnaam indien aanwezig, geselecteerde openbare velden en geselecteerde resourcesecties. Standaard zijn de foto en lijsten met Waardebonnen, Aanbiedingen, Verzoeken, Fondsen en Catalogi inbegrepen. Aanvullende persoonlijke velden worden afzonderlijk beheerd. Gedeelde e-mail, telefoon, locatienaam en exacte kaartmarkering zijn alleen via profieldetails na aanmelding beschikbaar. Een openbaar profielonderdeel voor transactieactiviteit wordt niet aangeboden. |
 | Openbare catalogus- en resourcegegevens | Gepubliceerde beschrijvingen, voorwaarden, afbeeldingen, tags, Wallet- en contractadressen, locaties, exacte coördinaten, Aanbiedingen, Verzoeken, Berichten, Beoordelingen, Fondsregels en technische instellingen kunnen zonder aanmelding zichtbaar zijn. Openbare velden kunnen worden geïndexeerd, gekopieerd, gedeeld of gekoppeld aan een Wallet of andere resource. |
 | Resourcecontact voor aangemelde gebruikers | E-mail, telefoonnummer, website of contactinstructies die bewust aan een Waardebon, Fonds of Verzoek zijn toegevoegd, worden verwijderd uit catalogus- en detailantwoorden voor niet-aangemelde gebruikers. Een aangemelde persoon kan de volledige Waardebon- of Fondsgegevens met contactinformatie opvragen, of de contactmethoden die voor een actief Verzoek zijn geselecteerd. De ontvanger kan deze informatie nog steeds kopiëren, gebruiken of delen. Verwijderde resources hebben een beperktere toegang voor eigenaar of beheerder. |
+| Lijsten met Waardebonhouders met beperkte toegang | De dienst geeft geïndexeerde houderadressen en saldi aan een bevoegde eigenaar van het Waardeboncontract, een ondertekenaar van de multisig die dat contract bezit of bevoegde beheermedewerkers, waaronder regionale medewerkers binnen hun bevoegdheden. Resultaten kunnen Fondsen, multisigs en accountidentiteiten herkennen volgens de instellingen voor profieldelen, met toegestane profiel- en berichtenlinks. Dit is geen algemene directory met privécontactgegevens. Geïndexeerde saldi kunnen achterlopen op de blockchain. |
 | Openbare blockchaingegevens | Walletadressen, contracten, saldi, tegoeden, overdrachten, bedragen, tegenpartijen, tijdstempels, handtekeningen en contracthandelingen kunnen permanent zichtbaar zijn via openbare netwerken en onafhankelijke blockchainverkenners. GEF kan een openbare blockchain niet wissen of herschrijven. |
 
 Appberichten zijn niet openbaar. De twee deelnemers kunnen elkaars Walletadres, gebruikersnaam, avatar, berichten, afbeeldingen, gespreksstatus en tijdstempels zien. Leesmarkeringen, blokkeerlijsten en aanvraagquota zijn operationele gegevens en zijn niet openbaar.
 
 Als een resource uit de catalogus van de App wordt verwijderd, verdwijnen daarmee geen kopieën die al zijn gemaakt door andere mensen, zoekdiensten, archieven, onafhankelijke indexeerders of openbare blockchains.
 
+Een openbaar profiel uitschakelen verwijdert die bundeling uit de profieldienst; het verwijdert geen openbare tegoeden op de blockchain en belooft geen anonimiteit. Toegang tot houderlijsten is een bevoegdheidsgrens in de App, geen beperking op wat onafhankelijke lezers van de blockchain kunnen waarnemen.
+
 ## 5. Openbare resourcevelden
 
 De velden die een resource kan bevatten, kunnen veranderen naarmate de App zich ontwikkelt. Het formulier dat vóór publicatie wordt getoond, is de meest directe informatie over wat u kiest te publiceren.
+
+Regionale publicatieregels kunnen beoordeling van een nieuwe vermelding of voorbereide wijziging vereisen. Bevoegde beheerders en regionale beoordelaars kunnen resources binnen hun toegekende bevoegdheden bekijken, corrigeren, goedkeuren, afwijzen, buiten gebruik stellen of herstellen. Beoordelingsgegevens kunnen de voorgestelde inhoud, reden, uitvoerder, regio, beslissing en tijdstippen bevatten. Een wijziging die op beoordeling wacht, vervangt de bestaande openbare vermelding niet automatisch. Deze catalogusbeslissingen wissen geen contracten, saldi of openbare geschiedenis.
 
 | Resource | Informatie die openbaar kan worden |
 | --- | --- |
@@ -131,11 +143,11 @@ We beschouwen uw beslissing om één veld te publiceren niet als toestemming om 
 
 ## 8. Verplichte en optionele gegevens
 
-De App geeft in het betreffende formulier aan welke velden verplicht zijn. Voor het huidige begeleide aanmaken van een account zijn een Walletadres en authenticatiebewijs, een naam, een profielfoto, een land en opgeslagen locatie, een voorkeursvaluta en ten minste één e-mailadres of telefoonnummer vereist. Een gebruikersnaam is optioneel. Andere manieren om aan te melden of een account te herstellen kunnen tijdelijke systeemwaarden maken totdat de gebruiker het profiel voltooit of corrigeert. Voor bepaalde functies kunnen aanvullende transactie-, contact-, locatie-, toelatings- of resourcegegevens nodig zijn.
+De App geeft in het formulier aan welke velden verplicht zijn. De huidige begeleide accountaanmaak vereist een Portemonneeadres en authenticatiebewijs, een naam, profielfoto, land en opgeslagen locatie, en een gewenste rekeneenheid. E-mail en telefoon zijn optioneel; een gebruikersnaam is optioneel in het profielschema en kan tijdens de introductie worden voorgesteld. Andere aanmeld- of accountherstelmethoden kunnen tijdelijke systeemwaarden aanmaken totdat de gebruiker het profiel aanvult of corrigeert. Bepaalde functies kunnen aanvullende informatie over transacties, contact, locatie, geschiktheid of resources vereisen. Optionele profielcontacten nemen de verantwoordelijkheid van een Uitgever niet weg om de contact- en geschilleninformatie te verstrekken die de Waardebonvoorwaarden en Gebruiksvoorwaarden vereisen.
 
 Andere profiel- en resourcevelden zijn optioneel, tenzij het formulier anders aangeeft. Als u verplichte informatie niet verstrekt, kunnen we mogelijk geen account aanmaken, u niet authenticeren, geen transactie indienen, geen resource publiceren, geen ondersteuning bieden, niet aan een wettelijke verplichting voldoen of de gevraagde functie niet beschikbaar stellen.
 
-Optioneel betekent na publicatie niet privé. Een optioneel contactgegeven, afbeelding, beschrijving of kaartpunt wordt openbaar als u het aan een resource toevoegt en die resource publiceert.
+Optionele velden kunnen nog steeds worden gedeeld. Hun zichtbaarheid volgt de hierboven beschreven profielinstellingen en toegang per resource. Informatie die wordt gekopieerd naar een openbare beschrijving, afbeelding, bijlage of kaartpunt kan openbaar worden, ook als het bijbehorende profielveld privé is. Afzonderlijke contactvelden hebben de beperktere toegang die in deze Verklaring is beschreven.
 
 ## 9. Hoe we gegevens ontvangen
 
@@ -236,6 +248,8 @@ U kunt ook een klacht indienen bij de [Office of the Data Protection Commissione
 ## 17. Wijzigingen in deze Verklaring
 
 GEF beoordeelt deze Verklaring wanneer het gedrag van de App, providers, wettelijke vereisten of gegevenspraktijken wezenlijk veranderen. We publiceren de huidige versie en ingangsdatum op deze pagina en geven iedere aanvullende kennisgeving of vragen iedere aanvullende toestemming die het toepasselijke recht vereist.
+
+Versie 1.1 actualiseert de feitelijke beschrijvingen van optionele contacten, ontvangeridentiteit, openbare profielinstellingen, houderlijsten met beperkte toegang, regionale beoordeling van vermeldingen en sessieverloop. De doeleinden, rechtsgronden, rechten, klachtenkanalen en verantwoordelijkheden in deze Verklaring blijven van toepassing.
 
 Een latere Verklaring maakt eerder privé gebleven gegevens niet openbaar. De zichtbaarheid van een resource wordt bepaald door de velden, instellingen en kennisgevingen die gelden wanneer deze wordt gepubliceerd of later wordt bewerkt.
 

@@ -8,6 +8,8 @@
 
 ابدأ بـ[المفاهيم والمصطلحات](/ar/introduction/concepts) للتعرّف على المصطلحات المشتركة. وتصف [الورقة البيضاء](/ar/white-paper) الخدمة القائمة وتحدد بصورة منفصلة مقترحات التطوير المستقبلي.
 
+للتفاصيل الحالية حول الوصول إلى الحساب وظهور الملف وصلاحيات الإدراج والمراسلة، استخدم أدلة البرمجيات بشأن [المصادقة](https://software.cosmolocal.credit/core-api/authentication) و[الموارد وإمكانية الاطلاع](https://software.cosmolocal.credit/core-api/resources-and-visibility) و[المراسلة](https://software.cosmolocal.credit/core-api/messaging). تقيد حدود الائتمان الحالية المبادلات الواردة؛ وقد ترفع المساهمات العادية الرصيد فوق العتبة. يشرح [مرجع الصناديق](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) الفرق.
+
 ## نمط النشر
 
 يمكن لمجتمعات ومؤسسات مختلفة تشغيل برمجيات متوافقة وفق قواعدها الخاصة. وتدير Grassroots Economics Foundation [CLC App العام](https://cosmolocal.credit). وينبغي توضيح المشغلين والعقود والجهات المسؤولة في كل نشر.

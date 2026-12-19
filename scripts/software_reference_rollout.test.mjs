@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { productionAlignment } from './production_alignment.mjs'
 import {
   keepsPreviousSoftwareSource,
   softwareDocsRollout,
@@ -9,11 +10,13 @@ import {
 
 const locales = Object.keys(softwareDocsRollout.locales)
 const route = '/protocol/overview'
+const pendingProduction = structuredClone(productionAlignment)
+pendingProduction.locales.fr.status = 'pending'
 
 test('the new review pins only its affected pending translations', () => {
   const reviewed = structuredClone(softwareDocsRollout)
   reviewed.locales.fr.status = 'pending'
-  assert.equal(keepsPreviousSoftwareSource('fr', route, reviewed), true)
+  assert.equal(keepsPreviousSoftwareSource('fr', route, reviewed, pendingProduction), true)
   assert.equal(keepsPreviousSoftwareSource('en', route, reviewed), false)
   assert.equal(keepsPreviousSoftwareSource('fr', '/governance/terms', reviewed), false)
   reviewed.locales.fr.status = 'current'
@@ -23,14 +26,14 @@ test('the new review pins only its affected pending translations', () => {
 test('guide revisions stay pinned independently during the English-first production update', () => {
   const changed = structuredClone(softwareDocsRollout)
   changed.locales.fr.status = 'pending'
-  assert.equal(keepsPreviousSoftwareSource('fr', '/protocol/network', changed), true)
-  assert.equal(keepsPreviousSoftwareSource('fr', '/introduction/getting-started', changed), true)
+  assert.equal(keepsPreviousSoftwareSource('fr', '/protocol/network', changed, pendingProduction), true)
+  assert.equal(keepsPreviousSoftwareSource('fr', '/introduction/getting-started', changed, pendingProduction), true)
   assert.equal(keepsPreviousSoftwareSource('fr', '/introduction/history', changed), false)
   changed.locales.fr.reviewedSources['/protocol/network'] = changed.source.routes['/protocol/network'].sha256
   assert.equal(keepsPreviousSoftwareSource('fr', '/protocol/network', changed), false)
   changed.source.routes['/protocol/network'].sha256 = '0'.repeat(64)
   changed.locales.fr.reviewedSources['/protocol/network'] = '0'.repeat(64)
-  assert.ok(validateSoftwareReferenceRollout(locales, changed).some((error) =>
+  assert.ok(validateSoftwareReferenceRollout(locales, changed, pendingProduction).some((error) =>
     error.includes('/protocol/network: fr software-reference review hashes are stale'),
   ))
 })
@@ -55,7 +58,7 @@ test('a pending translation cannot silently adopt a new source hash', () => {
   const stale = structuredClone(softwareDocsRollout)
   stale.locales.fr.status = 'pending'
   stale.locales.fr.reviewedSources[route] = '0'.repeat(64)
-  assert.ok(validateSoftwareReferenceRollout(locales, stale).some((error) => error.includes(`${route}: fr source hash differs`)))
+  assert.ok(validateSoftwareReferenceRollout(locales, stale, pendingProduction).some((error) => error.includes(`${route}: fr source hash differs`)))
 })
 
 test('a reviewed reading note cannot change without another review', () => {

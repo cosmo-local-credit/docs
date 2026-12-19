@@ -2,15 +2,15 @@
 
 > **Traduction fournie à titre pratique.** Cette traduction est fournie à titre pratique. Le texte anglais est le texte source et prévaut, sauf disposition contraire du droit applicable. [Lire le texte anglais.](/governance/privacy)
 
-**Version source : 1.0**
+**Version source : 1.1**
 
-**Date de publication et de prise d’effet du texte anglais : 9 novembre 2026**
+**Date de publication et de prise d’effet du texte anglais : 19 décembre 2026**
 
-**Date de publication de la traduction : 9 novembre 2026**
+**Date de publication de la traduction : 19 décembre 2026**
 
 Le présent Avis de confidentialité explique comment Grassroots Economics Foundation (**GEF**, **nous**, **notre** ou **nos**) traite les données à caractère personnel lorsque vous consultez ou utilisez l’application Cosmo-Local Credit à l’adresse `cosmolocal.credit` et les services connexes exploités par GEF (ensemble, l’**Application**).
 
-> **À lire avant de publier.** Votre profil privé n’est pas un profil public. Les informations que vous saisissez ou copiez dans un Bon d’échange, un Bassin, une Offre, une Demande, un Catalogue ou une Publication peuvent néanmoins être publiées par l’intermédiaire de cette ressource. La description, les conditions, les images, les étiquettes, les adresses de Portefeuille et les coordonnées cartographiques exactes d’une ressource peuvent être visibles sans connexion. Les coordonnées de contact d’un Bon d’échange, d’un Bassin ou d’une Demande ne sont affichées que par les fonctions d’information ou de contact accessibles après connexion, mais leur destinataire peut toujours les copier ou les partager.
+> **Vérifiez vos réglages de partage.** L’Application propose un profil public ainsi que des informations de compte privées. Les profils publics sont activés par défaut avec une photo et certaines listes de ressources. Les informations personnelles disposent de réglages de partage distincts. Les informations saisies ou copiées dans une ressource publiée peuvent également devenir publiques : descriptions, conditions, images, étiquettes, adresses de Portefeuille et coordonnées cartographiques exactes. Les coordonnées de contact et de localisation partagées dans un profil, ainsi que les champs de contact des Bons, Bassins et Demandes, exigent une connexion. Leur destinataire peut néanmoins les copier ou les partager.
 
 Le présent Avis complète les [Conditions d’utilisation](/fr/governance/terms) et la [Politique de protection des données](/fr/governance/data-protection).
 
@@ -45,6 +45,10 @@ Selon les fonctionnalités que vous utilisez, nous pouvons collecter :
 
 Votre nom d’utilisateur est distinct du nom privé de votre profil. Il sert d’identifiant de destinataire et peut être renvoyé avec l’adresse de votre Portefeuille à une personne connectée qui saisit le nom d’utilisateur exact. Votre profil peut servir à préremplir des formulaires, mais ce préremplissage ne publie pas un champ tant que vous ne choisissez pas de publier la ressource.
 
+Les réglages par défaut actuels activent le profil public, la photo et les listes de Bons, d’Offres, de Demandes, de Bassins et de Catalogues. Ils ne sélectionnent pas le nom, la biographie, le site web, l’adresse électronique, le téléphone, le pays, le nom du lieu, le repère cartographique exact, l’unité de compte préférée ni les Publications. Vous pouvez modifier ces choix dans les réglages du **Profil public**. L’identité publique comprend l’adresse du Portefeuille et le nom d’utilisateur lorsqu’il existe. Les informations personnelles sélectionnées peuvent figurer sur le profil public ; les coordonnées de contact et de localisation sélectionnées sont renvoyées uniquement par l’accès aux détails du profil après connexion. Ces réglages ne masquent ni les ressources publiées indépendamment ni les enregistrements de la blockchain publique.
+
+L’adresse électronique et le téléphone sont facultatifs et ne sont pas des identifiants de compte uniques. Plusieurs comptes peuvent utiliser les mêmes coordonnées. La recherche actuelle de destinataires utilise les noms d’utilisateur, les adresses de Portefeuille, les destinataires enregistrés et les identités de Bassins, plutôt que l’adresse électronique ou le téléphone. Désactiver le profil public n’efface pas le compte et n’empêche pas nécessairement les recherches d’identité de destinataire autorisées.
+
 Les administrateurs autorisés peuvent rechercher un compte par nom, nom d’utilisateur, adresse électronique, numéro de téléphone ou adresse de Portefeuille. Ils peuvent consulter les champs d’identité et de contact du compte, son rôle, son statut, ses limites de ressources et les ressources associées lorsque cela est nécessaire pour exploiter, assister, modérer et sécuriser l’Application. Cet annuaire n’est pas public.
 
 ### Données d’authentification, de Portefeuille et de transaction
@@ -52,6 +56,8 @@ Les administrateurs autorisés peuvent rechercher un compte par nom, nom d’uti
 Nous pouvons traiter les adresses de Portefeuille, les messages signés, les autorisations de transaction, les signatures, les identifiants de clés d’accès et les coordonnées de clés publiques, l’état des identifiants, les identifiants et rôles de session, les demandes de transaction, les enregistrements de relais, les données de transaction de remplacement et l’état des transactions. Si une carte de connexion est remplacée, nous pouvons conserver les anciennes et nouvelles adresses de Portefeuille, les preuves de la demande de changement, l’état de la clé d’accès associée et les enregistrements opérationnels nécessaires pour reprendre ou vérifier le changement.
 
 L’Application conserve les éléments privés de sa carte de connexion dans le stockage local du navigateur afin que celui-ci puisse signer. Les services de GEF reçoivent les signatures et les transactions signées, et non la clé privée brute. Le fournisseur d’une clé d’accès protège la clé privée de celle-ci ; l’Application et ses services utilisent l’identifiant, les éléments de clé publique, le défi et l’assertion signée nécessaires pour l’enregistrer ou la vérifier. Si vous utilisez un Portefeuille papier, une carte de connexion, une clé d’accès ou un autre moyen d’identification, il vous appartient de protéger l’appareil et les éléments privés.
+
+Les sessions web et d’administration utilisent des cookies distincts. Les sessions actuelles expirent après deux heures sans activité prise en compte ; une interaction au premier plan peut renouveler la session en cours. Le navigateur conserve des identifiants de session non secrets et des dates d’expiration pour coordonner les onglets. La lecture de la session, les interrogations en arrière-plan et les reconnexions ne prolongent pas à elles seules ce délai. La déconnexion ou l’expiration efface les identifiants de signature locaux actifs de l’Application et l’état des requêtes privées ; les onglets suspendus appliquent ce nettoyage à leur reprise. Cela ne supprime pas les cartes téléchargées, les sauvegardes, une clé d’accès conservée par son fournisseur ni les enregistrements publics. Protégez-les séparément.
 
 Lorsqu’un Bon d’échange ou un Bassin est contrôlé par un portefeuille multisignature compatible, nous pouvons traiter l’adresse multisignature, les adresses de Portefeuille des signataires, le seuil d’approbation, les transactions proposées, les confirmations, l’état d’exécution et les autorisations nécessaires pour afficher et utiliser ces contrôles. L’adresse du propriétaire, l’ensemble des signataires et le seuil peuvent être renvoyés lors d’une consultation publique de la propriété et être également visibles sur une blockchain publique.
 
@@ -77,23 +83,29 @@ Ne publiez pas les données à caractère personnel, l’image, les coordonnées
 
 ## 4. Qu’est-ce qui devient public ?
 
-L’Application distingue cinq niveaux importants de visibilité.
+La visibilité dépend des informations, des réglages de partage et des accès autorisés pour la fonctionnalité.
 
 | Niveau de visibilité | Signification |
 | --- | --- |
-| Données privées du profil et du compte | Le nom du profil, l’adresse électronique, le numéro de téléphone, la localisation enregistrée, les préférences, les données d’authentification et les informations analogues relatives au compte servent au fonctionnement de l’Application et ne sont pas automatiquement inclus dans les réponses publiques relatives aux ressources. Le personnel autorisé de GEF et ses prestataires peuvent y accéder lorsque leur travail l’exige. Les administrateurs autorisés peuvent également rechercher et gérer l’annuaire non public des comptes. |
-| Recherche exacte d’un destinataire | Un utilisateur connecté qui saisit votre nom d’utilisateur exact ou votre numéro de téléphone complet peut recevoir votre nom d’utilisateur public et votre adresse de Portefeuille. Une partie seulement du nom d’utilisateur ne permet pas de retrouver un utilisateur. Le numéro de téléphone utilisé pour la recherche, le nom privé de votre profil, votre adresse électronique, votre numéro de téléphone et votre localisation enregistrée ne sont pas renvoyés dans le résultat. |
+| Informations privées du profil et du compte | Les informations personnelles non partagées, les enregistrements d’authentification et les informations de compte similaires servent au fonctionnement de l’Application. Ils ne sont pas automatiquement copiés dans les réponses publiques des ressources. Le personnel autorisé de GEF et les prestataires peuvent y accéder lorsque leur travail l’exige. Les administrateurs autorisés peuvent aussi rechercher et gérer des comptes dans l’annuaire non public. |
+| Recherche d’identité du destinataire | Une personne connectée peut résoudre un nom d’utilisateur exact ou une adresse de Portefeuille et rechercher les identités de Bassins prises en charge. Les résultats indiquent le nom d’utilisateur ou le Bassin, l’adresse et la chaîne ; ils ne renvoient ni le nom privé du profil ni les coordonnées de contact. L’adresse électronique et le téléphone ne sont pas des clés de recherche de destinataire. Les destinataires enregistrés et les codes QR de réception peuvent aider à sélectionner l’adresse. |
+| Profil public | Un profil activé expose l’adresse, le nom d’utilisateur lorsqu’il existe, les informations publiques sélectionnées et les rubriques de ressources sélectionnées. Par défaut, cela comprend la photo et les listes de Bons, d’Offres, de Demandes, de Bassins et de Catalogues. Les autres informations personnelles sont contrôlées séparément. L’adresse électronique, le téléphone, le nom du lieu et le repère cartographique précis partagés ne sont accessibles que dans les détails du profil après connexion. Aucune rubrique publique d’activité transactionnelle du profil n’est fournie. |
 | Données publiques des catalogues et ressources | Les descriptions, conditions, images, étiquettes, adresses de Portefeuille et de contrat, localisations, coordonnées exactes, Offres, Demandes, Publications, Avis, règles des Bassins et paramètres techniques publiés peuvent être visibles sans connexion. Les champs publics peuvent être indexés, copiés, partagés ou associés à un Portefeuille ou à une autre ressource. |
 | Coordonnées de contact accessibles après connexion | Les adresses électroniques, numéros de téléphone, sites web ou instructions de contact ajoutés délibérément à un Bon d’échange, un Bassin ou une Demande sont retirés des réponses de catalogue et de détail fournies sans connexion. Une personne connectée peut demander la fiche complète d’un Bon d’échange ou d’un Bassin comportant ces coordonnées, ou les moyens de contact sélectionnés pour une Demande active. Le destinataire peut toujours copier, utiliser ou partager ces informations. L’accès aux ressources retirées est davantage limité au propriétaire ou à un administrateur. |
+| Listes autorisées de détenteurs de Bons | Le service fournit les adresses et soldes indexés des détenteurs au propriétaire autorisé du Bon, à un signataire du Portefeuille multisignature propriétaire du Bon ou au personnel administratif autorisé, y compris le personnel régional dans son périmètre permis. Les résultats peuvent identifier des Bassins, des multisignatures et des comptes selon les règles de partage du profil, avec les liens de profil et de messagerie autorisés. Ils ne constituent pas un annuaire général de contacts privés. Les soldes indexés peuvent avoir du retard sur la blockchain. |
 | Données inscrites sur une blockchain publique | Les adresses de Portefeuille, contrats, soldes, avoirs, transferts, montants, contreparties, horodatages, signatures et actions sur les contrats peuvent rester visibles de manière permanente par l’intermédiaire des réseaux publics et d’explorateurs de blocs indépendants. GEF ne peut ni effacer ni réécrire une blockchain publique. |
 
 Les messages de l’Application ne sont pas publics. Les deux participants peuvent voir l’adresse de Portefeuille, le nom d’utilisateur, l’avatar, les messages, les images, le statut de la conversation et les horodatages l’un de l’autre. Les marqueurs de lecture, les listes de blocage et les quotas de demandes sont des enregistrements opérationnels qui ne sont pas publics.
 
 Le retrait d’une ressource du catalogue de l’Application ne supprime pas les copies déjà réalisées par d’autres personnes, des moteurs de recherche, des archives, des services d’indexation indépendants ou des blockchains publiques.
 
+Désactiver un profil public retire ce regroupement d’informations du service de profils ; cela ne supprime pas les avoirs sur la blockchain publique et ne promet pas l’anonymat. L’accès à la liste des détenteurs est une limite d’autorisation de l’Application, et non une restriction de ce que des lecteurs indépendants de la blockchain peuvent observer.
+
 ## 5. Champs publics des ressources
 
 Les champs disponibles pour une ressource peuvent évoluer avec l’Application. Le formulaire présenté avant la publication constitue l’indication la plus directe des informations que vous choisissez de publier.
+
+Les règles régionales de publication peuvent imposer l’examen d’une nouvelle inscription ou d’une modification soumise. Les administrateurs et examinateurs régionaux autorisés peuvent consulter, corriger, approuver, refuser, retirer ou restaurer des ressources dans les limites de leurs autorisations. Les enregistrements d’examen peuvent comprendre le contenu proposé, le motif, l’auteur de l’action, la région, la décision et les horodatages. Une modification en attente ne remplace pas automatiquement l’inscription publique existante. Ces décisions de catalogue n’effacent ni les contrats, ni les soldes, ni l’historique public.
 
 | Ressource | Informations susceptibles de devenir publiques |
 | --- | --- |
@@ -131,11 +143,11 @@ Nous ne considérons pas votre décision de publier un champ comme un consenteme
 
 ## 8. Données obligatoires et facultatives
 
-L’Application signale les champs obligatoires dans le formulaire concerné. La création guidée d’un compte exige actuellement une adresse de Portefeuille et une preuve d’authentification, un nom, une image de profil, un pays et une localisation enregistrée, une devise préférée et au moins une adresse électronique ou un numéro de téléphone. Le nom d’utilisateur est facultatif. D’autres parcours de connexion ou de récupération du compte peuvent créer des valeurs système temporaires jusqu’à ce que l’utilisateur complète ou corrige son profil. Certaines fonctionnalités peuvent nécessiter des informations supplémentaires relatives à une transaction, un contact, une localisation, l’admissibilité ou une ressource.
+L’Application indique les champs obligatoires dans le formulaire concerné. Le parcours guidé actuel de création de compte exige une adresse de Portefeuille et une preuve d’authentification, un nom, une image de profil, un pays et un lieu enregistré, ainsi qu’une unité de compte préférée. L’adresse électronique et le téléphone sont facultatifs ; le nom d’utilisateur est facultatif dans le schéma du profil et peut être suggéré pendant l’inscription. D’autres parcours de connexion ou de récupération de compte peuvent créer des valeurs système temporaires jusqu’à ce que l’utilisateur complète ou corrige son profil. Certaines fonctionnalités peuvent exiger des informations supplémentaires sur la transaction, le contact, la localisation, l’admissibilité ou la ressource. Le caractère facultatif des coordonnées du profil ne supprime pas la responsabilité de l’Émetteur de fournir les informations de contact et de règlement des différends requises par les conditions de son Bon et les Conditions d’utilisation.
 
 Les autres champs du profil et des ressources sont facultatifs, sauf indication contraire dans le formulaire. Si vous ne fournissez pas les informations obligatoires, nous pourrions ne pas être en mesure de créer un compte, de vous authentifier, de soumettre une transaction, de publier une ressource, de vous assister, de satisfaire à une obligation légale ou de mettre à votre disposition la fonctionnalité demandée.
 
-Le caractère facultatif d’un champ ne signifie pas qu’il restera privé après sa publication. Une coordonnée de contact, une image, une description ou un repère cartographique facultatif devient public si vous l’ajoutez à une ressource et publiez cette ressource.
+Les champs facultatifs peuvent néanmoins être partagés. Leur visibilité suit les réglages du profil et les règles d’accès propres aux ressources indiquées ci-dessus. Les informations copiées dans une description publique, une image, une pièce jointe ou un point cartographique peuvent devenir publiques même si le champ correspondant du profil est privé. Les champs de contact dédiés bénéficient de l’accès plus restreint décrit dans le présent Avis.
 
 ## 9. Comment nous recevons les données
 
@@ -236,6 +248,8 @@ Vous pouvez également déposer une plainte auprès de l’[Office of the Data P
 ## 17. Modifications du présent Avis
 
 GEF réexamine le présent Avis lorsque le fonctionnement de l’Application, les prestataires, les exigences légales ou les pratiques relatives aux données changent de manière substantielle. Nous publierons sur cette page la version en vigueur et sa date d’entrée en vigueur, et fournirons tout avis ou demanderons tout consentement supplémentaire exigé par le droit applicable.
+
+La version 1.1 actualise les descriptions factuelles des coordonnées facultatives, de l’identité des destinataires, des réglages du profil public, des listes autorisées de détenteurs, de l’examen régional du référencement et de l’expiration des sessions. Les finalités, bases juridiques, droits, voies de réclamation et responsabilités énoncés dans le présent Avis restent applicables.
 
 Un Avis ultérieur ne rend pas publiques des données qui étaient auparavant privées. La visibilité d’une ressource est déterminée par les champs, les contrôles et les avis applicables au moment de sa publication ou de sa modification ultérieure.
 

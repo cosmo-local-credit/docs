@@ -14,6 +14,8 @@ Para conocer los mecanismos de creación, emisión, quema y vencimiento, consult
 
 Un Fondo de Compromisos reúne Vales seleccionados según reglas publicadas. Su contrato mantiene inventario e intercambia activos compatibles. Un depósito no concede automáticamente al depositante participaciones del Fondo ni derechos de reembolso, retiro, recompensa o gobernanza; esos derechos requieren condiciones comunicadas por separado.
 
+La acción **Depósito** de la App actual es un envío directo a la dirección del Fondo. La función de contrato `deposit()`, que se conserva, es un punto de entrada distinto y sujeto a controles. La [referencia del software](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en inglés, compara ambas operaciones con un intercambio entrante.
+
 ### Composición y dependencias opcionales
 
 Comprueba qué Vales acepta un Fondo, cómo establece sus tipos de cambio, sus límites y comisiones, y quién puede modificarlos. La referencia del software describe la [configuración y el sellado de parámetros del Fondo](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ El tipo de cambio de un Fondo es distinto del valor declarado de un Vale y de lo
 
 ## Política de tarifas y límites
 
-El **«Límite de crédito»** de la App es el saldo máximo de un Vale concreto que el Fondo puede mantener. Describe capacidad de intercambio, no endeudamiento personal ni una garantía de cumplimiento. Consulta las [reglas y la configuración del Fondo](https://software.cosmolocal.credit/contracts/pools) para saber cómo se aplican límites y comisiones.
+El **«Límite de crédito»** de la App controla las entradas de un Vale concreto en un Fondo mediante intercambio. La comprobación utiliza el saldo real ya existente más el importe entrante. Describe capacidad de intercambio, no un préstamo personal ni una garantía de cumplimiento.
+
+Los envíos directos pueden aumentar las tenencias por encima de ese umbral sin recibir otro activo a cambio. **Al alcanzar o superar el límite, no puede entrar más cantidad de ese Vale mediante intercambio.** Un intercambio saliente que cumpla los demás requisitos puede reducir el saldo y restablecer capacidad entrante. «Límite de depósito» es terminología obsoleta en la documentación de la App, no una restricción general a la recepción de tokens. Consulta [Límites de crédito y aportaciones directas](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en inglés, para conocer los controles exactos y la API de depósito que se conserva.
 
 ## Controlador de las tarifas de protocolo
 

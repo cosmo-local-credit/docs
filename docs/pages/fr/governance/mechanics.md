@@ -41,6 +41,8 @@ Un gestionnaire de registre ou de catalogue peut traiter les fiches incorrectes,
 
 La correction ou la suppression d’une fiche n’annule pas un règlement sur la chaîne, ne supprime pas un solde, ne modifie pas la configuration gouvernée indépendamment d’un Bassin et n’acquitte pas un engagement en cours. De tels effets exigent l’autorité et la procédure applicables au contrat, à l’inventaire, à l’émetteur ou à l’obligation juridique concernée.
 
+Les règles régionales de référencement peuvent imposer une approbation pour les nouvelles ressources et leurs modifications. Les demandes en attente ou refusées ne remplacent pas automatiquement une inscription publiée ; l’affectation géographique d’un administrateur limite son autorité. Une dispense pour compte de confiance ou une règle de publication automatique est une autorisation opérationnelle, pas une approbation de fond ni une garantie. La [référence des ressources](https://software.cosmolocal.credit/core-api/resources-and-visibility), en anglais, décrit les autorisations et procédures d’examen actuelles.
+
 ## Preuves de l’itinéraire et responsabilité
 
 Un échange routé préserve les limites entre les Bassins. Chaque Bassin applique ses propres règles et contrôles. Un reçu commun ne fusionne pas la gouvernance des Bassins et ne transfère pas la responsabilité d’un Émetteur à l’opérateur du routage. Pour les enregistrements techniques des transactions, consultez la [référence des échanges](https://software.cosmolocal.credit/contracts/swaps).
@@ -73,3 +75,7 @@ Ces outils sont facultatifs. L'application publique fournit actuellement un rout
 Un opérateur d'application ou un administrateur du registre peut masquer, marquer, suspendre ou supprimer un élément d'une interface. Cette action n'interrompt pas nécessairement un contrat intelligent, n'annule pas une transaction terminée, ne supprime pas un enregistrement public de la chaîne de blocs, n'élimine pas un solde ou n'exécute pas une obligation entre utilisateurs. Les plans de gouvernance devraient distinguer les contrôles d'interface des autorités qui existent dans la chaîne et des obligations légales qui persistent en dehors de la chaîne.
 
 Pour une conception plus large, voir le livre blanc de [Chapitre mécanique de la gouvernance](/fr/white-paper/chapter-11-governance-mechanics).
+
+La **Limite de crédit** d’un Bassin encadre les échanges entrants d’un Bon, d’après les avoirs réels augmentés du montant entrant. Une contribution directe peut faire dépasser la limite ; aucun montant supplémentaire de ce Bon ne peut alors entrer par échange tant qu’une marge suffisante ne se libère pas. Le Gestionnaire doit examiner les avoirs inattendus ou non admis sans considérer leur réception comme une approbation, un soutien ou une promesse de remboursement. Les échanges sortants admissibles et les retraits autorisés peuvent encore réduire les avoirs.
+
+Le contrôle par multisignature partage l’autorité sur le contrat selon le seuil de signatures prévu. Une proposition n’est pas exécutée du seul fait de son dépôt ou de sa confirmation : vérifiez son état d’exécution. Les modifications du catalogue autorisées séparément et les contributions directes n’exigent pas automatiquement le même quorum. La responsabilité de l’Émetteur et celle du Gestionnaire restent distinctes de l’adresse qui exerce le contrôle technique.

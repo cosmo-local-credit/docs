@@ -14,6 +14,8 @@
 
 承諾資金池按照公佈的規則匯聚選定的代金券。合約持有庫存並交換受支援資產。存入資產不會自動賦予存入人資金池份額、還款權、提款權、獎勵或治理權；此類權利需要另行披露的條款。
 
+目前 App 的 **存入** 操作是向資金池地址直接傳送資產。保留的合約 `deposit()` 函式是另一個會進行檢查的入口。[軟體參考](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions)將這兩種方式與交換轉入進行比較。
+
 ### 組成與可選依賴項
 
 請檢查資金池接受哪些代金券、如何設定匯率、有哪些限額和費用，以及誰能更改這些設定。軟體參考文件說明[資金池配置與封存](https://software.cosmolocal.credit/contracts/pools)。
@@ -40,7 +42,9 @@
 
 ## 費用政策與限制
 
-App 中的 **“信用額度”** 是資金池可以持有某種代金券的最大餘額。它表示交換容量，不是個人借款或履約擔保。限額和費用如何應用，見[資金池規則與配置](https://software.cosmolocal.credit/contracts/pools)。
+App 的 **「信用額度」** 控制某種代金券透過交換進入一個資金池的數量。檢查使用資金池已持有的實際餘額加上轉入數量。它描述的是交換容量，不是個人借款或履約保證。
+
+直接傳送可使持有量超過該門檻，卻不會換回交換所得資產。**達到或超過額度後，同一種代金券無法再透過交換轉入。** 其他條件均合格的換出交換可減少餘額，恢復轉入空間。「存入限額（Deposit limit）」是 App 文件中已棄用的術語，不是對該代幣所有收款的限制。準確檢查規則和保留的存入 API 見[信用額度與直接貢獻](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions)。
 
 ## 協議費控制器
 

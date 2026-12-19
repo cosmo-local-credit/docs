@@ -12,7 +12,7 @@ Le etichette esatte dell'app sono racchiuse tra virgolette quando l'interfaccia 
 | **Emittente** | La persona o l'organizzazione che crea il Buono e rimane responsabile di ciò che promette. |
 | **Offerta** | Un record del catalogo che descrive beni o servizi associati a un Buono. Aiuta a trovare l'offerta, ma non ne dimostra la disponibilità o l'adempimento. |
 | **Richiesta** | L'espressione pubblicata di qualcosa che un partecipante sta cercando. Non accetta di per sé un'Offerta, non prenota beni, non autorizza uno scambio e non crea un obbligo. |
-| **Mercato** | Il catalogo dell'app per trovare Buoni, Fondi, Offerte, Richieste e altre informazioni pubbliche. Non è automaticamente una sede di scambio, un venditore, un'approvazione o una garanzia. |
+| **Mercato (Marketplace)** | Il catalogo dell'app per trovare Buoni, Fondi, Offerte, Richieste e altre informazioni pubbliche. Non è automaticamente una sede di scambio, un venditore, un'approvazione o una garanzia. |
 | **Fondo di Impegni** | Un accordo governato che seleziona i Buoni supportati, pubblica le regole di scambio, detiene un inventario e consente gli scambi. **Fondo** è l'abbreviazione abituale. |
 | **Responsabile del Fondo** | La persona, cooperativa, agenzia pubblica, federazione, multisig, servizio o altra struttura responsabile che pubblica e amministra le regole di un Fondo. |
 | **Titolare** | Un partecipante che controlla il saldo di un Buono. Il possesso non dimostra l'adempimento, un valore in denaro o una garanzia. |
@@ -34,6 +34,12 @@ Un partecipante può pubblicare una Richiesta e contattare un altro partecipante
 
 Le Recensioni sono commenti pubblici su un Buono o un Fondo. Non equivalgono a prove private di idoneità, verifiche dell'operatore, garanzie o accertamenti dell'avvenuto adempimento.
 
+I controlli del **Profilo pubblico** dell'app permettono di scegliere quali dati personali ed elenchi di risorse compaiono insieme. I profili pubblici sono attivati per impostazione predefinita, con una foto e determinate sezioni di risorse. Nome, biografia, sito web, paese e altri dati personali hanno opzioni di condivisione separate. Email, telefono, nome della posizione e punto sulla mappa condivisi sono disponibili agli utenti che hanno effettuato l'accesso attraverso la vista dei dettagli del profilo. Disattivare un profilo non rimuove le risorse pubblicate autonomamente né i record pubblici delle transazioni. Consulti l'[Informativa sulla privacy](/it/governance/privacy).
+
+Email e telefono sono facoltativi e possono essere condivisi da più account. Usi un nome utente, un indirizzo del Portafoglio, un destinatario salvato o un codice QR di ricezione per identificare un destinatario. I recapiti non sono identificatori di destinatari. La vista **Titolari**, soggetta a permessi, è separata dal profilo pubblico: un proprietario, un firmatario multisig o un amministratore autorizzato può consultare i saldi indicizzati secondo le regole di accesso del servizio. I saldi della blockchain pubblica restano visibili indipendentemente.
+
+La messaggistica permette richieste di conversazione, conversazioni, blocchi, segnalazioni e contatti con l'Assistenza. Rimuovere una conversazione dalla propria posta in arrivo non cancella la copia dell'altro partecipante né tutti i record operativi conservati. La [documentazione del software](https://software.cosmolocal.credit/core-api/messaging), in inglese, spiega questi controlli e i loro limiti.
+
 ## Buoni, token e Offerte
 
 Un **token** è un saldo on-chain o un asset digitale. I meccanismi del token possono registrare offerta, trasferimenti, scadenza e distruzione, ma non promettono da soli beni, servizi, conversione in denaro o riscatto.
@@ -41,6 +47,8 @@ Un **token** è un saldo on-chain o un asset digitale. I meccanismi del token po
 Un **Buono** è un token o record che un Emittente presenta come impegno riscattabile secondo condizioni pubblicate. Tali condizioni dovrebbero indicare cosa viene promesso, chi ne è responsabile, dove e quando il Buono può essere presentato, i limiti sostanziali e la procedura di adempimento e reclamo.
 
 Un'**Offerta** è il record del catalogo relativo a beni o servizi associati a un Buono. Nel linguaggio comune, «offerta» indica semplicemente qualcosa che un partecipante propone; **Offerta** è il record specifico dell'app.
+
+L'interfaccia usa anche **Offerte** per queste inserzioni. Il prezzo di un'Offerta descrive i beni o servizi elencati; è distinto dal valore di un'unità di Buono e dal tasso usato dal Fondo.
 
 Mantenga separati questi quattro livelli:
 
@@ -77,7 +85,7 @@ Mantenga separati questi quattro livelli:
 | **Estinzione** | Registrare le unità adempiute affinché non possano essere presentate nuovamente, per esempio ricevendole, distruggendole, annullandole o disattivandole in altro modo secondo le condizioni pubblicate. |
 | **«Richiedi ritiro»** | L'attuale proprietario chiede a un amministratore di ritirare un Buono o un Fondo. La risorsa resta attiva mentre la richiesta è in sospeso e la richiesta può essere approvata, respinta o annullata. |
 | **Ritirare un Buono** | Dopo l'approvazione, rimuovere il Buono dall'uso attivo nel catalogo. Contratti, saldi, obblighi e cronologia restano; il ritiro non è distruzione o estinzione. |
-| **Ritirare un Fondo** | Dopo l'approvazione, interrompere nuovi scambi e depositi nel Fondo, consentendo i prelievi disponibili. I precedenti registri di regolamento restano. |
+| **Ritirare un Fondo dal catalogo** | Dopo l'approvazione, rimuovere il Fondo dalla ricerca attiva nell'app e dai nuovi percorsi di scambio supportati. Restano i contratti, i saldi, i record precedenti e i poteri di prelievo ancora disponibili al proprietario. Le ricezioni ordinarie di token non vengono bloccate globalmente. |
 | **Deposito o contributo al Fondo** | Trasferire asset in uno `SwapPool`. I diritti di rimborso, prelievo, ricompensa o governance esistono solo se comunicati separatamente. |
 | **Scambio tramite Fondo** | Scambiare asset supportati attraverso un singolo `SwapPool`. Non costituisce adempimento dell'Emittente né automaticamente un prestito. |
 | **Scoperta del percorso** | Trovare possibili percorsi attraverso relazioni configurate tra Fondi. La scoperta è una stima, non una promessa eseguibile. |
@@ -88,6 +96,10 @@ Mantenga separati questi quattro livelli:
 | **Riscossione delle commissioni** | Inviare le commissioni maturate dal Fondo al destinatario configurato. |
 
 Usi **regolamento dello scambio** per i trasferimenti on-chain e la contabilizzazione delle commissioni che completano uno scambio tramite Fondo. Usi **presentazione per il riscatto**, **adempimento** ed **estinzione** per il distinto ciclo di vita del Buono nel mondo reale.
+
+Nell'app attuale, **Deposito** apre il normale percorso **Invii** con il Fondo come destinatario. Contribuisce all'inventario senza ricevere un altro Buono. È diverso dalla funzione di contratto `deposit()`, tuttora disponibile e soggetta a controlli, descritta nella [documentazione del software](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), in inglese.
+
+Il ritiro e i controlli di inclusione regolano il catalogo dell'app e i percorsi supportati. Non impongono un blocco generale dei trasferimenti di un token e non distruggono un contratto. Anche sostituire una scheda di accesso lascia intatta la cronologia pubblica: gli asset e il controllo devono essere trasferiti con successo e il ruolo di firmatario multisig della vecchia scheda richiede una modifica separata dei firmatari.
 
 ## Livelli del prodotto e del protocollo
 
@@ -114,9 +126,15 @@ Mantenga distinti questi termini relativi al valore:
 - **riferimento dell'oracolo:** dati esterni usati da un modulo di valutazione configurato; e
 - **condizioni di riscatto:** ciò che l'Emittente promette e a quali condizioni.
 
+Il **Prezzo** di un'Offerta è un testo inserito dal venditore per unità di vendita, mostrato nell'unità di conto attuale del Buono. Può indicare «a partire da 20» o «chiedere un preventivo». È distinto dal **valore del Buono** e dal tasso di scambio del Fondo. Cambiare l'unità visualizzata non converte di per sé il prezzo del venditore e non autorizza un pagamento. Un messaggio d'ordine facoltativo descrive beni o servizi; non modifica l'importo di Buoni già inviato.
+
 Nell'app, **Credito** indica impegni raggiungibili e capacità di scambio. Non è automaticamente un prestito personale, un finanziamento, una valutazione della capacità dell'Emittente o una garanzia.
 
-L'etichetta **«Limite di credito»** indica il limite configurato al saldo di token del Fondo: la quantità massima di quel token che il Fondo può detenere dopo un deposito. I limiti progressivi, per account e a livello di rete proposti nel Libro bianco sono meccanismi diversi.
+Il **«Limite di credito»** indica una soglia per buono che controlla gli scambi in ingresso in un Fondo. Prima di accettare uno scambio, il Fondo confronta il saldo esistente di quel Buono, più l'importo in ingresso, con il limite configurato. L'app può mostrare il limite nell'unità di conto del Fondo; il contratto controlla le unità minime del buono. I limiti su finestre mobili, per account o per l'intera rete proposti nel Libro bianco sono meccanismi diversi.
+
+**Se il saldo di un Buono in un Fondo raggiunge o supera il limite di credito, nessuna ulteriore quantità di quel Buono può entrare tramite scambio.** Un invio diretto può causare questa situazione. Gli scambi in ingresso richiedono margine sufficiente sotto il limite, che può tornare disponibile quando il saldo diminuisce o il Responsabile aumenta il limite. Gli scambi ammissibili che fanno uscire quel Buono possono ancora essere eseguiti.
+
+Un invio diretto contribuisce all'inventario senza che venga restituito un altro Buono. Può aumentare il saldo oltre il limite di credito, nel rispetto delle regole di trasferimento del Buono; quel saldo reale incide sugli scambi in ingresso successivi. Non approva automaticamente il Buono per lo scambio. «Limite di deposito» è un'espressione da non usare più nelle istruzioni per l'app attuale; non deve suggerire un tetto imposto alla ricezione. Per l'API di contratto soggetta a controlli, la distinzione tra limiti pari a zero e limiti assenti e il calcolo esatto, consulti [Limiti di credito e contributi diretti](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), in inglese.
 
 Protocol v1.1.0 può addebitare una **commissione del Fondo** e un'ulteriore **commissione del protocollo** per ogni scambio tramite Fondo. Uno scambio instradato specifica entrambe per ogni passaggio. L'app attuale non aggiunge una commissione separata per il servizio di instradamento. Il modello proposto nel Libro bianco descrive separatamente una futura quota per la rete e possibili commissioni di servizio.
 

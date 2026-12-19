@@ -8,6 +8,8 @@ Tovuti hii inaeleza dhana hizo na jinsi ya kutumia CLC App. [Nyaraka za programu
 
 Anza na [Dhana na msamiati](/sw/introduction/concepts) kwa istilahi zinazotumika pamoja. [Waraka Mweupe](/sw/white-paper) unaeleza huduma iliyopo na kutofautisha mapendekezo ya maendeleo ya baadaye.
 
+Kwa ufikiaji wa sasa wa akaunti, mwonekano wa wasifu, ruhusa za kuorodhesha na ujumbe, tumia maelekezo ya programu kwa Kiingereza kuhusu [Uthibitishaji](https://software.cosmolocal.credit/core-api/authentication), [Rasilimali na mwonekano](https://software.cosmolocal.credit/core-api/resources-and-visibility) na [Ujumbe](https://software.cosmolocal.credit/core-api/messaging). Vikomo vya mkopo vya sasa huzuia ubadilishaji unaoingia; michango ya kawaida inaweza kuongeza salio juu ya kikomo. [Nyaraka za Vikundi](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) zinaeleza tofauti hiyo.
+
 ## Mfumo wa utekelezaji
 
 Jamii na mashirika mbalimbali yanaweza kuendesha programu zinazooana chini ya sheria zao wenyewe. Grassroots Economics Foundation huendesha [CLC App ya umma](https://cosmolocal.credit). Kila mfumo uliowekwa unapaswa kutaja waendeshaji, mikataba na mamlaka zake zinazowajibika.

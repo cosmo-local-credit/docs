@@ -1,10 +1,14 @@
 # Protokol
 
+Available na ang commitment pooling sa **gumaganang [CLC App](https://cosmolocal.credit)**, na binuo at pinapatakbo ng [Grassroots Economics Foundation](https://grassecon.org). Ipinapaliwanag ng pahinang ito ang protocol sa likod ng gumaganang serbisyong iyon.
+
 Inilalarawan ng **Commitment Pooling Protocol (CPP)** kung paano pumipili ng mga Voucher ang mga Pool na may magkakahiwalay na pamamahala, naglalathala ng mga patakaran sa palitan, at nagbibigay-daan sa pagpapalitan. Ginagamit naman ng Mayhawak ang Voucher sa Tagapag-isyu para sa ipinangakong produkto o serbisyo. Magkahiwalay na hakbang ang mga ito, na may magkahiwalay na pananagutan.
 
 Ipinapaliwanag ng site na ito ang mga konseptong iyon at ang paggamit ng CLC App. Ang [dokumentasyon ng CLC software](https://software.cosmolocal.credit/) ang pangunahing sanggunian para sa implementasyon ng software, mga contract, API, deployment, at pagpapatakbo. Nasa Ingles ito sa kasalukuyan.
 
-Magsimula sa [Mga konsepto at bokabularyo](/fil/introduction/concepts) para sa mga karaniwang termino, o sa [White Paper](/fil/white-paper) para sa mas malawak na disenyo at mga panukala.
+Magsimula sa [Mga konsepto at bokabularyo](/fil/introduction/concepts) para sa mga terminong ginagamit dito. Inilalarawan ng [White Paper](/fil/white-paper) ang umiiral na serbisyo at ang mga panukalang nakahiwalay na tinukoy para sa pagpapaunlad sa hinaharap.
+
+Para sa kasalukuyang pag-access sa account, visibility ng profile, pahintulot sa listing at messaging, gamitin ang mga gabay sa software para sa [Authentication](https://software.cosmolocal.credit/core-api/authentication), [Mga resource at visibility](https://software.cosmolocal.credit/core-api/resources-and-visibility) at [Messaging](https://software.cosmolocal.credit/core-api/messaging). Nililimitahan ng kasalukuyang credit limit ang papasok na palitan; maaaring lumampas sa hangganan ang hawak dahil sa karaniwang kontribusyon. Ipinapaliwanag ng [sanggunian sa Pool](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) ang pagkakaiba.
 
 ## Paraan ng deployment
 

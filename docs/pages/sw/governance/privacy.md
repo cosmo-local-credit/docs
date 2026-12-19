@@ -2,15 +2,15 @@
 
 > **Tafsiri ya urahisi.** Tafsiri hii imetolewa ili kurahisisha usomaji. Maandishi ya Kiingereza ndiyo chanzo na yanatawala, isipokuwa sheria inayotumika ihitaji vinginevyo. [Soma maandishi ya Kiingereza.](/governance/privacy)
 
-**Toleo la chanzo: 1.0**
+**Toleo la chanzo: 1.1**
 
-**Tarehe ya kuchapishwa na kuanza kutumika kwa maandishi ya Kiingereza: 9 Novemba 2026**
+**Tarehe ya kuchapishwa na kuanza kutumika kwa maandishi ya Kiingereza: 19 Desemba 2026**
 
-**Tarehe ya kuchapishwa kwa tafsiri: 9 Novemba 2026**
+**Tarehe ya kuchapishwa kwa tafsiri: 19 Desemba 2026**
 
 Taarifa hii ya Faragha inaeleza jinsi Grassroots Economics Foundation (inayojulikana hapa kama **GEF**, **shirika**, **sisi** au **yetu**) inavyoshughulikia data binafsi unapotembelea au kutumia Cosmo-Local Credit App katika `cosmolocal.credit` na huduma husika zinazoendeshwa na GEF (kwa pamoja, **App**).
 
-> **Soma kabla ya kuchapisha.** Wasifu wako binafsi si wasifu wa umma. Hata hivyo, taarifa unazoingiza au kunakili katika Vocha, Kikundi, Toleo, Ombi, Katalogi au Chapisho zinaweza kuchapishwa kupitia rasilimali hiyo. Maelezo, masharti, picha, lebo, anwani za Mkoba na viwianishi halisi vya ramani vya rasilimali vinaweza kuonekana bila kuingia. Maelezo ya mawasiliano katika Vocha, Kikundi au Ombi huonyeshwa tu kupitia vipengele vya taarifa au mawasiliano vya rasilimali kwa watumiaji walioingia, lakini mpokeaji bado anaweza kuyanakili au kuyashiriki.
+> **Kagua mipangilio yako ya kushiriki.** App ina sehemu ya wasifu wa umma pamoja na taarifa za akaunti zisizo za umma. Wasifu wa umma huwashwa kwa chaguo-msingi ukiwa na picha na baadhi ya orodha za rasilimali. Taarifa binafsi zina vidhibiti tofauti vya kushiriki. Taarifa unazoingiza au kunakili katika rasilimali iliyochapishwa zinaweza pia kuwa za umma, zikiwemo maelezo, masharti, picha, lebo, anwani za Mkoba na viwianishi halisi vya ramani. Taarifa za mawasiliano na mahali zilizoshirikiwa katika wasifu na sehemu za mawasiliano za Vocha, Vikundi na Maombi zinahitaji kuingia, lakini mpokeaji bado anaweza kuzinakili au kuzishiriki.
 
 Taarifa hii inakamilisha [Masharti ya Huduma](/sw/governance/terms) na [Sera ya Ulinzi wa Data](/sw/governance/data-protection).
 
@@ -45,6 +45,10 @@ Kulingana na vipengele unavyotumia, tunaweza kukusanya:
 
 Jina lako la mtumiaji ni tofauti na jina la binafsi katika wasifu wako. Linatumika kumtambua mpokeaji na linaweza kurudishwa pamoja na anwani yako ya Mkoba kwa mtu aliyeingia na kuandika jina hilo kamili la mtumiaji. Wasifu wako unaweza kutumika kujaza fomu mapema, lakini kujaza mapema hakuchapishi sehemu hiyo hadi uchague kuchapisha rasilimali.
 
+Chaguo-msingi za sasa za wasifu wa umma huwasha wasifu, picha na orodha za Vocha, Matoleo, Maombi, Vikundi na Katalogi. Hazichagui jina, maelezo binafsi, tovuti, barua pepe, simu, nchi, jina la mahali, alama halisi ya ramani, kitengo cha hesabu kinachopendelewa wala Machapisho. Unaweza kubadilisha chaguo hizi katika mipangilio ya **Wasifu wa umma**. Utambulisho wa umma unajumuisha anwani ya Mkoba na jina la mtumiaji linapokuwepo. Taarifa binafsi zilizochaguliwa zinaweza kuonyeshwa katika wasifu wa umma; taarifa za mawasiliano na mahali zilizochaguliwa hurudishwa tu kupitia ufikiaji wa maelezo ya wasifu baada ya kuingia. Vidhibiti hivi havifichi rasilimali zilizochapishwa kando wala rekodi za blockchain ya umma.
+
+Barua pepe na simu ni za hiari na si vitambulisho vya kipekee vya akaunti. Akaunti zaidi ya moja inaweza kutumia taarifa ileile ya mawasiliano. Utafutaji wa sasa wa wapokeaji hutumia majina ya watumiaji, anwani za Mkoba, wapokeaji waliohifadhiwa na utambulisho wa Vikundi badala ya barua pepe au simu. Kuzima sehemu ya wasifu wa umma hakufuti akaunti; utafutaji unaoruhusiwa wa utambulisho wa mpokeaji unaweza bado kupatikana.
+
 Wasimamizi walioidhinishwa wanaweza kutafuta katika orodha ya akaunti kwa jina, jina la mtumiaji, barua pepe, nambari ya simu au anwani ya Mkoba. Wanaweza kuona sehemu za utambulisho na mawasiliano za akaunti, jukumu, hali, mipaka ya rasilimali na rasilimali zinazohusiana inapohitajika kuendesha, kusaidia, kusimamia maudhui na kulinda App. Orodha hii si ya umma.
 
 ### Data ya uthibitishaji, Mkoba na miamala
@@ -52,6 +56,8 @@ Wasimamizi walioidhinishwa wanaweza kutafuta katika orodha ya akaunti kwa jina, 
 Tunaweza kushughulikia anwani za Mkoba, ujumbe uliotiwa saini, idhini za miamala, saini, vitambulisho vya hati za passkey na viwianishi vya funguo zake za umma, hali ya hati, vitambulisho na majukumu ya vipindi, maombi ya miamala, rekodi za huduma ya kupeleka miamala, data ya miamala mbadala na hali ya miamala. Kadi ya kuingia ikibadilishwa, tunaweza kuhifadhi anwani za zamani na mpya za Mkoba, ushahidi wa mabadiliko yaliyoombwa, hali ya passkey iliyounganishwa na rekodi za uendeshaji zinazohitajika kuendelea au kuthibitisha mabadiliko hayo.
 
 App huhifadhi taarifa binafsi ya kadi ya kuingia katika hifadhi ya ndani ya kivinjari hicho ili kivinjari kiweze kutia saini. Huduma za GEF hupokea saini na miamala iliyotiwa saini badala ya ufunguo huo binafsi. Mtoa huduma wa passkey hulinda ufunguo binafsi wa passkey; App na huduma zake hutumia kitambulisho cha hati, taarifa ya ufunguo wa umma, changamoto na dai lililotiwa saini vinavyohitajika kuisajili au kuithibitisha. Ukitumia Mkoba wa karatasi, kadi ya kuingia, passkey au kitambulisho kingine, unawajibika kulinda kifaa na taarifa binafsi.
+
+Vipindi vya matumizi vya wavuti na usimamizi hutumia vidakuzi tofauti. Vipindi vya sasa huisha baada ya saa mbili bila shughuli inayohesabiwa kuviendeleza; mwingiliano wa mtumiaji kwenye ukurasa unaotumika unaweza kurefusha kipindi cha sasa. Kivinjari huhifadhi vitambulisho vya vipindi visivyo vya siri na muda wa kuisha ili kuratibu vichupo. Kusoma hali ya kipindi, maombi ya mara kwa mara chinichini na kuunganisha upya mtandao havirefushi vyenyewe muda huo. Kuondoka au kufikia muda huo hufuta taarifa hai za kutia saini za App zilizohifadhiwa kwenye kifaa na hali ya maombi ya taarifa binafsi; vichupo vilivyosimamishwa hufanya usafishaji vinaporejea. Hii haifuti kadi zilizopakuliwa, nakala za akiba, passkey iliyohifadhiwa na mtoa huduma wake wala rekodi za umma. Vilinde kando.
 
 Vocha au Kikundi kinapodhibitiwa na multisig inayooana, tunaweza kushughulikia anwani ya multisig, anwani za Mkoba za watia saini, kiwango cha chini cha idhini, miamala iliyopendekezwa, uthibitisho, hali ya utekelezaji na ruhusa zinazohitajika kuonyesha na kutumia vidhibiti vya multisig. Anwani ya mmiliki, orodha ya watia saini na kiwango cha idhini vinaweza kurudishwa kupitia ukaguzi wa umiliki wa umma na pia kuonekana kwenye blockchain ya umma.
 
@@ -77,23 +83,29 @@ Usichapishe data binafsi, picha, maelezo ya mawasiliano au eneo sahihi la mtu mw
 
 ## 4. Nini huwa cha umma?
 
-App ina viwango vitano muhimu vya mwonekano.
+Mwonekano hutegemea taarifa, vidhibiti vya kushiriki na ufikiaji unaoruhusiwa kwa kipengele hicho.
 
 | Kiwango cha mwonekano | Maana yake |
 | --- | --- |
-| Data binafsi ya wasifu na akaunti | Jina la wasifu, barua pepe, nambari ya simu, eneo lililohifadhiwa, mapendeleo, rekodi za uthibitishaji na taarifa zinazofanana za akaunti hutumika kuendesha App na haziwekwi moja kwa moja katika majibu ya rasilimali za umma. Wafanyakazi wa GEF na watoa huduma walioidhinishwa wanaweza kuzifikia inapohitajika kwa kazi yao. Wasimamizi walioidhinishwa wanaweza pia kutafuta na kusimamia orodha ya akaunti isiyo ya umma. |
-| Utafutaji mahususi wa mpokeaji | Mtumiaji aliyeingia ambaye anaweka jina lako kamili la mtumiaji au nambari yako kamili ya simu anaweza kupata jina lako la mtumiaji linaloonekana kwa umma na anwani yako ya Mkoba. Sehemu tu ya jina la mtumiaji haitarudisha mtumiaji. Nambari ya simu iliyotumika kutafuta, jina la binafsi la wasifu, barua pepe, nambari ya simu na eneo lililohifadhiwa havirudishwi katika matokeo ya mpokeaji. |
+| Taarifa zisizo za umma za wasifu na akaunti | Taarifa binafsi zisizoshirikiwa, rekodi za uthibitishaji na taarifa nyingine za akaunti hutumiwa kuendesha App. Hazinakiliwi moja kwa moja katika majibu ya umma ya rasilimali. Wafanyakazi walioidhinishwa wa GEF na watoa huduma wanaweza kuzifikia inapohitajika kwa kazi yao. Wasimamizi walioidhinishwa pia wanaweza kutafuta na kusimamia orodha ya akaunti isiyo ya umma. |
+| Utafutaji wa utambulisho wa mpokeaji | Mtumiaji aliyeingia anaweza kutafuta kwa jina la mtumiaji linalolingana kabisa au kwa anwani ya Mkoba na kutafuta utambulisho wa Vikundi vinavyotumika. Matokeo hutambulisha jina la mtumiaji au Kikundi, anwani na mtandao wa blockchain; hayarudishi majina binafsi ya wasifu wala taarifa za mawasiliano. Barua pepe na simu si vitambulisho vya kutafuta mpokeaji. Wapokeaji waliohifadhiwa na misimbo ya QR ya kupokea inaweza kusaidia mtumiaji kuchagua anwani. |
+| Wasifu wa umma | Wasifu uliowashwa huonyesha anwani, jina la mtumiaji linapokuwepo, taarifa za umma zilizochaguliwa na sehemu za rasilimali zilizochaguliwa. Chaguo-msingi zinajumuisha picha na orodha za Vocha, Matoleo, Maombi, Vikundi na Katalogi. Taarifa nyingine binafsi hudhibitiwa kando. Barua pepe, simu, jina la mahali na alama halisi ya ramani zilizoshirikiwa hupatikana tu kupitia maelezo ya wasifu baada ya kuingia. Sehemu ya umma ya wasifu ya shughuli za miamala haitolewi. |
 | Data ya katalogi na rasilimali ya umma | Maelezo, masharti, picha, lebo, anwani za Mkoba na mikataba, maeneo, viwianishi halisi, Matoleo, Maombi, Machapisho, Maoni, kanuni za Vikundi na mipangilio ya kiufundi iliyochapishwa inaweza kuonekana bila kuingia. Sehemu za umma zinaweza kuorodheshwa, kunakiliwa, kushirikiwa au kuhusishwa na Mkoba au rasilimali nyingine. |
 | Mawasiliano ya rasilimali kwa mtumiaji aliyeingia | Barua pepe, simu, tovuti au maelekezo ya mawasiliano yaliyoongezwa kwa makusudi katika Vocha, Kikundi au Ombi huondolewa kwenye katalogi na majibu ya kina kwa watumiaji ambao hawajaingia. Mtu aliyeingia anaweza kuomba rekodi kamili yenye mawasiliano ya Vocha au Kikundi, au njia za mawasiliano zilizochaguliwa kwa Ombi linalotumika. Mpokeaji bado anaweza kunakili, kutumia au kushiriki taarifa hiyo. Rasilimali zilizostaafishwa zina ufikiaji mdogo kwa mmiliki au msimamizi. |
+| Orodha za walio na Vocha zinazohitaji ruhusa | Huduma hutoa anwani na salio la walio na Vocha kutoka kwenye faharasa kwa mmiliki aliyeidhinishwa wa Vocha, mtia saini wa Mkoba wa multisig unaomiliki mkataba wa Vocha au wafanyakazi wa usimamizi walioidhinishwa, wakiwemo wa maeneo ndani ya wigo wao unaoruhusiwa. Matokeo yanaweza kutambua Vikundi, multisig na utambulisho wa akaunti kulingana na kanuni za kushiriki za wasifu, pamoja na viungo vya wasifu na ujumbe vinavyoruhusiwa. Hayatoi orodha ya jumla ya mawasiliano binafsi. Salio kwenye faharasa linaweza kuchelewa kuonyesha hali ya blockchain. |
 | Rekodi za blockchain ya umma | Anwani za Mkoba, mikataba, salio, mali, uhamisho, kiasi, wahusika wengine, mihuri ya muda, saini na vitendo vya mikataba vinaweza kuonekana daima kupitia mitandao ya umma na vivinjari huru vya blockchain. GEF haiwezi kufuta wala kuandika upya blockchain ya umma. |
 
 Ujumbe wa Programu si wa umma. Washiriki wawili wanaweza kuona anwani ya Mkoba, jina la mtumiaji, picha ya wasifu, ujumbe, picha, hali ya mazungumzo na mihuri ya muda ya kila mmoja. Alama za kusoma, orodha za kuzuia na vikomo vya maombi ni rekodi za uendeshaji na si za umma.
 
 Kuondoa rasilimali kwenye katalogi ya App hakuondoi nakala zilizokwisha kutengenezwa na watu wengine, huduma za utafutaji, kumbukumbu, waorodheshaji huru au blockchain za umma.
 
+Kuzima wasifu wa umma huondoa mkusanyiko huo wa taarifa katika huduma ya wasifu; hakuondoi salio kwenye blockchain ya umma wala kuahidi kutotambulika. Ufikiaji wa orodha ya walio na vocha ni mpaka wa ruhusa wa App, si kizuizi cha kile ambacho wasomaji huru wa blockchain wanaweza kuona.
+
 ## 5. Sehemu za rasilimali za umma
 
 Sehemu zinazopatikana katika rasilimali zinaweza kubadilika App inapoendelea kutengenezwa. Fomu inayoonyeshwa kabla ya kuchapisha ndiyo taarifa ya moja kwa moja zaidi kuhusu unachochagua kuweka hadharani.
+
+Kanuni za uchapishaji za eneo zinaweza kuhitaji ukaguzi wa orodha mpya au marekebisho yaliyowasilishwa. Wasimamizi na wakaguzi wa maeneo walioidhinishwa wanaweza kuchunguza, kusahihisha, kuidhinisha, kukataa, kuondoa au kurejesha rasilimali ndani ya ruhusa walizopewa. Rekodi za ukaguzi zinaweza kujumuisha maudhui yaliyopendekezwa, sababu, aliyefanya kitendo, eneo, uamuzi na tarehe na muda. Marekebisho yanayosubiri hayabadilishi moja kwa moja orodha ya umma iliyopo. Maamuzi haya ya katalogi hayafuti mikataba, salio wala historia ya umma.
 
 | Rasilimali | Taarifa inayoweza kuwa ya umma |
 | --- | --- |
@@ -131,11 +143,11 @@ Hatuchukulii uamuzi wako wa kuchapisha sehemu moja kuwa ridhaa ya kuchapisha seh
 
 ## 8. Data ya lazima na ya hiari
 
-App hutambulisha sehemu zinazohitajika katika fomu husika. Uundaji wa sasa wa akaunti unaoongozwa unahitaji anwani ya Mkoba na uthibitisho wa utambulisho, jina, picha ya wasifu, nchi na eneo lililohifadhiwa, sarafu unayopendelea na angalau anwani moja ya barua pepe au nambari ya simu. Jina la mtumiaji ni la hiari. Njia nyingine za kuingia au kurejesha akaunti zinaweza kuunda thamani za muda za mfumo hadi mtumiaji akamilishe au asahihishe wasifu. Vipengele fulani vinaweza kuhitaji taarifa zaidi za muamala, mawasiliano, eneo, ustahiki au rasilimali.
+App huonyesha sehemu zinazohitajika katika fomu husika. Uundaji wa akaunti wa sasa unaoongozwa unahitaji anwani ya Mkoba na uthibitisho wa kuingia, jina, picha ya wasifu, nchi na mahali palipohifadhiwa, pamoja na kitengo cha hesabu kinachopendelewa. Barua pepe na simu ni za hiari; jina la mtumiaji ni la hiari katika muundo wa wasifu na linaweza kupendekezwa wakati wa kuanza. Njia nyingine za kuingia au kurejesha akaunti zinaweza kuunda thamani za muda za mfumo hadi mtumiaji akamilishe au asahihishe wasifu. Vipengele fulani vinaweza kuhitaji taarifa zaidi kuhusu miamala, mawasiliano, mahali, ustahiki au rasilimali. Hiari ya taarifa za mawasiliano za wasifu haiondoi wajibu wa Mtoaji wa kutoa mawasiliano na taarifa za utatuzi wa migogoro zinazohitajika katika masharti ya Vocha yake na Masharti ya Huduma.
 
 Sehemu nyingine za wasifu na rasilimali ni za hiari isipokuwa fomu iseme vinginevyo. Usipotoa taarifa inayohitajika, huenda tusiweze kuunda akaunti, kukuthibitisha, kuwasilisha muamala, kuchapisha rasilimali, kutoa usaidizi, kutimiza sharti la kisheria au kukuwezesha kutumia kipengele ulichoomba.
 
-Kuwa kwa hiari hakumaanishi kuwa taarifa itabaki binafsi baada ya kuchapishwa. Maelezo ya mawasiliano, picha, maelezo au pini ya ramani ambayo ni ya hiari huwa ya umma ukiiongeza kwenye rasilimali na kuichapisha.
+Sehemu za hiari bado zinaweza kushirikiwa. Mwonekano wake hufuata vidhibiti vya wasifu na kanuni za ufikiaji za kila rasilimali zilizoelezwa hapo juu. Taarifa zilizonakiliwa katika maelezo ya umma, picha, kiambatisho au alama ya ramani zinaweza kuwa za umma hata sehemu inayohusiana kwenye wasifu ikiwa binafsi. Sehemu maalum za mawasiliano zina ufikiaji uliofinywa zaidi ulioelezwa katika Taarifa hii.
 
 ## 9. Jinsi tunavyopokea data
 
@@ -236,6 +248,8 @@ Unaweza pia kulalamika kwa [Office of the Data Protection Commissioner](https://
 ## 17. Mabadiliko ya Taarifa hii
 
 GEF hukagua Taarifa hii tabia ya App, watoa huduma, matakwa ya kisheria au desturi za data zinapobadilika kwa kiasi kikubwa. Tutachapisha toleo la sasa na tarehe yake ya kuanza kutumika kwenye ukurasa huu na kutoa taarifa au kuomba ridhaa ya ziada inapohitajika kwa mujibu wa sheria inayotumika.
+
+Toleo la 1.1 linasasisha maelezo ya hali halisi ya mawasiliano ya hiari, utambulisho wa wapokeaji, vidhibiti vya wasifu wa umma, orodha zinazoruhusiwa za walio na vocha, ukaguzi wa kuorodhesha wa maeneo na kuisha kwa vipindi vya matumizi. Madhumuni, misingi ya kisheria, haki, njia za malalamiko na majukumu yaliyoelezwa katika Taarifa hii yanaendelea kutumika.
 
 Taarifa itakayotolewa baadaye haifanyi data iliyokuwa binafsi hapo awali kuwa ya umma. Mwonekano wa rasilimali unaamuliwa na sehemu, vidhibiti na taarifa zinazotumika inapochapishwa au inapohaririwa baadaye.
 

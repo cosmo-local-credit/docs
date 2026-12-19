@@ -12,7 +12,7 @@ Exacte App-labels staan tussen aanhalingstekens wanneer de interface een kortere
 | **Uitgever** | De persoon of organisatie die de Waardebon maakt en verantwoordelijk blijft voor wat deze belooft. |
 | **Aanbieding** | Een catalogusrecord dat goederen of diensten beschrijft die bij een Waardebon horen. Het helpt mensen het aanbod te vinden, maar bewijst geen beschikbaarheid of nakoming. |
 | **Verzoek** | Een gepubliceerde beschrijving van iets waarnaar een deelnemer op zoek is. Het aanvaardt niet automatisch een Aanbieding, reserveert geen goederen, keurt geen uitwisseling goed en schept geen verplichting. |
-| **Markt** | De zoekcatalogus van de App voor Waardebonnen, Fondsen, Aanbiedingen, Verzoeken en andere openbare informatie. De Markt is niet automatisch een ruilplaats, verkoper, goedkeuring of garantie. |
+| **Markt (Marktplaats)** | De catalogus van de App om Waardebonnen, Fondsen, Aanbiedingen, Verzoeken en andere openbare informatie te vinden. Het is niet automatisch een handelsplaats, verkoper, aanbeveling of garantie. |
 | **Commitmentfonds** | Een bestuurde regeling die ondersteunde Waardebonnen selecteert, ruilregels publiceert, voorraad aanhoudt en uitwisseling mogelijk maakt. **Fonds** is de gebruikelijke afkorting. |
 | **Fondsbeheerder** | De verantwoordelijke persoon, coöperatie, overheidsinstantie, federatie, multisig, dienst of andere structuur die de regels van een Fonds publiceert en beheert. |
 | **Houder** | Een deelnemer die een Waardebonsaldo beheert. Het bezit ervan bewijst geen nakoming, geldwaarde of garantie. |
@@ -34,6 +34,12 @@ Een deelnemer kan een Verzoek publiceren en via beschikbare contact- of berichtf
 
 Beoordelingen zijn openbare feedback over een Waardebon of Fonds. Ze zijn niet hetzelfde als privébewijs van geschiktheid, onderzoek door een beheerder, een garantie of een vaststelling dat nakoming heeft plaatsgevonden.
 
+Met **Openbaar profiel** kies je welke persoonlijke velden en resourcelijsten samen worden getoond. Openbare profielen zijn standaard ingeschakeld, met een profielfoto en geselecteerde resourcesecties. Naam, biografie, website, land en andere persoonlijke velden hebben afzonderlijke keuzes voor delen. Gedeelde e-mail, telefoon, locatienaam en kaartmarkering zijn via de profieldetails beschikbaar voor aangemelde gebruikers. Een profiel uitschakelen verwijdert geen onafhankelijk gepubliceerde resources of openbare transactiegegevens. Zie de [Privacyverklaring](/nl-BE/governance/privacy).
+
+E-mail en telefoon zijn optionele profielgegevens en kunnen door meer dan één account worden gebruikt. Gebruik een gebruikersnaam, Portefeuilleadres, opgeslagen ontvanger of QR-code voor ontvangst om een ontvanger te kiezen. Contactgegevens zijn geen ontvangeridentificatoren. De weergave **Houders** met beperkte toegang staat los van een openbaar profiel: een bevoegde eigenaar, multisigondertekenaar of beheerder kan geïndexeerde tegoeden bekijken volgens de toegangsregels van de dienst. Openbare blockchainsaldi blijven onafhankelijk daarvan zichtbaar.
+
+Berichten ondersteunen verzoeken, gesprekken, blokkeren, meldingen en contact met de Helpdesk. Een gesprek uit je inbox verwijderen wist de kopie van de andere deelnemer niet en ook niet elk bewaard operationeel gegeven. De [softwaredocumentatie](https://software.cosmolocal.credit/core-api/messaging) legt deze functies en hun beperkingen uit.
+
 ## Waardebonnen, tokens en Aanbiedingen
 
 Een **token** is een saldo op de blockchain of een digitaal activum. Tokenmechanismen kunnen aanbod, overdrachten, verval en verbranding registreren, maar beloven op zichzelf geen goederen, diensten, omzetting in geld of inwisseling.
@@ -41,6 +47,8 @@ Een **token** is een saldo op de blockchain of een digitaal activum. Tokenmechan
 Een **Waardebon** is een token of record dat een Uitgever onder gepubliceerde voorwaarden als inwisselbare verbintenis presenteert. Die voorwaarden moeten aangeven wat wordt beloofd, wie verantwoordelijk is, waar en wanneer de Waardebon kan worden aangeboden, welke belangrijke beperkingen gelden en hoe nakoming en klachten worden afgehandeld.
 
 Een **Aanbieding** is het catalogusrecord voor goederen of diensten die bij een Waardebon horen. In gewone tekst betekent ‘aanbod’ eenvoudigweg iets dat een deelnemer voorstelt; **Aanbieding** is de naam van het App-record.
+
+De interface noemt deze vermeldingen ook **Aanbod**. De prijs van een Aanbieding beschrijft de vermelde goederen of diensten; deze staat los van de waarde van een Waardeboneenheid en de koers die een Fonds gebruikt.
 
 Houd deze vier lagen uit elkaar:
 
@@ -77,7 +85,7 @@ Houd deze vier lagen uit elkaar:
 | **Afboeken** | Nagekomen eenheden registreren zodat ze niet opnieuw kunnen worden aangeboden, bijvoorbeeld door ze volgens de gepubliceerde voorwaarden te ontvangen, verbranden, annuleren of anderszins uit te schakelen. |
 | **‘Buitengebruikstelling aanvragen’** | De huidige eigenaar vraagt een beheerder een Waardebon of Fonds buiten gebruik te stellen. De bron blijft actief terwijl het verzoek in behandeling is; het verzoek kan worden goedgekeurd, afgewezen of geannuleerd. |
 | **Een Waardebon buiten gebruik stellen** | De Waardebon na goedkeuring uit actief catalogusgebruik verwijderen. Contracten, saldi, verplichtingen en historie blijven bestaan; buitengebruikstelling is geen verbranding of afboeking. |
-| **Een Fonds buiten gebruik stellen** | Na goedkeuring nieuwe Fondsswaps en stortingen stoppen, terwijl beschikbare opnames mogelijk blijven. Eerdere afwikkelingsgegevens blijven bestaan. |
+| **Een Fonds buiten gebruik stellen** | Verwijder het Fonds na goedkeuring uit actieve zoekresultaten en nieuwe ondersteunde uitwisselingsprocessen in de App. Contracten, saldi, eerdere gegevens en beschikbare opnamebevoegdheden van de eigenaar blijven bestaan. Gewone tokenontvangsten worden niet overal geblokkeerd. |
 | **Storting of bijdrage aan een Fonds** | Activa naar een `SwapPool` overdragen. Rechten op terugbetaling, opname, beloning of bestuur bestaan alleen wanneer ze afzonderlijk zijn bekendgemaakt. |
 | **Fondsswap** | Ondersteunde activa uitwisselen via één `SwapPool`. Dit is geen nakoming door de Uitgever en niet automatisch een lening. |
 | **Routeontdekking** | Mogelijke paden door ingestelde Fondsrelaties vinden. De ontdekking is een schatting en geen uitvoerbare belofte. |
@@ -88,6 +96,10 @@ Houd deze vier lagen uit elkaar:
 | **Kosten innen** | Opgebouwde Fondskosten naar de ingestelde ontvanger sturen. |
 
 Gebruik **swapafwikkeling** voor de overdrachten en kostenboekhouding op de blockchain waarmee een Fondsswap wordt voltooid. Gebruik **aanbieding ter inwisseling**, **nakoming** en **afboeking** voor de afzonderlijke werkelijke levenscyclus van een Waardebon.
+
+In de huidige App opent **Storten** de gewone functie **Verzenden** met het Fonds als ontvanger. Hiermee voeg je voorraad toe zonder een andere Waardebon te ontvangen. Dit verschilt van de behouden contractfunctie `deposit()`, waarvan de controles in de [softwaredocumentatie](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) worden beschreven.
+
+Buitengebruikstelling en vermeldingscontroles regelen de catalogus en ondersteunde processen van de App. Ze blokkeren niet alle overdrachten van een token en vernietigen geen contract. Ook het vervangen van een aanmeldkaart laat de openbare geschiedenis bestaan; activa en zeggenschap moeten succesvol worden overgedragen, en de multisigondertekenaarsrol van een oude kaart vereist een afzonderlijke wijziging van ondertekenaar.
 
 ## Product- en protocollagen
 
@@ -114,9 +126,15 @@ Houd deze waardebegrippen uit elkaar:
 - **oraclereferentie:** externe gegevens die een ingestelde waarderingsmodule gebruikt; en
 - **inwisselvoorwaarden:** wat de Uitgever belooft en onder welke voorwaarden.
 
+De **Prijs** van een Aanbieding is tekst die de verkoper per verkoopeenheid invoert, weergegeven in de huidige rekeneenheid van de Waardebon. Dat kan bijvoorbeeld ‘vanaf 20’ of ‘vraag een prijsopgave’ zijn. Deze prijs staat los van de **waarde van de Waardebon** en de wisselkoers van een Fonds. De weergegeven eenheid wijzigen rekent de prijs van de verkoper niet automatisch om en geeft geen toestemming voor betaling. Een optioneel bestelbericht beschrijft goederen of diensten; het verandert de al verstuurde hoeveelheid Waardeboneenheden niet.
+
 **Krediet** verwijst in de App naar bereikbare verbintenissen en uitwisselingscapaciteit. Het is niet automatisch persoonlijk lenen, een lening, een beoordeling van de capaciteit van de Uitgever of een garantie.
 
-Het label **‘Kredietlimiet’** betekent de ingestelde bovengrens voor het tokensaldo van het Fonds: het maximale aantal van die token dat het Fonds na een storting mag bezitten. Voorgestelde doorlopende limieten, accountlimieten en netwerkbrede limieten in de White Paper zijn andere mechanismen.
+De benaming **‘Kredietlimiet’** betekent een drempel per waardebon die inkomende swaps in één Fonds regelt. Voordat het Fonds een swap aanvaardt, vergelijkt het zijn bestaande saldo van die Waardebon plus de inkomende hoeveelheid met de ingestelde limiet. De App kan de limiet in de rekeneenheid van het Fonds tonen; het contract controleert basiseenheden van de waardebon. De in de Whitepaper voorgestelde voortschrijdende limieten, accountlimieten en netwerkbrede limieten zijn andere mechanismen.
+
+**Als een Fonds een Waardebon al op of boven de kredietlimiet aanhoudt, kan er geen extra hoeveelheid van die Waardebon via een swap binnenkomen.** Een rechtstreekse overboeking kan dit veroorzaken. Inkomende swaps vereisen voldoende ruimte onder de limiet. Die kan ontstaan als het saldo daalt of de Fondsbeheerder de limiet verhoogt. Swaps die aan de voorwaarden voldoen en de Waardebon uit het Fonds halen, blijven mogelijk.
+
+Een rechtstreekse overboeking draagt voorraad bij zonder dat een andere Waardebon wordt teruggegeven. Ze kan het saldo boven de kredietlimiet brengen, binnen de overdrachtsregels van de Waardebon zelf; dat werkelijke saldo beïnvloedt latere inkomende swaps. De Waardebon wordt daarmee niet automatisch toegelaten tot uitwisseling. ‘Stortingslimiet’ is verouderde terminologie voor de huidige App-uitleg en mag geen afgedwongen ontvangstplafond suggereren. Zie [Kredietlimieten en rechtstreekse bijdragen](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) voor de controles van de contract-API, het verschil tussen een limiet van nul en een ontbrekende limiet, en de exacte berekening.
 
 Protocol v1.1.0 kan voor iedere Fondsswap **Fondskosten** en aanvullende **protocolkosten** aanrekenen. Een gerouteerde uitwisseling specificeert beide voor iedere hop. De huidige App voegt geen afzonderlijke routeringsservicekosten toe. Het voorgestelde model in de White Paper beschrijft afzonderlijk een toekomstige netwerkafdracht en mogelijke servicekosten.
 

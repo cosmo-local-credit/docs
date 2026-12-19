@@ -41,6 +41,8 @@ Msimamizi wa rejista au orodha anaweza kushughulikia orodha zisizo sahihi, utamb
 
 Kusahihisha au kuondoa orodha hakubatilishi ukamilishaji wa muamala kwenye mnyororo, hakuondoi salio, hakubadilishi usanidi wa Kikundi unaosimamiwa kwa kujitegemea wala kuondoa ahadi iliyopo. Matokeo hayo yanahitaji mamlaka na mchakato unaotumika kwa mkataba, Kikundi, Mtoaji au wajibu wa kisheria unaohusika.
 
+Kanuni za kuorodhesha za eneo zinaweza kuhitaji idhini ya rasilimali mpya na mabadiliko. Maombi yanayosubiri au yaliyokataliwa hayabadilishi moja kwa moja orodha iliyochapishwa; mamlaka ya msimamizi huwekewa mipaka na eneo alilopangiwa. Kuruhusu akaunti inayoaminika kuchapisha bila ukaguzi au kanuni ya uchapishaji wa moja kwa moja ni ruhusa ya uendeshaji, si uungaji mkono wala dhamana. [Nyaraka za rasilimali](https://software.cosmolocal.credit/core-api/resources-and-visibility), kwa Kiingereza, zinaeleza ruhusa na utaratibu wa ukaguzi wa sasa.
+
 ## Ushahidi wa njia na wajibu
 
 Ubadilishaji kupitia njia hudumisha mipaka kati ya Vikundi vyake. Kila Kikundi hutumia sheria na vidhibiti vyake. Risiti ya pamoja haiunganishi utawala wa Vikundi wala kuhamisha wajibu wa Mtoaji kwa mwendeshaji wa njia. Kwa rekodi za kiufundi za miamala, tumia [marejeo ya ubadilishaji wa programu](https://software.cosmolocal.credit/contracts/swaps).
@@ -73,3 +75,7 @@ Zana hizi ni za hiari. CLC App ya umma kwa sasa hutoa uelekezaji kwenye mnyororo
 Mwendeshaji wa programu au Msimamizi wa rejesta anaweza kuficha, kuweka alama, kusimamisha au kuondoa kitu katika kiolesura. Kitendo hicho si lazima kisimamishe mkataba mahiri, kitengue muamala uliokamilika, kiondoe rekodi ya blockchain ya umma, kifute salio au kiweke ukomo wa wajibu kati ya watumiaji. Mipango ya utawala inapaswa kutenganisha udhibiti wa kiolesura na mamlaka zilizopo kwenye blockchain, pamoja na wajibu wa kisheria unaoendelea nje ya blockchain.
 
 Kwa muundo mpana zaidi, angalia [sura ya Taratibu za utawala](/sw/white-paper/chapter-11-governance-mechanics) katika Waraka Mweupe.
+
+**Kikomo cha mkopo** cha Kikundi hudhibiti ubadilishaji unaoingiza Vocha, kikitumia salio halisi pamoja na kiasi kinachoingia. Mchango wa moja kwa moja unaweza kuongeza salio juu ya kikomo; hakuna kiasi kingine cha Vocha hiyo kinachoweza kuingia kwa ubadilishaji hadi nafasi ya kutosha ipatikane. Msimamizi anapaswa kukagua salio lisilotarajiwa au la vocha zisizokubaliwa bila kuchukulia upokeaji kama idhini, uungaji mkono au ahadi ya kurejesha mali. Ubadilishaji unaotoa vocha unaokidhi masharti na uondoaji wa mali ulioidhinishwa bado unaweza kupunguza mali zilizopo.
+
+Udhibiti wa multisig hushirikisha mamlaka ya mkataba kulingana na kiwango cha saini kilichowekwa. Pendekezo halijatekelezwa kwa sababu tu limewasilishwa au kuthibitishwa: kagua hali ya utekelezaji. Marekebisho ya katalogi yaliyoidhinishwa kando na michango ya moja kwa moja hayahitaji moja kwa moja idadi ileile ya saini za idhini. Wajibu wa Mtoaji na uwajibikaji wa Msimamizi hubaki tofauti na anwani inayotumia mamlaka ya kiufundi.

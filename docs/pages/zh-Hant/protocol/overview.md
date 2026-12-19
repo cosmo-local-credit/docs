@@ -1,10 +1,14 @@
 # 協議
 
+承諾資金池功能已可在 **已經上線的 [CLC App](https://cosmolocal.credit)** 中使用，該服務由 [Grassroots Economics Foundation](https://grassecon.org) 建置和營運。本頁解釋這個已運作服務背後的協定。
+
 **Commitment Pooling Protocol（CPP，承諾匯聚協議）** 說明獨立治理的資金池如何選擇代金券、公佈交換規則並支援交換。持有人之後向發行方使用代金券，獲得承諾的商品或服務。這些是不同的步驟，各自有不同的責任。
 
 本網站解釋這些概念以及如何使用 CLC App。[CLC 軟體文件](https://software.cosmolocal.credit/)是軟體實現、合約、API、部署和營運的權威參考，目前提供英文版本。
 
-瞭解共同術語，可以先閱讀[概念與詞彙](/zh-Hant/introduction/concepts)；瞭解更廣泛的設計和提案，可以閱讀[白皮書](/zh-Hant/white-paper)。
+共用術語請先閱讀[概念與詞彙](/zh-Hant/introduction/concepts)。[白皮書](/zh-Hant/white-paper)同時介紹現有服務和未來發展提議，並明確區分這些提議。
+
+目前的帳戶存取、個人資料可見性、上架權限和訊息功能，請參閱軟體指南中的[驗證](https://software.cosmolocal.credit/core-api/authentication)、[資源與可見範圍](https://software.cosmolocal.credit/core-api/resources-and-visibility)及[訊息](https://software.cosmolocal.credit/core-api/messaging)。目前信用額度限制交換轉入；一般貢獻可以使持有量超過門檻。[資金池參考](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions)解釋兩者的區別。
 
 ## 部署模式
 

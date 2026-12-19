@@ -2,11 +2,12 @@
 
 This directory owns the locale registry, visitor-facing catalogs, navigation,
 heading mappings, app-aligned glossary, and translation review manifest for the
-public documentation site. The current production-routing baseline is
+public documentation site. The earlier routing-rollout baseline was
 `clc-app` `master` commit `b5f337f3c2d7bc508d11f35126ad2175b6c717eb`,
 `clc-core` `master` commit `ef0f0067ce3ac8f254d33b7f974304510a439aab`,
 and Protocol v1.1.0 commit `ce090fd3d5a7493c726fb939da39af15ef1c9d7c`.
-The separate policy factual-audit baseline remains recorded in
+The current production revision is recorded below. The separate earlier
+policy factual-audit baseline remains recorded in
 `policy-locales.json`.
 
 English is unprefixed. Localized routes use their registered locale prefix. The
@@ -28,7 +29,11 @@ reviewed source until that focused reconciliation is complete.
 The current English correction follows production App `a0d24a8` and Core
 `3544fcb`, independently of the older baselines above. Consult the root
 `PLAN.md`, `PRODUCTION_ALIGNMENT_AUDIT.md`, and `production-alignment.json`.
-English is review-ready; all 16 translations of this revision are pending.
+English was accepted for commit/push. All 16 sequential production revisions
+are now complete locally; `production-alignment.json`, each locale's review
+report and the root plan record their build/browser checkpoints. Exact earlier
+sources and translations remain available as review history. Production
+deployment and App-link verification remain external handoffs.
 This does not resume the paused White Paper/PDF rollout.
 
 The registry owns eight current source hashes: seven guides and Privacy v1.1.
@@ -55,16 +60,82 @@ claim that Privacy v1.1 has been translated. Browser checks use
 and 4174 and the existing Playwright/Chrome setup. The publication smoke test
 continues to check the preserved PDFs and English search.
 
-After English acceptance, prepare each locale in
+For a focused 320px/390px policy-table check in both themes, use
+`CLC_TABLE_LOCALES=hi node scripts/check_mobile_policy_tables.mjs`, replacing
+`hi` with one locale or a comma-separated list. Without that variable the
+shared six-language regression runs. Inspect the resulting script-specific
+screenshots as well as the assertions.
+
+Prepare each locale in
 `drafts/production-2026-12-19/<locale>/`. Translate the changed units on all eight
 routes, preserving technical meaning, UI labels and the controlling-English
 Privacy notice. Only Privacy advances to v1.1; the other policies stay v1.0.
 Complete semantic, clarity and independent back-translation review. Preserve
-previous reports as history. Before promoting the first language, extend the
-production review/promotion checks to validate its completed per-locale report
-and revised source/target hashes. The current gate intentionally rejects an
-unsupported promotion. Do not use the publication promoter: this revision
+previous reports as history. Do not use the publication promoter: this revision
 does not authorize White Paper, TeX or PDF changes.
+
+Per-language commands (replace `fr` with the next locale):
+
+```bash
+python3 scripts/reconcile_production_translation.py --locale fr --phase prepare
+# Write a complete curated.json in the generated non-public workspace.
+python3 scripts/reconcile_production_translation.py --locale fr --phase render
+python scripts/reconcile_production_translation.py --locale fr --phase verify --cache /tmp/clc-production-fr-cache.json
+# Review every unit, adjudicate model omissions/hallucinations, and record
+# manualReview plus review-complete in final-review.json. Add the localized
+# Privacy v1.1 dates in privacy-edition.json; the other policies stay v1.0.
+node scripts/promote_production_translation.mjs docs/i18n/drafts/production-2026-12-19/fr
+npm run i18n:headings:check
+node scripts/check_policy_translation.mjs fr
+npm run build
+CLC_REVIEW_LOCALE=fr CLC_REVIEW_QUERY=facultatifs node scripts/check_production_browser.mjs
+git diff --check
+```
+
+Use the machine-local Python environment with CTranslate2/SentencePiece for
+`--phase verify`. The model and caches remain outside Git. Similarity scores
+prioritize review; direct comparison must also adjudicate wrong numbers,
+negation, missing conditions and invented text even above the threshold.
+For long or complex-script units, add `--segmented-verification` to the
+verification command. It recognizes Tibetan, Hindi and Chinese sentence
+punctuation, preserves all non-whitespace input characters in order, and
+records the individual input/output segments in the
+report so a long paragraph's ending is checked too. Direct meaning review
+still covers the complete source and target unit.
+
+The promoter validates all eight candidates before changing public files,
+including the shared Markdown check for unrendered emphasis. In Arabic,
+leave a word boundary before bold text that starts with quotation punctuation;
+an attached conjunction can otherwise leave literal `**` in the page.
+It preserves exact previous translations as JSON payloads, records complete
+line provenance and current source/target hashes, and advances only that
+locale. The production gate requires independent verification for every new
+unit and byte-identical retained units. Historical software, publication and
+policy reviews stay intact. `production-locales.json` controls only pending
+notice visibility and is checked against completed reviews; it cannot promote
+a language itself. The legacy `refresh_policy_manifest.mjs` refuses this
+revision rather than overwriting its current/pending review provenance.
+Per-route policy metadata allows Privacy v1.1 without
+changing any other policy's version or dates.
+
+When a prior edition lacks an approved subsection, the promoter matches old
+bookmarks through their English source headings. Each inserted heading must
+have its own directly reviewed translation unit; do not shift later bookmarks
+by pairing heading arrays only by position. Regenerate the heading map after
+that reviewed insertion, then run the full build.
+
+The focused browser checkpoint visits all eight locale routes at two widths
+and in both themes (32 locale scenarios), exercises search and English-source
+keyboard navigation, and verifies every emitted software-reference destination
+and anchor. It does not repeat the unchanged software site's six UI journeys
+for each locale; the global regression command still covers those journeys.
+
+After mobile table or font changes, also run
+`node scripts/check_mobile_policy_tables.mjs` against the preview. It checks
+English, French, German, Arabic, Dzongkha and Chinese at 320px and 390px in both
+themes: two-column policy prose must fit without collapsing its labels, while
+wider tables must actually pan. The responsive rule does not alter desktop
+layout, legal wording, source hashes or technical identifiers.
 
 ## Release gate
 

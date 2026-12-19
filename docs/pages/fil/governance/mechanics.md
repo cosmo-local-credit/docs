@@ -1,10 +1,14 @@
 # Mga mekanismo ng pamamahala
 
-Nahahati ang pamamahala sa Cosmo-Local Credit (CLC) sa magkakaibang tungkulin sa halip na italaga sa iisang pangkalahatang awtoridad. Inilalarawan dito ang mga opsyon sa pamamahala para sa mga network na katugma sa CLC; hindi ito nagtatakda ng iisang legal na anyo, sistema ng pagboto, o organisasyon.
+Ang [Grassroots Economics Foundation](https://grassecon.org) (**GEF**) ang bumubuo, nagpapanatili at nagpapatakbo ng **gumaganang [CLC App](https://cosmolocal.credit)**. Nagbibigay ito ng pangangasiwa at pamamatnubay sa antas ng network para sa pampublikong serbisyong ito. Saklaw ng papel nito sa operasyon ang nakabahaging software, mga serbisyong pansuporta, pamantayan ng platform, moderation ng katalogo at koordinasyon.
 
-Pinapatakbo ng Grassroots Economics Foundation (GEF) ang pampublikong progressive web app sa `cosmolocal.credit` at mga sumusuportang serbisyo nito. Sa tungkuling ito, maaaring panatilihin ng GEF ang mga interface at katalogo, magpatupad ng pinakamababang pamantayan sa listing o kaligtasan, mag-moderate ng content, maglimita ng mga feature, at mag-ugnay ng teknikal na operasyon. Maliban kung hayagang tumanggap ang GEF ng ibang tungkulin para sa partikular na kaayusan, hindi ito ang Tagapag-isyu ng Voucher na ginawa ng user, Tagapangasiwa ng Pool na ginawa ng user, guarantor, insurer, custodian, nagpapautang, nangungutang, tagatubos, o partido sa transaksyon ng mga user.
+Kaagapay ng pangangasiwang iyon ang lokal na pananagutan: responsable ang mga Tagapag-isyu sa mga pangako ng kanilang Voucher, at ang mga Tagapangasiwa ng Pool sa kanilang mga Pool at inilathalang patakaran. Maaaring magkakaiba ang legal na anyo, sistema ng pagboto at organisasyong may pananagutan sa mga compatible na network at mga Pool na may hiwalay na pamamahala.
+
+Maaaring magtakda ang GEF ng pinakamababang pamantayan sa listing o kaligtasan, mag-moderate ng nilalaman, limitahan ang mga feature ng App at makipag-ugnayan sa teknikal na operasyon. Maliban kung hayagan nitong tinanggap ang ibang papel para sa isang partikular na kaayusan, ang GEF ay hindi Tagapag-isyu ng Voucher na ginawa ng user, Tagapangasiwa ng Pool na ginawa ng user, guarantor, insurer, custodian, nagpapautang, nangungutang, tumutubos, o partido sa transaksyon ng mga user sa isa't isa.
 
 Saklaw ng [Mga Tuntunin ng Serbisyo](/fil/governance/terms) ang paggamit ng pampublikong App at detalyadong ipinapaliwanag dito ang mga pananagutan.
+
+**Copyright ng software.** Hawak ng Grassroots Economics Foundation ang copyright sa orihinal na CLC software. Inilathala ang source code ng CLC App sa ilalim ng [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). Nananatili sa third-party code at materyal ang kani-kanilang karapatan at lisensya. Magkakaibang pananagutan ang copyright ng software, pagpapatakbo ng platform at kontrol sa isang indibidwal na Pool.
 
 Iniuugnay ng [Mga konsepto at bokabularyo](/fil/introduction/concepts) ang mga pampublikong tungkulin sa pagmamay-ari ng contract, proxy administration, dependency control, pangangasiwa ng katalogo, at pagtanggap ng bayarin.
 
@@ -36,6 +40,8 @@ Hindi rin pinapahintulutan ng kasalukuyang routing na sinisimulan ng kalahok ang
 Maaaring tugunan ng tagapangasiwa ng registry o katalogo ang maling listing, pagkakakilanlan at integridad ng metadata, mga pahintulot sa registry, katayuan ng paglalathala, pagkabigo ng serbisyo, at mga proseso ng pagwawasto, paghinto, o apela. Nakatutulong ang tala sa registry sa pagtuklas; hindi ito, sa sarili nito, pagtatasa ng kakayahan ng Tagapag-isyu, garantiya ng Pool, o tala ng pagtupad.
 
 Hindi binabaligtad ng pagwawasto o pag-alis ng listing ang settlement sa blockchain, inaalis ang balanse, binabago ang sariling pinamamahalaang configuration ng Pool, o dini-discharge ang hindi pa natutupad na pangako. Kailangan ng mga resultang iyon ang awtoridad at prosesong naaangkop sa kaugnay na contract, Pool, Tagapag-isyu, o legal na obligasyon.
+
+Maaaring kailanganin ng mga panrehiyong patakaran sa listing ang pag-apruba sa bagong resource at mga pagbabago. Hindi awtomatikong pinapalitan ng nakabinbin o tinanggihang pagsusumite ang nailathalang listing; nililimitahan ng itinalagang heograpikong saklaw ang awtoridad ng administrator. Ang paglampas sa review para sa pinagkakatiwalaang account o patakaran sa awtomatikong paglalathala ay pahintulot sa operasyon, hindi pag-endorso o garantiya. Pinananatili ng [sanggunian sa mga resource](https://software.cosmolocal.credit/core-api/resources-and-visibility) ang kasalukuyang paliwanag sa awtorisasyon at review.
 
 ## Katibayan sa ruta at pananagutan
 
@@ -69,3 +75,7 @@ Opsyonal ang mga kasangkapang ito. Nagbibigay ngayon ang pampublikong App ng sam
 Maaaring magtago, mag-flag, magsuspinde, o mag-alis ng item sa interface ang operator ng App o tagapangasiwa ng registry. Hindi nangangahulugan ang kilos na iyon na nahinto ang smart contract, nabaligtad ang tapos nang transaksyon, nabura ang tala sa pampublikong blockchain, nawala ang balanse, o na-discharge ang obligasyon sa pagitan ng mga user. Dapat pag-ibahin ng plano sa pamamahala ang mga kontrol sa interface, awtoridad sa blockchain, at mga legal na tungkuling nagpapatuloy sa labas nito.
 
 Para sa mas malawak na disenyo, tingnan ang [kabanata sa Mga mekanismo ng pamamahala](/fil/white-paper/chapter-11-governance-mechanics) sa White Paper.
+
+Kinokontrol ng **Credit limit** ng Pool ang papasok na palitan ng Voucher gamit ang aktuwal na hawak kasama ang papasok na halaga. Maaaring lumampas sa limitasyon ang hawak dahil sa direktang kontribusyon; wala nang gayong Voucher na maaaring ipasok sa palitan hangga't walang sapat na kapasidad. Dapat suriin ng Tagapangasiwa ang hindi inaasahang hawak o hawak na hindi pa aprubado para sa palitan, nang hindi itinuturing ang pagtanggap bilang pag-apruba, pag-endorso o pangakong magbayad pabalik. Maaari pa ring mabawasan ang imbentaryo sa kwalipikadong papalabas na palitan at awtorisadong pag-withdraw.
+
+Ibinabahagi ng multisig ang awtoridad sa contract ayon sa itinakdang dami ng kailangang lagda. Hindi pa kumpleto ang panukala dahil lamang naisumite o nakumpirma ito: suriin ang status ng execution. Ang hiwalay na awtorisadong pag-edit ng katalogo at mga direktang kontribusyon ay hindi awtomatikong nangangailangan ng parehong quorum. Nananatiling hiwalay ang responsibilidad ng Tagapag-isyu at pananagutan ng Tagapangasiwa sa address na may teknikal na kontrol.

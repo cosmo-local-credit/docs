@@ -2,15 +2,15 @@
 
 > **Traduzione di cortesia.** Questa traduzione è fornita per agevolare la lettura. Il testo inglese è il testo originale e prevale, salvo ove diversamente richiesto dalla legge applicabile. [Leggi il testo inglese.](/governance/privacy)
 
-**Versione del testo originale: 1.0**
+**Versione del testo originale: 1.1**
 
-**Data di pubblicazione ed entrata in vigore del testo inglese: 9 novembre 2026**
+**Data di pubblicazione ed entrata in vigore del testo inglese: 19 dicembre 2026**
 
-**Data di pubblicazione della traduzione: 9 novembre 2026**
+**Data di pubblicazione della traduzione: 19 dicembre 2026**
 
 La presente Informativa sulla privacy spiega come Grassroots Economics Foundation (**GEF**, **noi**, **ci** o **nostro**) tratta i dati personali quando visiti o utilizzi Cosmo-Local Credit all’indirizzo `cosmolocal.credit` e i relativi servizi gestiti da GEF (congiuntamente, la **CLC App**).
 
-> **Leggi prima di pubblicare.** Il tuo profilo privato non è un profilo pubblico. Tuttavia, le informazioni che inserisci o copi in un Buono, Fondo, Offerta, Richiesta, Catalogo o Post possono essere pubblicate tramite quella risorsa. La descrizione, i termini, le immagini, i tag, gli indirizzi del Portafoglio e le coordinate esatte sulla mappa di una risorsa possono essere visibili senza accedere. I recapiti associati a un Buono, Fondo o Richiesta sono mostrati solo attraverso le funzioni relative alle informazioni della risorsa o ai contatti per utenti che hanno effettuato l'accesso, ma chi li riceve può comunque copiarli o condividerli.
+> **Controlla le impostazioni di condivisione.** L'App dispone di una vista del profilo pubblico e di informazioni private dell'account. I profili pubblici sono attivati per impostazione predefinita con una foto e determinati elenchi di risorse. I dati personali hanno controlli di condivisione separati. Le informazioni che inserisci o copi in una risorsa pubblicata possono diventare pubbliche, comprese descrizioni, condizioni, immagini, tag, indirizzi del Portafoglio e coordinate esatte sulla mappa. I recapiti e la posizione condivisi nel profilo e i campi di contatto di Buoni, Fondi e Richieste richiedono di aver effettuato l'accesso, ma chi li riceve può comunque copiarli o condividerli.
 
 La presente Informativa integra i [Termini di servizio](/it/governance/terms) e la [Politica di protezione dei dati](/it/governance/data-protection).
 
@@ -45,6 +45,10 @@ A seconda delle funzioni che utilizzi, possiamo raccogliere:
 
 Il tuo nome utente è diverso dal nome del tuo profilo privato. Viene utilizzato come identificativo del destinatario e può essere restituito, insieme al tuo indirizzo del Portafoglio, a una persona che ha effettuato l'accesso e inserisce il nome utente esatto. Il tuo profilo può essere usato per precompilare i moduli, ma la precompilazione non pubblica un campo finché non scegli di pubblicare la risorsa.
 
+Le impostazioni predefinite attuali del profilo pubblico attivano il profilo, la foto e gli elenchi di Buoni, Offerte, Richieste, Fondi e Cataloghi. Non selezionano nome, biografia, sito web, email, telefono, paese, nome della posizione, punto esatto sulla mappa, unità di conto preferita o Post. Puoi modificare queste scelte nelle impostazioni del **Profilo pubblico**. L'identità pubblica include l'indirizzo del Portafoglio e il nome utente, se presente. I dati personali selezionati possono apparire nel profilo pubblico; i recapiti e i dati di posizione selezionati sono restituiti solo tramite l'accesso ai dettagli del profilo dopo aver effettuato l'accesso. Questi controlli non nascondono le risorse pubblicate autonomamente né i record della blockchain pubblica.
+
+Email e telefono sono facoltativi e non sono identificatori univoci dell'account. Più account possono usare lo stesso recapito. La ricerca attuale di destinatari usa nomi utente, indirizzi del Portafoglio, destinatari salvati e identità dei Fondi, anziché email o telefono. Disattivare la vista del profilo pubblico non cancella l'account e non impedisce necessariamente le ricerche autorizzate dell'identità del destinatario.
+
 Gli amministratori autorizzati possono cercare nella directory degli account per nome, nome utente, e-mail, numero di telefono o indirizzo Wallet e possono visualizzare i campi relativi all'identità e ai contatti dell'account, il ruolo, lo stato, i limiti delle risorse e le risorse associate ove necessario per gestire, supportare, moderare e proteggere l'app. Questa directory non è pubblica.
 
 ### Dati di autenticazione, del Portafoglio e delle transazioni
@@ -52,6 +56,8 @@ Gli amministratori autorizzati possono cercare nella directory degli account per
 Possiamo trattare indirizzi del Portafoglio, messaggi firmati, autorizzazioni di transazioni, firme, identificatori delle credenziali passkey e coordinate della chiave pubblica, stato delle credenziali, identificatori e ruoli di sessione, richieste di transazione, registri del servizio di inoltro, dati sulle transazioni sostitutive e stato delle transazioni. Se una scheda di accesso viene sostituita, possiamo conservare il vecchio e il nuovo indirizzo del Portafoglio, le prove della modifica richiesta, lo stato della passkey collegata e i registri operativi necessari per riprendere o verificare la modifica.
 
 L’App memorizza nel browser il materiale privato della scheda di accesso, così che il browser possa firmare. I servizi di GEF ricevono firme e transazioni firmate, non la chiave privata grezza. Un fornitore di passkey protegge la chiave privata della passkey; l’App e i suoi servizi utilizzano l’identificatore della credenziale, il materiale della chiave pubblica, la richiesta di verifica e l’asserzione firmata necessari per registrarla o verificarla. Se usi un Portafoglio cartaceo, una scheda di accesso, una passkey o un’altra credenziale, sei responsabile della protezione del dispositivo e del materiale privato.
+
+Le sessioni web e amministrative usano cookie separati. Le sessioni attuali scadono dopo due ore senza attività valida per mantenerle aperte; un'interazione in primo piano può rinnovare la sessione attuale. Il browser conserva identificatori di sessione non segreti e orari di scadenza per coordinare le schede. Leggere la sessione, effettuare richieste periodiche in background o ripristinare la connessione non prolunga di per sé la scadenza. Uscire dall'account o raggiungere la scadenza cancella le credenziali di firma locali attive dell'App e lo stato delle query private; le schede sospese applicano la pulizia alla ripresa. Ciò non elimina le schede di accesso scaricate, i backup, una passkey conservata dal suo fornitore o i record pubblici. Proteggili separatamente.
 
 Quando un Buono o un Fondo è controllato da un multisig compatibile, possiamo trattare l’indirizzo multisig, gli indirizzi dei Portafogli dei firmatari, la soglia di approvazione, le transazioni proposte, le conferme, lo stato di esecuzione e le autorizzazioni necessarie per visualizzare e utilizzare i controlli multisig. L’indirizzo del proprietario, l’insieme dei firmatari e la soglia possono essere restituiti tramite l’ispezione pubblica della proprietà e possono essere visibili anche su una blockchain pubblica.
 
@@ -77,23 +83,29 @@ Non pubblicare dati personali, immagini, recapiti o la posizione precisa di un�
 
 ## 4. Cosa diventa pubblico?
 
-L’App ha cinque importanti livelli di visibilità.
+La visibilità dipende dalle informazioni, dai controlli di condivisione e dall'accesso consentito per la funzionalità.
 
 | Livello di visibilità | Cosa significa |
 | --- | --- |
-| Dati privati del profilo e dell’account | Il nome del profilo, l’email, il numero di telefono, la posizione salvata, le preferenze, i registri di autenticazione e informazioni analoghe dell’account sono usati per far funzionare l’App e non vengono inseriti automaticamente nelle risposte relative alle risorse pubbliche. Il personale autorizzato di GEF e i fornitori di servizi possono accedervi quando necessario per il loro lavoro. Gli amministratori autorizzati possono inoltre cercare e gestire l’elenco non pubblico degli account. |
-| Ricerca esatta del destinatario | Un utente autenticato che inserisce il tuo nome utente esatto o il tuo numero di telefono completo può ricevere il tuo nome utente pubblico e l’indirizzo del Portafoglio. Un nome utente parziale non restituisce alcun utente. Il numero di telefono utilizzato per la ricerca, il nome privato del profilo, l’email, il numero di telefono e la posizione salvata non vengono restituiti nel risultato. |
+| Dati privati del profilo e dell'account | I dati personali non condivisi, i record di autenticazione e informazioni simili dell'account servono a gestire l'App. Non vengono copiati automaticamente nelle risposte pubbliche delle risorse. Il personale autorizzato di GEF e i fornitori di servizi possono accedervi quando necessario per il loro lavoro. Gli amministratori autorizzati possono anche cercare e gestire la directory non pubblica degli account. |
+| Ricerca dell'identità del destinatario | Un utente che ha effettuato l'accesso può identificare un nome utente esatto o un indirizzo del Portafoglio e trovare le identità dei Fondi supportati. I risultati indicano il nome utente o il Fondo, l'indirizzo e la rete blockchain; non restituiscono nomi privati del profilo o recapiti. Email e telefono non sono chiavi per cercare destinatari. I destinatari salvati e i codici QR di ricezione possono aiutare a selezionare l'indirizzo. |
+| Profilo pubblico | Un profilo attivato espone l'indirizzo, il nome utente se presente, i dati pubblici selezionati e le sezioni di risorse selezionate. Le impostazioni predefinite includono la foto e gli elenchi di Buoni, Offerte, Richieste, Fondi e Cataloghi. Gli altri dati personali sono controllati separatamente. Email, telefono, nome della posizione e punto esatto sulla mappa condivisi sono disponibili solo tramite l'accesso ai dettagli del profilo dopo aver effettuato l'accesso. Non è disponibile una sezione pubblica del profilo sull'attività delle transazioni. |
 | Dati del catalogo pubblico e delle risorse | Le descrizioni, i termini, le immagini, i tag, gli indirizzi pubblicati di Portafogli e contratti, le posizioni, le coordinate esatte, le Offerte, le Richieste, i Post, le Recensioni, le regole dei Fondi e le impostazioni tecniche possono essere visibili senza accedere. I campi pubblici possono essere indicizzati, copiati, condivisi o associati a un Portafoglio o a un’altra risorsa. |
 | Contatti della risorsa per utenti che hanno effettuato l’accesso | Email, numeri di telefono, siti web o istruzioni di contatto aggiunti deliberatamente a un Buono, Fondo o Richiesta vengono rimossi dal catalogo e dalle risposte dettagliate per utenti che non hanno effettuato l’accesso. Una persona che ha effettuato l’accesso può richiedere il record completo di un Buono o Fondo contenente i recapiti, oppure i metodi di contatto selezionati per una Richiesta attiva. Chi li riceve può comunque copiarli, usarli o condividerli. Le risorse ritirate hanno un accesso più ristretto, limitato al proprietario o all’amministratore. |
+| Elenchi autorizzati dei detentori di Buoni | Il servizio fornisce indirizzi e saldi indicizzati dei detentori al proprietario autorizzato del Buono, a un firmatario del Portafoglio multisig proprietario del contratto del Buono o al personale amministrativo autorizzato, compreso il personale regionale nel proprio ambito consentito. I risultati possono identificare Fondi, multisig e identità degli account secondo le regole di condivisione del profilo, con collegamenti al profilo e alla messaggistica consentiti. Non costituiscono una directory generale di contatti privati. I saldi indicizzati possono essere in ritardo rispetto alla blockchain. |
 | Registri delle blockchain pubbliche | Indirizzi di Portafoglio, contratti, saldi, disponibilità, trasferimenti, importi, controparti, date e orari, firme e azioni sui contratti possono rimanere visibili in modo permanente tramite reti pubbliche ed esploratori di blocchi indipendenti. GEF non può cancellare né riscrivere una blockchain pubblica. |
 
 I messaggi dell’App non sono pubblici. I due partecipanti possono vedere l’indirizzo di Portafoglio, il nome utente, l’avatar, i messaggi, le immagini, lo stato della conversazione e le date e gli orari dell’altro. Gli indicatori di lettura, gli elenchi dei blocchi e le quote di richieste sono registri operativi e non sono pubblici.
 
 La rimozione di una risorsa dal catalogo dell’App non elimina le copie già effettuate da altre persone, motori di ricerca, archivi, indicizzatori indipendenti o blockchain pubbliche.
 
+Disattivare un profilo pubblico rimuove quell'aggregazione dal servizio dei profili; non rimuove i saldi sulla blockchain pubblica e non promette anonimato. L'accesso all'elenco dei detentori è un limite di autorizzazione dell'App, non una restrizione a ciò che lettori indipendenti della blockchain possono osservare.
+
 ## 5. Campi delle risorse pubbliche
 
 I campi disponibili per una risorsa possono cambiare con l’evoluzione dell’App. Il modulo visualizzato prima della pubblicazione è l’indicazione più diretta delle informazioni che scegli di rendere pubbliche.
+
+Le regole regionali di pubblicazione possono richiedere la revisione di una nuova voce o di una modifica proposta. Gli amministratori e revisori regionali autorizzati possono esaminare, correggere, approvare, respingere, ritirare o ripristinare risorse nei limiti dei permessi assegnati. I record di revisione possono includere il contenuto proposto, il motivo, l'autore dell'azione, la regione, la decisione e le date e ore. Una modifica in attesa non sostituisce automaticamente la voce pubblica esistente. Queste decisioni del catalogo non cancellano contratti, saldi o cronologia pubblica.
 
 | Risorsa | Informazioni che possono diventare pubbliche |
 | --- | --- |
@@ -131,11 +143,11 @@ Non consideriamo la tua decisione di pubblicare un campo come consenso alla pubb
 
 ## 8. Dati obbligatori e facoltativi
 
-L’App indica nei moduli quali campi sono obbligatori. L’attuale creazione guidata dell’account richiede un indirizzo del Portafoglio e una prova di autenticazione, un nome, un’immagine del profilo, un Paese e una posizione salvata, una valuta preferita e almeno un indirizzo email o numero di telefono. Il nome utente è facoltativo. Altri percorsi di accesso o recupero dell’account possono creare valori temporanei di sistema finché l’utente non completa o corregge il profilo. Alcune funzioni possono richiedere ulteriori informazioni relative a transazioni, contatti, posizione, idoneità o risorse.
+L'App indica i campi obbligatori nel relativo modulo. Il percorso guidato attuale per creare un account richiede un indirizzo del Portafoglio e una prova di autenticazione, un nome, un'immagine del profilo, un paese e una posizione salvata e un'unità di conto preferita. Email e telefono sono facoltativi; il nome utente è facoltativo nello schema del profilo e può essere suggerito durante l'onboarding. Altri percorsi di accesso o recupero dell'account possono creare valori temporanei di sistema finché l'utente non completa o corregge il profilo. Alcune funzionalità possono richiedere ulteriori informazioni su transazioni, contatti, posizione, idoneità o risorse. Il fatto che i recapiti del profilo siano facoltativi non elimina la responsabilità dell'Emittente di fornire le informazioni di contatto e di risoluzione delle controversie richieste dalle condizioni del Buono e dai Termini di servizio.
 
 Gli altri campi del profilo e delle risorse sono facoltativi, salvo diversa indicazione nel modulo. Se non fornisci le informazioni obbligatorie, potremmo non essere in grado di creare un account, autenticarti, trasmettere una transazione, pubblicare una risorsa, prestare assistenza, adempiere un obbligo legale o rendere disponibile la funzione richiesta.
 
-Facoltativo non significa privato dopo la pubblicazione. Un recapito, un’immagine, una descrizione o un punto sulla mappa facoltativi diventano pubblici se li aggiungi a una risorsa e pubblichi tale risorsa.
+I campi facoltativi possono comunque essere condivisi. La loro visibilità segue i controlli del profilo e le regole di accesso specifiche delle risorse descritte sopra. Le informazioni copiate in una descrizione pubblica, immagine, allegato o punto sulla mappa possono diventare pubbliche anche quando il campo corrispondente del profilo è privato. I campi dedicati ai contatti hanno l'accesso più ristretto descritto in questa Informativa.
 
 ## 9. Come riceviamo i dati
 
@@ -236,6 +248,8 @@ Puoi inoltre presentare un reclamo tramite la [pagina ufficiale per i reclami de
 ## 17. Modifiche alla presente Informativa
 
 GEF riesamina la presente Informativa quando cambiano in modo sostanziale il funzionamento dell’App, i fornitori, i requisiti legali o le pratiche relative ai dati. Pubblicheremo su questa pagina la versione corrente e la relativa data di entrata in vigore e forniremo gli eventuali ulteriori avvisi o richieste di consenso previsti dalla legge applicabile.
+
+La versione 1.1 aggiorna le descrizioni fattuali dei recapiti facoltativi, dell'identità dei destinatari, dei controlli del profilo pubblico, degli elenchi autorizzati dei detentori, della revisione regionale delle voci di catalogo e della scadenza delle sessioni. Continuano ad applicarsi le finalità, le basi giuridiche, i diritti, i canali di reclamo e le responsabilità indicati in questa Informativa.
 
 Una successiva Informativa non rende pubblici dati che in precedenza erano privati. La visibilità di una risorsa è determinata dai campi, dai controlli e dagli avvisi applicabili quando viene pubblicata o successivamente modificata.
 

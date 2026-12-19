@@ -41,6 +41,8 @@ Un administrador de registro o catálogo puede abordar fichas incorrectas, la in
 
 Corregir o retirar una ficha no revierte una liquidación en la cadena, no elimina un saldo, no cambia la configuración gobernada de forma independiente de un Fondo ni descarga un compromiso pendiente. Esos resultados requieren la autoridad y el proceso aplicables al contrato, inventario, emisor u obligación jurídica correspondiente.
 
+Las reglas regionales de inclusión pueden exigir aprobación para nuevos recursos y cambios. Las solicitudes pendientes o rechazadas no sustituyen automáticamente una publicación existente; la asignación geográfica de un administrador limita su autoridad. Una excepción para cuentas de confianza o una regla de publicación automática es un permiso operativo, no un respaldo ni una garantía. La [referencia de recursos](https://software.cosmolocal.credit/core-api/resources-and-visibility), en inglés, mantiene el funcionamiento actual de las autorizaciones y revisiones.
+
 ## Pruebas de ruta y responsabilidad
 
 Un intercambio enrutado conserva los límites entre sus Fondos. Cada Fondo aplica sus propias reglas y controles. Un recibo conjunto no fusiona la gobernanza de los Fondos ni transfiere la responsabilidad de un Emisor al operador de enrutamiento. Para los registros técnicos de las transacciones, consulta la [referencia de intercambios del software](https://software.cosmolocal.credit/contracts/swaps).
@@ -73,3 +75,7 @@ Estas herramientas son opcionales. La CLC App pública ofrece actualmente enruta
 Un operador de aplicación o administrador de registro puede ocultar, marcar, suspender o eliminar un elemento de una interfaz. Dicha acción no necesariamente interrumpe un contrato inteligente, revoca una transacción completada, elimina un registro de la cadena de bloques pública, elimina un saldo o cumple una obligación entre usuarios. Los planes de gobernanza deben distinguir los controles de interfaz de las autoridades que existen dentro de la cadena y de las obligaciones legales que continúan fuera de la cadena.
 
 Para un diseño más amplio, véase el Libro Blanco [Capítulo Mecánica de la gobernanza](/es/white-paper/chapter-11-governance-mechanics).
+
+El **Límite de crédito** de un Fondo regula los intercambios entrantes de un Vale, utilizando las tenencias reales más el importe entrante. Una aportación directa puede elevar las tenencias por encima del límite; entonces no puede entrar más cantidad de ese Vale mediante intercambio hasta que haya margen suficiente. El Gestor debe revisar las tenencias inesperadas o no admitidas sin tratar su recepción como aprobación, respaldo o promesa de devolución. Los intercambios salientes admisibles y las retiradas autorizadas aún pueden reducir el inventario.
+
+El control por multifirma comparte la autoridad sobre el contrato según el umbral de firmas configurado. Una propuesta no se ha ejecutado por el mero hecho de presentarse o confirmarse: comprueba el estado de ejecución. Las modificaciones del catálogo autorizadas por separado y las aportaciones directas no requieren automáticamente el mismo cuórum. La responsabilidad del Emisor y la del Gestor siguen siendo distintas de la dirección que ejerce el control técnico.

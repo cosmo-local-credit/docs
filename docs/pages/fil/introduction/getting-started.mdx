@@ -1,6 +1,10 @@
 # Magsimula
 
-Tinutulungan ng Cosmo-Local Credit (CLC) ang mga tao na ilarawan ang iniaalok nila, ilathala ang kailangan nila, at magpalitan ng mga Voucher sa pamamagitan ng mga Pool ng Pangako na magkakahiwalay ang pamamahala. Buksan ang [CLC App](https://cosmolocal.credit) upang magsimula.
+**Gumagana na ang CLC App** sa [cosmolocal.credit](https://cosmolocal.credit). Ang [Grassroots Economics Foundation](https://grassecon.org) (GEF) ang bumubuo, nagpapanatili at nagpapatakbo ng serbisyo.
+
+Tinutulungan ng Cosmo-Local Credit (CLC) ang mga tao na ilarawan ang iniaalok nila, ilathala ang kailangan nila, at magpalitan ng mga Voucher sa pamamagitan ng mga Pool ng Pangako na magkakahiwalay ang pamamahala.
+
+Inilalarawan ng mga tagubiling ito ang App na gumagana na. Tinatalakay rin ng [White Paper](/fil/white-paper) ang mga pagpapaunlad sa hinaharap, na malinaw na tinutukoy bilang panukala o nakadepende sa deployment.
 
 Simple ang pangunahing ideya:
 
@@ -18,7 +22,7 @@ Para sa eksaktong kahulugan, tingnan ang [Mga konsepto at bokabularyo](/fil/intr
 
 ### 1. Tingnan ang Pamilihan at mga Pangangailangan
 
-Tingnan muna ang [CLC App](https://cosmolocal.credit) bago gumawa ng anuman. Ang **Pamilihan** ay katalogo para sa pagtuklas, hindi awtomatikong nagbebenta, lugar ng palitan, pag-endorso, o garantiya.
+Tingnan muna ang [CLC App](https://cosmolocal.credit) bago gumawa ng anuman. Ang **Pamilihan (Marketplace)** ay katalogo para sa pagtuklas. Hindi ito awtomatikong nagbebenta o lugar ng palitan, at ang pagkakalista ay hindi pag-endorso o garantiya. Market din ang tawag dito sa mga dokumentong ito.
 
 Kapag sinusuri ang Voucher, tingnan:
 
@@ -36,6 +40,10 @@ Gumagamit ang App ng account para sa profile at session access, at ng **Wallet**
 
 Hinihingi ng interface ang pagkumpirma mo sa mga Tuntunin habang nagsisimula at bago maglathala ng Voucher o Pool. Basahin ang [Mga Tuntunin ng Serbisyo](/fil/governance/terms) at [Abiso sa Privacy](/fil/governance/privacy) bago magpatuloy.
 
+Opsyonal ang email at telepono sa profile. Ingatan ang iyong card sa pag-sign in o passkey: hindi kapalit ng mga credential ng Wallet ang email address o numero ng telepono. Awtomatikong isi-sign out ka ng App matapos ang dalawang oras na walang aktibidad na binibilang para mapanatili ang session. Sa device na ginagamit din ng iba, mag-sign out kapag tapos ka na at magtago ng ligtas na kopya ng impormasyon sa pag-access. Tingnan ang [Mga account at authentication](https://software.cosmolocal.credit/core-api/authentication) para sa teknikal na detalye.
+
+Suriin ang mga setting ng **Pampublikong profile** bago magbahagi ng personal na impormasyon. Naka-enable bilang default ang pangunahing profile at ilang listahan ng resource; magkahiwalay ang mga kontrol sa pagbabahagi ng contact at lokasyon. Ipinapaliwanag ng Abiso sa Privacy kung ano ang makikita ng mga bisita, naka-sign in na tao at awtorisadong kawani.
+
 ### 3. Gumawa ng Voucher at Offering
 
 Gumawa ng Voucher para sa makatuwirang kaya mong ibigay. Isipin itong paggawa ng sarili mong gift card: inilalarawan mo ang kinakatawan nito at ang mga kondisyon sa paggamit.
@@ -48,6 +56,10 @@ May ilang magkakahiwalay na bahagi ang kumpletong Voucher:
 4. aktuwal na pagtupad ng Tagapag-isyu.
 
 Ang paggawa o pag-mint ng token ay hindi patunay na may Offering, may kakayahang tumupad ang Tagapag-isyu, o ginagarantiyahan ng Grassroots Economics Foundation (GEF) ang pagtupad.
+
+Paghiwalayin ang **halaga ng Voucher**, ang **Presyo** ng Offering sa bawat yunit na ibinebenta, at ang rate ng palitan sa Pool. Maaaring teksto ang presyo ng Alok, gaya ng “mula 20” o “humingi ng quote,” na nasa kasalukuyang unit of account ng Voucher. Bago magbayad, magkasundo sa produkto o serbisyo at sa dami ng yunit ng Voucher na ipapadala; hindi kinakalkula o binabago ng mensahe sa order ang halagang iyon ng paglilipat.
+
+Maaaring nakadepende ang paglalathala sa mga panrehiyong patakaran sa paglilista. Hindi pa pampublikong bersyon ang nakabinbing listing o pagbabagong inihanda para sa pagsusuri. Suriin ang status sa App; hindi garantiya ng pagtupad ng Tagapag-isyu ang pag-apruba sa listing.
 
 ### 4. Maglathala o tumugon sa Pangangailangan
 
@@ -62,7 +74,7 @@ Pumipili ang Pool ng Pangako ng mga Voucher at nagbibigay-daan sa pagpapalitan n
 - ang **Tagapangasiwa ng Pool** na may pananagutan at ang kasalukuyang may-ari ng contract;
 - ang mga tinanggap na Voucher at iba pang suportadong asset;
 - ang mga paraan ng rate ng palitan o quote;
-- ang **“Credit limit”** sa App, na pinakamataas na balanse ng token sa Pool at hindi personal na kredito;
+- ang **“Credit limit”** sa App, na kumokontrol sa pagpasok ng bawat Voucher sa pamamagitan ng palitan at hindi sa personal na pangungutang;
 - ang mga bayarin sa Pool at protocol;
 - ang magagamit na imbentaryo at kapangyarihan ng may-ari ng Pool na mag-withdraw ng liquidity;
 - ang proxy, multisig, at mga dependency controller; at
@@ -70,9 +82,13 @@ Pumipili ang Pool ng Pangako ng mga Voucher at nagbibigay-daan sa pagpapalitan n
 
 Inililipat ng deposito ang mga asset sa `SwapPool` ng Pool. Hindi awtomatikong nagbibigay ang Protocol v1.1.0 ng bahagi sa Pool o karapatan sa pagbabayad, withdrawal, reward, o pamamahala sa nagdeposito.
 
+Binubuksan ng kasalukuyang button na **Deposito** ang **Ipadala**, kung saan ang Pool ang tatanggap. Nagbibigay ka ng mga Voucher nang walang ibang Voucher na kapalit. Maaaring lumampas sa credit limit ang hawak ng Pool dahil sa direktang pagpapadala. **Kapag umabot o lumampas sa limitasyong iyon ang hawak nito, wala nang gayong Voucher na maaaring ipasok sa pamamagitan ng palitan** hangga't walang sapat na kapasidad para sa papasok na halaga. Maaari pa ring ilabas ang Voucher na iyon sa ibang kwalipikadong palitan. Tingnan ang [Mga konsepto at bokabularyo](/fil/introduction/concepts#halaga-kredito-limitasyon-at-bayarin).
+
 ### 6. Magpadala o magpalitan ng mga Voucher
 
 Gamitin ang **Ipadala** upang direktang ilipat ang Voucher. Gamitin ang **palitan sa Pool** upang ipalit ang isang suportadong asset sa isa pa sa pamamagitan ng isang Pool.
+
+Hanapin ang tatanggap gamit ang username, Wallet address, naka-save na tatanggap, pagkakakilanlan ng Pool o QR code para sa pagtanggap. Impormasyon sa pakikipag-ugnayan ang email at telepono, hindi mga susi sa paghahanap ng tatanggap. Suriin ang natukoy na pangalan, address, Voucher at halaga bago kumpirmahin.
 
 Makakahanap din ang view na **Kredito** ng App ng mga Voucher na maaabot sa maraming Pool na magkakahiwalay ang pamamahala. Piliin ang **Kunin** para sa Voucher na gusto mo o **Gastusin** para sa Voucher na nais mong gamitin. Pagkatapos, suriin:
 
@@ -110,7 +126,7 @@ Maaaring magkakaiba ang visibility ng impormasyon ng Voucher, Pool, Offering, Pa
 | **Routed exchange** | Isinasagawa ang sunod-sunod na palitan sa Pool sa isang bounded na transaksyon ng Wallet sa iisang chain. Hindi nito pinagsasama ang pamamahala ng mga Pool. |
 | **“Tubusin”** | Inihahanda ang pagpapadala sa may-ari ng token bilang paghaharap para sa pagtubos. Magkahiwalay pa rin ang pagtupad at discharge. |
 | **“Humiling ng pag-retire”** | Hinahayaan ang kasalukuyang may-ari na hilingin sa administrator ang pag-retire ng Voucher o Pool. Aktibo pa rin ang resource habang nakabinbin ang hiling; maaaring kanselahin ito ng may-ari at aprubahan o tanggihan ng administrator. Hindi binubura ng pag-retire ang mga contract, balanse, o kasaysayan. |
-| **Pag-retire ng Pool** | Kapag naaprubahan, hinaharangan ang mga bagong palitan at deposito sa Pool habang pinapayagan pa rin ang available na withdrawal. Hindi nito binubura ang mga naunang tala ng settlement. |
+| **Pagretiro ng Pool** | Matapos maaprubahan, inaalis ang Pool mula sa aktibong pagtuklas sa App at sa mga bagong suportadong proseso ng palitan. Hindi nito sinisira ang contract, hinaharangan ang lahat ng karaniwang pagtanggap ng token, binubura ang dating settlement, o inaalis ang mga kapangyarihan ng may-ari na mag-withdraw kapag maaari pa ito. |
 | **Pag-withdraw ng liquidity sa Pool** | Hinahayaan ang may-ari ng Pool na ilipat ang magagamit na imbentaryo sa piniling address. |
 | **Pagkolekta ng bayarin** | Ipinapadala ang naipong bayarin sa Pool sa naka-configure na tatanggap. |
 
@@ -129,3 +145,5 @@ Bago makipagtransaksyon, tandaan:
 Sinusuportahan ng App ang direkta at routed na mga palitan sa Pool kung available. Nananatiling iminungkahi o nakadepende sa deployment ang cross-chain routing, awtomatikong pagbabalanse ng Pool, batch netting, shared insurance, iminungkahing governance asset, network liquidity program, at regulated payment rail, maliban kung tinutukoy ng partikular na deployment na aktibo ang mga ito.
 
 Tingnan ang [simple at mas advanced na halimbawa](/fil/introduction/example), [pangkalahatang-ideya ng Protokol](/fil/protocol/overview), o [mga mekanismo ng pamamahala](/fil/governance/mechanics) para sa higit pang detalye.
+
+Gamitin ang messaging at Helpdesk ng App para sa pakikipag-ugnayan at suporta. Tingnan lamang ang **Mga may hawak** kung may pahintulot ang iyong account; maaaring huli ang naka-index na balanse kaysa sa blockchain. Kailangan ng mga pagbabago sa Pool contract na kontrolado ng multisig ang naka-configure na pag-apruba, samantalang maaaring iba ang pahintulot para sa hiwalay na awtorisadong pag-edit ng katalogo. Tingnan ang [Mga resource at visibility](https://software.cosmolocal.credit/core-api/resources-and-visibility).

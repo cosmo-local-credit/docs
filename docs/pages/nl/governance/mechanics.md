@@ -1,10 +1,14 @@
 # Bestuurmechanismen
 
-Het bestuur van Cosmo-Local Credit (CLC) is verdeeld over verschillende rollen en ligt niet bij één universele autoriteit. Deze pagina beschrijft bestuursmogelijkheden voor netwerken die met CLC compatibel zijn. Ze schrijft geen enkele rechtsvorm, stemmethode of organisatie voor.
+[Grassroots Economics Foundation](https://grassecon.org) (**GEF**) bouwt, onderhoudt en beheert de **actieve [CLC App](https://cosmolocal.credit)** en verzorgt toezicht en beheer op netwerkniveau voor deze openbare dienst. Haar operationele rol omvat gedeelde software, ondersteunende diensten, platformstandaarden, catalogusmoderatie en coördinatie.
 
-Grassroots Economics Foundation (GEF) beheert de openbare progressieve webapp op `cosmolocal.credit` en de ondersteunende diensten. In die rol kan GEF interfaces en catalogi onderhouden, minimale normen voor vermeldingen of veiligheid toepassen, inhoud modereren, functies van de App beperken en technische werkzaamheden coördineren. Tenzij GEF uitdrukkelijk een andere rol voor een specifieke regeling aanvaardt, is GEF niet de Uitgever van een door een gebruiker gemaakte waardebon, de Fondsbeheerder van een door een gebruiker gemaakt Fonds, een garant, verzekeraar, bewaarder, kredietgever, kredietnemer, partij die inwisselt of partij bij een transactie tussen gebruikers.
+Dat toezicht bestaat naast lokale verantwoordelijkheid: Uitgevers zijn verantwoordelijk voor hun Waardebonbeloften, en Fondsbeheerders voor hun Fondsen en gepubliceerde regels. Compatibele netwerken en onafhankelijk bestuurde Fondsen kunnen verschillende rechtsvormen, stemsystemen en verantwoordelijke organisaties gebruiken.
+
+GEF kan minimale vermelding- of veiligheidsnormen toepassen, inhoud modereren, App-functies beperken en technische activiteiten coördineren. Tenzij GEF uitdrukkelijk een andere rol voor een bepaalde regeling aanvaardt, is zij geen Uitgever van een door een gebruiker gemaakte Waardebon, Fondsbeheerder van een door een gebruiker gemaakt Fonds, garant, verzekeraar, bewaarder, kredietgever, kredietnemer, inwisselaar of partij bij een transactie tussen gebruikers.
 
 De [Gebruiksvoorwaarden](/nl/governance/terms) regelen het gebruik van de openbare App en leggen deze verantwoordelijkheden nader uit.
+
+**Auteursrecht op de software.** Grassroots Economics Foundation heeft het auteursrecht op de oorspronkelijke CLC-software. De broncode van de CLC App is gepubliceerd onder [AGPL-3.0](https://github.com/cosmo-local-credit/clc-app/blob/master/LICENSE). Code en materiaal van derden behouden hun eigen rechten en licenties. Softwareauteursrecht, platformbeheer en zeggenschap over een afzonderlijk Fonds zijn verschillende verantwoordelijkheden.
 
 [Begrippen en woordenschat](/nl/introduction/concepts) koppelt deze publieke rollen aan contracteigendom, proxybeheer, beheer van afhankelijkheden, catalogusmoderatie en ontvangst van kosten.
 
@@ -36,6 +40,8 @@ De huidige door deelnemers gestarte routing staat ook geen automatische herbalan
 Een register- of catalogusbeheerder kan onjuiste vermeldingen, de integriteit van identiteit en metadata, registerrechten, publicatiestatus, servicefouten en procedures voor correctie, opschorting of beroep behandelen. Een registerrecord ondersteunt ontdekking; het is geen beoordeling van de capaciteit van de Uitgever, Fonds-garantie of bewijs van nakoming.
 
 Het corrigeren of verwijderen van een vermelding draait geen afwikkeling op de blockchain terug, verwijdert geen saldo, verandert de onafhankelijk bestuurde configuratie van een Fonds niet en boekt geen openstaande toezegging af. Voor zulke uitkomsten zijn de bevoegdheid en het proces nodig die gelden voor het betreffende contract, Fonds, de Uitgever of wettelijke verplichting.
+
+Regionale regels voor vermeldingen kunnen goedkeuring voor nieuwe resources en wijzigingen vereisen. Inzendingen die op beoordeling wachten of zijn afgewezen, vervangen een gepubliceerde vermelding niet automatisch; het toegewezen geografische gebied begrenst de bevoegdheid van een beheerder. Een vrijstelling van beoordeling voor een vertrouwd account of beleid voor automatische publicatie is een operationele toestemming, geen aanbeveling of garantie. De [resourcereferentie](https://software.cosmolocal.credit/core-api/resources-and-visibility) beschrijft de huidige toegangs- en beoordelingsregels.
 
 ## Routebewijs en verantwoordelijkheid
 
@@ -69,3 +75,7 @@ Deze instrumenten zijn optioneel. De openbare App biedt momenteel via CLC Core r
 Een beheerder van een App of register kan een item in een interface verbergen, markeren, opschorten of verwijderen. Die handeling pauzeert niet noodzakelijk een smart contract, draait geen voltooide transactie terug, verwijdert geen openbaar blockchainrecord of saldo en boekt geen verplichting tussen gebruikers af. Bestuursplannen moeten onderscheid maken tussen interfacebediening, bevoegdheden op de blockchain en juridische plichten die buiten de blockchain blijven bestaan.
 
 Voor het bredere ontwerp, zie het hoofdstuk [Governance Mechanics](/nl/white-paper/chapter-11-governance-mechanics) in de White Paper.
+
+De **Kredietlimiet** van een Fonds regelt inkomende swaps van een Waardebon op basis van het werkelijke saldo plus de inkomende hoeveelheid. Een rechtstreekse bijdrage kan het saldo boven de limiet brengen; daarna kan geen extra hoeveelheid van die Waardebon via een swap binnenkomen totdat er voldoende ruimte is. De Fondsbeheerder moet onverwachte of niet-toegelaten tegoeden beoordelen zonder ontvangst als goedkeuring, aanbeveling of terugbetalingsbelofte te behandelen. Geschikte uitgaande swaps en bevoegde opnames kunnen de voorraad nog steeds verminderen.
+
+Multisigbeheer deelt contractbevoegdheden volgens de ingestelde drempel voor ondertekenaars. Een voorstel is niet uitgevoerd alleen omdat het is ingediend of bevestigd: controleer de uitvoeringsstatus. Afzonderlijk toegestane cataloguswijzigingen en rechtstreekse bijdragen vereisen niet automatisch hetzelfde quorum. De verantwoordelijkheid van de Uitgever en die van de Fondsbeheerder staan los van het adres dat technische zeggenschap uitoefent.

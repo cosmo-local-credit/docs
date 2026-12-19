@@ -22,7 +22,7 @@ Consulta [Conceptos y vocabulario](/es/introduction/concepts) para conocer las d
 
 ### 1. Explora el Mercado y las Solicitudes
 
-Explora la [CLC App](https://cosmolocal.credit) antes de crear nada. El **Mercado** es un catálogo de descubrimiento; no es automáticamente un vendedor, un lugar de intercambio, un respaldo ni una garantía.
+Explora la [CLC App](https://cosmolocal.credit) antes de crear nada. El **Mercado** es un catálogo de descubrimiento; no es automáticamente un vendedor, un lugar de intercambio, un respaldo ni una garantía. En inglés, la interfaz lo llama Marketplace y estos documentos también lo llaman Market.
 
 Cuando revises un Vale, comprueba:
 
@@ -40,6 +40,10 @@ La App utiliza una cuenta para acceder al perfil y a la sesión, y una **Billete
 
 La interfaz te pide que confirmes los Términos durante la incorporación y antes de publicar un Vale o un Fondo. Lee los [Términos de servicio](/es/governance/terms) y el [Aviso de privacidad](/es/governance/privacy) antes de continuar.
 
+El correo electrónico y el teléfono son datos opcionales del perfil. Guarda tu tarjeta de acceso o llave de acceso en un lugar seguro: un correo o un teléfono no sustituyen las credenciales de tu Billetera. La App cierra tu sesión tras dos horas sin actividad que cuente para mantenerla abierta. En un dispositivo compartido, cierra la sesión al terminar y conserva una copia segura de tu información de acceso. Consulta [Cuentas y autenticación](https://software.cosmolocal.credit/core-api/authentication), en inglés, para conocer el funcionamiento técnico.
+
+Revisa los ajustes de **Perfil público** antes de compartir información personal. Un perfil básico y determinadas listas de recursos están activados de forma predeterminada; los datos de contacto y de ubicación tienen controles de uso compartido independientes. El Aviso de privacidad explica qué pueden ver los visitantes, las personas que han iniciado sesión y el personal autorizado.
+
 ### 3. Crea un Vale y una Oferta
 
 Crea un Vale para algo que puedas proporcionar razonablemente. Piensa en ello como crear tu propia tarjeta regalo: describes lo que representa y las condiciones para utilizarlo.
@@ -52,6 +56,10 @@ Un Vale completo tiene varias capas independientes:
 4. el cumplimiento del Emisor en el mundo real.
 
 Crear o acuñar un token no demuestra que exista una Oferta, que el Emisor tenga capacidad ni que Grassroots Economics Foundation (GEF) garantice el cumplimiento.
+
+Distingue el **valor del Vale**, el **Precio** de la Oferta por unidad de venta y el tipo de cambio del Fondo. El precio de una Oferta puede ser un texto, como «desde 20» o «solicita un presupuesto», en la unidad de cuenta actual del Vale. Antes de pagar, acuerda los bienes o servicios y cuántas unidades del Vale enviarás; un mensaje de pedido no calcula ni modifica ese importe.
+
+La publicación puede depender de las reglas regionales de inclusión en el catálogo. Un recurso pendiente o una modificación enviada a revisión aún no es la versión pública. Revisa el estado que muestra la App; aprobar su inclusión no garantiza que el Emisor cumpla lo prometido.
 
 ### 4. Publica una Solicitud o responde a ella
 
@@ -66,7 +74,7 @@ Un Fondo de Compromisos selecciona determinados Vales y permite intercambiarlos.
 - el **Responsable del Fondo** que rinde cuentas y el propietario actual del contrato;
 - los Vales admitidos y otros activos compatibles;
 - los métodos para calcular el tipo de cambio o la cotización;
-- el **«Límite de crédito»** de la App, que limita el saldo de tokens del Fondo y no es crédito personal;
+- el **«Límite de crédito»** de la App, que controla las entradas de cada Vale mediante intercambio y no el endeudamiento personal;
 - las comisiones del Fondo y del protocolo;
 - el inventario disponible y la facultad del propietario del Fondo para retirar liquidez;
 - los administradores del proxy, la multifirma y las dependencias; y
@@ -74,9 +82,13 @@ Un Fondo de Compromisos selecciona determinados Vales y permite intercambiarlos.
 
 Un depósito transfiere activos al `SwapPool` del Fondo. Protocol v1.1.0 no concede automáticamente al depositante participaciones del Fondo ni derechos de reembolso, retiro, recompensa o gobernanza.
 
+El botón **Depósito** actual abre **Enviar** con el Fondo como destinatario. Aportas vales sin recibir otro a cambio. Los envíos directos pueden elevar las tenencias por encima del límite de crédito. **Al alcanzar o superar ese límite, no puede entrar más cantidad del mismo vale mediante intercambio** hasta que se libere capacidad suficiente. Otros intercambios admisibles aún pueden sacar ese vale del Fondo. Consulta [Conceptos y vocabulario](/es/introduction/concepts#valores-crédito-límites-y-comisiones).
+
 ### 6. Envía o intercambia Vales
 
 Utiliza **Enviar** para transferir directamente un Vale. Utiliza un **intercambio de Fondo** para cambiar un activo compatible por otro mediante un único Fondo.
+
+Busca destinatarios por nombre de usuario, dirección de Billetera, destinatario guardado, identidad de Fondo o código QR de recepción. El correo y el teléfono son información de contacto, no claves para buscar destinatarios. Antes de confirmar, comprueba el nombre y la dirección obtenidos, el Vale y el importe.
 
 La vista **Crédito** de la App también puede encontrar Vales accesibles mediante varios Fondos gobernados de forma independiente. Selecciona **Obtener** para el Vale que quieras recibir o **Gastar** para el Vale que quieras utilizar. Después revisa:
 
@@ -114,7 +126,7 @@ La información sobre Vales, Fondos, Ofertas, Solicitudes, Catálogos, Publicaci
 | **Intercambio enrutado** | Ejecuta una secuencia ordenada de intercambios de Fondo en una única transacción acotada de la Billetera y en la misma cadena. No fusiona la gobernanza de los Fondos. |
 | **«Canjear»** | Precompleta un envío al propietario del token como presentación para el canje. El cumplimiento y la extinción siguen siendo procesos independientes. |
 | **«Solicitar retiro»** | Permite que el propietario actual pida a un administrador que retire un Vale o un Fondo. El recurso sigue activo mientras la solicitud esté pendiente; el propietario puede cancelarla y un administrador puede aprobarla o rechazarla. El retiro no elimina contratos, saldos ni historial. |
-| **Retiro de un Fondo** | Tras su aprobación, impide nuevos intercambios y depósitos en el Fondo, pero permite los retiros disponibles. No borra los registros de liquidaciones anteriores. |
+| **Retirada de un Fondo del catálogo** | Tras la aprobación, retira el Fondo de la búsqueda activa de la App y de los nuevos recorridos de intercambio compatibles. No destruye su contrato, no impide todas las recepciones ordinarias de tokens, no borra las liquidaciones anteriores ni elimina las facultades de retirada que conserva el propietario. |
 | **Retiro de liquidez del Fondo** | Permite que el propietario del Fondo transfiera el inventario disponible a la dirección elegida. |
 | **Recaudación de comisiones** | Envía las comisiones acumuladas del Fondo al destinatario configurado. |
 
@@ -133,3 +145,5 @@ Antes de realizar una transacción, recuerda:
 La App permite intercambios directos y enrutados de Fondos cuando están disponibles. El enrutamiento entre cadenas, el reequilibrio automático de Fondos, la compensación por lotes, los seguros compartidos, los activos de gobernanza propuestos, los programas de liquidez de red y las vías de pago reguladas siguen siendo propuestas o dependen del despliegue, salvo que un despliegue concreto las identifique como activas.
 
 Consulta los [ejemplos sencillo y avanzado](/es/introduction/example), la [descripción general del Protocolo](/es/protocol/overview) o los [mecanismos de gobernanza](/es/governance/mechanics) para obtener más información.
+
+Utiliza la mensajería y los controles de **Ayuda** de la App para contactar y solicitar asistencia. Consulta **Titulares** solo cuando tu cuenta tenga permiso; los saldos indexados pueden ir por detrás de la cadena. Los cambios del contrato de un Fondo controlado por multifirma requieren las aprobaciones configuradas, mientras que las modificaciones del catálogo autorizadas por separado pueden tener otros permisos. Consulta [Recursos y visibilidad](https://software.cosmolocal.credit/core-api/resources-and-visibility), en inglés.

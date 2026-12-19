@@ -22,7 +22,7 @@ Para obter definições exatas, consulte [Conceitos e vocabulário](/pt/introduc
 
 ### 1. Explorar o Mercado e os Pedidos
 
-Explore a [CLC App](https://cosmolocal.credit) antes de criar alguma coisa. O **Mercado** é um catálogo de descoberta; não é automaticamente um vendedor, local de troca, endosso ou garantia.
+Explore a [CLC App](https://cosmolocal.credit) antes de criar alguma coisa. O **Mercado** é um catálogo de descoberta; não é automaticamente um vendedor, local de troca, recomendação ou garantia. Em inglês, a interface chama-lhe Marketplace e estes documentos também usam Market.
 
 Ao analisar um Vale, verifique:
 
@@ -40,6 +40,10 @@ A aplicação utiliza uma conta para o acesso ao perfil e à sessão e uma **Car
 
 A interface pede-lhe que confirme os Termos durante a integração e antes de publicar um Vale ou Fundo. Leia os [Termos de Serviço](/pt/governance/terms) e o [Aviso de Privacidade](/pt/governance/privacy) antes de continuar.
 
+O email e o telefone são dados opcionais do perfil. Guarde o seu cartão de acesso ou chave de acesso em segurança: um email ou número de telefone não substitui as credenciais da sua Carteira. A aplicação termina a sessão após duas horas sem atividade que conte para a manter aberta. Num dispositivo partilhado, termine a sessão quando acabar e mantenha uma cópia segura das suas informações de acesso. Consulte [Contas e autenticação](https://software.cosmolocal.credit/core-api/authentication), em inglês, para conhecer o funcionamento técnico.
+
+Reveja as definições de **Perfil público** antes de partilhar informações pessoais. Um perfil básico e determinadas listas de recursos estão ativados por predefinição; os campos de contacto e localização têm controlos de partilha separados. O Aviso de privacidade explica o que os visitantes, as pessoas com sessão iniciada e o pessoal autorizado podem ver.
+
 ### 3. Criar um Vale e uma Oferta
 
 Crie um Vale para algo que possa fornecer razoavelmente. Pense nele como o seu próprio cartão-presente: descreve o que representa e as condições de utilização.
@@ -52,6 +56,10 @@ Um Vale completo tem várias camadas distintas:
 4. o cumprimento pelo Emissor no mundo real.
 
 Criar ou cunhar um token não prova que existe uma Oferta, que o Emissor tem capacidade ou que a Grassroots Economics Foundation (GEF) garante o cumprimento.
+
+Distinga o **valor do Vale**, o **Preço** da Oferta por unidade de venda e a taxa de troca de um Fundo. O preço de uma Oferta pode ser texto, como «a partir de 20» ou «pedir orçamento», na unidade de conta atual do Vale. Antes de pagar, acorde os bens ou serviços e a quantidade de unidades do Vale a enviar; uma mensagem de encomenda não calcula nem altera esse montante.
+
+A publicação pode depender das regras regionais de inclusão no catálogo. Um recurso pendente ou uma alteração submetida a revisão ainda não é a versão pública. Verifique o estado mostrado pela aplicação; a aprovação da inclusão não garante que o Emissor cumpra o prometido.
 
 ### 4. Publicar ou responder a um Pedido
 
@@ -66,7 +74,7 @@ Um Fundo de Compromissos seleciona determinados Vales e permite a sua troca. Ant
 - o **Gestor do Fundo** responsável e o atual proprietário do contrato;
 - os Vales admitidos e outros ativos suportados;
 - os métodos de taxa de câmbio ou cotação;
-- o **«Limite de crédito»** da aplicação, que limita o saldo do token no Fundo e não é crédito pessoal;
+- o **«Limite de crédito»** da aplicação, que controla as entradas de cada Vale através de trocas e não o endividamento pessoal;
 - as comissões do Fundo e do protocolo;
 - o inventário disponível e o poder do proprietário para levantar liquidez;
 - os controladores de proxy, multisig e dependências; e
@@ -74,9 +82,13 @@ Um Fundo de Compromissos seleciona determinados Vales e permite a sua troca. Ant
 
 Um depósito transfere ativos para o `SwapPool` do Fundo. O Protocol v1.1.0 não concede automaticamente ao depositante participações no Fundo nem direitos de reembolso, levantamento, recompensa ou governação.
 
+O botão **Depósito** atual abre **Enviar** com o Fundo como destinatário. Contribui com vales sem receber outro vale em troca. Os envios diretos podem aumentar os saldos acima do limite de crédito. **Ao atingir ou ultrapassar esse limite, não pode entrar mais quantidade do mesmo vale através de trocas** até haver capacidade de entrada suficiente. Outras trocas elegíveis ainda podem retirar esse vale do Fundo. Consulte [Conceitos e vocabulário](/pt/introduction/concepts#valores-crédito-limites-e-comissões).
+
 ### 6. Enviar ou trocar Vales
 
 Utilize **Enviar** para transferir diretamente um Vale. Utilize uma **troca de Fundo** para trocar um ativo suportado por outro através de um único Fundo.
+
+Procure destinatários pelo nome de utilizador, endereço de Carteira, destinatário guardado, identidade de Fundo ou código QR de receção. O email e o telefone são informações de contacto, não chaves de pesquisa de destinatários. Antes de confirmar, verifique o nome e endereço obtidos, o Vale e o montante.
 
 A vista **Crédito** da aplicação também pode encontrar Vales acessíveis através de vários Fundos governados de forma independente. Selecione **Obter** para o Vale que pretende receber ou **Gastar** para o Vale que pretende utilizar. Depois, verifique:
 
@@ -114,7 +126,7 @@ As informações sobre Vales, Fundos, Ofertas, Pedidos, Catálogos, Publicaçõe
 | **Troca encaminhada** | Executa uma sequência ordenada de trocas de Fundo numa única transação limitada da Carteira e na mesma cadeia. Não reúne a governação dos Fundos. |
 | **«Resgatar»** | Preenche um envio para o proprietário do token como apresentação para resgate. O cumprimento e a quitação continuam separados. |
 | **«Solicitar retirada»** | Permite ao atual proprietário pedir a um administrador que retire um Vale ou Fundo. O recurso permanece ativo enquanto o pedido está pendente; o proprietário pode cancelá-lo e um administrador pode aprová-lo ou rejeitá-lo. A retirada não elimina contratos, saldos ou histórico. |
-| **Retirada de um Fundo** | Após aprovação, bloqueia novas trocas e depósitos no Fundo, mantendo disponíveis os levantamentos possíveis. Não apaga registos de liquidações anteriores. |
+| **Retirada de um Fundo do catálogo** | Após aprovação, retira o Fundo da descoberta ativa na aplicação e dos novos percursos de troca suportados. Não destrói o contrato, não impede todas as receções normais de tokens, não apaga liquidações anteriores nem elimina os poderes de levantamento que o proprietário mantém. |
 | **Levantamento de liquidez do Fundo** | Permite ao proprietário transferir o inventário disponível para um endereço escolhido. |
 | **Cobrança de comissões** | Envia as comissões acumuladas do Fundo para o destinatário configurado. |
 
@@ -133,3 +145,5 @@ Antes de efetuar uma transação, lembre-se:
 A aplicação suporta trocas diretas e encaminhadas de Fundos quando estão disponíveis. O encaminhamento entre cadeias, o reequilíbrio automático dos Fundos, a compensação por lotes, os seguros partilhados, os ativos de governação propostos, os programas de liquidez de rede e os meios de pagamento regulados continuam propostos ou dependentes da implementação, salvo quando uma implementação específica os identifique como ativos.
 
 Consulte os [exemplos simples e avançado](/pt/introduction/example), a [visão geral do Protocolo](/pt/protocol/overview) ou os [mecanismos de governação](/pt/governance/mechanics) para obter mais informações.
+
+Utilize a mensageria e os controlos de **Helpdesk** da aplicação para contacto e apoio. Consulte **Titulares** apenas quando a sua conta tiver permissão; os saldos indexados podem estar atrasados em relação à cadeia. Alterações ao contrato de um Fundo controlado por multissinatura exigem as aprovações configuradas, enquanto alterações ao catálogo autorizadas separadamente podem ter permissões diferentes. Consulte [Recursos e visibilidade](https://software.cosmolocal.credit/core-api/resources-and-visibility), em inglês.

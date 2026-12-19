@@ -8,6 +8,8 @@
 
 За заједничке термине погледајте [Појмове и речник](/sr/introduction/concepts). [Бела књига](/sr/white-paper) описује постојећи сервис и одвојено означава предлоге за будући развој.
 
+За текући приступ налогу, видљивост профила, дозволе за уврштавање и поруке користите софтверске водиче за [Аутентификацију](https://software.cosmolocal.credit/core-api/authentication), [Ресурсе и видљивост](https://software.cosmolocal.credit/core-api/resources-and-visibility) и [Поруке](https://software.cosmolocal.credit/core-api/messaging). Текући кредитни лимити ограничавају улазне размене; обични доприноси могу повећати стање изнад прага. [Референтни водич за Тржнице](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) објашњава разлику.
+
 ## Образац примене
 
 Различите заједнице и организације могу да користе компатибилан софтвер по сопственим правилима. Grassroots Economics Foundation управља [јавном CLC App](https://cosmolocal.credit). Свака примена треба да наведе своје операторе, уговоре и одговорна тела.

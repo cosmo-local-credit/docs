@@ -16,3 +16,12 @@ export const policyTranslationLocales = policyDocumentationLocales.filter(
 export function policyLocale(locale) {
   return policyRegistry.locales[locale]
 }
+
+// A later Privacy revision does not change the other policies' dates/versions.
+export function policyEdition(locale, route) {
+  const catalog = policyLocale(locale)
+  return { version: policyRegistry.source.version,
+    sourcePublicationDate: catalog.sourcePublicationDate,
+    translationPublicationDate: catalog.translationPublicationDate,
+    ...catalog.revisions?.[route] }
+}

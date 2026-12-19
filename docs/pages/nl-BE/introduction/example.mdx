@@ -14,13 +14,17 @@ Iedere deelnemer maakt een Waardebon met duidelijke voorwaarden en publiceert ee
 - de Waardebon van de monteur kan worden gebruikt voor reparatiediensten; en
 - de Waardebon van de tandarts kan worden gebruikt voor tandheelkundige zorg.
 
-De tandarts maakt een Commitmentfonds met de naam **Health Market**, publiceert de regels, laat alle drie de Waardebonnen toe en stort een aantal Waardebonnen voor tandheelkundige zorg. De ingestelde tokensaldoplafonds van het Fonds bepalen hoeveel Waardebonnen van de boer en monteur het Fonds mag aanhouden. Deze **‘Kredietlimieten’** in de App zijn capaciteitslimieten van het Fonds, geen persoonlijke leningen.
+De tandarts maakt een Commitmentfonds met de naam **Health Market**, publiceert de regels, laat alle drie de Waardebonnen toe en draagt een aantal Waardebonnen voor tandheelkundige zorg bij via **Storten**, dat **Verzenden** naar het Fonds opent. De tandarts stelt per Waardebon een **‘Kredietlimiet’** voor inkomende swaps in. Deze limieten regelen de uitwisselingscapaciteit van het Fonds; het zijn geen persoonlijke leningen.
 
 De boer ziet het Verzoek van de tandarts om lokaal voedsel, beoordeelt de Waardebon en Fondsvoorwaarden van de tandarts en wisselt Waardebonnen voor voedselmanden om voor Waardebonnen voor tandheelkundige zorg. Daarna boekt de boer een afspraak, biedt de Waardebonnen aan, ontvangt de beloofde zorg en legt de tandarts de afboeking vast.
 
 De monteur wisselt Waardebonnen voor reparatiediensten om voor de Waardebonnen voor voedselmanden die het Fonds nu aanhoudt en gebruikt ze voor een voedsellevering. De tandarts kan Waardebonnen voor tandheelkundige zorg omwisselen voor de reparatie-Waardebonnen van de monteur en die gebruiken om een voertuig te laten repareren.
 
 Iedere Fondsswap wikkelt Waardebonsaldi af. Iedere Uitgever blijft afzonderlijk verantwoordelijk voor het beloofde voedsel, de reparatie of de tandheelkundige zorg. Het Fonds maakt multilaterale uitwisseling mogelijk zonder dat ieder paar op hetzelfde moment precies hetzelfde van elkaar hoeft te willen.
+
+**Als een rechtstreekse bijdrage het saldo boven de kredietlimiet brengt:** stel dat de limiet voor de voedselwaardebon 100 is en het Fonds 80 aanhoudt. Bij gewone tokens en nul kosten past een swap die 20 inbrengt, terwijl een swap die 21 inbrengt mislukt. Beginnen we opnieuw bij 80, dan brengt een rechtstreekse overboeking van 50 het saldo op 130 en levert deze geen Waardebon voor tandheelkundige zorg op. Er kan dan geen extra positieve hoeveelheid voedselwaardebonnen via een swap binnenkomen. Een swap die aan de overige voorwaarden voldoet en 40 voedselwaardebonnen uit het Fonds haalt, verlaagt het saldo naar 90 en laat 10 aan inkomende capaciteit over. De andere inkomende Waardebon en alle overige swapvoorwaarden moeten ook aan de eisen voldoen.
+
+De prijs van de Aanbieding van de boer, de opgegeven waarde van één voedselwaardebon en de wisselkoers van Health Market staan los van elkaar. Deelnemers spreken af wat wordt geleverd en welke hoeveelheid Waardeboneenheden wordt verstuurd. Een privébericht over levering of bestelling legt instructies vast; het herberekent een voltooide overboeking niet.
 
 ## Geavanceerd voorbeeld: een gerouteerde uitwisseling
 
@@ -60,7 +64,7 @@ Iedere Fondsbeheerder beoordeelt de activa en publiceert de eigen regels van dat
 - de huidige eigenaar van de `SwapPool`, de proxybeheerder en de beheerders van belangrijke afhankelijkheden;
 - toegelaten Waardebonnen en andere ondersteunde activa;
 - methoden voor wisselkoersen of quotes;
-- tokensaldoplafonds, in de App **‘Kredietlimieten’** genoemd;
+- drempels voor inkomende swaps, in de App **‘Kredietlimieten’** genoemd;
 - Fonds- en protocolkosten;
 - voorraadbevoegdheden en liquiditeitsopnamemogelijkheden; en
 - elke afzonderlijk gefinancierde garantie-, reserve- of steunregeling.
@@ -73,13 +77,15 @@ Het mobiliteitsfonds houdt maïsbonnen die voor vervoersbonnen kunnen worden omg
 
 Een storting verhoogt de beschikbare Fondsvoorraad, maar creëert niet automatisch een Fondsaandeel, terugbetalingsvordering, opnamerecht, beloning of bestuursbevoegdheid. Ieder dergelijk recht moet uit een afzonderlijke, bekendgemaakte regeling voortkomen.
 
+De huidige App voegt voorraad toe via een gewone overboeking. Rechtstreekse ontvangsten kunnen binnenkomen voordat een Waardebon tot uitwisseling is toegelaten en kunnen het saldo boven de drempel voor inkomende swaps brengen. De Fondsbeheerder beoordeelt onverwachte voorraad afzonderlijk; ontvangst is geen automatische aanbeveling, goedkeuring of terugbetalingsafspraak.
+
 ### 5. De App ontdekt een route en berekent een offerte
 
 De portefeuille van de school opent de weergave **Krediet** en selecteert de maaltijdbon. CLC Core schat een mogelijk pad:
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-Dit ontdekkingsresultaat garandeert nog niet dat de uitwisseling slaagt. Iedere hop hangt af van de huidige toelating, tokensaldoplafonds van het Fonds, beschikbare voorraad, instellingen voor quotes en kosten, ondersteund tokengedrag en actuele servicegegevens.
+Dit zoekresultaat belooft nog niet dat de uitwisseling zal slagen. Iedere stap hangt af van de huidige toelating, inkomende kredietcapaciteit, beschikbare voorraad, prijsopgave- en kosteninstellingen, ondersteund tokengedrag en actuele dienstgegevens. Werkelijke saldi omvatten rechtstreekse bijdragen. Een Waardebon op of boven de kredietlimiet kan niet via een swap dat Fonds in, terwijl een geschikte swap de Waardebon nog wel eruit kan halen.
 
 De school kiest hoeveel zij wil **Verkrijgen** of **Besteden**. De App toont een offerte voor de volledige uitwisseling. De **Routedetails** tonen beide swaps, de bedragen en de Fonds- en protocolkosten van iedere stap. De school controleert het minimaal te ontvangen bedrag en de vervaltijd voordat zij doorgaat.
 
@@ -117,7 +123,7 @@ Als de keuken haar toezegging niet nakomt, gebruikt de Houder het gepubliceerde 
 
 ## Wanneer een route niet beschikbaar is
 
-De App kan geen route vinden of een quote kan mislukken wanneer de voorraad onvoldoende is, een tokensaldoplafond van een Fonds zou worden overschreden, een Waardebon niet is toegelaten, een token of quoter niet wordt ondersteund, de portefeuille onvoldoende invoer heeft, de routegegevens verouderd zijn of de uiteindelijke batchsimulatie mislukt. Een quote kan ook vóór indiening verlopen of ongeldig worden wanneer de Fondsstatus verandert.
+De App kan geen route vinden of een prijsopgave kan mislukken als de voorraad onvoldoende is, de inkomende swap de resterende kredietcapaciteit van een Waardebon zou overschrijden, een waardebon niet is toegelaten, een token of prijsopgavemodule niet wordt ondersteund, de Portefeuille onvoldoende invoer heeft, de routegegevens verouderd zijn of de laatste simulatie van de bundel mislukt. Een prijsopgave kan ook vóór het indienen verlopen of ongeldig worden doordat de toestand van het Fonds verandert.
 
 Deze uitkomst verandert het Verzoek, de Aanbieding of de bestaande verplichtingen van de Uitgever niet. De deelnemer kan de route vernieuwen, een kleiner bedrag kiezen, een andere geschikte invoer-Waardebon gebruiken of wachten totdat de Fondsvoorwaarden veranderen.
 

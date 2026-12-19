@@ -22,7 +22,7 @@ Per le definizioni esatte, consulti [Concetti e vocabolario](/it/introduction/co
 
 ### 1. Esplorare il Mercato e le Richieste
 
-Esplori la [CLC App](https://cosmolocal.credit) prima di creare qualcosa. Il **Mercato** è un catalogo di scoperta; non è automaticamente un venditore, una sede di scambio, un'approvazione o una garanzia.
+Esplori la [CLC App](https://cosmolocal.credit) prima di creare qualcosa. Il **Mercato** è un catalogo per trovare risorse; non è automaticamente un venditore, una sede di scambio, un'approvazione o una garanzia. Nell'interfaccia inglese si chiama Marketplace e questi documenti lo chiamano anche Market.
 
 Quando valuta un Buono, controlli:
 
@@ -40,6 +40,10 @@ L'app usa un account per il profilo e l'accesso alla sessione e un **Portafoglio
 
 L'interfaccia chiede di confermare i Termini durante l'onboarding e prima di pubblicare un Buono o un Fondo. Prima di continuare, legga i [Termini di servizio](/it/governance/terms) e l'[Informativa sulla privacy](/it/governance/privacy).
 
+Email e telefono sono dati facoltativi del profilo. Conservi la scheda di accesso o la passkey al sicuro: un indirizzo email o un numero di telefono non sostituisce le credenziali del Portafoglio. L'app termina la sessione dopo due ore senza attività valida per mantenerla aperta. Su un dispositivo condiviso, esca al termine dell'uso e conservi una copia sicura delle informazioni di accesso. La guida [Account e autenticazione](https://software.cosmolocal.credit/core-api/authentication), in inglese, descrive il funzionamento tecnico.
+
+Controlli le impostazioni del **Profilo pubblico** prima di condividere informazioni personali. Un profilo di base e determinati elenchi di risorse sono attivati per impostazione predefinita; i recapiti e la posizione hanno controlli di condivisione separati. L'Informativa sulla privacy spiega cosa possono vedere i visitatori, gli utenti che hanno effettuato l'accesso e il personale autorizzato.
+
 ### 3. Creare un Buono e un'Offerta
 
 Crei un Buono per qualcosa che può ragionevolmente fornire. Lo consideri come una carta regalo creata da lei: descrive cosa rappresenta e a quali condizioni può essere utilizzata.
@@ -52,6 +56,10 @@ Un Buono completo comprende diversi livelli distinti:
 4. l'adempimento dell'Emittente nel mondo reale.
 
 La creazione o il conio di un token non dimostrano che esista un'Offerta, che l'Emittente abbia la capacità di adempierla o che Grassroots Economics Foundation (GEF) ne garantisca l'adempimento.
+
+Distingua il **valore del Buono**, il **Prezzo** dell'Offerta per unità di vendita e il tasso di scambio del Fondo. Il prezzo di un'Offerta può essere un testo, come «a partire da 20» o «chiedere un preventivo», nell'unità di conto attuale del Buono. Prima di pagare, concordi i beni o servizi e quante unità del Buono inviare; un messaggio d'ordine non calcola né modifica l'importo del trasferimento.
+
+La pubblicazione può dipendere dalle regole regionali di inclusione nel catalogo. Una risorsa in attesa o una modifica sottoposta a revisione non è ancora la versione pubblica. Controlli lo stato mostrato dall'app; l'approvazione dell'inclusione non garantisce l'adempimento dell'Emittente.
 
 ### 4. Pubblicare una Richiesta o rispondervi
 
@@ -66,7 +74,7 @@ Un Fondo di Impegni seleziona determinati Buoni e ne consente lo scambio. Prima 
 - il **Responsabile del Fondo** e l'attuale proprietario del contratto;
 - i Buoni ammessi e gli altri asset supportati;
 - i metodi per il tasso di cambio o la quotazione;
-- il **«Limite di credito»** dell'app, che è un limite al saldo di token del Fondo e non un credito personale;
+- il **«Limite di credito»** dell'app, che controlla l'ingresso di ciascun Buono tramite scambio e non l'indebitamento personale;
 - le commissioni del Fondo e del protocollo;
 - l'inventario disponibile e il potere del proprietario del Fondo di prelevare liquidità;
 - i responsabili del proxy, del multisig e delle dipendenze; e
@@ -74,9 +82,13 @@ Un Fondo di Impegni seleziona determinati Buoni e ne consente lo scambio. Prima 
 
 Un deposito trasferisce asset nello `SwapPool` del Fondo. Protocol v1.1.0 non attribuisce automaticamente a chi deposita quote del Fondo né diritti di rimborso, prelievo, ricompensa o governance.
 
+Il pulsante **Deposito** attuale apre **Invii** con il Fondo come destinatario. Si contribuisce con buoni senza riceverne un altro in cambio. Gli invii diretti possono portare il saldo oltre il limite di credito. **Quando il limite è raggiunto o superato, nessuna ulteriore quantità dello stesso buono può entrare tramite scambio** finché non torna disponibile una capacità in ingresso sufficiente. Altri scambi ammissibili possono ancora far uscire quel buono. Consulti [Concetti e vocabolario](/it/introduction/concepts#valori-credito-limiti-e-commissioni).
+
 ### 6. Inviare o scambiare Buoni
 
 Usi **Invii** per trasferire direttamente un Buono. Usi uno **Scambio tramite Fondo** per scambiare un asset supportato con un altro attraverso un singolo Fondo.
+
+Cerchi i destinatari per nome utente, indirizzo del Portafoglio, destinatario salvato, identità del Fondo o codice QR di ricezione. Email e telefono sono recapiti, non chiavi per cercare destinatari. Prima di confermare, controlli il nome e l'indirizzo ottenuti, il Buono e l'importo.
 
 La vista **Credito** dell'app può inoltre trovare Buoni raggiungibili attraverso più Fondi governati in modo indipendente. Scelga **Ottenga** per il Buono desiderato oppure **Spenda** per il Buono che desidera utilizzare. Esamini quindi:
 
@@ -114,7 +126,7 @@ Le informazioni relative a Buoni, Fondi, Offerte, Richieste, Cataloghi, Post e R
 | **Scambio instradato** | Esegue una sequenza ordinata di scambi tramite Fondo in un'unica transazione vincolata del Portafoglio sulla stessa catena. Non unisce la governance dei Fondi. |
 | **«Riscattare»** | Precompila un invio al proprietario del token come presentazione per il riscatto. L'adempimento e l'estinzione restano separati. |
 | **«Richiedi ritiro»** | Consente all'attuale proprietario di chiedere a un amministratore di ritirare un Buono o un Fondo. La risorsa resta attiva mentre la richiesta è in sospeso; il proprietario può annullarla e un amministratore può approvarla o respingerla. Il ritiro non elimina contratti, saldi o cronologia. |
-| **Ritiro di un Fondo** | Dopo l'approvazione, blocca nuovi scambi e depositi nel Fondo, mantenendo possibili i prelievi disponibili. Non cancella i precedenti registri di regolamento. |
+| **Ritiro di un Fondo dal catalogo** | Dopo l'approvazione, rimuove il Fondo dalla ricerca attiva nell'app e dai nuovi percorsi di scambio supportati. Non distrugge il contratto, non impedisce ogni ricezione ordinaria di token, non cancella i regolamenti precedenti e non elimina i poteri di prelievo ancora disponibili al proprietario. |
 | **Prelievo della liquidità del Fondo** | Consente al proprietario del Fondo di trasferire l'inventario disponibile a un indirizzo scelto. |
 | **Riscossione delle commissioni** | Invia le commissioni maturate dal Fondo al destinatario configurato. |
 
@@ -133,3 +145,5 @@ Prima di effettuare una transazione, ricordi:
 L'App supporta scambi diretti e instradati tramite Fondi dove disponibili. L'instradamento tra catene, il riequilibrio automatico dei Fondi, la compensazione in lotti, l'assicurazione condivisa, gli asset di governance proposti, i programmi di liquidità della rete e i canali di pagamento regolamentati restano proposti o dipendenti dall'implementazione, salvo che una specifica implementazione li identifichi come attivi.
 
 Per maggiori dettagli, consulti gli [esempi semplici e avanzati](/it/introduction/example), la [panoramica del protocollo](/it/protocol/overview) o i [meccanismi di governance](/it/governance/mechanics).
+
+Usi la messaggistica e i controlli di **Assistenza** dell'app per contatti e supporto. Consulti **Titolari** solo quando il suo account ha il permesso; i saldi indicizzati possono essere in ritardo rispetto alla blockchain. Le modifiche al contratto di un Fondo controllato da multisig richiedono le approvazioni configurate, mentre le modifiche al catalogo autorizzate separatamente possono avere permessi diversi. Consulti [Risorse e visibilità](https://software.cosmolocal.credit/core-api/resources-and-visibility), in inglese.

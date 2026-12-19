@@ -12,7 +12,7 @@ Exakte App-Beschriftungen stehen in Anführungszeichen, wenn die Benutzeroberfl�
 | **Herausgeber** | Die Person oder Organisation, die den Gutschein erstellt und für sein Versprechen verantwortlich bleibt. |
 | **Angebot** | Ein Katalogdatensatz, der Waren oder Dienstleistungen beschreibt, die mit einem Gutschein verbunden sind. Er hilft beim Entdecken, beweist aber weder Verfügbarkeit noch Erfüllung. |
 | **Gesuch** | Eine veröffentlichte Beschreibung dessen, was ein Teilnehmer sucht. Sie nimmt für sich allein kein Angebot an, reserviert keine Waren, genehmigt keinen Tausch und begründet keine Verpflichtung. |
-| **Markt** | Der Entdeckungskatalog der App für Gutscheine, Fonds, Angebote, Gesuche und andere öffentliche Informationen. Er ist nicht automatisch ein Tauschplatz, Verkäufer, eine Empfehlung oder Garantie. |
+| **Markt (Marktplatz)** | Der Entdeckungskatalog der App für Gutscheine, Fonds, Angebote, Gesuche und andere öffentliche Informationen. Er ist nicht automatisch ein Tauschplatz, Verkäufer, eine Empfehlung oder Garantie. |
 | **Commitment-Fonds** | Eine verwaltete Vereinbarung, die unterstützte Gutscheine auswählt, Tauschregeln veröffentlicht, Bestände hält und den Tausch ermöglicht. **Fonds** ist die übliche Kurzform. |
 | **Fonds-Verantwortliche Person** | Die verantwortliche Person, Genossenschaft, öffentliche Stelle, Föderation, Multisig, Dienstleistung oder sonstige Struktur, die die Regeln eines Fonds veröffentlicht und verwaltet. |
 | **Inhaber** | Ein Teilnehmer, der einen Gutschein-Saldo kontrolliert. Der Besitz beweist weder Erfüllung noch Bargeldwert oder eine Garantie. |
@@ -34,6 +34,12 @@ Ein Teilnehmer kann ein Gesuch veröffentlichen und über verfügbare Kontakt- o
 
 Bewertungen sind öffentliches Feedback zu einem Gutschein oder Fonds. Sie sind weder ein privater Berechtigungsnachweis noch eine Sorgfaltsprüfung des Betreibers, eine Garantie oder die Feststellung, dass eine Erfüllung erfolgt ist.
 
+Mit den Einstellungen für **Öffentliches Profil** wählen Sie aus, welche persönlichen Angaben und Ressourcenlisten gemeinsam erscheinen. Öffentliche Profile sind standardmäßig mit Profilfoto und ausgewählten Ressourcenbereichen aktiviert. Name, Biografie, Website, Land und weitere persönliche Angaben haben eigene Freigabeeinstellungen. Freigegebene E-Mail, Telefonnummer, Standortname und Kartenpunkt sind für angemeldete Personen in den Profildetails verfügbar. Das Abschalten eines Profils entfernt keine unabhängig veröffentlichten Ressourcen oder öffentlichen Transaktionsaufzeichnungen. Siehe den [Datenschutzhinweis](/de/governance/privacy).
+
+E-Mail und Telefon sind freiwillige Profilangaben, die mehrere Konten gemeinsam verwenden können. Identifizieren Sie Empfänger über Benutzername, Wallet-Adresse, gespeicherten Empfänger oder Empfangs-QR-Code. Kontaktdaten sind keine Empfängerkennungen. Die zugriffsbeschränkte Ansicht **Inhaber** ist vom öffentlichen Profil getrennt: Ein befugter Eigentümer, Multisig-Unterzeichner oder Administrator kann indexierte Bestände nach den Zugriffsregeln des Dienstes einsehen. Öffentliche Blockchain-Bestände bleiben unabhängig davon sichtbar.
+
+Die Nachrichtenfunktion unterstützt Anfragen, Unterhaltungen, Sperren, Meldungen und den Kontakt zum Helpdesk. Das Entfernen einer Unterhaltung aus Ihrem Posteingang löscht weder die Kopie der anderen Person noch sämtliche aufbewahrten Betriebsaufzeichnungen. Die [Software-Dokumentation](https://software.cosmolocal.credit/core-api/messaging) erklärt diese Funktionen und ihre Grenzen auf Englisch.
+
 ## Gutscheine, Tokens und Angebote
 
 Ein **Token** ist ein Saldo auf einer Blockchain oder ein digitaler Vermögenswert. Die Token-Mechanik kann Bestand, Übertragungen, Ablauf und Verbrennung erfassen. Sie verspricht jedoch nicht von sich aus Waren, Dienstleistungen, Umwandlung in Bargeld oder Einlösung.
@@ -41,6 +47,8 @@ Ein **Token** ist ein Saldo auf einer Blockchain oder ein digitaler Vermögenswe
 Ein **Gutschein** ist ein Token oder Datensatz, den ein Herausgeber unter veröffentlichten Bedingungen als einlösbare Verpflichtung darstellt. Diese Bedingungen sollten festlegen, was versprochen wird, wer verantwortlich ist, wo und wann der Gutschein vorgelegt werden kann, welche wesentlichen Grenzen gelten und wie Erfüllung und Beschwerden behandelt werden.
 
 Ein **Angebot** ist der benannte App-Katalogdatensatz für Waren oder Dienstleistungen, die mit einem Gutschein verbunden sind. Im allgemeinen Sprachgebrauch kann „Angebot“ auch etwas bedeuten, das ein Teilnehmer vorschlägt; hier bezeichnet **Angebot** den App-Datensatz.
+
+Die Oberfläche bezeichnet diese Einträge auch als **Angebote**. Ein Angebotspreis beschreibt die aufgeführten Waren oder Dienstleistungen; er ist vom Wert einer Gutscheineinheit und vom Tauschkurs eines Fonds getrennt.
 
 Halten Sie diese vier Ebenen getrennt:
 
@@ -77,7 +85,7 @@ Halten Sie diese vier Ebenen getrennt:
 | **Ausbuchen** | Erfüllte Einheiten so erfassen, dass sie nicht erneut vorgelegt werden können – etwa durch Empfang, Verbrennung, Stornierung oder eine andere Deaktivierung gemäß den veröffentlichten Bedingungen. |
 | **„Stilllegung beantragen“** | Der aktuelle Eigentümer bittet einen Administrator, einen Gutschein oder Fonds stillzulegen. Die Ressource bleibt aktiv, solange der Antrag aussteht; der Antrag kann genehmigt, abgelehnt oder zurückgezogen werden. |
 | **Einen Gutschein stilllegen** | Den Gutschein nach der Genehmigung aus der aktiven Katalognutzung entfernen. Verträge, Salden, Verpflichtungen und Verlauf bleiben bestehen; Stilllegung ist weder Verbrennung noch Ausbuchung. |
-| **Einen Fonds stilllegen** | Nach der Genehmigung neue Fonds-Tausche und Einzahlungen stoppen, während verfügbare Abhebungen möglich bleiben. Frühere Abwicklungsaufzeichnungen bleiben erhalten. |
+| **Einen Fonds aus dem Katalog nehmen** | Den Fonds nach Genehmigung aus der aktiven Suche der App und aus neuen unterstützten Tauschabläufen entfernen. Verträge, Bestände, frühere Aufzeichnungen und bestehende Entnahmebefugnisse des Eigentümers bleiben erhalten. Gewöhnliche Token-Eingänge werden nicht generell blockiert. |
 | **Fonds-Einzahlung oder Beitrag** | Vermögenswerte an einen `SwapPool` übertragen. Rechte auf Rückzahlung, Abhebung, Belohnung oder Governance bestehen nur, wenn sie gesondert offengelegt wurden. |
 | **Fonds-Tausch** | Unterstützte Vermögenswerte über einen `SwapPool` tauschen. Dies ist weder die Erfüllung durch den Herausgeber noch automatisch ein Darlehen. |
 | **Routenerkennung** | Mögliche Wege durch konfigurierte Beziehungen zwischen Fonds finden. Die Erkennung ist eine Schätzung, kein ausführbares Versprechen. |
@@ -88,6 +96,10 @@ Halten Sie diese vier Ebenen getrennt:
 | **Gebühren einziehen** | Aufgelaufene Fondsgebühren an den konfigurierten Empfänger senden. |
 
 Verwenden Sie **Tauschabwicklung** für die Übertragungen auf der Blockchain und die Gebührenverbuchung, die einen Fonds-Tausch abschließen. Verwenden Sie **Vorlage zur Einlösung**, **Erfüllung** und **Ausbuchung** für den getrennten realen Lebenszyklus eines Gutscheins.
+
+In der aktuellen App öffnet **Einlagen** den normalen Ablauf **Senden** mit dem Fonds als Empfänger. Dadurch wird Bestand beigetragen, ohne einen anderen Gutschein zu erhalten. Das unterscheidet sich von der weiterhin vorhandenen Vertragsfunktion `deposit()`, deren Prüfungen die [Software-Dokumentation](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) auf Englisch beschreibt.
+
+Die Herausnahme und die Katalogkontrollen regeln den Katalog der App und die unterstützten Abläufe. Sie sperren nicht sämtliche Übertragungen eines Tokens und zerstören keinen Vertrag. Auch der Austausch einer Anmeldekarte lässt den öffentlichen Verlauf bestehen: Vermögenswerte und Kontrolle müssen erfolgreich übertragen werden, und die Multisig-Unterzeichnerrolle einer alten Karte muss gesondert geändert werden.
 
 ## Produkt- und Protokollebenen
 
@@ -114,9 +126,15 @@ Halten Sie diese Wertbegriffe getrennt:
 - **Orakelreferenz:** externe Daten, die ein konfiguriertes Bewertungsmodul verwendet; und
 - **Einlösebedingungen:** was der Herausgeber unter welchen Bedingungen verspricht.
 
+Der **Preis** eines Angebots ist vom Anbieter eingegebener Text je Verkaufseinheit, angezeigt in der aktuellen Rechnungseinheit des Gutscheins. Er kann etwa „ab 20“ oder „Preis auf Anfrage“ lauten. Er ist vom **Gutscheinwert** und vom Tauschkurs eines Fonds getrennt. Das Ändern der angezeigten Einheit rechnet einen Anbieterpreis nicht automatisch um und autorisiert keine Zahlung. Eine optionale Bestellnachricht beschreibt Waren oder Dienstleistungen; sie ändert den bereits gesendeten Gutscheinbetrag nicht.
+
 **Kredit** bezeichnet in der App erreichbare Verpflichtungen und Tauschkapazität. Damit ist nicht automatisch eine persönliche Kreditaufnahme, ein Darlehen, eine Bewertung der Leistungsfähigkeit des Herausgebers oder eine Garantie gemeint.
 
-Die Beschriftung **„Kreditlimit“** bezeichnet die konfigurierte Obergrenze für den Token-Saldo eines Fonds: den Höchstbetrag dieses Tokens, den der Fonds nach einer Einzahlung halten darf. Die im Whitepaper vorgeschlagenen rollierenden, konto- und netzwerkweiten Grenzen sind andere Mechanismen.
+Das **„Kreditlimit“** ist ein Schwellenwert je Gutschein für eingehende Tauschvorgänge in einem Fonds. Vor der Annahme eines Tauschs prüft der Fonds seinen vorhandenen Bestand dieses Gutscheins plus die eingehende Menge gegen das konfigurierte Limit. Die App kann das Limit in der Rechnungseinheit des Fonds anzeigen; der Vertrag prüft Gutschein-Basiseinheiten. Die im Whitepaper vorgeschlagenen rollierenden, kontobezogenen und netzweiten Limits sind andere Mechanismen.
+
+**Erreicht oder überschreitet der Bestand eines Gutscheins in einem Fonds dessen Kreditlimit, kann keine weitere Menge dieses Gutscheins hineingetauscht werden.** Eine direkte Sendung kann dies verursachen. Eingehende Tauschvorgänge brauchen genügend Spielraum unter dem Limit; dieser kann entstehen, wenn der Bestand sinkt oder die fondsverantwortliche Person das Limit erhöht. Zulässige Tauschvorgänge, die diesen Gutschein entnehmen, können weiterhin stattfinden.
+
+Eine direkte Sendung trägt Bestand bei, ohne einen anderen Gutschein zurückzugeben. Sie kann den Bestand über das Kreditlimit erhöhen, soweit die Übertragungsregeln des Gutscheins es zulassen; dieser tatsächliche Bestand beeinflusst spätere eingehende Tauschvorgänge. Der Gutschein wird dadurch nicht automatisch für den Tausch zugelassen. „Einzahlungslimit“ ist für die aktuelle App-Dokumentation veraltete Terminologie; sie darf keine durchgesetzte Empfangsobergrenze suggerieren. Die Vertrags-API mit Prüfungen, Limits mit dem Wert 0 gegenüber fehlenden Limits und die genaue Berechnung erklärt [Kreditlimits und direkte Beiträge](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) auf Englisch.
 
 Protocol v1.1.0 kann bei jedem Fonds-Tausch eine **Fondsgebühr** und zusätzlich eine **Protokollgebühr** berechnen. Ein Tausch über eine Route weist beide Gebühren für jeden Schritt aus. Die aktuelle App berechnet keine gesonderte Gebühr für den Routing-Dienst. Das vorgeschlagene Whitepaper-Modell beschreibt getrennt eine künftige Netzwerkbeteiligung und mögliche Servicegebühren.
 

@@ -5,7 +5,7 @@ import { resolve } from 'node:path'
 import { literalStrongMarkers } from './heading_data.mjs'
 import { keepsPreviousSoftwareSource, softwareDocsRollout } from './software_reference_rollout.mjs'
 import { keepsPreviousPaperSource, paperReviewEntry, supersedesPaperSource, whitePaperRelease } from './white_paper_release.mjs'
-import { reviewedEnglishSource, supersedesProductionSource } from './production_alignment.mjs'
+import { currentProductionPage, reviewedEnglishSource, reviewedSnapshot, supersedesProductionSource } from './production_alignment.mjs'
 
 const root = resolve(import.meta.dirname, '..')
 const read = (path) => readFileSync(resolve(root, path), 'utf8')
@@ -35,6 +35,16 @@ for (const [route, entry] of Object.entries(report.pages)) {
     ? reviewedEnglishSource(`docs/pages/${entry.source}`, entry.sourceSha256)
     : read(`docs/pages/${entry.source}`)
   const translated = read(`docs/pages/zh/${entry.source}`)
+  const production = currentProductionPage('zh', route)
+  if (production) {
+    assert.equal(hash(translated), production.sha256, `${route}: production translation changed`)
+    // The original source/review remains historical evidence; the complete
+    // production gate proves the exact retained target and every new unit.
+    assert.equal(hash(source), entry.sourceSha256, `${route}: historical reviewed English changed`)
+    assert.equal(production.previousSourceSha256, entry.sourceSha256, `${route}: historical source provenance changed`)
+    assert.equal(hash(reviewedSnapshot(production.previousTarget)), entry.sha256, `${route}: historical reviewed Chinese changed`)
+    continue
+  }
   if (supersedesPaperSource(route, entry.sourceSha256)) {
     assert.equal(hash(source), whitePaperRelease.source.routes[route].sha256, `${route}: new publication source changed`)
     if (keepsPreviousPaperSource('zh', route)) {
@@ -78,6 +88,15 @@ for (const [route, entry] of Object.entries(report.precedingReview.routes)) {
   }
   assert.deepEqual(entry, softwareReview.pages[route], `${route}: preceding review changed`)
   const source = manifest.pages[route].source
+  const production = currentProductionPage('zh', route)
+  if (production) {
+    assert.equal(hash(reviewedEnglishSource(`docs/pages/${source}`, entry.sourceSha256)), entry.sourceSha256, `${route}: preceding reviewed English changed`)
+    assert.equal(production.previousSourceSha256, entry.sourceSha256, `${route}: preceding source provenance changed`)
+    assert.equal(hash(reviewedSnapshot(production.previousTarget)), entry.sha256, `${route}: preceding reviewed Chinese changed`)
+    assert.equal(hash(read(`docs/pages/zh/${source}`)), production.sha256, `${route}: current production Chinese changed`)
+    covered.add(route)
+    continue
+  }
   if (keepsPreviousSoftwareSource('zh', route)) {
     assert.equal(softwareDocsRollout.locales.zh.reviewedSources[route], entry.sourceSha256, `${route}: preceding reviewed source differs`)
     assert.equal(manifest.pages[route].sourceSha256, entry.sourceSha256, `${route}: pending translation source changed`)

@@ -2,15 +2,15 @@
 
 > **Übersetzung zur leichteren Lesbarkeit.** Diese Übersetzung dient der leichteren Lesbarkeit. Der englische Text ist der Ausgangstext und maßgeblich, soweit das anwendbare Recht nichts anderes verlangt. [Englischen Ausgangstext lesen.](/governance/privacy)
 
-**Version des Ausgangstextes: 1.0**
+**Version des Ausgangstextes: 1.1**
 
-**Veröffentlichungs- und Geltungsdatum des englischen Textes: 9. November 2026**
+**Veröffentlichungs- und Geltungsdatum des englischen Textes: 19. Dezember 2026**
 
-**Veröffentlichungsdatum der Übersetzung: 9. November 2026**
+**Veröffentlichungsdatum der Übersetzung: 19. Dezember 2026**
 
 Dieser Datenschutzhinweis erläutert, wie die Grassroots Economics Foundation (**GEF**, **wir**, **uns** oder **unser**) personenbezogene Daten verarbeitet, wenn Sie die Cosmo-Local Credit App unter `cosmolocal.credit` und die damit verbundenen von GEF betriebenen Dienste besuchen oder nutzen (zusammen die **App**).
 
-> **Vor dem Veröffentlichen lesen.** Ihr privates Profil ist kein öffentliches Profil. Informationen, die Sie in einen Gutschein, Fonds, ein Angebot, ein Gesuch, einen Katalog oder einen Beitrag eingeben oder kopieren, können dennoch über diese Ressource veröffentlicht werden. Beschreibung, Bedingungen, Bilder, Tags, Wallet-Adressen und genaue Kartenkoordinaten einer Ressource können ohne Anmeldung sichtbar sein. Kontaktdaten zu einem Gutschein, Fonds oder Gesuch werden nur über Ressourcen- oder Kontaktfunktionen für angemeldete Personen angezeigt; die empfangende Person kann sie dennoch kopieren oder weitergeben.
+> **Prüfen Sie Ihre Freigabeeinstellungen.** Die App hat eine öffentliche Profilansicht und private Kontoinformationen. Öffentliche Profile sind standardmäßig mit Foto und ausgewählten Ressourcenlisten aktiviert. Persönliche Angaben haben getrennte Freigabeeinstellungen. Informationen, die Sie in eine veröffentlichte Ressource eingeben oder kopieren, können ebenfalls öffentlich werden, darunter Beschreibungen, Bedingungen, Bilder, Tags, Wallet-Adressen und genaue Kartenkoordinaten. Für freigegebene Profilkontakte und Standortangaben sowie Kontaktfelder in Gutscheinen, Fonds und Gesuchen ist eine Anmeldung erforderlich; die empfangende Person kann sie dennoch kopieren oder weitergeben.
 
 Dieser Hinweis ergänzt die [Nutzungsbedingungen](/de/governance/terms) und die [Datenschutzrichtlinie](/de/governance/data-protection).
 
@@ -45,6 +45,10 @@ Je nach den von Ihnen genutzten Funktionen können wir Folgendes erheben:
 
 Ihr Benutzername unterscheidet sich von Ihrem privaten Profilnamen. Er dient als Empfängerkennung und kann zusammen mit Ihrer Wallet-Adresse an eine angemeldete Person ausgegeben werden, die den genauen Benutzernamen eingibt. Ihr Profil kann zum Vorausfüllen von Formularen verwendet werden. Das Vorausfüllen veröffentlicht ein Feld jedoch erst, wenn Sie die Ressource selbst veröffentlichen.
 
+Die aktuellen Standardeinstellungen aktivieren das öffentliche Profil, das Foto und Listen von Gutscheinen, Angeboten, Gesuchen, Fonds und Katalogen. Name, Biografie, Website, E-Mail, Telefon, Land, Standortname, genauer Kartenpunkt, bevorzugte Rechnungseinheit und Beiträge sind nicht ausgewählt. Sie können diese Auswahl unter **Öffentliches Profil** ändern. Zur öffentlichen Identität gehören Wallet-Adresse und, soweit vorhanden, Benutzername. Ausgewählte persönliche Angaben können im öffentlichen Profil angezeigt werden; ausgewählte Kontakt- und Standortangaben werden nur über den angemeldeten Zugriff auf Profildetails ausgegeben. Diese Einstellungen verbergen weder unabhängig veröffentlichte Ressourcen noch öffentliche Blockchain-Aufzeichnungen.
+
+E-Mail und Telefon sind freiwillig und keine eindeutigen Kontokennungen. Mehrere Konten können dieselben Kontaktdaten verwenden. Die aktuelle Empfängersuche nutzt Benutzernamen, Wallet-Adressen, gespeicherte Empfänger und Fondsidentitäten statt E-Mail oder Telefon. Das Abschalten des öffentlichen Profils löscht das Konto nicht und verhindert nicht zwangsläufig eine erlaubte Empfängeridentitätssuche.
+
 Autorisierte Administratoren können das Kontoverzeichnis nach Name, Benutzername, E-Mail-Adresse, Telefonnummer oder Wallet-Adresse durchsuchen. Sie können Identitäts- und Kontaktfelder des Kontos, Rolle, Status, Ressourcenlimits und zugehörige Ressourcen einsehen, soweit dies für Betrieb, Support, Moderation und Sicherheit der App erforderlich ist. Dieses Verzeichnis ist nicht öffentlich.
 
 ### Authentifizierungs-, Wallet- und Transaktionsdaten
@@ -52,6 +56,8 @@ Autorisierte Administratoren können das Kontoverzeichnis nach Name, Benutzernam
 Wir können Wallet-Adressen, signierte Nachrichten, Transaktionsfreigaben, Signaturen, Kennungen von Passkey-Anmeldedaten und Koordinaten öffentlicher Schlüssel, den Status von Anmeldedaten, Sitzungskennungen und -rollen, Transaktionsanfragen, Aufzeichnungen zur Weiterleitung, Daten zu Ersatztransaktionen und den Transaktionsstatus verarbeiten. Wird eine Anmeldekarte ersetzt, können wir die alte und neue Wallet-Adresse, Nachweise der angeforderten Änderung, den Status des verknüpften Passkeys und die für die Fortsetzung oder Prüfung der Änderung erforderlichen Betriebsaufzeichnungen speichern.
 
 Die App speichert das private Material ihrer Browser-Anmeldekarte im lokalen Speicher dieses Browsers, damit der Browser signieren kann. GEF-Dienste erhalten Signaturen und signierte Transaktionen, nicht den unverarbeiteten privaten Schlüssel. Ein Passkey-Anbieter schützt den privaten Schlüssel des Passkeys; die App und ihre Dienste verwenden die Kennung der Anmeldedaten, das Material des öffentlichen Schlüssels, die Abfrage und die signierte Bestätigung, die zur Registrierung oder Prüfung erforderlich sind. Wenn Sie eine Papier-Wallet, eine Anmeldekarte, einen Passkey oder andere Anmeldedaten verwenden, sind Sie für den Schutz des Geräts und des privaten Materials verantwortlich.
+
+Web- und Verwaltungssitzungen verwenden getrennte Cookies. Aktuelle Sitzungen laufen nach zwei Stunden ohne anrechenbare Aktivität ab; eine Interaktion im Vordergrund kann die aktuelle Sitzung verlängern. Zur Abstimmung zwischen Tabs speichert der Browser Sitzungskennungen, die nicht geheim sind, und Ablaufzeiten. Sitzungsabfragen, Hintergrundabfragen und das Wiederherstellen einer Verbindung verlängern die Frist nicht von selbst. Die Abmeldung oder das Erreichen der Frist entfernt aktive lokale Signier-Zugangsdaten der App und den privaten Abfragezustand; pausierte Tabs bereinigen diese bei ihrer Fortsetzung. Dadurch werden keine heruntergeladenen Anmeldekarten, Sicherungskopien, beim Anbieter gespeicherten Passkeys oder öffentlichen Aufzeichnungen gelöscht. Schützen Sie diese gesondert.
 
 Wird ein Gutschein oder Fonds von einer kompatiblen Multisig kontrolliert, können wir die Multisig-Adresse, die Wallet-Adressen der unterzeichnenden Personen, den Genehmigungsschwellenwert, vorgeschlagene Transaktionen, Bestätigungen, den Ausführungsstatus und die zur Anzeige und Bedienung der Multisig-Steuerung erforderlichen Berechtigungen verarbeiten. Eigentümeradresse, Kreis der unterzeichnenden Personen und Schwellenwert können bei einer öffentlichen Eigentumsprüfung ausgegeben werden und auch auf einer öffentlichen Blockchain sichtbar sein.
 
@@ -77,23 +83,29 @@ Veröffentlichen Sie keine personenbezogenen Daten, Bilder, Kontaktdaten oder ge
 
 ## 4. Was wird öffentlich?
 
-Die App unterscheidet fünf wichtige Sichtbarkeitsstufen.
+Die Sichtbarkeit hängt von den Informationen, Freigabeeinstellungen und erlaubten Zugriffen der jeweiligen Funktion ab.
 
 | Sichtbarkeit | Bedeutung |
 | --- | --- |
-| Private Profil- und Kontodaten | Profilname, E-Mail-Adresse, Telefonnummer, gespeicherter Standort, Einstellungen, Authentifizierungsaufzeichnungen und ähnliche Kontoinformationen werden zum Betrieb der App verwendet und nicht automatisch in Antworten zu öffentlichen Ressourcen aufgenommen. Berechtigte Beschäftigte und Dienstleister von GEF können darauf zugreifen, wenn dies für ihre Arbeit erforderlich ist. Autorisierte Administratoren können außerdem das nicht öffentliche Kontoverzeichnis durchsuchen und verwalten. |
-| Exakte Empfängersuche | Ein angemeldeter Nutzer, der Ihren exakten Benutzernamen oder Ihre vollständige Telefonnummer eingibt, kann Ihren öffentlichen Benutzernamen und Ihre Wallet-Adresse erhalten. Teile eines Benutzernamens führen nicht zu einem Nutzerergebnis. Die für die Suche eingegebene Telefonnummer, Ihr privater Profilname, Ihre E-Mail-Adresse, Telefonnummer und Ihr gespeicherter Standort werden im Empfängerergebnis nicht zurückgegeben. |
+| Private Profil- und Kontodaten | Nicht freigegebene persönliche Angaben, Authentifizierungsaufzeichnungen und ähnliche Kontoinformationen dienen dem Betrieb der App. Sie werden nicht automatisch in öffentliche Ressourcenantworten kopiert. Befugte GEF-Mitarbeitende und Dienstleister können darauf zugreifen, soweit ihre Arbeit es erfordert. Befugte Administratoren können auch das nicht öffentliche Kontoverzeichnis durchsuchen und verwalten. |
+| Empfängeridentitätssuche | Eine angemeldete Person kann einen exakt passenden Benutzernamen oder eine Wallet-Adresse auflösen und unterstützte Fondsidentitäten finden. Die Ergebnisse benennen Benutzername oder Fonds, Adresse und Blockchain; private Profilnamen und Kontaktdaten werden nicht ausgegeben. E-Mail und Telefon sind keine Suchschlüssel für Empfänger. Gespeicherte Empfänger und Empfangs-QR-Codes können bei der Adressauswahl helfen. |
+| Öffentliches Profil | Ein aktiviertes Profil zeigt Adresse, gegebenenfalls Benutzername, ausgewählte öffentliche Angaben und ausgewählte Ressourcenbereiche. Standardmäßig gehören das Foto und Listen von Gutscheinen, Angeboten, Gesuchen, Fonds und Katalogen dazu. Weitere persönliche Angaben werden gesondert gesteuert. Freigegebene E-Mail, Telefonnummer, Standortname und genauer Kartenpunkt sind nur über den angemeldeten Zugriff auf Profildetails verfügbar. Ein öffentlicher Profilbereich für Transaktionsaktivität wird nicht bereitgestellt. |
 | Öffentliche Katalog- und Ressourcendaten | Veröffentlichte Beschreibungen, Bedingungen, Bilder, Tags, Wallet- und Vertragsadressen, Standorte, genaue Koordinaten, Angebote, Gesuche, Beiträge, Bewertungen, Fondsregeln und technische Einstellungen können ohne Anmeldung eingesehen werden. Öffentliche Felder können indiziert, kopiert, geteilt oder mit einer Wallet oder anderen Ressource verknüpft werden. |
 | Angemeldeter Ressourcenkontakt | E-Mail, Telefonnummer, Website oder Kontaktanweisungen, die absichtlich zu einem Gutschein, Fonds oder Gesuch hinzugefügt wurden, werden aus abgemeldeten Katalog- und Detailantworten entfernt. Eine angemeldete Person kann den vollständigen kontaktbezogenen Gutschein- oder Fondsdatensatz oder die für ein aktives Gesuch ausgewählten Kontaktmethoden anfordern. Der Empfänger kann diese Informationen weiterhin kopieren, verwenden oder freigeben. Stillgelegte Ressourcen haben einen eingeschränkteren Eigentümer- oder Administratorzugriff. |
+| Zugriffsbeschränkte Listen der Gutscheininhaber | Der Dienst liefert indexierte Inhaberadressen und Bestände an einen befugten Gutscheineigentümer, einen Unterzeichner der Multisig-Wallet, die den Gutscheinvertrag besitzt, oder befugte Verwaltungsmitarbeitende, einschließlich regional Zuständiger innerhalb ihrer Befugnisse. Ergebnisse können Fonds, Multisigs und Kontoidentitäten nach den Profilfreigaberegeln mit erlaubten Profil- und Nachrichtenlinks benennen. Sie stellen kein allgemeines Verzeichnis privater Kontaktdaten dar. Indexierte Bestände können dem Blockchain-Stand hinterherhinken. |
 | Öffentliche Blockchain-Aufzeichnungen | Wallet-Adressen, Verträge, Salden, Bestände, Übertragungen, Beträge, Gegenparteien, Zeitstempel, Signaturen und Vertragsaktionen können dauerhaft über öffentliche Netzwerke und unabhängige Block-Explorer sichtbar sein. GEF kann eine öffentliche Blockchain weder löschen noch umschreiben. |
 
 App-Nachrichten sind nicht öffentlich. Die beiden Teilnehmer können die Wallet-Adresse, den Benutzernamen, den Avatar, Nachrichten, Bilder, den Gesprächsstatus und die Zeitstempel des jeweils anderen sehen. Lesemarker, Sperrlisten und Anfragekontingente sind betriebliche Aufzeichnungen und nicht öffentlich.
 
 Das Entfernen einer Ressource aus dem App-Katalog entfernt keine Kopien, die bereits von anderen Personen, Suchdiensten, Archiven, unabhängigen Indexierern oder öffentlichen Blockchains erstellt wurden.
 
+Das Abschalten eines öffentlichen Profils entfernt diese Zusammenstellung aus dem Profildienst; es entfernt keine öffentlichen Blockchain-Bestände und verspricht keine Anonymität. Der Inhaberlisten-Zugriff ist eine Berechtigungsgrenze der App, keine Einschränkung dessen, was unabhängige Blockchain-Leser sehen können.
+
 ## 5. Öffentliche Ressourcenfelder
 
 Die für eine Ressource verfügbaren Felder können sich mit der Weiterentwicklung der App ändern. Das vor der Veröffentlichung angezeigte Formular informiert am unmittelbarsten darüber, was Sie veröffentlichen möchten.
+
+Regionale Veröffentlichungsregeln können eine Prüfung neuer Einträge oder eingereichter Änderungen verlangen. Befugte Administratoren und regionale Prüfende können Ressourcen im Rahmen ihrer zugewiesenen Rechte einsehen, korrigieren, genehmigen, ablehnen, herausnehmen oder wiederherstellen. Prüfaufzeichnungen können vorgeschlagenen Inhalt, Grund, handelnde Person, Region, Entscheidung und Zeitstempel enthalten. Eine ausstehende Änderung ersetzt den bestehenden öffentlichen Eintrag nicht automatisch. Diese Katalogentscheidungen löschen keine Verträge, Bestände oder öffentlichen Verläufe.
 
 | Ressource | Informationen, die öffentlich werden können |
 | --- | --- |
@@ -131,11 +143,11 @@ Wir behandeln Ihre Entscheidung, ein Feld zu veröffentlichen, nicht als Einwill
 
 ## 8. Erforderliche und optionale Daten
 
-Die App kennzeichnet erforderliche Felder im jeweiligen Formular. Für die derzeitige geführte Kontoerstellung sind eine Wallet-Adresse und ein Authentifizierungsnachweis, ein Name, ein Profilbild, ein Land und ein gespeicherter Standort, eine bevorzugte Währung sowie mindestens eine E-Mail-Adresse oder Telefonnummer erforderlich. Ein Benutzername ist optional. Andere Wege zur Anmeldung oder Kontowiederherstellung können vorübergehende Systemwerte anlegen, bis die nutzende Person ihr Profil vervollständigt oder korrigiert. Bestimmte Funktionen können zusätzliche Transaktions-, Kontakt-, Standort-, Berechtigungs- oder Ressourceninformationen verlangen.
+Die App kennzeichnet Pflichtfelder im jeweiligen Formular. Die aktuelle geführte Kontoerstellung verlangt eine Wallet-Adresse und einen Authentifizierungsnachweis, einen Namen, ein Profilbild, ein Land und einen gespeicherten Standort sowie eine bevorzugte Rechnungseinheit. E-Mail und Telefon sind freiwillig; ein Benutzername ist im Profilschema optional und kann bei der Einführung vorgeschlagen werden. Andere Anmelde- oder Kontowiederherstellungswege können vorläufige Systemwerte anlegen, bis die Person ihr Profil vervollständigt oder berichtigt. Einzelne Funktionen können zusätzliche Transaktions-, Kontakt-, Standort-, Berechtigungs- oder Ressourcenangaben verlangen. Freiwillige Profilkontakte entbinden einen Herausgeber nicht davon, die nach seinen Gutscheinbedingungen und den Nutzungsbedingungen erforderlichen Kontakt- und Streitbeilegungsinformationen bereitzustellen.
 
 Andere Profil- und Ressourcenfelder sind optional, sofern das Formular nichts anderes angibt. Wenn Sie erforderliche Informationen nicht bereitstellen, können wir möglicherweise kein Konto erstellen, Sie nicht authentifizieren, keine Transaktion übermitteln, keine Ressource veröffentlichen, keinen Support leisten, keine gesetzliche Anforderung erfüllen oder die gewünschte Funktion nicht bereitstellen.
 
-Optional bedeutet nach der Veröffentlichung nicht privat. Optionale Kontaktdaten, Bilder, Beschreibungen oder Kartenmarkierungen werden öffentlich, wenn Sie sie einer Ressource hinzufügen und diese veröffentlichen.
+Auch freiwillige Felder können geteilt werden. Ihre Sichtbarkeit folgt den oben beschriebenen Profilkontrollen und ressourcenspezifischen Zugriffsregeln. Informationen, die in eine öffentliche Beschreibung, ein Bild, einen Anhang oder Kartenpunkt kopiert werden, können öffentlich werden, selbst wenn das entsprechende Profilfeld privat ist. Für gesonderte Kontaktfelder gilt der in diesem Hinweis beschriebene engere Zugriff.
 
 ## 9. Wie wir Daten erhalten
 
@@ -236,6 +248,8 @@ Sie können sich auch beim [Office of the Data Protection Commissioner](https://
 ## 17. Änderungen dieses Hinweises
 
 GEF überprüft diesen Hinweis, wenn sich das Verhalten der App, Anbieter, rechtliche Anforderungen oder Datenpraktiken wesentlich ändern. Wir veröffentlichen die aktuelle Fassung und ihr Inkrafttretungsdatum auf dieser Seite und stellen alle zusätzlichen Hinweise bereit oder holen die nach anwendbarem Recht erforderliche Einwilligung ein.
+
+Version 1.1 aktualisiert die Sachbeschreibungen zu freiwilligen Kontaktdaten, Empfängeridentität, öffentlichen Profileinstellungen, zugriffsbeschränkten Inhaberlisten, regionaler Katalogprüfung und Sitzungsablauf. Die in diesem Hinweis genannten Zwecke, Rechtsgrundlagen, Rechte, Beschwerdewege und Verantwortlichkeiten gelten weiter.
 
 Ein späterer Hinweis macht zuvor private Daten nicht öffentlich. Die Sichtbarkeit einer Ressource richtet sich nach den Feldern, Steuerelementen und Hinweisen, die bei ihrer Veröffentlichung oder späteren Bearbeitung gelten.
 

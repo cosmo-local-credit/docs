@@ -3,6 +3,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { productionAlignment } from './production_alignment.mjs'
 import {
   policyLocale,
   policyRegistry,
@@ -14,6 +15,10 @@ const locale = process.argv[2]
 if (!locale || locale === 'en') {
   console.error('Usage: node scripts/refresh_policy_manifest.mjs <locale>')
   process.exit(2)
+}
+
+if (productionAlignment.locales[locale]) {
+  throw new Error('This legacy policy refresh predates Privacy v1.1. Use the scoped production translation review/promoter; refreshing four policy hashes would overwrite current or pending review provenance.')
 }
 
 const catalog = policyLocale(locale)

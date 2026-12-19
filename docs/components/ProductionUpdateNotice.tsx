@@ -1,10 +1,11 @@
 import copy from '../i18n/production-notices.json'
+import revisions from '../i18n/production-locales.json'
 
 export function ProductionUpdateNotice({ locale, sourcePath }: { locale: string; sourcePath: string }) {
   const publication = sourcePath === '/white-paper' || (
     sourcePath.startsWith('/white-paper/') && sourcePath !== '/white-paper/archive'
   )
-  const pending = locale !== 'en' && copy.routes.includes(sourcePath)
+  const pending = locale !== 'en' && !(revisions.current as readonly string[]).includes(locale) && copy.routes.includes(sourcePath)
   if (!publication && !pending) return null
   const fullPublication = publication && locale === 'en'
   return (

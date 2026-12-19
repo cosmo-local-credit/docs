@@ -1,6 +1,10 @@
 # Aan de slag
 
-Cosmo-Local Credit (CLC) helpt mensen te beschrijven wat ze aanbieden, bekend te maken wat ze nodig hebben en Waardebonnen uit te wisselen via onafhankelijk bestuurde Commitmentfondsen. Open de [CLC App](https://cosmolocal.credit) om te beginnen.
+De **CLC App is in gebruik** op [cosmolocal.credit](https://cosmolocal.credit). [Grassroots Economics Foundation](https://grassecon.org) (GEF) bouwt, onderhoudt en beheert de dienst.
+
+Cosmo-Local Credit (CLC) helpt mensen hun aanbod te beschrijven, hun behoeften te publiceren en waardebonnen uit te wisselen via onafhankelijk bestuurde Commitmentfondsen.
+
+Deze instructies beschrijven de werkende App. De [Whitepaper](/nl/white-paper) verkent ook toekomstige ontwikkelingen, die als voorgesteld of afhankelijk van de uitrol worden aangeduid.
 
 Het basisidee is eenvoudig:
 
@@ -18,7 +22,7 @@ Zie [Begrippen en woordenschat](/nl/introduction/concepts) voor de precieze defi
 
 ### 1. Verken de Markt en Verzoeken
 
-Bekijk de [CLC App](https://cosmolocal.credit) voordat je iets maakt. De **Markt** is een catalogus om aanbod te vinden, niet automatisch een verkoper, ruilplaats, goedkeuring of garantie.
+Bekijk de [CLC App](https://cosmolocal.credit) voordat je iets maakt. De **Marktplaats** is een catalogus om aanbod te ontdekken, en daarmee niet automatisch een verkoper, handelsplaats, aanbeveling of garantie. Deze documentatie noemt dit ook de Markt.
 
 Controleer bij een Waardebon:
 
@@ -36,6 +40,10 @@ De App gebruikt een account voor toegang tot je profiel en sessie, en een **Port
 
 De interface vraagt je tijdens de registratie en vóór het publiceren van een Waardebon of Fonds om de voorwaarden te bevestigen. Lees eerst de [Gebruiksvoorwaarden](/nl/governance/terms) en [Privacyverklaring](/nl/governance/privacy).
 
+E-mail en telefoon zijn optionele profielgegevens. Bewaar je aanmeldkaart of passkey veilig: een e-mailadres of telefoonnummer vervangt de toegangsgegevens van je Portemonnee (Wallet) niet. De App meldt je af na twee uur zonder activiteit die de sessie verlengt. Meld je op een gedeeld apparaat af wanneer je klaar bent en bewaar een veilige kopie van je toegangsgegevens. Zie [Accounts en authenticatie](https://software.cosmolocal.credit/core-api/authentication) voor de technische werking.
+
+Controleer de instellingen voor **Openbaar profiel** voordat je persoonlijke informatie deelt. Het basisprofiel en geselecteerde lijsten met resources zijn standaard ingeschakeld; contact- en locatievelden hebben afzonderlijke instellingen voor delen. De Privacyverklaring legt uit wat bezoekers, aangemelde gebruikers en bevoegde medewerkers kunnen zien.
+
 ### 3. Maak een Waardebon en Aanbieding
 
 Maak een Waardebon voor iets dat je redelijkerwijs kunt leveren. Zie het als je eigen cadeaubon: je beschrijft wat die vertegenwoordigt en onder welke voorwaarden die kan worden gebruikt.
@@ -48,6 +56,10 @@ Een volledige Waardebon heeft verschillende afzonderlijke lagen:
 4. de daadwerkelijke nakoming door de Uitgever.
 
 Het maken of uitgeven van een token bewijst niet dat er een Aanbieding bestaat, dat de Uitgever voldoende capaciteit heeft of dat Grassroots Economics Foundation (GEF) de nakoming garandeert.
+
+Houd de **waarde van de Waardebon**, de **Prijs** van een Aanbieding per verkoopeenheid en de wisselkoers van een Fonds uit elkaar. Een prijs mag tekst zijn, zoals ‘vanaf 20’ of ‘vraag een prijsopgave’, in de huidige rekeneenheid van de Waardebon. Spreek vóór betaling af welke goederen of diensten worden geleverd en hoeveel Waardeboneenheden je verstuurt; een bestelbericht berekent of wijzigt dat overgemaakte bedrag niet.
+
+Publicatie kan afhangen van regionale regels voor vermeldingen. Een vermelding die op beoordeling wacht of een voorbereide wijziging is nog niet de openbare versie. Controleer de status in de App; goedkeuring van een vermelding garandeert niet dat de Uitgever zijn verplichtingen nakomt.
 
 ### 4. Publiceer of beantwoord een Verzoek
 
@@ -62,7 +74,7 @@ Een Commitmentfonds selecteert Waardebonnen en maakt de uitwisseling ervan mogel
 - de verantwoordelijke **Fondsbeheerder** en de huidige contracteigenaar;
 - toegelaten Waardebonnen en andere ondersteunde activa;
 - methoden voor wisselkoersen of offertes;
-- de App-instelling **‘Kredietlimiet’**, die een bovengrens voor het tokensaldo van het Fonds is en geen persoonlijk krediet;
+- de **‘Kredietlimiet’** van de App, die inkomende swaps per Waardebon regelt en geen persoonlijke lening is;
 - Fonds- en protocolkosten;
 - de beschikbare voorraad en de bevoegdheid van de Fondseigenaar om liquiditeit op te nemen;
 - beheerders van proxy's, multisigs en afhankelijkheden; en
@@ -70,9 +82,13 @@ Een Commitmentfonds selecteert Waardebonnen en maakt de uitwisseling ervan mogel
 
 Bij een storting worden activa overgedragen aan de `SwapPool` van het Fonds. Protocol v1.1.0 geeft een storter niet automatisch recht op Fondsaandelen, terugbetaling, opname, een beloning of bestuur.
 
+De huidige knop **Storten** opent **Verzenden** met het Fonds als ontvanger. Je draagt waardebonnen bij zonder een andere waardebon terug te krijgen. Rechtstreekse overboekingen kunnen het saldo boven de kredietlimiet brengen. **Op of boven die limiet kan geen extra hoeveelheid van dezelfde waardebon via een swap binnenkomen** totdat er voldoende ruimte ontstaat. Andere swaps die aan de voorwaarden voldoen, kunnen de waardebon nog steeds uit het Fonds halen. Zie [Begrippen en woordenschat](/nl/introduction/concepts#waarden-krediet-limieten-en-kosten).
+
 ### 6. Verzend of ruil Waardebonnen
 
 Gebruik **Verzenden** om een Waardebon rechtstreeks over te dragen. Gebruik een **Fondsswap** om via één Fonds een ondersteund activum voor een ander om te wisselen.
+
+Zoek ontvangers via gebruikersnaam, Portemonneeadres, opgeslagen ontvanger, Fondsidentiteit of QR-code voor ontvangst. E-mail en telefoon zijn contactgegevens en geen zoeksleutels voor ontvangers. Controleer de gevonden naam, het adres, de Waardebon en het bedrag voordat je bevestigt.
 
 De **Krediet**-weergave van de App kan ook Waardebonnen vinden die via meerdere onafhankelijk bestuurde Fondsen bereikbaar zijn. Kies **Verkrijgen** voor de Waardebon die je wilt ontvangen of **Besteden** voor de Waardebon die je wilt gebruiken. Controleer daarna:
 
@@ -110,7 +126,7 @@ Informatie over Waardebonnen, Fondsen, Aanbiedingen, Verzoeken, Catalogi, Berich
 | **Gerouteerde uitwisseling** | Voert een geordende reeks Fondsswaps uit in één begrensde Portemonneetransactie op dezelfde blockchain. De besturen van de Fondsen worden hierdoor niet samengevoegd. |
 | **‘Inwisselen’** | Bereidt als aanbieding ter inwisseling een verzending aan de tokeneigenaar voor. Nakoming en afboeking blijven afzonderlijke stappen. |
 | **‘Buitengebruikstelling aanvragen’** | Laat de huidige eigenaar een beheerder vragen een Waardebon of Fonds buiten gebruik te stellen. De bron blijft actief terwijl het verzoek in behandeling is; de eigenaar kan het verzoek annuleren en een beheerder kan het goedkeuren of afwijzen. Buitengebruikstelling verwijdert geen contracten, saldi of geschiedenis. |
-| **Buitengebruikstelling van een Fonds** | Blokkeert na goedkeuring nieuwe Fondsswaps en stortingen, terwijl beschikbare opnames mogelijk blijven. Eerdere afwikkelingsgegevens worden niet gewist. |
+| **Een Fonds buiten gebruik stellen** | Verwijdert het Fonds na goedkeuring uit de actieve zoekresultaten van de App en uit nieuwe ondersteunde uitwisselingsprocessen. Dit vernietigt het contract niet, blokkeert niet elke gewone tokenontvangst, wist eerdere afwikkelingen niet en neemt de beschikbare opnamebevoegdheden van de eigenaar niet weg. |
 | **Liquiditeit uit een Fonds opnemen** | Laat de Fondseigenaar beschikbare voorraad naar een gekozen adres overdragen. |
 | **Kosten innen** | Stuurt opgebouwde Fondskosten naar de ingestelde ontvanger. |
 
@@ -129,3 +145,5 @@ Onthoud vóór een transactie:
 De App ondersteunt rechtstreekse en gerouteerde Fondsuitwisselingen waar die beschikbaar zijn. Cross-chainrouting, automatische herbalancering van Fondsen, batchnetting, gedeelde verzekering, voorgestelde bestuursactiva, liquiditeitsprogramma’s op netwerkniveau en gereguleerde betalingsrails blijven voorgesteld of implementatieafhankelijk, tenzij een specifieke implementatie ze als actief benoemt.
 
 Zie de [eenvoudige en geavanceerde voorbeelden](/nl/introduction/example), het [Protocoloverzicht](/nl/protocol/overview) of de [bestuursmechanismen](/nl/governance/mechanics) voor meer informatie.
+
+Gebruik berichten en de **Helpdesk** in de App voor contact en ondersteuning. Bekijk **Houders** alleen als je account daarvoor toestemming heeft; geïndexeerde saldi kunnen achterlopen op de blockchain. Contractwijzigingen bij multisigbeheer vereisen de ingestelde goedkeuringen, terwijl afzonderlijk toegestane cataloguswijzigingen andere bevoegdheden kunnen hebben. Zie [Resources en zichtbaarheid](https://software.cosmolocal.credit/core-api/resources-and-visibility).

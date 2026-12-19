@@ -14,6 +14,8 @@ Kwa utendaji wa kuunda, kuzalisha, kuchoma na kuisha muda, soma [Vocha](https://
 
 Kikundi cha Ahadi huleta pamoja Vocha zilizochaguliwa chini ya sheria zilizochapishwa. Mkataba wake hushikilia mali na kubadilisha mali zinazokubaliwa. Amana haimpi mweka amana moja kwa moja hisa za Kikundi au haki za kulipwa, kutoa mali, kupata zawadi au kushiriki katika utawala; haki kama hizo zinahitaji masharti yaliyoelezwa kando.
 
+Kitendo cha **Weka amana** cha Programu ya sasa ni utumaji wa moja kwa moja kwa anwani ya Kikundi. Kitendo cha mkataba `deposit()`, kinachoendelea kuwepo, ni njia tofauti ya kuingiza inayofanya ukaguzi. [Nyaraka za programu](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), kwa Kiingereza, hulinganisha vitendo vyote viwili na ubadilishaji unaoingia.
+
 ### Uundaji na utegemezi wa hiari
 
 Kagua Vocha ambazo Kikundi kinakubali, jinsi kinavyoweka viwango vya ubadilishaji, mipaka na ada zake, na anayeweza kuvibadilisha. Marejeo ya programu yanaeleza [usanidi na kufunga mipangilio ya Kikundi](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ Kiwango cha ubadilishaji cha Kikundi ni tofauti na thamani iliyotajwa ya Vocha n
 
 ## Sera ya ada na mipaka
 
-**“Kikomo cha mkopo”** cha Programu ni salio la juu zaidi la Vocha fulani ambalo Kikundi kinaweza kushikilia. Kinaeleza uwezo wa ubadilishaji, si mkopo wa mtu binafsi au dhamana ya utekelezaji wa ahadi. Kagua [sheria na usanidi wa Kikundi](https://software.cosmolocal.credit/contracts/pools) kwa jinsi mipaka na ada zinavyotumika.
+**«Kikomo cha mkopo»** cha Programu hudhibiti ubadilishaji unaoingiza Vocha fulani katika Kikundi kimoja. Ukaguzi hutumia salio halisi lililopo pamoja na kiasi kinachoingia. Huonyesha uwezo wa kubadilishana, si ukopaji wa mtu binafsi wala dhamana ya kutimiza ahadi.
+
+Utumaji wa moja kwa moja unaweza kuongeza salio juu ya kikomo hicho bila kupokea vocha nyingine kwa ubadilishaji. **Kikomo kinapofikiwa au kuzidiwa, hakuna kiasi kingine cha Vocha hiyo kinachoweza kuingia kwa ubadilishaji.** Ubadilishaji unaotoa vocha unaokidhi masharti mengine unaweza kupunguza salio na kurudisha uwezo wa kuingiza. «Kikomo cha amana» ni istilahi iliyopitwa na wakati katika nyaraka za Programu, si kizuizi cha upokeaji wote wa tokeni. Soma [Vikomo vya mkopo na michango ya moja kwa moja](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), kwa Kiingereza, kwa ukaguzi halisi na API ya amana inayoendelea kuwepo.
 
 ## Mdhibitiji wa ada ya mkataba
 

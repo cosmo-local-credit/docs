@@ -8,6 +8,8 @@ Este site explica esses conceitos e como utilizar a CLC App. A [documentação d
 
 Consulte [Conceitos e vocabulário](/pt/introduction/concepts) para conhecer os termos comuns. O [Livro Branco](/pt/white-paper) descreve o serviço existente e distingue as propostas de desenvolvimento futuro.
 
+Para o acesso atual às contas, a visibilidade dos perfis, as permissões de inclusão e a mensageria, consulte os guias de software em inglês sobre [Autenticação](https://software.cosmolocal.credit/core-api/authentication), [Recursos e visibilidade](https://software.cosmolocal.credit/core-api/resources-and-visibility) e [Mensageria](https://software.cosmolocal.credit/core-api/messaging). Os limites de crédito atuais restringem as trocas de entrada; as contribuições normais podem elevar os saldos acima do limiar. A [referência dos Fundos](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) explica a diferença.
+
 ## Padrão de implementação
 
 Diferentes comunidades e organizações podem operar software compatível segundo as suas próprias regras. A Grassroots Economics Foundation opera a [CLC App pública](https://cosmolocal.credit). Cada implementação deve identificar os seus operadores, contratos e autoridades responsáveis.

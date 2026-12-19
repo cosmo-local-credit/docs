@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { productionAlignment, validateProductionAlignment } from './production_alignment.mjs'
+import { currentProductionPage, productionAlignment, validateProductionAlignment } from './production_alignment.mjs'
 
 const errors = validateProductionAlignment()
 if (errors.length) {
@@ -14,6 +14,13 @@ if (process.argv.includes('--built')) {
     assert.ok(read(route.slice(1)).includes('Cosmo-Local Credit'), `${route}: current English page missing`)
     for (const locale of Object.keys(productionAlignment.locales).filter((item) => item !== 'en')) {
       const html = read(`${locale}${route}`)
+      if (currentProductionPage(locale, route)) {
+        assert.ok(!html.includes('data-production-update="pending"'), `${locale}${route}: stale pending notice`)
+        if (route === '/governance/privacy') {
+          assert.ok(html.includes('1.1') && html.includes('href="/governance/privacy"') && html.includes('data-english-source="true"'), `${locale}${route}: current controlling-English privacy notice missing`)
+        }
+        continue
+      }
       assert.ok(html.includes('data-production-update="pending"'), `${locale}${route}: pending revision notice missing`)
       assert.ok(html.includes(`href="${route}"`) && html.includes('data-english-source="true"'), `${locale}${route}: English revision link missing`)
     }
@@ -26,4 +33,5 @@ if (process.argv.includes('--built')) {
     assert.ok(text.includes('Current implementation clarification'), `${filename}: current implementation guidance missing`)
   }
 }
-console.log(`Verified production alignment: ${Object.keys(productionAlignment.source.routes).length} English revisions; 16 translations explicitly pending; ${Object.keys(productionAlignment.frozenFiles).length} frozen artifacts preserved.`)
+const current = Object.values(productionAlignment.locales).filter(state => state.status === 'current').length
+console.log(`Verified production alignment: ${Object.keys(productionAlignment.source.routes).length} English revisions; ${current} reviewed translations; ${16 - current} explicitly pending; ${Object.keys(productionAlignment.frozenFiles).length} frozen artifacts preserved.`)

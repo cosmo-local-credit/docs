@@ -12,7 +12,7 @@ As etiquetas exatas da aplicação aparecem entre aspas quando a interface utili
 | **Emissor** | A pessoa ou organização que cria o Vale e continua responsável pelo que promete. |
 | **Oferta** | Um registo do catálogo que descreve bens ou serviços associados a um Vale. Ajuda as pessoas a descobrir a oferta, mas não prova disponibilidade ou cumprimento. |
 | **Pedido** | Uma expressão publicada de algo que um participante procura. Não aceita, por si só, uma Oferta, reserva bens, autoriza uma troca ou cria uma obrigação. |
-| **Mercado** | O catálogo de descoberta da aplicação para Vales, Fundos, Ofertas, Pedidos e outras informações públicas. Não é automaticamente um local de troca, vendedor, endosso ou garantia. |
+| **Mercado (Marketplace)** | O catálogo de descoberta da aplicação para Vales, Fundos, Ofertas, Pedidos e outras informações públicas. Não é automaticamente um local de troca, vendedor, recomendação ou garantia. |
 | **Fundo de Compromissos** | Uma estrutura governada que seleciona Vales suportados, publica regras de troca, mantém inventário e permite trocas. **Fundo** é a abreviatura habitual. |
 | **Gestor do Fundo** | A pessoa, cooperativa, organismo público, federação, multisig, serviço ou outra estrutura responsável que publica e administra as regras de um Fundo. |
 | **Titular** | Um participante que controla um saldo de Vales. A posse não prova cumprimento, valor em dinheiro ou garantia. |
@@ -34,6 +34,12 @@ Um participante pode publicar um Pedido e contactar outro participante através 
 
 As Avaliações são comentários públicos sobre um Vale ou Fundo. Não equivalem a provas privadas de elegibilidade, diligência devida do operador, uma garantia ou uma conclusão de que houve cumprimento.
 
+Os controlos de **Perfil público** da aplicação permitem escolher que dados pessoais e listas de recursos aparecem em conjunto. Os perfis públicos estão ativados por predefinição, com uma fotografia e determinadas secções de recursos. O nome, a biografia, o sítio web, o país e outros dados pessoais têm opções de partilha separadas. O email, o telefone, o nome do local e o ponto no mapa partilhados ficam disponíveis às pessoas com sessão iniciada através da vista de detalhes do perfil. Desativar um perfil não elimina recursos publicados de forma independente nem registos públicos de transações. Consulte o [Aviso de privacidade](/pt/governance/privacy).
+
+O email e o telefone são opcionais e podem ser partilhados por mais de uma conta. Utilize um nome de utilizador, endereço de Carteira, destinatário guardado ou código QR de receção para identificar um destinatário. Os contactos não são identificadores de destinatários. A vista **Titulares**, sujeita a permissões, é separada do perfil público: um proprietário, signatário de multissinatura ou administrador autorizado pode consultar saldos indexados segundo as regras de acesso do serviço. Os saldos da blockchain pública continuam visíveis de forma independente.
+
+A mensageria permite pedidos de conversa, conversas, bloqueios, denúncias e contacto com o Helpdesk. Remover uma conversa da sua caixa de entrada não apaga a cópia do outro participante nem todos os registos operacionais conservados. A [referência do software](https://software.cosmolocal.credit/core-api/messaging), em inglês, explica estes controlos e os seus limites.
+
 ## Vales, tokens e Ofertas
 
 Um **token** é um saldo na cadeia ou ativo digital. O seu funcionamento pode registar a oferta total, transferências, validade e queima, mas não promete, por si só, bens, serviços, conversão em dinheiro ou resgate.
@@ -41,6 +47,8 @@ Um **token** é um saldo na cadeia ou ativo digital. O seu funcionamento pode re
 Um **Vale** é um token ou registo que um Emissor apresenta como compromisso resgatável segundo condições publicadas. Essas condições devem identificar o que é prometido, quem é responsável, onde e quando pode ser apresentado, os limites relevantes e o processo de cumprimento e reclamação.
 
 Uma **Oferta** é o registo do catálogo para bens ou serviços associados a um Vale. Em linguagem corrente, «oferta» pode significar algo que um participante propõe; **Oferta** é o registo com esse nome na aplicação.
+
+A interface também usa **Ofertas** para estas listagens. O preço de uma Oferta descreve os bens ou serviços anunciados; é distinto do valor de uma unidade de Vale e da taxa aplicada por um Fundo.
 
 Mantenha estas quatro camadas separadas:
 
@@ -77,7 +85,7 @@ Mantenha estas quatro camadas separadas:
 | **Quitar** | Registar as unidades cumpridas para impedir nova apresentação, por exemplo recebendo-as, queimando-as, cancelando-as ou desativando-as de outra forma segundo as condições publicadas. |
 | **«Solicitar retirada»** | O atual proprietário pede a um administrador que retire um Vale ou Fundo. O recurso permanece ativo enquanto o pedido está pendente e o pedido pode ser aprovado, rejeitado ou cancelado. |
 | **Retirar um Vale** | Após aprovação, remover o Vale do uso ativo no catálogo. Os contratos, saldos, obrigações e histórico permanecem; a retirada não é queima nem quitação. |
-| **Retirar um Fundo** | Após aprovação, impedir novas trocas e depósitos no Fundo, mantendo possíveis os levantamentos disponíveis. Os registos de liquidações anteriores permanecem. |
+| **Retirar um Fundo do catálogo** | Após aprovação, retirar o Fundo da descoberta ativa na aplicação e dos novos percursos de troca suportados. Permanecem os contratos, saldos, registos anteriores e poderes de levantamento que o proprietário mantém. As receções normais de tokens não ficam bloqueadas globalmente. |
 | **Depósito ou contribuição no Fundo** | Transferir ativos para um `SwapPool`. Só existem direitos de reembolso, levantamento, recompensa ou governação quando divulgados separadamente. |
 | **Troca de Fundo** | Trocar ativos suportados através de um `SwapPool`. Não é cumprimento pelo Emissor nem automaticamente um empréstimo. |
 | **Descoberta de rota** | Encontrar caminhos possíveis através de relações configuradas entre Fundos. A descoberta é uma estimativa, não uma promessa executável. |
@@ -88,6 +96,10 @@ Mantenha estas quatro camadas separadas:
 | **Cobrança de comissões** | Enviar as comissões acumuladas do Fundo para o destinatário configurado. |
 
 Utilize **liquidação da troca** para as transferências na cadeia e a contabilização das comissões que concluem uma troca de Fundo. Utilize **apresentação para resgate**, **cumprimento** e **quitação** para o ciclo de vida separado do Vale no mundo real.
+
+Na aplicação atual, **Depósito** abre o percurso normal **Enviar**, com o Fundo como destinatário. Contribui com inventário sem receber outro Vale. É diferente da função de contrato `deposit()`, que continua disponível e aplica verificações; o seu funcionamento está documentado na [referência do software](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), em inglês.
+
+A retirada e os controlos de inclusão regulam o catálogo da aplicação e os percursos suportados. Não bloqueiam todas as transferências de um token nem destroem um contrato. Substituir um cartão de acesso também deixa o histórico público intacto; os ativos e o controlo têm de ser transferidos com sucesso, e o papel de signatário de multissinatura do cartão antigo exige uma alteração de signatário separada.
 
 ## Camadas do produto e do protocolo
 
@@ -114,9 +126,15 @@ Mantenha estes termos de valor separados:
 - **referência do oráculo:** dados externos utilizados por um módulo de avaliação configurado; e
 - **condições de resgate:** o que o Emissor promete e em que condições.
 
+O **Preço** de uma Oferta é texto introduzido pelo vendedor por unidade de venda, apresentado na unidade de conta atual do Vale. Pode indicar «a partir de 20» ou «pedir orçamento». É distinto do **valor do Vale** e da taxa de troca de um Fundo. Alterar a unidade apresentada não converte, por si só, o preço do vendedor nem autoriza um pagamento. Uma mensagem de encomenda opcional descreve bens ou serviços; não altera o montante de Vales já enviado.
+
 Na aplicação, **Crédito** refere-se a compromissos acessíveis e capacidade de troca. Não é automaticamente endividamento pessoal, um empréstimo, uma avaliação da capacidade do Emissor ou uma garantia.
 
-A etiqueta **«Limite de crédito»** significa o limite configurado para o saldo de tokens do Fundo: o montante máximo desse token que o Fundo pode manter após um depósito. Os limites contínuos, de conta e de rede propostos no Livro Branco são mecanismos diferentes.
+O **«Limite de crédito»** é um limiar por vale que controla as trocas de entrada num Fundo. Antes de aceitar uma troca, o Fundo verifica o saldo existente desse Vale, acrescido do montante de entrada, face ao limite configurado. A aplicação pode apresentar o limite na unidade de conta do Fundo; o contrato verifica as unidades base do vale. Os limites móveis, por conta ou para toda a rede propostos no Livro Branco são mecanismos diferentes.
+
+**Se um Fundo já tiver um Vale numa quantidade igual ou superior ao seu limite de crédito, não pode entrar mais quantidade desse Vale através de trocas.** Um envio direto pode causar esta situação. As trocas de entrada precisam de margem suficiente abaixo do limite, que pode ficar disponível quando os saldos diminuem ou o Gestor aumenta o limite. As trocas elegíveis que retiram esse Vale ainda podem ocorrer.
+
+Um envio direto contribui com inventário sem devolver outro Vale. Pode aumentar os saldos acima do limite de crédito, sujeito às regras de transferência do próprio Vale, e esse saldo real afeta as trocas de entrada seguintes. Não aprova automaticamente o Vale para troca. «Limite de depósito» é terminologia descontinuada para a documentação da aplicação atual; não deve sugerir um teto de receção imposto. Para a API de contrato sujeita a verificações, a diferença entre limites de valor zero e limites ausentes e o cálculo exato, consulte [Limites de crédito e contribuições diretas](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), em inglês.
 
 O Protocol v1.1.0 pode cobrar uma **comissão do Fundo** e uma **comissão do protocolo** adicional em cada troca de Fundo. Uma troca encaminhada discrimina ambas em cada passo. A aplicação atual não acrescenta uma comissão separada pelo serviço de encaminhamento. O modelo proposto no Livro Branco descreve separadamente uma futura percentagem da rede e possíveis comissões de serviço.
 

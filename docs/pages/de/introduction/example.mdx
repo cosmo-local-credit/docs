@@ -14,13 +14,17 @@ Alle drei erstellen jeweils einen Gutschein mit klaren Bedingungen und veröffen
 - der Gutschein des Mechanikers kann für Reparaturleistungen verwendet werden; und
 - der Gutschein der Zahnärztin kann für Zahnbehandlungen verwendet werden.
 
-Die Zahnärztin erstellt den Commitment-Fonds **Gesundheitsmarkt**, veröffentlicht seine Regeln, lässt alle drei Gutscheine zu und zahlt einige Gutscheine für Zahnbehandlungen ein. Die konfigurierten Token-Saldenobergrenzen des Fonds bestimmen, wie viele Gutscheine der Landwirtin und des Mechanikers er halten darf. Diese **„Kreditlimits“** der App steuern die Kapazität des Fonds; sie sind keine persönlichen Darlehen.
+Die Zahnärztin erstellt den Commitment-Fonds **Gesundheitsmarkt (Health Market)**, veröffentlicht seine Regeln, lässt alle drei Gutscheine zu und trägt einige Gutscheine für Zahnbehandlungen über **Einlagen** bei. Diese Schaltfläche öffnet **Senden** an den Fonds. Sie setzt für eingehende Tauschvorgänge mit jedem Gutschein ein **„Kreditlimit“**. Diese Limits regeln die Tauschkapazität des Fonds; sie sind keine persönlichen Darlehen.
 
 Die Landwirtin sieht das Gesuch der Zahnärztin nach lokalen Lebensmitteln, prüft den Gutschein der Zahnärztin und die Fondsbedingungen und tauscht Gutscheine für Lebensmittelkörbe gegen Gutscheine für Zahnbehandlungen. Anschließend vereinbart sie einen Termin, legt die Gutscheine für die Zahnbehandlung vor, erhält die versprochene Behandlung und die Zahnärztin erfasst die Ausbuchung.
 
 Der Mechaniker tauscht Gutscheine für Reparaturleistungen gegen die Gutscheine für Lebensmittelkörbe, die sich nun im Fonds befinden, und nutzt sie für eine Lebensmittellieferung. Die Zahnärztin kann Gutscheine für Zahnbehandlungen gegen die Reparaturgutscheine des Mechanikers tauschen und damit ein Fahrzeug reparieren lassen.
 
 Jeder Fonds-Tausch wickelt Gutschein-Salden ab. Jeder Herausgeber bleibt getrennt dafür verantwortlich, die versprochenen Lebensmittel, Reparaturen oder Zahnbehandlungen zu erbringen. Der Fonds ermöglicht einen mehrseitigen Tausch, ohne dass jedes Paar zur selben Zeit genau das Angebot der jeweils anderen Seite benötigen muss.
+
+**Wenn ein direkter Beitrag den Bestand über das Kreditlimit erhöht:** Angenommen, das Limit des Lebensmittel-Gutscheins beträgt 100 und der Fonds hält 80. Bei gewöhnlichen Tokens und ohne Gebühren passt ein Tausch mit 20 eingehenden Einheiten, einer mit 21 scheitert. Wieder ausgehend von 80 erhöht eine direkte Sendung von 50 den Bestand stattdessen auf 130 und gibt keinen Gutschein für Zahnbehandlungen zurück. Keine weitere positive Menge an Lebensmittel-Gutscheinen kann hineingetauscht werden. Ein ansonsten zulässiger Tausch, der 40 Lebensmittel-Gutscheine entnimmt, senkt den Bestand auf 90 und lässt 10 Einheiten Aufnahmekapazität. Auch der andere eingehende Gutschein und alle übrigen Tauschbedingungen müssen die Voraussetzungen erfüllen.
+
+Der Angebotspreis der Landwirtin, der angegebene Wert einer Lebensmittel-Gutscheineinheit und der Tauschkurs des Gesundheitsmarkts sind getrennte Größen. Die Beteiligten vereinbaren, was geliefert wird und welcher Gutscheinbetrag zu senden ist. Eine private Liefer- oder Bestellnachricht hält Anweisungen fest; sie berechnet eine abgeschlossene Übertragung nicht neu.
 
 ## Erweitertes Beispiel: ein Tausch über eine Route
 
@@ -60,7 +64,7 @@ Jede Fonds-Verantwortliche Person prüft die Vermögenswerte und veröffentlicht
 - den aktuellen `SwapPool`-Eigentümer, Proxy-Administrator und wesentliche Kontrolleure von Abhängigkeiten;
 - zugelassene Gutscheine und andere unterstützte Vermögenswerte;
 - die Methoden für Wechselkurse oder Kursangebote;
-- Token-Saldenobergrenzen, in der App **„Kreditlimits“** genannt;
+- Schwellenwerte für eingehende Tauschvorgänge, in der App **„Kreditlimits“** genannt;
 - Fonds- und Protokollgebühren;
 - Bestand und Befugnisse zur Abhebung von Liquidität; und
 - gesondert finanzierte Garantien, Reserven oder Unterstützungsvereinbarungen.
@@ -73,13 +77,15 @@ Der Mobilitätsfonds hält Maisgutscheine, die gegen Transportgutscheine getausc
 
 Eine Einzahlung erhöht den verfügbaren Fondsbestand, schafft aber nicht automatisch einen Fondsanteil, Rückzahlungsanspruch, ein Abhebungsrecht, eine Belohnung oder Governance-Befugnis. Jedes solche Recht muss aus einer gesondert offengelegten Vereinbarung hervorgehen.
 
+Die aktuelle App trägt Bestand durch eine gewöhnliche Sendung bei. Direkte Eingänge können vor der Tauschzulassung erfolgen und den Bestand über den Schwellenwert für eingehende Tauschvorgänge erhöhen. Die fondsverantwortliche Person prüft unerwarteten Bestand gesondert; der Empfang ist nicht automatisch eine Empfehlung, Zulassung oder Rückzahlungsvereinbarung.
+
 ### 5. Die App erkennt und berechnet eine Route
 
 Die Geldbörse der Schule öffnet die Ansicht **Kredit** und wählt den Essensgutschein. CLC Core schätzt einen möglichen Weg:
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-Dieses Erkennungsergebnis ist noch kein Versprechen, dass der Tausch gelingt. Jeder Schritt hängt von aktueller Zulassung, den Token-Saldenobergrenzen des Fonds, dem verfügbaren Bestand, der Konfiguration von Bewertung und Gebühren, unterstütztem Token-Verhalten und der Aktualität des Dienstes ab.
+Dieses Suchergebnis verspricht noch nicht, dass der Tausch gelingt. Jeder Schritt hängt von der aktuellen Zulassung, eingehender Kreditkapazität, verfügbarem Bestand, Konfiguration von Kursangeboten und Gebühren, unterstütztem Token-Verhalten und der Aktualität der Dienstdaten ab. Tatsächliche Bestände schließen direkte Beiträge ein. Erreicht oder überschreitet ein Gutscheinbestand sein Kreditlimit, kann dieser Gutschein nicht in den Fonds hineingetauscht werden; ein zulässiger Tausch kann ihn weiterhin entnehmen.
 
 Die Schule wählt, wie viel sie **Bekommen** oder **Ausgeben** möchte. Die App zeigt ein Kursangebot für den gesamten Tausch. Die **Routendetails** zeigen beide Tausche, die Beträge und die Fonds- und Protokollgebühren jedes Schritts. Die Schule prüft den Mindestbetrag und den Ablaufzeitpunkt des Kursangebots, bevor sie fortfährt.
 
@@ -117,7 +123,7 @@ Die Auswahl von **„Stilllegung beantragen“** ist etwas anderes: Der aktuelle
 
 ## Wenn keine Route verfügbar ist
 
-Die App findet möglicherweise keine Route, oder ein Kursangebot schlägt fehl, wenn der Bestand nicht ausreicht, eine Fondsobergrenze überschritten würde, ein Gutschein nicht zugelassen ist, ein Token oder Quoter nicht unterstützt wird, die Geldbörse nicht genügend Eingabebestand hält, die Routendaten veraltet sind oder die abschließende Batch-Simulation fehlschlägt. Ein Kursangebot kann außerdem ablaufen oder vor der Übermittlung ungültig werden, wenn sich der Fonds-Zustand ändert.
+Die App findet möglicherweise keine Route, oder eine Quotierung scheitert, wenn der Bestand nicht ausreicht, der eingehende Tausch die verbleibende Kreditkapazität eines Gutscheins überschreiten würde, ein Gutschein nicht zugelassen ist, ein Token oder Quoter nicht unterstützt wird, die Wallet nicht genügend Eingabemittel hat, die Routendaten veraltet sind oder die abschließende Stapelsimulation scheitert. Eine Quotierung kann vor dem Absenden auch ablaufen oder ungültig werden, wenn sich der Fondsstatus ändert.
 
 Dieses Ergebnis ändert weder das Gesuch noch das Angebot oder die bestehende Gutscheinverpflichtung des Herausgebers. Der Teilnehmer kann die Route aktualisieren, einen kleineren Betrag wählen, einen anderen geeigneten Eingabegutschein verwenden oder warten, bis sich die Bedingungen des Fonds ändern.
 

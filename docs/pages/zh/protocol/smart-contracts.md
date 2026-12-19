@@ -14,6 +14,8 @@
 
 承诺资金池按照公布的规则汇集选定的代金券。合约持有库存并交换受支持资产。存入资产不会自动赋予存入人资金池份额、还款权、提款权、奖励或治理权；此类权利需要另行披露的条款。
 
+当前 App 的 **存入** 操作是向资金池地址直接发送资产。保留的合约 `deposit()` 函数是另一个会进行检查的入口。[软件参考](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions)将这两种方式与交换转入进行比较。
+
 ### 组成与可选依赖项
 
 请检查资金池接受哪些代金券、如何设定汇率、有哪些限额和费用，以及谁能更改这些设置。软件参考文档说明[资金池配置与封存](https://software.cosmolocal.credit/contracts/pools)。
@@ -40,7 +42,9 @@
 
 ## 费用政策与限制
 
-App 中的 **“信用额度”** 是资金池可以持有某种代金券的最大余额。它表示交换容量，不是个人借款或履行担保。限额和费用如何应用，见[资金池规则与配置](https://software.cosmolocal.credit/contracts/pools)。
+App 的 **“信用额度”** 控制某种代金券通过交换进入一个资金池的数量。检查使用资金池已持有的实际余额加上转入数量。它描述的是交换容量，不是个人借款或履行承诺的保证。
+
+直接发送可使持有量超过该阈值，却不会换回交换所得资产。**达到或超过额度后，同一种代金券无法再通过交换转入。** 其他条件均合格的换出交换可减少余额，恢复转入空间。“存入限额（Deposit limit）” 是 App 文档中已弃用的术语，不是对该代币所有收款的限制。准确检查规则和保留的存入 API 见[信用额度和直接贡献](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions)。
 
 ## 协议费控制器
 

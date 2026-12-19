@@ -22,7 +22,7 @@ Genaue Definitionen finden Sie unter [Konzepte und Begriffe](/de/introduction/co
 
 ### 1. Den Markt und Gesuche erkunden
 
-Sehen Sie sich die [CLC App](https://cosmolocal.credit) an, bevor Sie etwas erstellen. Der **Markt** ist ein Katalog zum Entdecken – nicht automatisch ein Verkäufer, Tauschplatz, eine Empfehlung oder Garantie.
+Sehen Sie sich die [CLC App](https://cosmolocal.credit) an, bevor Sie etwas erstellen. Der **Marktplatz** ist ein Katalog zum Entdecken von Ressourcen, nicht automatisch ein Verkäufer, Tauschplatz, eine Empfehlung oder Garantie. Diese Dokumentation nennt ihn auch Markt.
 
 Prüfen Sie bei einem Gutschein:
 
@@ -40,6 +40,10 @@ Die App verwendet ein Konto für den Profil- und Sitzungszugang und eine **Geldb
 
 Die Benutzeroberfläche fordert Sie beim Onboarding sowie vor der Veröffentlichung eines Gutscheins oder Fonds auf, die Bedingungen zu bestätigen. Lesen Sie vor dem Fortfahren die [Nutzungsbedingungen](/de/governance/terms) und den [Datenschutzhinweis](/de/governance/privacy).
 
+E-Mail und Telefon sind freiwillige Profilangaben. Bewahren Sie Ihre Anmeldekarte oder Ihren Passkey sicher auf: Eine E-Mail-Adresse oder Telefonnummer ersetzt nicht die Zugangsdaten Ihrer Wallet. Die App meldet Sie nach zwei Stunden ohne anrechenbare Aktivität ab. Melden Sie sich auf gemeinsam genutzten Geräten nach der Nutzung ab und bewahren Sie eine sichere Kopie Ihrer Zugangsinformationen auf. Die Anleitung [Konten und Authentifizierung](https://software.cosmolocal.credit/core-api/authentication) erklärt das technische Verhalten auf Englisch.
+
+Prüfen Sie die Einstellungen für **Öffentliches Profil**, bevor Sie personenbezogene Angaben teilen. Ein Basisprofil und ausgewählte Ressourcenlisten sind standardmäßig aktiviert; für Kontakt- und Standortangaben gelten getrennte Freigabeeinstellungen. Der Datenschutzhinweis erklärt, was Besucher, angemeldete Personen und befugte Mitarbeitende sehen können.
+
 ### 3. Einen Gutschein und ein Angebot erstellen
 
 Erstellen Sie einen Gutschein für etwas, das Sie vernünftigerweise anbieten können. Stellen Sie ihn sich wie Ihre eigene Geschenkkarte vor: Sie beschreiben, wofür er steht und unter welchen Bedingungen er genutzt werden kann.
@@ -52,6 +56,10 @@ Ein vollständiger Gutschein umfasst mehrere getrennte Ebenen:
 4. die tatsächliche Leistung des Herausgebers.
 
 Das Erstellen oder Prägen eines Tokens beweist weder, dass ein Angebot besteht, noch dass der Herausgeber leistungsfähig ist oder die Grassroots Economics Foundation (GEF) die Erfüllung garantiert.
+
+Unterscheiden Sie den **Gutscheinwert**, den **Preis** des Angebots je Verkaufseinheit und den Tauschkurs eines Fonds. Ein Angebotspreis kann Freitext sein, etwa „ab 20“ oder „Preis auf Anfrage“, in der aktuellen Rechnungseinheit des Gutscheins. Vereinbaren Sie vor der Zahlung die Waren oder Dienstleistungen und die Anzahl der zu sendenden Gutscheineinheiten; eine Bestellnachricht berechnet oder ändert den Überweisungsbetrag nicht.
+
+Die Veröffentlichung kann von regionalen Katalogregeln abhängen. Ein ausstehender Eintrag oder eine zur Prüfung eingereichte Änderung ist noch nicht die öffentliche Fassung. Prüfen Sie den Status in der App; eine Freigabe für den Katalog garantiert nicht die Leistung des Herausgebers.
 
 ### 4. Ein Gesuch veröffentlichen oder beantworten
 
@@ -66,7 +74,7 @@ Ein Commitment-Fonds wählt bestimmte Gutscheine aus und ermöglicht ihren Tausc
 - die verantwortliche **Fonds-Verantwortliche** und den aktuellen Vertragseigentümer;
 - zugelassene Gutscheine und andere unterstützte Vermögenswerte;
 - die Methoden für Wechselkurse oder Kursangebote;
-- das App-Feld **„Kreditlimit“**, das den Token-Saldo des Fonds begrenzt und kein persönlicher Kreditrahmen ist;
+- das **„Kreditlimit“** der App, das eingehende Tauschvorgänge mit jedem Gutschein begrenzt und keine persönliche Kreditaufnahme beschreibt;
 - die Fonds- und Protokollgebühren;
 - den verfügbaren Bestand und die Befugnis des Fonds-Eigentümers, Liquidität abzuheben;
 - Proxy-, Multisig- und Abhängigkeitskontrolleure; und
@@ -74,9 +82,13 @@ Ein Commitment-Fonds wählt bestimmte Gutscheine aus und ermöglicht ihren Tausc
 
 Durch eine Einzahlung werden Vermögenswerte an den `SwapPool` des Fonds übertragen. Protocol v1.1.0 gewährt Einzahlenden nicht automatisch Fondsanteile oder Rechte auf Rückzahlung, Abhebung, Belohnung oder Governance.
 
+Die aktuelle Schaltfläche **Einlagen** öffnet **Senden** mit dem Fonds als Empfänger. Sie tragen Gutscheine bei, ohne einen anderen Gutschein im Tausch zu erhalten. Direkte Sendungen können den Bestand über das Kreditlimit erhöhen. **Ist dieses Limit erreicht oder überschritten, kann keine weitere Menge desselben Gutscheins hineingetauscht werden**, bis wieder genügend Aufnahmekapazität verfügbar ist. Andere zulässige Tauschvorgänge können diesen Gutschein weiterhin aus dem Fonds entnehmen. Siehe [Konzepte und Begriffe](/de/introduction/concepts#werte-kredit-grenzen-und-gebühren).
+
 ### 6. Gutscheine senden oder tauschen
 
 Verwenden Sie **Senden**, um einen Gutschein direkt zu übertragen. Mit einem **Fonds-Tausch** tauschen Sie einen unterstützten Vermögenswert über einen einzelnen Fonds gegen einen anderen.
+
+Finden Sie Empfänger über Benutzername, Wallet-Adresse, gespeicherten Empfänger, Fondsidentität oder Empfangs-QR-Code. E-Mail und Telefon dienen dem Kontakt, nicht der Empfängersuche. Prüfen Sie vor der Bestätigung den ermittelten Namen, die Adresse, den Gutschein und den Betrag.
 
 In der App-Ansicht **Kredit** finden Sie außerdem Gutscheine, die über mehrere unabhängig verwaltete Fonds erreichbar sind. Wählen Sie **Bekommen** für den gewünschten Gutschein oder **Ausgeben** für den Gutschein, den Sie verwenden möchten. Prüfen Sie anschließend:
 
@@ -114,7 +126,7 @@ Informationen zu Gutscheinen, Fonds, Angeboten, Gesuchen, Katalogen, Beiträgen 
 | **Tausch über eine Route** | Führt eine geordnete Folge von Fonds-Tauschen in einer begrenzten Wallet-Transaktion innerhalb derselben Blockchain aus. Er führt die Governance der Fonds nicht zusammen. |
 | **„Einlösen“** | Bereitet einen Sendevorgang an den Token-Eigentümer als Vorlage zur Einlösung vor. Erfüllung und Ausbuchung bleiben getrennt. |
 | **„Stilllegung beantragen“** | Erlaubt dem aktuellen Eigentümer, einen Administrator um die Stilllegung eines Gutscheins oder Fonds zu bitten. Die Ressource bleibt aktiv, solange der Antrag aussteht; der Eigentümer kann ihn zurückziehen, und ein Administrator kann ihn genehmigen oder ablehnen. Die Stilllegung löscht weder Verträge noch Salden oder Verlauf. |
-| **Stilllegung eines Fonds** | Sperrt nach der Genehmigung neue Fonds-Tausche und Einzahlungen, während verfügbare Abhebungen weiterhin möglich sind. Frühere Abwicklungsaufzeichnungen bleiben erhalten. |
+| **Fonds aus dem Katalog nehmen** | Entfernt den Fonds nach Genehmigung aus der aktiven Suche der App und aus neuen unterstützten Tauschabläufen. Der Vertrag wird dadurch nicht zerstört, gewöhnliche Token-Eingänge werden nicht vollständig verhindert, frühere Abwicklungen nicht gelöscht und bestehende Entnahmebefugnisse des Eigentümers nicht aufgehoben. |
 | **Liquidität aus einem Fonds abheben** | Erlaubt dem Fonds-Eigentümer, verfügbare Bestände an eine ausgewählte Adresse zu übertragen. |
 | **Gebühren einziehen** | Sendet aufgelaufene Fondsgebühren an den konfigurierten Empfänger. |
 
@@ -133,3 +145,5 @@ Beachten Sie vor einer Transaktion:
 Die App unterstützt direkte Fonds-Tausche und den Tausch über Routen, soweit verfügbar. Blockchain-übergreifendes Routing, automatischer Bestandsausgleich zwischen Fonds, Batch-Verrechnung, gemeinsame Versicherung, vorgeschlagene Governance-Vermögenswerte, Netzwerk-Liquiditätsprogramme und regulierte Zahlungswege bleiben vorgeschlagen oder bereitstellungsabhängig, solange eine konkrete Bereitstellung sie nicht als aktiv ausweist.
 
 Weitere Einzelheiten finden Sie in den [einfachen und erweiterten Beispielen](/de/introduction/example), dem [Protokollüberblick](/de/protocol/overview) und den [Governance-Mechanismen](/de/governance/mechanics).
+
+Nutzen Sie die Nachrichten- und **Helpdesk**-Funktionen der App für Kontakt und Unterstützung. Öffnen Sie **Inhaber** nur, wenn Ihr Konto dazu berechtigt ist; indexierte Bestände können dem Blockchain-Stand hinterherhinken. Vertragsänderungen an einem durch Multisig kontrollierten Fonds erfordern die konfigurierten Genehmigungen, während gesondert erlaubte Katalogänderungen anderen Berechtigungen folgen können. Siehe [Ressourcen und Sichtbarkeit](https://software.cosmolocal.credit/core-api/resources-and-visibility) auf Englisch.

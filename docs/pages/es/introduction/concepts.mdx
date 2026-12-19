@@ -12,7 +12,7 @@ Las etiquetas exactas de la App aparecen entre comillas cuando la interfaz utili
 | **Emisor** | La persona u organización que crea el Vale y sigue siendo responsable de lo que promete. |
 | **Oferta** | Un registro del catálogo que describe bienes o servicios asociados a un Vale. Ayuda a descubrir la oferta, pero no demuestra su disponibilidad ni su cumplimiento. |
 | **Solicitud** | Una expresión publicada de algo que busca un participante. Por sí sola no acepta una Oferta, reserva bienes, autoriza un intercambio ni crea una obligación. |
-| **Mercado** | El catálogo de la App para descubrir Vales, Fondos, Ofertas, Solicitudes y otra información pública. No es automáticamente un lugar de intercambio, un vendedor, un respaldo ni una garantía. |
+| **Mercado (Marketplace)** | Catálogo de descubrimiento de la App para Vales, Fondos, Ofertas, Solicitudes y otra información pública. No es automáticamente un lugar de intercambio, un vendedor, un respaldo ni una garantía. |
 | **Fondo de Compromisos** | Un sistema gobernado que selecciona Vales compatibles, publica reglas de intercambio, mantiene inventario y permite intercambiar. **Fondo** es la abreviatura habitual. |
 | **Responsable del Fondo** | La persona, cooperativa, organismo público, federación, multifirma, servicio u otra estructura responsable que publica y administra las reglas de un Fondo. |
 | **Titular** | Un participante que controla un saldo de Vales. Tenerlo no demuestra cumplimiento, valor en efectivo ni garantía. |
@@ -34,6 +34,12 @@ Un participante puede publicar una Solicitud y contactar a otro mediante las fun
 
 Las Reseñas son comentarios públicos sobre un Vale o un Fondo. No equivalen a pruebas privadas de elegibilidad, diligencia debida del operador, una garantía ni una constatación de que hubo cumplimiento.
 
+Los controles de **Perfil público** de la App permiten elegir qué datos personales y listas de recursos aparecen juntos. Los perfiles públicos están activados de forma predeterminada, con una foto y determinadas secciones de recursos. El nombre, la biografía, el sitio web, el país y otros datos personales tienen opciones de uso compartido independientes. El correo, el teléfono, el nombre de la ubicación y el punto del mapa que se compartan están disponibles para personas que hayan iniciado sesión, mediante la vista de detalles del perfil. Desactivar un perfil no elimina los recursos publicados de forma independiente ni las transacciones públicas. Consulta el [Aviso de privacidad](/es/governance/privacy).
+
+El correo y el teléfono son opcionales y varias cuentas pueden compartir los mismos datos de contacto. Utiliza un nombre de usuario, una dirección de Billetera, un destinatario guardado o un código QR de recepción para identificar al destinatario. Los datos de contacto no son identificadores de destinatario. La vista **Titulares**, sujeta a permisos, es independiente del perfil público: un propietario, firmante de multifirma o administrador autorizado puede consultar tenencias indexadas según las reglas de acceso del servicio. Los saldos de la cadena de bloques pública siguen siendo visibles de forma independiente.
+
+La mensajería permite solicitudes, conversaciones, bloqueos, denuncias y contacto con Ayuda. Quitar una conversación de tu bandeja no borra la copia de la otra persona ni todos los registros operativos conservados. La [referencia del software](https://software.cosmolocal.credit/core-api/messaging), en inglés, explica estos controles y sus límites.
+
 ## Vales, tokens y Ofertas
 
 Un **token** es un saldo en la cadena o un activo digital. La mecánica del token puede registrar la oferta total, transferencias, vencimiento y quema, pero por sí sola no promete bienes, servicios, conversión a dinero ni canje.
@@ -41,6 +47,8 @@ Un **token** es un saldo en la cadena o un activo digital. La mecánica del toke
 Un **Vale** es un token o registro que un Emisor presenta como compromiso canjeable según términos publicados. Estos términos deben indicar qué se promete, quién responde, dónde y cuándo puede presentarse, cuáles son sus límites importantes y cómo funcionan el cumplimiento y las reclamaciones.
 
 Una **Oferta** es el registro del catálogo para bienes o servicios asociados a un Vale. En el lenguaje corriente, «oferta» puede ser cualquier cosa que proponga un participante; **Oferta** es el nombre del registro de la App.
+
+La interfaz también utiliza **Ofertas** para estas publicaciones. El precio de una Oferta describe los bienes o servicios anunciados; es distinto del valor de una unidad de Vale y del tipo de cambio que aplica un Fondo.
 
 Mantén separadas estas cuatro capas:
 
@@ -77,7 +85,7 @@ Mantén separadas estas cuatro capas:
 | **Extinguir** | Registrar las unidades cumplidas para que no puedan volver a presentarse; por ejemplo, recibiéndolas, quemándolas, cancelándolas o desactivándolas de otro modo según los términos publicados. |
 | **«Solicitar retiro»** | El propietario actual pide a un administrador que retire un Vale o un Fondo. El recurso permanece activo mientras la solicitud está pendiente y esta puede aprobarse, rechazarse o cancelarse. |
 | **Retirar un Vale** | Tras su aprobación, eliminar el Vale del uso activo del catálogo. Los contratos, saldos, obligaciones e historial permanecen; el retiro no equivale a la quema ni a la extinción. |
-| **Retirar un Fondo** | Tras su aprobación, detener nuevos intercambios y depósitos en el Fondo, pero permitir los retiros disponibles. Los registros de liquidaciones anteriores permanecen. |
+| **Retirar un Fondo del catálogo** | Tras la aprobación, retirar el Fondo de la búsqueda activa de la App y de los nuevos recorridos de intercambio compatibles. Se mantienen los contratos, los saldos, los registros previos y las facultades de retirada que conserva el propietario. Las recepciones ordinarias de tokens no quedan bloqueadas globalmente. |
 | **Depósito o contribución al Fondo** | Transferir activos a un `SwapPool`. Solo existen derechos de reembolso, retiro, recompensa o gobernanza si se divulgan por separado. |
 | **Intercambio de Fondo** | Intercambiar activos compatibles mediante un `SwapPool`. No es el cumplimiento del Emisor ni automáticamente un préstamo. |
 | **Descubrimiento de rutas** | Encontrar posibles recorridos mediante relaciones configuradas entre Fondos. El resultado es una estimación, no una promesa ejecutable. |
@@ -88,6 +96,10 @@ Mantén separadas estas cuatro capas:
 | **Recaudación de comisiones** | Enviar las comisiones acumuladas del Fondo al destinatario configurado. |
 
 Utiliza **liquidación del intercambio** para las transferencias en la cadena y la contabilidad de comisiones que completan un intercambio de Fondo. Utiliza **presentación para el canje**, **cumplimiento** y **extinción** para el ciclo de vida independiente del Vale en el mundo real.
+
+En la App actual, **Depósito** abre el recorrido ordinario **Enviar** con el Fondo como destinatario. Aporta inventario sin recibir otro Vale. Es distinto de la función de contrato `deposit()`, que se conserva y aplica controles; la [referencia del software](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en inglés, explica su funcionamiento.
+
+La retirada y los controles de inclusión regulan el catálogo de la App y los recorridos compatibles. No bloquean todas las transferencias de un token ni destruyen su contrato. Sustituir una tarjeta de acceso también deja intacto el historial público; los activos y el control deben trasladarse correctamente, y el papel de firmante de multifirma de la tarjeta antigua requiere un cambio de firmante aparte.
 
 ## Capas del producto y del protocolo
 
@@ -114,9 +126,15 @@ Mantén separados estos términos de valor:
 - **referencia del oráculo:** datos externos utilizados por un módulo de valoración configurado; y
 - **términos de canje:** qué promete el Emisor y en qué condiciones.
 
+El **Precio** de una Oferta es texto introducido por el vendedor por unidad de venta y mostrado en la unidad de cuenta actual del Vale. Puede indicar «desde 20» o «solicita un presupuesto». Es distinto del **valor del Vale** y del tipo de cambio del Fondo. Cambiar la unidad mostrada no convierte por sí solo el precio del vendedor ni autoriza un pago. Un mensaje de pedido opcional describe bienes o servicios; no modifica la cantidad de Vales ya enviada.
+
 En la App, **Crédito** se refiere a compromisos accesibles y capacidad de intercambio. No es automáticamente endeudamiento personal, un préstamo, una evaluación de la capacidad del Emisor ni una garantía.
 
-La etiqueta **«Límite de crédito»** significa el límite configurado del saldo de tokens del Fondo: el importe máximo de ese token que el Fondo puede mantener después de un depósito. Los límites continuos, de cuenta y de red propuestos en el Libro Blanco son mecanismos distintos.
+El **«Límite de crédito»** es un umbral por vale que controla los intercambios entrantes en un Fondo. Antes de aceptar un intercambio, el Fondo comprueba su saldo actual de ese Vale más el importe entrante frente al límite configurado. La App puede mostrar el límite en la unidad de cuenta del Fondo; el contrato comprueba las unidades base del vale. Los límites móviles, por cuenta o para toda la red que propone el Libro Blanco son mecanismos distintos.
+
+**Si un Fondo ya tiene un Vale en una cantidad igual o superior a su límite de crédito, no puede entrar más cantidad de ese Vale mediante intercambio.** Un envío directo puede causar esta situación. Las entradas por intercambio necesitan margen suficiente por debajo del límite, que puede liberarse cuando disminuyen las tenencias o el Gestor aumenta el límite. Los intercambios admisibles que sacan ese Vale aún pueden realizarse.
+
+Un envío directo aporta inventario sin que se devuelva otro Vale. Puede aumentar las tenencias por encima del límite de crédito, sujeto a las reglas de transferencia del propio Vale, y ese saldo real afecta a los intercambios entrantes posteriores. No aprueba automáticamente el Vale para el intercambio. «Límite de depósito» es terminología obsoleta para la documentación de la App actual; no debe dar a entender que se impone un tope a la recepción. Para la API de contrato que aplica controles, la diferencia entre un límite cero y uno ausente y el cálculo exacto, consulta [Límites de crédito y aportaciones directas](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en inglés.
 
 Protocol v1.1.0 puede cobrar una **comisión del Fondo** y una **comisión del protocolo** adicional en cada intercambio de Fondo. Un intercambio enrutado desglosa ambas en cada paso. La App actual no añade una comisión independiente por el servicio de enrutamiento. El modelo propuesto en el Libro Blanco describe por separado un futuro porcentaje de red y posibles comisiones de servicio.
 

@@ -14,6 +14,8 @@ Para conhecer os mecanismos de criação, emissão, destruição e validade, con
 
 Um Fundo de Compromissos reúne Vales selecionados segundo regras publicadas. O seu contrato mantém inventário e troca ativos suportados. Um depósito não concede automaticamente ao depositante participações no Fundo nem direitos de reembolso, levantamento, recompensa ou governação; esses direitos exigem condições divulgadas separadamente.
 
+A ação **Depósito** da aplicação atual é um envio direto para o endereço do Fundo. A função de contrato `deposit()`, que continua disponível, é um ponto de entrada diferente e sujeito a verificações. A [referência do software](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), em inglês, compara ambas as operações com uma troca de entrada.
+
 ### Composição e dependências opcionais
 
 Verifique quais os Vales que o Fundo aceita, como define as taxas de câmbio, os seus limites e comissões, e quem pode alterá-los. A referência do software descreve a [configuração e o bloqueio dos parâmetros do Fundo](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ A taxa de câmbio de um Fundo é distinta do valor declarado de um Vale e das co
 
 ## Política de tarifas e limites
 
-O **«Limite de crédito»** da aplicação é o saldo máximo de um Vale específico que o Fundo pode manter. Descreve capacidade de troca, não endividamento pessoal nem uma garantia de cumprimento. Consulte as [regras e a configuração do Fundo](https://software.cosmolocal.credit/contracts/pools) para saber como se aplicam os limites e as comissões.
+O **«Limite de crédito»** da aplicação controla a entrada de um determinado Vale num Fundo através de trocas. A verificação usa o saldo real já existente, acrescido do montante de entrada. Descreve capacidade de troca, não endividamento pessoal nem uma garantia de cumprimento.
+
+Os envios diretos podem aumentar os saldos acima desse limiar sem receber outro ativo em troca. **Ao atingir ou ultrapassar o limite, não pode entrar mais quantidade desse Vale através de trocas.** Uma troca de saída que cumpra os restantes requisitos pode reduzir o saldo e restaurar a capacidade de entrada. «Limite de depósito» é terminologia descontinuada na documentação da aplicação, não uma restrição global à receção de tokens. Consulte [Limites de crédito e contribuições diretas](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), em inglês, para conhecer as verificações exatas e a API de depósito que continua disponível.
 
 ## Controlador de taxas de protocolo
 

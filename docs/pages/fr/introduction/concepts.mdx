@@ -12,7 +12,7 @@ Les libellés exacts de l’Application apparaissent entre guillemets lorsque l�
 | **Émetteur** | La personne ou l’organisation qui crée le Bon d’échange et reste responsable de ce qu’il promet. |
 | **Offre** | Une fiche du catalogue décrivant des biens ou services associés à un Bon d’échange. Elle aide à découvrir l’offre, mais ne prouve ni sa disponibilité ni son exécution. |
 | **Demande** | L’expression publiée de ce qu’un participant recherche. Elle n’accepte pas, à elle seule, une Offre, ne réserve pas de biens, n’autorise pas un échange et ne crée pas d’obligation. |
-| **Marché** | Le catalogue de découverte de l’Application pour les Bons d’échange, Bassins, Offres, Demandes et autres informations publiques. Il ne constitue pas automatiquement une place d’échange, un vendeur, une approbation ou une garantie. |
+| **Marché (Marketplace)** | Catalogue de découverte de l’Application pour les Bons, les Bassins, les Offres, les Demandes et d’autres informations publiques. Il ne constitue pas automatiquement un lieu d’échange, un vendeur, une approbation ou une garantie. |
 | **Bassin d’engagements** | Un dispositif gouverné qui sélectionne les Bons d’échange pris en charge, publie des règles d’échange, détient un inventaire et permet l’échange. **Bassin** en est la forme abrégée courante. |
 | **Gestionnaire de Bassin** | La personne, coopérative, agence publique, fédération, multisignature, le service ou toute autre structure responsable qui publie et administre les règles d’un Bassin. |
 | **Détenteur** | Un participant qui contrôle un solde de Bon d’échange. Cette détention ne prouve ni l’exécution, ni une valeur en espèces, ni une garantie. |
@@ -34,6 +34,12 @@ Un participant peut publier une Demande et contacter un autre participant au moy
 
 Les Avis sont des commentaires publics à propos d’un Bon d’échange ou d’un Bassin. Ils ne constituent ni une preuve privée d’admissibilité, ni une vérification préalable par l’opérateur, ni une garantie, ni une conclusion selon laquelle l’exécution a eu lieu.
 
+Les réglages du **Profil public** de l’Application vous permettent de choisir les informations personnelles et les listes de ressources affichées ensemble. Le profil public est activé par défaut, avec une photo et certaines rubriques de ressources. Le nom, la biographie, le site web, le pays et les autres informations personnelles ont leurs propres réglages de partage. L’adresse électronique, le téléphone, le nom du lieu et le repère cartographique partagés sont accessibles aux personnes connectées dans la vue détaillée du profil. Désactiver un profil ne supprime ni les ressources publiées indépendamment ni les transactions publiques. Voir l’[Avis de confidentialité](/fr/governance/privacy).
+
+L’adresse électronique et le téléphone sont facultatifs ; plusieurs comptes peuvent utiliser les mêmes coordonnées. Pour identifier un destinataire, utilisez son nom d’utilisateur, son adresse de Portefeuille, un destinataire enregistré ou son code QR de réception. Les coordonnées de contact ne sont pas des identifiants de destinataire. La vue **Détenteurs**, soumise à autorisation, est distincte du profil public : un propriétaire autorisé, un signataire de multisignature ou un administrateur peut consulter les avoirs indexés selon les règles d’accès du service. Les soldes de la blockchain publique restent visibles indépendamment.
+
+La messagerie permet les demandes de conversation, les échanges de messages, le blocage, les signalements et le contact avec l’Assistance. Retirer une conversation de votre boîte de réception n’efface ni la copie de l’autre personne ni tous les enregistrements opérationnels conservés. La [référence logicielle](https://software.cosmolocal.credit/core-api/messaging), en anglais, explique ces fonctions et leurs limites.
+
 ## Bons d’échange, jetons et Offres
 
 Un **jeton** est un solde inscrit sur la blockchain ou un actif numérique. Les mécanismes du jeton peuvent enregistrer l’offre, les transferts, l’expiration et la destruction, mais ils ne promettent pas, à eux seuls, des biens, des services, une conversion en espèces ou une utilisation auprès de l’Émetteur.
@@ -41,6 +47,8 @@ Un **jeton** est un solde inscrit sur la blockchain ou un actif numérique. Les 
 Un **Bon d’échange** est un jeton ou un enregistrement qu’un Émetteur présente comme un engagement utilisable selon des conditions publiées. Ces conditions doivent préciser ce qui est promis, qui en est responsable, où et quand le Bon peut être présenté, les limites importantes ainsi que les procédures d’exécution et de réclamation.
 
 Une **Offre** est la fiche du catalogue qui décrit les biens ou services associés à un Bon d’échange. Dans le langage courant, une « offre » désigne simplement ce qu’un participant propose ; **Offre** est le nom de la fiche dans l’Application.
+
+L’interface utilise aussi le libellé **Offres** pour ces annonces. Le prix d’une Offre décrit les biens ou services proposés ; il est distinct de la valeur d’une unité de Bon et du taux appliqué par un Bassin.
 
 Gardez ces quatre couches distinctes :
 
@@ -77,7 +85,7 @@ Gardez ces quatre couches distinctes :
 | **Acquitter** | Enregistrer les unités exécutées afin qu’elles ne puissent pas être présentées une nouvelle fois, par exemple en les recevant, en les détruisant, en les annulant ou en les désactivant autrement selon les conditions publiées. |
 | **« Demander le retrait »** | Le propriétaire actuel demande à un administrateur de retirer un Bon d’échange ou un Bassin. La ressource reste active tant que la demande est en attente ; celle-ci peut être approuvée, rejetée ou annulée. |
 | **Retirer un Bon d’échange** | Après approbation, supprimer le Bon d’échange des usages actifs du catalogue. Les contrats, soldes, obligations et l’historique restent en place ; le retrait ne constitue ni une destruction ni un acquittement. |
-| **Retirer un Bassin** | Après approbation, arrêter les nouveaux échanges et dépôts tout en autorisant les retraits disponibles. Les règlements antérieurs restent enregistrés. |
+| **Retirer un Bassin du catalogue** | Après approbation, retirer le Bassin de la découverte active dans l’Application et des nouveaux parcours d’échange pris en charge. Les contrats, soldes, enregistrements antérieurs et pouvoirs de retrait encore disponibles au propriétaire subsistent. Les réceptions ordinaires de jetons ne sont pas bloquées globalement. |
 | **Dépôt ou contribution au Bassin** | Transférer des actifs dans un `SwapPool`. Les droits de remboursement, de retrait, de récompense ou de gouvernance n’existent que s’ils sont publiés séparément. |
 | **Échange de Bassin** | Échanger des actifs pris en charge au moyen d’un `SwapPool`. Il ne s’agit ni de l’exécution par l’Émetteur ni automatiquement d’un prêt. |
 | **Découverte d’itinéraire** | Trouver des chemins possibles à travers les relations configurées entre les Bassins. Cette découverte est une estimation, pas une promesse exécutable. |
@@ -88,6 +96,10 @@ Gardez ces quatre couches distinctes :
 | **Perception des frais** | Envoyer les frais accumulés du Bassin au destinataire configuré. |
 
 Utilisez **règlement de l’échange** pour les transferts sur la blockchain et la comptabilisation des frais qui achèvent un échange de Bassin. Utilisez **présentation pour utilisation**, **exécution** et **acquittement** pour le cycle de vie réel et distinct du Bon d’échange.
+
+Dans l’Application actuelle, **Dépôt** ouvre le parcours ordinaire **Envoyer**, avec le Bassin comme destinataire. Cette action apporte des avoirs sans recevoir un autre Bon. Elle diffère de la fonction de contrat `deposit()`, toujours présente et soumise à des contrôles, dont le fonctionnement est décrit dans la [référence logicielle](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en anglais.
+
+Le retrait et les contrôles de référencement régissent le catalogue de l’Application et les parcours pris en charge. Ils ne bloquent pas tous les transferts d’un jeton et ne détruisent pas son contrat. Remplacer une carte de connexion laisse également l’historique public intact : les actifs et le contrôle doivent être transférés avec succès, et le rôle de signataire multisignature d’une ancienne carte doit être modifié séparément.
 
 ## Couches du produit et du protocole
 
@@ -114,9 +126,15 @@ Gardez ces termes de valeur distincts :
 - **Référence d’oracle :** données externes utilisées par un module d’évaluation configuré ; et
 - **Conditions d’utilisation :** ce que l’Émetteur promet et sous quelles conditions.
 
+Le **Prix** d’une Offre est un texte saisi par le vendeur pour chaque unité de vente et affiché dans l’unité de compte actuelle du Bon. Il peut indiquer « à partir de 20 » ou « demander un devis ». Il est distinct de la **valeur du Bon d’échange** et du taux d’échange du Bassin. Changer l’unité affichée ne convertit pas à lui seul le prix du vendeur et n’autorise pas un paiement. Un message de commande facultatif décrit les biens ou services ; il ne modifie pas le montant de Bons déjà envoyé.
+
 Dans l’Application, le **crédit** désigne des engagements accessibles et une capacité d’échange. Il ne constitue pas automatiquement un emprunt personnel, un prêt, une évaluation de la capacité de l’Émetteur ou une garantie.
 
-Le libellé **« Limite de crédit »** désigne le plafond configuré du solde d’un jeton dans le Bassin : le montant maximal de ce jeton que le Bassin peut détenir après un dépôt. Les limites glissantes, par compte ou à l’échelle du réseau proposées dans le Livre blanc sont des mécanismes différents.
+Le libellé **« Limite de crédit »** désigne un seuil par Bon qui encadre les échanges entrants dans un Bassin. Avant d’accepter un échange, le Bassin compare son solde actuel de ce Bon, augmenté du montant entrant, à la limite configurée. L’Application peut afficher la limite dans l’unité de compte du Bassin ; le contrat vérifie les unités de base du Bon. Les limites glissantes, par compte ou à l’échelle du réseau proposées dans le Livre blanc sont des mécanismes différents.
+
+**Si un Bassin détient déjà un Bon à hauteur de sa limite de crédit ou au-delà, aucun montant supplémentaire de ce Bon ne peut y entrer par échange.** Un envoi direct peut provoquer cette situation. Les échanges entrants exigent une marge suffisante sous la limite. Cette marge peut se libérer si les avoirs diminuent ou si le Gestionnaire relève la limite. Les échanges admissibles qui font sortir ce Bon peuvent encore avoir lieu.
+
+Un envoi direct apporte des avoirs sans qu’un autre Bon soit rendu. Sous réserve des règles de transfert propres au Bon, il peut faire dépasser la limite de crédit. Ce solde réel influence les échanges entrants suivants. La réception n’approuve pas automatiquement le Bon pour l’échange. « Limite de dépôt » est un terme à abandonner dans la documentation de l’Application actuelle ; il ne doit pas laisser entendre qu’un plafond de réception est imposé. Pour l’API de contrat contrôlée, la distinction entre limite nulle et limite absente et le calcul exact, voir [Limites de crédit et contributions directes](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en anglais.
 
 Protocol v1.1.0 peut prélever des **frais de Bassin** et des **frais de protocole** supplémentaires sur chaque échange de Bassin. Un échange routé détaille ces deux frais pour chaque étape. L’Application actuelle n’ajoute pas de frais distincts pour le service de routage. Le modèle proposé dans le Livre blanc décrit séparément un futur prélèvement de réseau et d’éventuels frais de service.
 

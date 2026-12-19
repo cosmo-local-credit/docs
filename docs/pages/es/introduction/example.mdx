@@ -14,13 +14,17 @@ Cada participante crea un Vale con términos claros y publica una Oferta:
 - el Vale del mecánico puede utilizarse para servicios de reparación; y
 - el Vale de la dentista puede utilizarse para atención dental.
 
-La dentista crea un Fondo de Compromisos llamado **Mercado de Salud**, publica sus reglas, admite los tres Vales y deposita algunos Vales de atención dental. Los límites configurados del saldo de tokens del Fondo determinan cuántos Vales de la agricultora y del mecánico puede mantener. Estos **«Límites de crédito»** de la App controlan la capacidad del Fondo; no son préstamos personales.
+El dentista crea un Fondo de Compromisos llamado **Health Market**, publica sus reglas, admite los tres Vales y aporta algunos Vales de atención dental mediante **Depósito**, que abre **Enviar** al Fondo. Fija un **«Límite de crédito»** para las entradas de cada Vale mediante intercambio. Estos límites controlan la capacidad de intercambio del Fondo; no son préstamos personales.
 
 La agricultora ve la Solicitud de alimentos locales de la dentista, revisa su Vale y los términos del Fondo e intercambia Vales de cestas de alimentos por Vales de atención dental. Después reserva una cita, presenta los Vales de atención dental, recibe la atención prometida y la dentista registra su extinción.
 
 El mecánico intercambia Vales de servicios de reparación por los Vales de cestas de alimentos que ahora mantiene el Fondo y los utiliza para recibir alimentos. La dentista puede intercambiar Vales de atención dental por los Vales de reparación del mecánico y utilizarlos para reparar un vehículo.
 
 Cada intercambio de Fondo liquida saldos de Vales. Cada Emisor sigue siendo responsable por separado de proporcionar los alimentos, la reparación o la atención dental prometidos. El Fondo permite un intercambio multilateral sin exigir que cada pareja quiera exactamente lo que ofrece la otra al mismo tiempo.
+
+**Cuando una aportación directa eleva las tenencias por encima del límite de crédito:** supongamos que el límite del Vale de alimentos es 100 y el Fondo tiene 80. Con tokens ordinarios y sin comisiones, un intercambio que introduce 20 cabe, mientras que uno que introduce 21 falla. Partiendo de nuevo de 80, un envío directo de 50 eleva las tenencias a 130 sin devolver ningún Vale de atención dental. Ya no puede entrar ninguna cantidad positiva adicional de Vales de alimentos mediante intercambio. Un intercambio por lo demás admisible que saque 40 Vales de alimentos reduce las tenencias a 90 y deja una capacidad entrante de 10. El otro Vale de entrada y todas las demás condiciones del intercambio también deben cumplir los requisitos.
+
+El precio de la Oferta de la agricultora, el valor declarado de un Vale de alimentos y el tipo de cambio de Health Market son distintos. Los participantes acuerdan qué se suministrará y el importe de Vales que se enviará. Un mensaje privado de entrega o pedido registra instrucciones; no recalcula una transferencia completada.
 
 ## Ejemplo avanzado: un intercambio enrutado
 
@@ -60,7 +64,7 @@ Cada Responsable del Fondo revisa los activos y publica las reglas de su Fondo, 
 - el propietario actual del `SwapPool`, el administrador del proxy y los controladores de dependencias importantes;
 - los vales admitidos y otros activos compatibles;
 - los métodos para calcular el tipo de cambio o la cotización;
-- los límites del saldo de tokens, llamados **«Límites de crédito»** en la App;
+- umbrales de intercambio entrante, llamados **«Límites de crédito»** en la App;
 - las comisiones del Fondo y del protocolo;
 - el inventario y las facultades de retiro de liquidez; y
 - cualquier garantía, reserva o acuerdo de apoyo financiado por separado.
@@ -73,13 +77,15 @@ El Fondo de movilidad mantiene vales de maíz que pueden intercambiarse por vale
 
 Un depósito aumenta el inventario disponible del Fondo, pero no crea automáticamente una participación del Fondo ni un derecho de reembolso, retiro, recompensa o gobernanza. Cualquiera de estos derechos debe proceder de un acuerdo independiente y divulgado.
 
+La App actual aporta inventario mediante un envío ordinario. Las recepciones directas pueden llegar antes de que un Vale sea admitido para el intercambio y elevar las tenencias por encima del umbral de entrada. El Gestor revisa por separado el inventario inesperado; recibirlo no equivale automáticamente a respaldarlo, aprobarlo o acordar su devolución.
+
 ### 5. La App descubre y cotiza una ruta
 
 La Billetera de la escuela abre la vista **Crédito** y selecciona el vale de comidas. CLC Core estima una ruta posible:
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-Este resultado de descubrimiento todavía no promete que el intercambio vaya a completarse. Cada paso depende de la admisión actual, los límites del saldo de tokens del Fondo, el inventario disponible, la configuración de cotizaciones y comisiones, el comportamiento compatible del token y la vigencia de los datos del servicio.
+Este resultado de descubrimiento todavía no promete que el intercambio vaya a completarse. Cada paso depende de la admisión actual, la capacidad de crédito entrante, el inventario disponible, la configuración de cotizaciones y comisiones, el comportamiento de los tokens compatibles y la actualización de los datos del servicio. Los saldos reales incluyen las aportaciones directas. Un Vale cuyo saldo alcanza o supera su límite de crédito no puede entrar por intercambio en ese Fondo, aunque un intercambio admisible sí puede sacarlo.
 
 La escuela elige cuánto quiere **Obtener** o **Gastar**. La App presenta una cotización para el intercambio completo. Los **Detalles de la ruta** muestran ambos intercambios, los importes y las comisiones del Fondo y del protocolo en cada paso. La escuela revisa el mínimo recibido y el vencimiento de la cotización antes de continuar.
 
@@ -117,7 +123,7 @@ Seleccionar **«Solicitar retiro»** es distinto: el propietario actual pide a u
 
 ## Cuando no hay una ruta disponible
 
-La App puede no encontrar una ruta o una cotización puede fallar cuando el inventario es insuficiente, se superaría el límite de un Fondo, un vale no está admitido, un token o cotizador no es compatible, la Billetera no tiene suficiente activo de entrada, los datos de la ruta están desactualizados o falla la simulación final del lote. Una cotización también puede vencer o perder su validez antes de enviarse si cambia el estado de un Fondo.
+La App puede no encontrar ninguna ruta, o una cotización puede fallar, si el inventario es insuficiente, si el intercambio entrante supera la capacidad de crédito restante de un Vale, si un vale no está admitido, si un token o módulo de cotización no es compatible, si la billetera carece de entrada suficiente, si los datos de la ruta están desactualizados o si falla la simulación final del lote. Una cotización también puede vencer o quedar invalidada antes del envío si cambia el estado del Fondo.
 
 Ese resultado no modifica la Solicitud, la Oferta ni las obligaciones existentes del Emisor respecto del Vale. El participante puede actualizar la ruta, elegir un importe menor, utilizar otro Vale de entrada apto o esperar a que cambien las condiciones del Fondo.
 

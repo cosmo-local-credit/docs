@@ -6,18 +6,19 @@ This ledger records work that belongs to this documentation repository. The
 technical localization workflow and commands live in the
 [documentation localization guide](docs/i18n/README.md).
 
-## Active work: production documentation alignment
+## Completed locally: production documentation alignment
 
-Goal: bring the current English participant docs and definitive software
-reference into agreement with verified production App/Core behavior, including
-older releases. Complete the English build/browser checkpoint, then stop for
-English review. Reconcile translations one language at a time after acceptance.
-Do not resume the paused White Paper publication rollout during this work.
+The supporting Markdown-only corrections and all 16 sequential documentation
+revisions are complete locally. Each language finished its complete
+build/browser checkpoint before the next began. The owner authorized signed
+commits and pushes on 19 December 2026. Supporting commits are pushed;
+production deployment and App-link verification remain external handoffs.
+The White Paper publication rollout below remains paused.
 
 Evidence and all 40 English participant routes are inventoried in
 [PRODUCTION_ALIGNMENT_AUDIT.md](PRODUCTION_ALIGNMENT_AUDIT.md). Changes outside
-the two websites are suggestions in
-[PRODUCTION_FOLLOWUPS.md](PRODUCTION_FOLLOWUPS.md).
+the websites are tracked in [PRODUCTION_FOLLOWUPS.md](PRODUCTION_FOLLOWUPS.md).
+The newly authorized supporting-repository changes are Markdown only.
 
 Verified production refs on 19 December 2026:
 
@@ -45,7 +46,8 @@ certified. Existing App/Core checkouts and staged App work remain untouched.
   marked English-update notice without claiming translation completion.
 - [x] Complete actual-tree builds, focused checks and browser review.
 - [x] User accepted the English checkpoint on 19 December 2026 by requesting
-  final checks, commit, and push of both repositories. French remains next.
+  final checks, commit, and push of both repositories. Sequential translation
+  checkpoints are recorded below.
 - [ ] Verify production deployment after software-docs `main` and docs
   `master` are pushed in that order.
 
@@ -53,6 +55,29 @@ Privacy v1.1 is prepared with publication/effective date 19 December 2026. If
 production deployment occurs later, move those dates together and re-review
 its source hash. The other three policies remain v1.0 and Terms remains v1.1.
 No deployment or new legal approval is asserted by this preparation.
+
+### Supporting repository documentation checkpoint
+
+- [x] Protocol: clarify incoming-swap thresholds, direct receipts and event
+  scope in `docs/SPEC.md`; link the maintained software reference from README.
+- [x] Core: clarify API-reference omissions, `deposit_cap`, and derived
+  activity classification in `docs/API.md`.
+- [x] ETH Tracker: clarify `LIMIT_SET`, checked `POOL_DEPOSIT` and swap events
+  in `docs/NATS.md`.
+- [x] ETH Indexer: clarify overlapping raw events, direct receipts, inventory
+  reconciliation and output-denominated Pool fees in `DATA_GUIDE.md`.
+- [x] Simulator: distinguish rolling-window research controls from deployed
+  balance-based credit limits in README and record this in its plan.
+- [x] Verify all five worktrees change only `.md` files and pass
+  `git diff --check`. No App/Core runtime source, Solidity, ABI, generated
+  schemas, migrations, tests, model rules or frozen results were changed.
+- [x] Signed Markdown-only commits pushed to the five existing upstream branches;
+  remote commit IDs verified and recorded in the checkpoint below.
+
+Exact checkout commits and changed paths are recorded in
+[PRODUCTION_DOCS_FOLLOWUP_CHECKPOINT.json](PRODUCTION_DOCS_FOLLOWUP_CHECKPOINT.json).
+The missing local ETH Indexer checkout was created at its current GitHub head;
+the other existing checkouts and their branches were preserved.
 
 ### Sequential production revision translations
 
@@ -63,32 +88,191 @@ White Paper translation/PDF progress below is a separate paused project.
 
 | Order | Locale | Seven guide revisions | Privacy v1.1 | Review / release |
 | ---: | --- | --- | --- | --- |
-| — | English (`en`) | Prepared | Prepared | English review checkpoint |
-| 1 | French (`fr`) | Pending | Pending | Prior sources retained |
-| 2 | Spanish (`es`) | Pending | Pending | Prior sources retained |
-| 3 | Portuguese (`pt`) | Pending | Pending | Prior sources retained |
-| 4 | Italian (`it`) | Pending | Pending | Prior sources retained |
-| 5 | Kiswahili (`sw`) | Pending | Pending | Prior sources retained |
-| 6 | German (`de`) | Pending | Pending | Prior sources retained |
-| 7 | Ukrainian (`uk`) | Pending | Pending | Prior sources retained |
-| 8 | Serbian (`sr`) | Pending | Pending | Prior sources retained |
-| 9 | Arabic (`ar`) | Pending | Pending | Prior sources retained |
-| 10 | Dzongkha (`dz`) | Pending | Pending | Prior sources retained |
-| 11 | Dutch (`nl`) | Pending | Pending | Prior sources retained |
-| 12 | Hindi (`hi`) | Pending | Pending | Prior sources retained |
-| 13 | Simplified Chinese (`zh`) | Pending | Pending | Prior sources retained |
-| 14 | Traditional Chinese (`zh-Hant`) | Pending | Pending | Prior sources retained |
-| 15 | Filipino (`fil`) | Pending | Pending | Prior sources retained |
-| 16 | Flemish (`nl-BE`) | Pending | Pending | Prior sources retained |
+| — | English (`en`) | Accepted; pushed | Accepted; pushed | Deployment verification pending |
+| 1 | French (`fr`) | Complete | Complete | Build and 56 browser scenarios passed; deployment pending |
+| 2 | Spanish (`es`) | Complete | Complete | Build and 56 browser scenarios passed; deployment pending |
+| 3 | Portuguese (`pt`) | Complete | Complete | Build and 56 browser scenarios passed; deployment pending |
+| 4 | Italian (`it`) | Complete | Complete | Build, 32 locale browser scenarios and 20 software destinations passed; deployment pending |
+| 5 | Kiswahili (`sw`) | Complete | Complete | Build, 32 locale browser scenarios and 20 software destinations passed; deployment pending |
+| 6 | German (`de`) | Complete | Complete | Build, 32 locale browser scenarios, 20 software destinations and mobile-table regression passed; deployment pending |
+| 7 | Ukrainian (`uk`) | Complete | Complete | Build, 32 locale browser scenarios and 20 software destinations passed; deployment pending |
+| 8 | Serbian (`sr`) | Complete | Complete | Build, 32 locale browser scenarios and 20 software destinations passed; deployment pending |
+| 9 | Arabic (`ar`) | Complete | Complete | Build, 32 RTL locale browser scenarios, 20 software destinations and mobile-table regression passed; deployment pending |
+| 10 | Dzongkha (`dz`) | Complete | Complete; full translation repaired | Build, 32 locale browser scenarios, 20 software destinations and mobile-table regression passed; deployment pending |
+| 11 | Dutch (`nl`) | Complete | Complete | Build, 32 locale browser scenarios and 20 software destinations passed; deployment pending |
+| 12 | Hindi (`hi`) | Complete | Complete | Build, 32 locale browser scenarios, 20 software destinations and narrow-table checks passed; deployment pending |
+| 13 | Simplified Chinese (`zh`) | Complete | Complete | Build, 32 locale browser scenarios, 20 software destinations and narrow-table checks passed; deployment pending |
+| 14 | Traditional Chinese (`zh-Hant`) | Complete | Complete | Build, 32 locale browser scenarios, 20 software destinations and narrow-table checks passed; deployment pending |
+| 15 | Filipino (`fil`) | Complete | Complete | Build, 32 locale browser scenarios, 20 software destinations and narrow-table checks passed; deployment pending |
+| 16 | Flemish (`nl-BE`) | Complete | Complete | Build, 32 locale browser scenarios, 20 software destinations and narrow-table checks passed; deployment pending |
 
-For each locale: [ ] semantic reconciliation; [ ] clarity; [ ] independent
-back-translation and factual/legal distinctions; [ ] reviewed promotion and
-heading/link checks; [ ] complete build/browser checkpoint; [ ] deployment;
-[ ] external App-link verification. Extend the production revision's promotion
-validation to accept a genuine completed locale report before the first
-promotion; never remove pending-source protection merely to make it pass.
+All 16 locale checkpoints include semantic reconciliation, clarity revision,
+independent back-translation, direct factual/legal meaning review, heading/link
+checks and a complete build/browser pass. The 128 localized revised pages cover
+1,103 reviewed changed units; all earlier translations are retained as exact
+snapshots. No current production revision remains pending. The App and docs
+registries match all 17 languages in display order.
+
+Git handoff: owner-authorized signed commit/push on 19 December 2026.
+Remaining external verification: [ ] production deployment;
+[ ] deployed App-link verification. The promotion gate checks every reviewed
+line, exact source/target predecessors and the locale manifest. Per-locale
+`production-review.*.json` files retain the validation evidence.
 
 ### Current validation record
+
+French production revision: all eight routes and 54 changed units reconciled,
+independently back-translated and directly reviewed. Exact earlier translations
+are preserved. The complete Node 22.23.4/npm 10.9.9 build passed 697 routes,
+192 legacy anchors, localized indexes and the Cloudflare asset-size guard.
+The browser checkpoint passed 56 scenarios: all eight French routes plus
+software destinations at mobile/desktop widths in both themes. The French
+query `facultatifs` returned only French results; language/theme settings
+persisted. Privacy tables, the controlling-English link and localized heading
+links passed. Mobile light and desktop dark screenshots were inspected.
+Spanish then completed the same eight-route, 54-unit revision. Its complete
+697-route build and 56 browser scenarios passed, including `opcionales`
+search isolation, all four Privacy tables, mobile table scrolling and keyboard
+navigation to the controlling English source without overwriting the saved
+locale. The added table/source-link checks also passed for French.
+
+Portuguese completed the same eight-route, 54-unit revision, with a passing
+697-route build and 56 browser scenarios. The `opcionais` search remains
+locale-isolated; four Privacy tables, mobile scrolling, keyboard English-source
+navigation, heading links and persisted theme/language choices passed. Mobile
+light and desktop dark screenshots were inspected.
+
+Italian completed the eight-route, 54-unit revision. Its complete 697-route
+build passed, followed by 32 locale browser scenarios and all 20 emitted
+software-reference destinations/anchors. The `facoltativi` search, Privacy
+tables, English-source keyboard visits, heading links, responsive layout and
+theme/language persistence passed. Mobile light and desktop dark screenshots
+were inspected.
+
+Kiswahili completed the eight-route, 54-unit revision. Its complete 697-route
+build, 32 locale browser scenarios and 20 software-reference destinations all
+passed. The `hiari` search, Privacy tables, English-source keyboard visits,
+heading links and persisted choices passed; mobile light and desktop dark
+screenshots were inspected. Current App labels and exact username lookup are
+aligned. All checking-model omissions, wrong example numbers and the one
+low-confidence metadata label were adjudicated directly.
+
+German completed the eight-route, 54-unit revision. Its complete 697-route
+build, 32 locale browser scenarios and 20 software-reference destinations all
+passed. The `freiwillig` search, English-source visits, metadata, headings and
+persisted choices passed. Visual review found phone table side-scrolling;
+the shared stylesheet now wraps two-column prose while retaining readable
+labels and preserving wider-table scrolling and desktop layout. A fresh build
+and German browser checkpoint passed, as did 24 additional 320px/390px checks
+across English, French, German, Arabic, Dzongkha and Chinese in both themes.
+German, Arabic and Dzongkha 320px screenshots were inspected. The repeatable
+regression command is `node scripts/check_mobile_policy_tables.mjs`.
+
+Ukrainian completed the eight-route, 54-unit revision. Its complete 697-route
+build, 32 locale browser scenarios and 20 software-reference destinations all
+passed. The `необов’язкові` search, four Privacy tables, keyboard English-source
+visits, heading links and persistent choices passed. Mobile light and desktop
+dark screenshots were inspected. Session wording was clarified and numerical
+examples and all checking-model omissions were directly adjudicated.
+
+Serbian completed the eight-route, 54-unit revision. Its complete 697-route
+build, 32 locale browser scenarios and 20 software-reference destinations all
+passed. The `необавезни` search, Privacy table wrapping, English-source keyboard
+visits, localized heading links and persistent choices passed. Mobile light
+and desktop dark screenshots were inspected. Pool/Market terms and current
+App labels, numeric limits and owning-multisig access were checked directly.
+
+Arabic completed the eight-route, 54-unit revision. Its complete 697-route
+build, 32 RTL locale browser scenarios and 20 software-reference destinations
+all passed, with `اختياريان` search isolation, English-source keyboard visits,
+localized anchors and persisted choices. Mobile light and desktop dark
+screenshots were inspected. The 24-case narrow-table regression passed again,
+including Arabic at 320px and actual wider-table panning. A Markdown emphasis
+boundary caught by build preflight was corrected, independently rechecked,
+and added to candidate promotion checks before public writes.
+
+Dzongkha completed all eight routes, reconciling its older baseline and
+repairing the complete Privacy translation: 206 reviewed units, including
+160 policy lines, with 614 retained checking segments. Garbled prose,
+untranslated fields, mojibake and incorrect headings were corrected against
+the unchanged English source. All 52 low-confidence outputs and additional
+checking-model errors were directly adjudicated; no native-speaker or new
+counsel approval is asserted. The full 697-route build, 216 retained legacy
+anchors, 32 locale browser scenarios, 20 software destinations and 24 narrow
+mobile-table cases passed. The `ཁ་པར` search remained Dzongkha-only; current
+headings, English-source visits, persistent settings and Tibetan rendering
+passed. Mobile light, desktop dark and 320px table screenshots were inspected.
+Other policies, Terms, general-documentation editorial review and frozen
+publications were not reopened. The App's Arabic Want/Wants catalog values
+remain an external follow-up documented in PRODUCTION_FOLLOWUPS.md.
+
+Dutch completed the eight-route, 63-unit revision, including the older live-App
+and GEF oversight/copyright baseline. All 214 checking segments and every
+changed unit were reviewed. The full 697-route build, 216 legacy anchors,
+32 locale browser scenarios and 20 software destinations passed. The
+`optioneel` search stayed Dutch-only; tables, English-source keyboard visits,
+heading navigation and persistent choices passed. Mobile light and desktop
+dark screenshots were inspected.
+
+Hindi completed the eight-route, 63-unit revision with 217 independent
+checking segments. The complete 697-route build, 216 legacy anchors, 32 locale
+browser scenarios, 20 software destinations and four focused 320px/390px
+table cases passed. The `वैकल्पिक` search stayed Hindi-only. Devanagari
+rendering, both themes, English-source visits, heading links and persistent
+choices passed; mobile light, desktop dark and 320px table screenshots were
+inspected. Required multisig signatures, technical powers, unadmitted assets
+and local session cleanup were clarified.
+
+Simplified Chinese completed all eight routes and 63 changed units, with
+210 independent checking segments. The complete 697-route build, 216 legacy
+anchors, 32 locale browser scenarios and 20 software destinations passed.
+The `可选` search stayed locale-only. Mobile light and desktop dark
+screenshots were inspected; language/theme persistence, English-source
+navigation, four Privacy tables and heading links passed. Four focused 320px/390px checks passed, with all three screenshots inspected.
+The older Chinese audit now verifies exact preserved source/target hashes and
+the current production review separately; no historical hashes were reset.
+
+Traditional Chinese completed all eight routes and 74 changed units, with
+231 independent checking segments. The complete 697-route build, 216 legacy
+anchors, 32 locale browser scenarios and 20 software destinations passed.
+The `選填` search stayed locale-only. Mobile light and desktop dark
+screenshots were inspected; language/theme persistence, English-source
+navigation, four Privacy tables and heading links passed. Four focused 320px/390px checks also passed, with all three screenshots inspected.
+The approved service-provider register and official complaint link are now
+included; its inserted heading preserves later bookmarks through tested source
+heading matching. All 74 units, including both low-confidence checks, were
+reviewed without altering approved legal positions.
+
+Filipino completed all eight routes and 74 changed units, with
+236 independent checking segments. The complete 697-route build, 216 legacy
+anchors, 32 locale browser scenarios and 20 software destinations passed.
+The `opsyonal` search stayed locale-only. Mobile light and desktop dark
+screenshots were inspected; language/theme persistence, English-source
+navigation, four Privacy tables and heading links passed. Four focused 320px/390px table checks passed; all three screenshots were
+inspected. The 74-unit reconciliation includes the approved service-provider
+register and complaint link. Balance-plus-input arithmetic, technical owner
+powers, optional contacts, exact recipient keys and local session cleanup are
+explicit; high-score checking-model inventions were directly adjudicated.
+
+Flemish completed all eight routes and 74 changed units, with
+235 independent checking segments. The complete 697-route build, 216 legacy
+anchors, 32 locale browser scenarios and 20 software destinations passed.
+The `optioneel` search stayed locale-only. Mobile light and desktop dark
+screenshots were inspected; language/theme persistence, English-source
+navigation, four Privacy tables and heading links passed. Four focused 320px/390px table checks also passed, with all three screenshots
+inspected. Flemish App labels, fractional Voucher quantities, required multisig
+signatures, all credit-capacity conditions and Privacy boundaries were reviewed.
+The test suite now explicitly rejects missing reviews and notice-registry drift
+both during rollout and after all languages are current.
+
+All 16 production translation revisions are complete. Their recorded browser
+checkpoints total 584 scenarios. The final shared regression passed another 96
+page/theme/viewport scenarios and all 20 software destinations without runtime
+errors. All 16 focused policy validators and the 24-case mobile-table
+regression passed; final Arabic and Dzongkha 320px screenshots were inspected.
+The production test suite passes all 10 tests, including missing-review,
+notice-registry drift, inserted-heading and historical-source protections.
+These are local release checks, not deployment assertions.
 
 Source preflight passes on production Node 22.23.4/npm 10.9.9. The first complete
 docs build passed 697 routes, 192 heading aliases, locale checks and the 25 MiB
@@ -97,8 +281,9 @@ Node 24 (largest file 0.83 MiB). Existing English smoke tests passed 32
 page/theme/viewport checks with search and PDF links. Focused production tests
 passed 96 page/locale/theme/viewport combinations plus 20 software destinations,
 including keyboard English-source visits that preserve the saved language.
-All 16 focused policy checks pass against their exact retained English editions;
-this is preservation evidence, not completion of the v1.1 translations.
+At that English checkpoint, all 16 focused policy checks passed against their
+exact retained English editions. That was preservation evidence, not completion
+of the v1.1 translations; the locale rows above record the later revisions.
 
 Final regression checks include the expanded KPI clarification and archived
 source checks for the three older Privacy translations. The additional 320px/complex-script checks cover Privacy tables and the dated

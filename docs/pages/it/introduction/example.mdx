@@ -14,13 +14,17 @@ Ogni partecipante crea un Buono con condizioni chiare e pubblica un'Offerta:
 - il Buono del meccanico può essere usato per servizi di riparazione; e
 - il Buono della dentista può essere usato per cure dentistiche.
 
-La dentista crea un Fondo di Impegni chiamato **Mercato della salute**, ne pubblica le regole, ammette tutti e tre i Buoni e deposita alcuni Buoni per cure dentistiche. I limiti configurati al saldo di token del Fondo stabiliscono quanti Buoni dell'agricoltrice e del meccanico può detenere. Questi **«Limiti di credito»** dell'app controllano la capacità del Fondo; non sono prestiti personali.
+Il dentista crea un Fondo di Impegni chiamato **Health Market**, ne pubblica le regole, ammette tutti e tre i Buoni e contribuisce con alcuni Buoni per cure dentali usando **Deposito**, che apre **Invii** verso il Fondo. Imposta un **«Limite di credito»** per gli scambi in ingresso di ciascun Buono. Questi limiti controllano la capacità di scambio nel Fondo; non sono prestiti personali.
 
 L'agricoltrice vede la Richiesta della dentista relativa a cibo locale, esamina il Buono e le condizioni del Fondo della dentista e scambia Buoni per cesti alimentari con Buoni per cure dentistiche. Poi prenota un appuntamento, presenta i Buoni per cure dentistiche, riceve le cure promesse e la dentista registra l'estinzione.
 
 Il meccanico scambia Buoni per servizi di riparazione con i Buoni per cesti alimentari ora detenuti dal Fondo e li usa per ricevere una consegna di cibo. La dentista può scambiare Buoni per cure dentistiche con i Buoni per riparazioni del meccanico e usarli per riparare un veicolo.
 
 Ogni scambio tramite Fondo regola i saldi dei Buoni. Ogni Emittente resta separatamente responsabile di fornire il cibo, la riparazione o le cure dentistiche promesse. Il Fondo consente lo scambio multilaterale senza richiedere che ogni coppia desideri esattamente la stessa cosa nello stesso momento.
+
+**Quando un contributo diretto porta il saldo oltre il limite di credito:** supponiamo che il limite del Buono alimentare sia 100 e che il Fondo ne abbia 80. Con token ordinari e senza commissioni, uno scambio che introduce 20 rientra nel limite, mentre uno che introduce 21 fallisce. Ripartendo da 80, un invio diretto di 50 porta invece il saldo a 130 e non restituisce alcun Buono per cure dentali. Nessuna ulteriore quantità positiva di Buoni alimentari può entrare tramite scambio. Uno scambio altrimenti ammissibile che faccia uscire 40 Buoni alimentari riduce il saldo a 90 e lascia una capacità in ingresso di 10. Anche l'altro Buono in ingresso e tutte le altre condizioni dello scambio devono soddisfare i requisiti.
+
+Il prezzo dell'Offerta dell'agricoltrice, il valore dichiarato di un Buono alimentare e il tasso di scambio di Health Market sono distinti. I partecipanti concordano cosa verrà fornito e l'importo di Buoni da inviare. Un messaggio privato di consegna o d'ordine registra istruzioni; non ricalcola un trasferimento già completato.
 
 ## Esempio avanzato: uno scambio instradato
 
@@ -60,7 +64,7 @@ Ogni Responsabile del Fondo esamina gli asset e pubblica le regole del proprio F
 - l'attuale proprietario dello `SwapPool`, l'amministratore del proxy e i responsabili delle dipendenze rilevanti;
 - i Buoni ammessi e gli altri asset supportati;
 - i metodi per il tasso di cambio o la quotazione;
-- i limiti al saldo dei token, chiamati **«Limiti di credito»** nell'app;
+- soglie per gli scambi in ingresso, chiamate **«Limiti di credito»** nell'app;
 - le commissioni del Fondo e del protocollo;
 - l'inventario e i poteri di prelievo della liquidità; e
 - eventuali garanzie, riserve o accordi di sostegno finanziati separatamente.
@@ -73,13 +77,15 @@ Il Fondo per la mobilità detiene Buoni per il mais che possono essere scambiati
 
 Un deposito aumenta l'inventario disponibile del Fondo, ma non crea automaticamente una quota del Fondo, un diritto al rimborso, un diritto di prelievo, una ricompensa o un potere di governance. Qualsiasi diritto del genere deve derivare da un accordo distinto e comunicato.
 
+L'app attuale permette di contribuire all'inventario tramite un normale invio. Le ricezioni dirette possono avvenire prima dell'ammissione allo scambio e portare il saldo oltre la soglia per gli scambi in ingresso. Il Responsabile valuta separatamente l'inventario inatteso; riceverlo non equivale automaticamente ad approvarlo, sostenerlo o impegnarsi a rimborsarlo.
+
 ### 5. L'app trova e quota un percorso
 
 Il Portafoglio della scuola apre la vista **Credito** e seleziona il Buono per i pasti. CLC Core stima un possibile percorso:
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-Questo risultato della scoperta non è ancora una promessa che lo scambio avrà successo. Ogni passaggio dipende dall'ammissione attuale, dai limiti al saldo di token del Fondo, dall'inventario disponibile, dalla configurazione delle quotazioni e delle commissioni, dal comportamento supportato dei token e dall'aggiornamento del servizio.
+Questo risultato di ricerca non promette ancora che lo scambio avrà successo. Ogni passaggio dipende dall'ammissione attuale, dalla capacità di credito in ingresso, dall'inventario disponibile, dalla configurazione di quotazioni e commissioni, dal comportamento dei token supportati e dall'aggiornamento dei dati del servizio. I saldi reali comprendono i contributi diretti. Un Buono il cui saldo raggiunge o supera il limite di credito non può entrare in quel Fondo tramite scambio, mentre uno scambio ammissibile può ancora farlo uscire.
 
 La scuola sceglie quanto desidera ricevere con **Ottenga** o usare con **Spenda**. L'App presenta una quotazione per l'intero scambio. I **Dettagli del percorso** mostrano entrambi gli scambi, gli importi e le commissioni del Fondo e del protocollo per ogni passaggio. La scuola esamina il minimo ricevuto e la scadenza della quotazione prima di procedere.
 
@@ -117,7 +123,7 @@ Scegliere **«Richiedi ritiro»** è diverso: l'attuale proprietario chiede a un
 
 ## Quando un percorso non è disponibile
 
-L'app può non trovare alcun percorso, oppure una quotazione può fallire, quando l'inventario è insufficiente, verrebbe superato un limite del Fondo, un Buono non è ammesso, un token o quotatore non è supportato, il Portafoglio non dispone di un input sufficiente, i dati del percorso sono obsoleti o la simulazione finale del lotto fallisce. Una quotazione può inoltre scadere o diventare non valida prima dell'invio quando cambia lo stato del Fondo.
+L'app può non trovare alcun percorso, oppure una quotazione può fallire, se l'inventario è insufficiente, lo scambio in ingresso supererebbe la capacità di credito residua di un Buono, un buono non è ammesso, un token o un modulo di quotazione non è supportato, il portafoglio non dispone di un importo in ingresso sufficiente, i dati del percorso non sono aggiornati o la simulazione finale del lotto fallisce. Una quotazione può anche scadere o diventare non valida prima dell'invio se cambia lo stato dei Fondi.
 
 Questo risultato non modifica la Richiesta, l'Offerta o gli obblighi esistenti dell'Emittente associati al Buono. Il partecipante può aggiornare il percorso, scegliere un importo inferiore, usare un altro Buono di input idoneo o attendere che cambino le condizioni dei Fondi.
 

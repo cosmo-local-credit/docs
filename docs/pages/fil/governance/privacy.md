@@ -2,15 +2,15 @@
 
 > **Salin para sa kaginhawaan.** Ibinibigay ang saling ito para sa kaginhawaan. Ang tekstong Ingles ang pinagmulang teksto at siyang masusunod, maliban kung iba ang hinihingi ng naaangkop na batas. [Basahin ang tekstong Ingles.](/governance/privacy)
 
-**Bersyon ng pinagmulang teksto: 1.0**
+**Bersyon ng pinagmulang teksto: 1.1**
 
-**Petsa ng paglalathala at pagkakabisa ng tekstong Ingles: 9 Nobyembre 2026**
+**Petsa ng paglalathala at pagkakabisa ng tekstong Ingles: 19 Disyembre 2026**
 
-**Petsa ng paglalathala ng salin: 9 Nobyembre 2026**
+**Petsa ng paglalathala ng salin: 19 Disyembre 2026**
 
 Ipinapaliwanag ng Abiso sa Privacy na ito kung paano pinoproseso ng Grassroots Economics Foundation (**GEF**, **kami**, **namin**, o **amin**) ang personal na data kapag bumibisita o gumagamit ka ng Cosmo-Local Credit App sa `cosmolocal.credit` at ng mga kaugnay na serbisyong pinapatakbo ng GEF (sama-samang tinatawag na **App**).
 
-> **Basahin bago maglathala.** Ang iyong pribadong profile ay hindi pampublikong profile. Gayunman, maaaring mailathala sa pamamagitan ng resource ang impormasyong inilalagay o kinokopya mo sa isang Voucher, Pool, Alok, Pangangailangan, Katalogo, o Post. Maaaring makita nang hindi nagsa-sign in ang paglalarawan, mga tuntunin, larawan, tag, Wallet address, at eksaktong map coordinates ng isang resource. Ang contact detail sa Voucher, Pool, o Pangangailangan ay ipinapakita lamang sa pamamagitan ng resource-information o contact feature para sa mga naka-sign in, ngunit maaari pa rin itong kopyahin o ibahagi ng tatanggap.
+> **Suriin ang iyong mga setting sa pagbabahagi.** May view ng pampublikong profile ang App bukod sa pribadong impormasyon ng account. Naka-enable bilang default ang pampublikong profile, kasama ang larawan at ilang listahan ng resource. May hiwalay na kontrol sa pagbabahagi ang mga personal na field. Maaari ring maging pampubliko ang impormasyong inilalagay o kinokopya mo sa nailathalang resource, kabilang ang mga paglalarawan, tuntunin, larawan, tag, Wallet address at eksaktong coordinates sa mapa. Kailangan ng naka-sign in na access para sa ibinahaging contact/lokasyon sa profile at contact field ng Voucher, Pool at Pangangailangan, ngunit maaari pa rin itong kopyahin o ibahagi ng tatanggap.
 
 Dagdag ang Abisong ito sa [Mga Tuntunin ng Serbisyo](/fil/governance/terms) at [Patakaran sa Proteksyon ng Data](/fil/governance/data-protection).
 
@@ -45,6 +45,10 @@ Depende sa mga feature na ginagamit mo, maaari naming kolektahin ang:
 
 Magkaiba ang iyong username at pribadong pangalan sa profile. Ginagamit ang username bilang identifier ng tatanggap at maaari itong ibalik kasama ng iyong Wallet address sa isang naka-sign in na taong naglagay ng eksaktong username. Maaaring gamitin ang iyong profile para paunang punan ang mga form, ngunit hindi nailalathala ang field hangga't hindi mo pinipiling ilathala ang resource.
 
+Sa kasalukuyang default, naka-enable ang pampublikong profile, larawan at mga listahan ng Voucher, Alok, Pangangailangan, Pool at Katalogo. Hindi kasama sa default na pinili ang pangalan, biography, website, email, telepono, bansa, pangalan ng lokasyon, eksaktong map pin, piniling unit of account at mga Post. Mababago mo ang mga ito sa mga setting ng **Pampublikong profile**. Kabilang sa pampublikong pagkakakilanlan ang Wallet address at username kung mayroon. Maaaring ipakita ang piniling personal na field sa pampublikong profile; ibinabalik lamang ang piniling contact at lokasyon sa pag-access sa detalye ng profile habang naka-sign in. Hindi itinatago ng mga kontrol na ito ang mga hiwalay na nailathalang resource o pampublikong tala sa blockchain.
+
+Opsyonal ang email at telepono at hindi mga natatanging identifier ng account. Maaaring gumamit ng parehong contact detail ang higit sa isang account. Username, Wallet address, naka-save na tatanggap at pagkakakilanlan ng Pool ang gamit ng kasalukuyang paghahanap ng tatanggap, hindi email o telepono. Hindi binubura ng pag-disable sa pampublikong profile ang account, at hindi rin nito tiyak na hinahadlangan ang pinahihintulutang paghahanap ng pagkakakilanlan ng tatanggap.
+
 Maaaring maghanap ang mga awtorisadong administrator sa account directory gamit ang pangalan, username, email, numero ng telepono, o Wallet address. Maaari nilang makita ang identity at contact field, role, status, resource limit, at kaugnay na resource ng account kapag kailangan upang patakbuhin, suportahan, i-moderate, at protektahan ang App. Hindi pampubliko ang directory na ito.
 
 ### Data ng authentication, Wallet, at transaksyon
@@ -52,6 +56,8 @@ Maaaring maghanap ang mga awtorisadong administrator sa account directory gamit 
 Maaari naming iproseso ang mga Wallet address, signed message, pahintulot sa transaksyon, signature, identifier ng passkey credential at public-key coordinates, status ng credential, session identifier at role, transaction request, relayer record, replacement-transaction data, at status ng transaksyon. Kapag pinalitan ang sign-in card, maaari naming itago ang luma at bagong Wallet address, patunay ng hiniling na pagbabago, status ng kaugnay na passkey, at mga operational record na kailangan upang ipagpatuloy o patunayan ang pagbabago.
 
 Iniimbak ng App sa local storage ng browser ang private material ng browser sign-in card upang makapirma ang browser. Tumatanggap ang mga serbisyo ng GEF ng signature at signed transaction, hindi ng mismong raw private key. Pinoprotektahan ng passkey provider ang private key ng passkey; ginagamit ng App at mga serbisyo nito ang credential identifier, public-key material, challenge, at signed assertion na kailangan upang irehistro o patunayan ito. Kung gumagamit ka ng paper Wallet, sign-in card, passkey, o ibang credential, responsable kang protektahan ang device at private material.
+
+Magkaibang cookie ang gamit ng web session at administration session. Nag-e-expire ang kasalukuyang session matapos ang dalawang oras na walang kwalipikadong aktibidad; maaaring ma-renew ito ng aktibong pakikipag-ugnayan sa App sa foreground. Nag-iimbak ang browser ng hindi lihim na mga session identifier at oras ng pag-expire upang mag-ugnay ng mga tab. Hindi awtomatikong nagpapalawig ng oras ang pagbasa ng session, background polling at muling pagkonekta. Nililinis ng App ang aktibong lokal na credential sa pagpirma at estado ng pribadong query kapag nag-sign out o umabot sa takdang oras; naglilinis ang naka-suspend na tab kapag bumalik ito. Hindi nito binubura ang na-download na card, backup, passkey na hawak ng provider, o pampublikong tala. Protektahan ang mga iyon nang hiwalay.
 
 Kapag kinokontrol ng compatible multisig ang isang Voucher o Pool, maaari naming iproseso ang multisig address, Wallet address ng mga signer, approval threshold, iminungkahing transaksyon, confirmation, execution status, at permission na kailangan upang ipakita at gamitin ang multisig control. Maaaring ibalik sa public ownership inspection ang address ng may-ari, signer set, at threshold, at maaari rin itong makita sa pampublikong blockchain.
 
@@ -77,23 +83,29 @@ Huwag ilathala ang personal na data, larawan, contact information, o tiyak na lo
 
 ## 4. Ano ang nagiging pampubliko?
 
-Ang App ay may limang mahalagang mga antas ng visibility.
+Nakadepende ang visibility sa impormasyon, mga kontrol sa pagbabahagi at access na pinahihintulutan para sa feature.
 
 | Visibility | Ano ang ibig sabihin nito |
 | --- | --- |
-| Pribadong data ng profile at account | Ginagamit ang pangalan sa profile, email, numero ng telepono, naka-save na lokasyon, mga kagustuhan, authentication record, at katulad na impormasyon sa account para patakbuhin ang App. Hindi awtomatikong kasama ang mga ito sa mga pampublikong resource response. Maaaring ma-access ng awtorisadong kawani at service provider ng GEF ang mga ito kapag kailangan sa kanilang trabaho. Maaari ring hanapin at pamahalaan ng awtorisadong administrator ang hindi pampublikong account directory. |
-| Eksaktong recipient lookup | Maaaring matanggap ng isang naka-sign in na user na naglalagay ng eksaktong username o buong numero ng telepono mo ang iyong pampublikong username at Wallet address. Walang ibinabalik na user ang bahagyang username. Hindi ibinabalik sa recipient result ang numero ng teleponong ginamit sa query, pribadong pangalan sa profile, email, numero ng telepono, at naka-save na lokasyon mo. |
+| Pribadong data ng profile at account | Ginagamit sa pagpapatakbo ng App ang hindi ibinahaging personal na field, authentication record at kahalintulad na impormasyon ng account. Hindi awtomatikong kinokopya ang mga ito sa tugon para sa pampublikong resource. Maaaring i-access ng awtorisadong kawani ng GEF at service provider kapag kailangan sa kanilang trabaho. Maaari ring maghanap at mamahala ang awtorisadong administrator sa hindi pampublikong account directory. |
+| Paghahanap ng pagkakakilanlan ng tatanggap | Maaaring tukuyin ng naka-sign in na user ang eksaktong username o Wallet address at maghanap ng suportadong pagkakakilanlan ng Pool. Ipinapakita ng resulta ang username o Pool, address at chain; hindi nito ibinabalik ang pribadong pangalan sa profile o contact detail. Hindi mga susi sa paghahanap ng tatanggap ang email at telepono. Makatutulong ang naka-save na tatanggap at QR code para sa pagtanggap upang mapili ang address. |
+| Pampublikong profile | Ipinapakita ng naka-enable na profile ang address, username kung mayroon, piniling pampublikong field at mga seksyon ng resource. Kasama sa default ang larawan at listahan ng Voucher, Alok, Pangangailangan, Pool at Katalogo. Hiwalay na kinokontrol ang karagdagang personal na field. Makukuha lamang ang ibinahaging email, telepono, pangalan ng lokasyon at eksaktong map pin sa pag-access sa detalye ng profile habang naka-sign in. Walang ibinibigay na pampublikong seksyon ng aktibidad sa transaksyon sa profile. |
 | Pampublikong katalogo at resource data | Maaaring makita nang hindi nagsa-sign in ang inilathalang paglalarawan, tuntunin, larawan, tag, Wallet at contract address, lokasyon, eksaktong coordinate, Alok, Pangangailangan, Post, Review, tuntunin ng Pool, at technical setting. Maaaring ma-index, makopya, maibahagi, o maiugnay sa isang Wallet o ibang resource ang mga pampublikong field. |
 | Contact ng resource para sa naka-sign in na user | Inaalis sa katalogo at detail response para sa hindi naka-sign in ang email, telepono, website, o contact instruction na sadyang idinagdag sa isang Voucher, Pool, o Pangangailangan. Maaaring hingin ng naka-sign in na tao ang kumpletong Voucher o Pool record na may contact detail, o ang mga paraan ng pakikipag-ugnayan na pinili para sa aktibong Pangangailangan. Maaari pa ring kopyahin, gamitin, o ibahagi ng tatanggap ang impormasyon. Mas makitid ang access ng may-ari o administrator sa retired resource. |
+| Awtorisadong listahan ng mga may hawak ng Voucher | Nagbibigay ang serbisyo ng naka-index na address at balanse ng mga may hawak sa awtorisadong may-ari ng Voucher contract, signer ng multisig wallet na siyang may-ari ng contract na iyon, o awtorisadong kawani sa administrasyon, kasama ang panrehiyong kawani sa pinahihintulutang saklaw. Maaaring matukoy sa resulta ang mga Pool, multisig at pagkakakilanlan ng account ayon sa mga tuntunin sa pagbabahagi ng profile, kasama ang pinahihintulutang link sa profile at messaging. Hindi ito pangkalahatang directory ng pribadong contact detail. Maaaring mahuli ang naka-index na balanse kaysa sa blockchain. |
 | Pampublikong blockchain record | Maaaring permanenteng makita sa mga pampublikong network at hiwalay na block explorer ang mga Wallet address, contract, balance, holding, transfer, halaga, counterparty, timestamp, signature, at contract action. Hindi mabubura o maisusulat muli ng GEF ang isang pampublikong blockchain. |
 
 Hindi pampubliko ang mga mensahe sa App. Makikita ng dalawang kalahok ang Wallet address, username, avatar, mga mensahe, larawan, katayuan ng pag-uusap at mga timestamp ng isa’t isa. Ang mga read marker, block list at request quota ay mga rekord ng operasyon at hindi pampubliko.
 
 Ang pag-alis ng resource sa katalogo ng App ay hindi nag-aalis sa mga kopyang ginawa na ng ibang tao, search service, archive, hiwalay na indexer, o pampublikong blockchain.
 
+Inaalis ng pag-disable sa pampublikong profile ang pinagsama-samang view na iyon mula sa serbisyo ng profile; hindi nito inaalis ang mga hawak sa pampublikong blockchain o nangangakong anonymous ka. Hangganan ng pahintulot sa App ang pag-access sa listahan ng mga may hawak, hindi paghihigpit sa makikita ng mga hiwalay na bumabasa ng blockchain.
+
 ## 5. Mga pampublikong field ng resource
 
 Maaaring magbago ang mga field na available sa isang resource habang umuunlad ang App. Ang form na ipinapakita bago ilathala ang pinakadirektang abiso tungkol sa pinipili mong gawing pampubliko.
+
+Maaaring hingin ng panrehiyong patakaran sa paglalathala ang review ng bagong listing o inihandang pagbabago. Maaaring suriin, itama, aprubahan, tanggihan, iretiro o ibalik ng mga awtorisadong administrator at panrehiyong reviewer ang resource sa loob ng itinalagang pahintulot. Maaaring kasama sa tala ng review ang iminungkahing nilalaman, dahilan, taong kumilos, rehiyon, pasya at mga timestamp. Hindi awtomatikong pinapalitan ng nakabinbing pagbabago ang umiiral na pampublikong listing. Hindi binubura ng mga pasyang ito sa katalogo ang contract, balanse o pampublikong kasaysayan.
 
 | Resource | Impormasyong maaaring maging pampubliko |
 | --- | --- |
@@ -131,11 +143,11 @@ Hindi namin itinuturing ang desisyon mong ilathala ang isang field bilang pahint
 
 ## 8. Kinakailangan at opsyonal na data
 
-Tinutukoy ng App ang mga kinakailangang field sa kaugnay na form. Kinakailangan sa kasalukuyang guided account creation ang Wallet address at authentication proof, pangalan, profile image, bansa at naka-save na lokasyon, gustong currency, at kahit isang email address o numero ng telepono. Opsyonal ang username. Maaaring gumawa ang ibang sign-in o account-recovery path ng pansamantalang system value hanggang makumpleto o maitama ng user ang profile. Maaaring mangailangan ang ilang feature ng karagdagang impormasyon tungkol sa transaksyon, contact, lokasyon, eligibility, o resource.
+Tinutukoy ng App ang mga kailangang field sa kaugnay na form. Kailangan sa kasalukuyang gabay sa paggawa ng account ang Wallet address at patunay ng authentication, pangalan, larawan sa profile, bansa at naka-save na lokasyon, at piniling unit of account. Opsyonal ang email at telepono; opsyonal ang username sa profile schema at maaaring imungkahi habang nagsisimula. Maaaring gumawa muna ng pansamantalang system value ang ibang paraan ng pag-sign in o pagbawi ng account hangga't hindi nakukumpleto o itinatama ng user ang profile. Maaaring kailanganin ng partikular na feature ang karagdagang impormasyon sa transaksyon, contact, lokasyon, pagiging kwalipikado o resource. Hindi inaalis ng pagiging opsyonal ng contact sa profile ang responsibilidad ng Tagapag-isyu na ibigay ang impormasyon sa pakikipag-ugnayan at pagresolba ng alitan na kailangan ng mga tuntunin ng Voucher nito at ng Mga Tuntunin ng Serbisyo.
 
 Opsyonal ang ibang profile at resource field maliban kung iba ang nakasaad sa form. Kung hindi mo ibibigay ang kinakailangang impormasyon, maaaring hindi kami makagawa ng account, makapag-authenticate sa iyo, makapagsumite ng transaksyon, makapaglathala ng resource, makapagbigay ng suporta, makatupad sa legal na requirement, o maibigay ang hinihinging feature.
 
-Hindi nangangahulugang pribado ang isang field dahil opsyonal ito. Nagiging pampubliko ang opsyonal na contact detail, larawan, paglalarawan, o map pin kapag idinagdag mo ito sa isang resource at inilathala ang resource na iyon.
+Maaari pa ring ibahagi ang mga opsyonal na field. Nakabatay ang visibility nila sa mga kontrol ng profile at mga tuntunin sa access ng bawat resource na nakasaad sa itaas. Maaaring maging pampubliko ang impormasyong kinopya sa pampublikong paglalarawan, larawan, attachment o punto sa mapa kahit pribado ang kaugnay na field sa profile. Mas makitid ang access sa mga nakalaang contact field, gaya ng inilalarawan sa Abisong ito.
 
 ## 9. Paano namin natatanggap ang data
 
@@ -165,6 +177,19 @@ Ibinabahagi lamang namin ang impormasyong makatwirang kailangan para sa nakasaad
 Inihahatid ang production web application sa pamamagitan ng Cloudflare Pages. Gumagamit ang kasalukuyang browser configuration nito ng MapTiler para sa map style at IP-based location suggestion, ArcGIS World Geocoding para sa place search at reverse geocoding, at naka-configure na Gnosis Chain RPC endpoint para sa chain read. Tumatanggap ang mga serbisyong iyon ng request data na kailangan upang sumagot, na maaaring kabilang ang IP address, browser information, map area, search text, coordinates, o Wallet at contract query.
 
 Nakadepende sa feature ang ibang integration. Kapag naka-enable at ginagamit, pinoproseso ng notification service ang push-subscription endpoint, device status, kaugnay na Wallet address, delivery at click acknowledgement, at inbox status; pinoproseso ng transaction relayer ang signed request at transaction status; pinoproseso ng Safe transaction service ang multisig address, proposal, signature, confirmation, at execution status; at pinoproseso ng payment o cash-ramp provider ang numero ng telepono, Wallet address, asset, halaga, provider identifier, rate, at transaction status na kailangan sa feature. Pinoproseso ng image storage, App API, database, blockchain indexer, at monitoring infrastructure ang content at operational record na kailangan sa kanilang function. Maaari ring direktang mangolekta ng data ang third-party service sa ilalim ng sarili nitong privacy notice.
+
+### Kasalukuyang talaan ng mga serbisyo
+
+Itinatala rito ang mga serbisyong napatunayan sa configuration ng production na sinuri noong 17 Nobyembre 2026. Makikita lamang ang serbisyong nakadepende sa deployment kapag naka-configure o ginagamit ang kaugnay na feature. Maaaring magbago ang feature, lokasyon at abiso ng provider; naaangkop din ang kasalukuyang abisong ipinapakita ng provider.
+
+| Serbisyo o kategorya | Layunin at data na sangkot | Impormasyon ng provider | Status |
+| --- | --- | --- | --- |
+| Cloudflare Pages | Naghahatid ng web application at nagpoproseso ng network request, kabilang ang IP address, browser, seguridad at impormasyon ng request. | [Patakaran sa Privacy ng Cloudflare](https://www.cloudflare.com/privacypolicy/) | Kasalukuyang web hosting sa production |
+| MapTiler | Nagbibigay ng estilo ng mapa at mungkahing lokasyon batay sa IP; maaaring kasama sa request ang IP address, impormasyon ng browser, saklaw ng mapa at konteksto ng lokasyon. | [Patakaran sa Privacy ng MapTiler](https://www.maptiler.com/privacy-policy/) | Kasalukuyang configuration ng browser |
+| Esri ArcGIS World Geocoding | Nagbibigay ng paghahanap ng lugar at reverse geocoding; maaaring kasama sa request ang tekstong hinahanap, coordinates, IP address at impormasyon ng browser. | [Pahayag sa Privacy ng Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement) | Kasalukuyang configuration ng browser |
+| Mga serbisyo ng App na pinapatakbo ng GEF | Nagbibigay ng App API, database, imbakan ng larawan, indexing, naka-configure na RPC access, transaction relaying, suporta at kaugnay na operasyon. Nakadepende ang data sa hinihinging feature ng App. | Ang Abiso sa Privacy na ito at ang [Patakaran sa Proteksyon ng Data](/fil/governance/data-protection) | Kasalukuyan, na may mga bahaging pinapagana ayon sa deployment |
+| Safe transaction service | Sumusuporta sa pagtuklas ng compatible na multisig at koordinasyon ng transaksyon, kasama ang mga Safe address, signer, threshold, panukala, kumpirmasyon at estado ng execution. | [Patakaran sa Privacy ng Safe](https://safe.global/privacy) | Nakadepende sa deployment |
+| Mga provider ng notification, pagbabayad, cash-ramp at ibang opsyonal na serbisyo | Pinoproseso lamang ang impormasyong kailangan para sa naka-enable na feature, gaya ng inilalarawan sa itaas at sa mga tuntunin ng provider na ipinapakita kasama ng feature. | Ang abiso at mga tuntunin ng transaksyon ng naaangkop na provider | Nakadepende sa deployment |
 
 ## 11. Internasyonal na pagproseso
 
@@ -206,7 +231,7 @@ Magpadala ng kahilingan sa [privacy@grassecon.org](mailto:privacy@grassecon.org)
 
 Maaari mo ring piliing huwag ilagay ang mga opsyonal na profile field, alisin ang opsyonal na impormasyon bago maglathala, gumamit ng angkop na pampublikong paraan ng pakikipag-ugnayan, pumili ng ligtas na pampublikong map point, pamahalaan ang pahintulot sa notification, at iwasan ang feature na nangangailangan ng data na ayaw mong ibigay.
 
-Ang impormasyon tungkol sa mga karapatan ng data subject sa Kenya ay makukuha mula sa [ODPC](https://www.odpc.go.ke/rights-of-a-data-subject/).
+Makikita ang impormasyon tungkol sa mga karapatan ng data subject sa Kenya sa [ODPC](https://www.odpc.go.ke/rights-of-a-data-subject/). Maaari ring gamitin ng data subject ang opisyal na [pahina ng reklamo](https://odpc.go.ke/file-a-complaint/index.html) ng ODPC.
 
 ## 15. Mga bata
 
@@ -223,6 +248,8 @@ Maaari ka ring magreklamo sa [Office of the Data Protection Commissioner](https:
 ## 17. Mga pagbabago sa Abisong ito
 
 Sinusuri ng GEF ang Abisong ito kapag may mahalagang pagbabago sa asal ng App, mga provider, legal na requirement, o kasanayan sa data. Ilalathala namin sa pahinang ito ang kasalukuyang bersyon at petsa ng pagiging epektibo at magbibigay ng anumang karagdagang abiso o pahintulot na hinihingi ng naaangkop na batas.
+
+Ina-update ng Bersyon 1.1 ang mga paglalarawan ng aktuwal na paggana tungkol sa opsyonal na contact, pagkakakilanlan ng tatanggap, mga kontrol sa pampublikong profile, awtorisadong listahan ng mga may hawak, panrehiyong review ng listing at pag-expire ng session. Patuloy na naaangkop ang mga layunin, legal na batayan, karapatan, paraan ng pagrereklamo at responsibilidad na nakasaad sa Abisong ito.
 
 Hindi ginagawang pampubliko ng isang susunod na Abiso ang dating pribadong data. Tinutukoy ang visibility ng resource ayon sa mga field, control, at abisong umiiral noong inilathala o kalaunang in-edit ito.
 

@@ -2,15 +2,15 @@
 
 > **Tradução de conveniência.** Esta tradução é fornecida para facilitar a leitura. O texto em inglês é o texto original e prevalece, salvo se a lei aplicável exigir o contrário. [Ler o texto em inglês.](/governance/privacy)
 
-**Versão do texto original: 1.0**
+**Versão do texto original: 1.1**
 
-**Data de publicação e de entrada em vigor do texto inglês: 9 de novembro de 2026**
+**Data de publicação e de entrada em vigor do texto inglês: 19 de dezembro de 2026**
 
-**Data de publicação da tradução: 9 de novembro de 2026**
+**Data de publicação da tradução: 19 de dezembro de 2026**
 
 Este Aviso de privacidade explica como a Grassroots Economics Foundation (**GEF**, **nós**, **nos** ou **nosso**) trata dados pessoais quando visita ou utiliza a aplicação Cosmo-Local Credit em `cosmolocal.credit` e os serviços relacionados operados pela GEF (em conjunto, a **Aplicação**).
 
-> **Leia antes de publicar.** O seu perfil privado não é um perfil público. As informações que introduzir ou copiar num Vale, Fundo, Oferta, Procura, Catálogo ou Publicação podem, ainda assim, ser publicadas através desse recurso. A descrição, os termos, as imagens, as etiquetas, os endereços de Carteira e as coordenadas exatas do mapa de um recurso podem ser visíveis sem iniciar sessão. Os dados de contacto de um Vale, Fundo ou Procura são apresentados apenas através das funcionalidades de informação ou contacto acessíveis após iniciar sessão, mas o destinatário pode ainda copiá-los ou partilhá-los.
+> **Verifique as suas definições de partilha.** A Aplicação tem uma vista de perfil público e informações privadas da conta. Os perfis públicos estão ativados por predefinição com uma fotografia e determinadas listas de recursos. Os dados pessoais têm controlos de partilha separados. As informações introduzidas ou copiadas num recurso publicado também podem tornar-se públicas, incluindo descrições, condições, imagens, etiquetas, endereços de Carteira e coordenadas exatas do mapa. Os dados partilhados de contacto e localização do perfil e os campos de contacto de Vales, Fundos e Pedidos exigem sessão iniciada, mas o destinatário pode ainda copiá-los ou partilhá-los.
 
 Este Aviso complementa os [Termos de Serviço](/pt/governance/terms) e a [Política de Proteção de Dados](/pt/governance/data-protection).
 
@@ -45,6 +45,10 @@ Consoante as funcionalidades que utilizar, podemos recolher:
 
 O seu nome de utilizador é diferente do nome privado do seu perfil. É utilizado como identificador do destinatário e pode ser devolvido com o endereço da sua Carteira a uma pessoa com sessão iniciada que introduza o nome de utilizador exato. O seu perfil pode ser utilizado para pré-preencher formulários, mas esse preenchimento não publica um campo até escolher publicar o recurso.
 
+As predefinições atuais do perfil público ativam o perfil, a fotografia e as listas de Vales, Ofertas, Pedidos, Fundos e Catálogos. Não selecionam o nome, a biografia, o sítio web, o email, o telefone, o país, o nome do local, o ponto exato no mapa, a unidade de conta preferida nem as Publicações. Pode alterar estas opções nas definições de **Perfil público**. A identidade pública inclui o endereço de Carteira e o nome de utilizador, quando existir. Os dados pessoais selecionados podem aparecer no perfil público; os dados de contacto e localização selecionados só são devolvidos através do acesso aos detalhes do perfil com sessão iniciada. Estes controlos não ocultam recursos publicados de forma independente nem registos da blockchain pública.
+
+O email e o telefone são opcionais e não são identificadores únicos de conta. Mais de uma conta pode utilizar o mesmo contacto. A pesquisa atual de destinatários utiliza nomes de utilizador, endereços de Carteira, destinatários guardados e identidades de Fundos, em vez de email ou telefone. Desativar o perfil público não apaga a conta nem impede necessariamente a pesquisa autorizada da identidade do destinatário.
+
 Os administradores autorizados podem pesquisar o diretório de contas por nome, nome de utilizador, correio eletrónico, número de telefone ou endereço de Carteira. Podem consultar os campos de identidade e contacto da conta, a função, o estado, os limites de recursos e os recursos associados quando necessário para operar, prestar apoio, moderar e proteger a Aplicação. Este diretório não é público.
 
 ### Dados de autenticação, Carteira e transações
@@ -52,6 +56,8 @@ Os administradores autorizados podem pesquisar o diretório de contas por nome, 
 Podemos tratar endereços de Carteira, mensagens assinadas, autorizações de transações, assinaturas, identificadores de credenciais de acesso e coordenadas de chaves públicas, estado das credenciais, identificadores e funções de sessão, pedidos de transação, registos de retransmissão, dados de transações de substituição e estado das transações. Se um cartão de início de sessão for substituído, podemos conservar os endereços de Carteira antigo e novo, as provas da alteração solicitada, o estado da credencial de acesso associada e os registos operacionais necessários para retomar ou verificar a alteração.
 
 A Aplicação guarda o material privado do cartão de início de sessão no armazenamento local do navegador para que este possa assinar. Os serviços da GEF recebem assinaturas e transações assinadas, e não a chave privada em bruto. O fornecedor de uma credencial de acesso protege a respetiva chave privada; a Aplicação e os seus serviços utilizam o identificador, o material de chave pública, o desafio e a declaração assinada necessários para a registar ou verificar. Se utilizar uma Carteira em papel, um cartão de início de sessão, uma credencial de acesso ou outra credencial, é responsável por proteger o dispositivo e o material privado.
+
+As sessões web e de administração usam cookies separados. As sessões atuais expiram após duas horas sem atividade que conte para as manter abertas; uma interação em primeiro plano pode renovar a sessão atual. O navegador guarda identificadores de sessão não secretos e prazos de expiração para coordenar os separadores. A leitura da sessão, as consultas em segundo plano e as reconexões não prolongam, por si só, esse prazo. Terminar a sessão ou atingir o prazo elimina as credenciais locais de assinatura ativas da Aplicação e o estado das consultas privadas; os separadores suspensos aplicam a limpeza ao retomar. Isto não elimina cartões descarregados, cópias de segurança, uma chave de acesso guardada pelo seu fornecedor nem registos públicos. Proteja-os separadamente.
 
 Quando um Vale ou Fundo é controlado por uma carteira multifirma compatível, podemos tratar o endereço multifirma, os endereços de Carteira dos signatários, o limiar de aprovação, as transações propostas, as confirmações, o estado de execução e as permissões necessárias para apresentar e operar os controlos multifirma. O endereço do proprietário, o conjunto de signatários e o limiar podem ser devolvidos através da consulta pública da propriedade e também podem ser visíveis numa blockchain pública.
 
@@ -77,23 +83,29 @@ Não publique dados pessoais, imagens, dados de contacto ou a localização prec
 
 ## 4. O que se torna público?
 
-A aplicação tem cinco níveis de visibilidade importantes.
+A visibilidade depende das informações, dos controlos de partilha e do acesso permitido para a funcionalidade.
 
 | Visibilidade | O que significa |
 | --- | --- |
-| Dados privados do perfil e da conta | O nome do perfil, o correio eletrónico, o número de telefone, a localização guardada, as preferências, os registos de autenticação e outras informações semelhantes da conta são utilizados para operar a Aplicação e não são automaticamente incluídos nas respostas públicas dos recursos. O pessoal autorizado da GEF e os prestadores de serviços podem aceder a esses dados quando necessário para o seu trabalho. Os administradores autorizados também podem pesquisar e gerir o diretório não público de contas. |
-| Pesquisa exata de destinatário | Um utilizador com sessão iniciada que introduza o seu nome de utilizador exato ou o número de telefone completo pode receber o seu nome de utilizador público e o endereço da sua Carteira. Uma pesquisa com apenas parte do nome de utilizador não devolve qualquer utilizador. O número de telefone utilizado na consulta, o nome privado do perfil, o endereço de correio eletrónico, o número de telefone e a localização guardada não são devolvidos no resultado da pesquisa. |
+| Dados privados do perfil e da conta | Os dados pessoais não partilhados, os registos de autenticação e informações de conta semelhantes são usados para operar a Aplicação. Não são automaticamente copiados para as respostas públicas dos recursos. O pessoal autorizado da GEF e os prestadores de serviços podem aceder-lhes quando necessário para o seu trabalho. Os administradores autorizados também podem pesquisar e gerir o diretório de contas não público. |
+| Pesquisa da identidade do destinatário | Uma pessoa com sessão iniciada pode identificar um nome de utilizador exato ou endereço de Carteira e procurar identidades de Fundos suportadas. Os resultados identificam o nome de utilizador ou o Fundo, o endereço e a cadeia; não devolvem nomes privados do perfil nem dados de contacto. O email e o telefone não são chaves de pesquisa de destinatários. Os destinatários guardados e os códigos QR de receção podem ajudar a selecionar o endereço. |
+| Perfil público | Um perfil ativado expõe o endereço, o nome de utilizador quando existir, os campos públicos selecionados e as secções de recursos selecionadas. As predefinições incluem a fotografia e as listas de Vales, Ofertas, Pedidos, Fundos e Catálogos. Os outros dados pessoais são controlados separadamente. O email, o telefone, o nome do local e o ponto exato no mapa partilhados só estão disponíveis através do acesso aos detalhes do perfil com sessão iniciada. Não é fornecida uma secção pública de atividade transacional do perfil. |
 | Dados públicos do catálogo e dos recursos | As descrições, termos, imagens, etiquetas, endereços de Carteira e de contrato, localizações, coordenadas exatas, Ofertas, Procuras, Publicações, Avaliações, regras dos Fundos e configurações técnicas publicadas podem ser visíveis sem iniciar sessão. Os campos públicos podem ser indexados, copiados, partilhados ou associados a uma Carteira ou outro recurso. |
 | Contacto do recurso acessível após iniciar sessão | O correio eletrónico, o telefone, o site ou as instruções de contacto adicionados deliberadamente a um Vale, Fundo ou Procura são removidos das respostas de catálogo e de detalhe sem sessão iniciada. Uma pessoa com sessão iniciada pode pedir o registo completo de um Vale ou Fundo com dados de contacto, ou os métodos de contacto selecionados para uma Procura ativa. O destinatário pode ainda copiar, utilizar ou partilhar essas informações. O acesso aos recursos retirados é mais restrito ao proprietário ou a um administrador. |
+| Listas autorizadas de titulares de Vales | O serviço fornece endereços e saldos indexados de titulares ao proprietário autorizado do Vale, a um signatário da Carteira multissinatura proprietária do contrato do Vale ou a pessoal administrativo autorizado, incluindo pessoal regional no âmbito permitido. Os resultados podem identificar Fundos, multissinaturas e identidades de contas segundo as regras de partilha do perfil, com ligações de perfil e mensageria permitidas. Não fornecem um diretório geral de contactos privados. Os saldos indexados podem estar atrasados em relação à blockchain. |
 | Registos públicos de blockchain | Endereços de Carteiras, contratos, saldos, ativos detidos, transferências, montantes, contrapartes, marcas temporais, assinaturas e ações de contratos podem permanecer visíveis de forma permanente através de redes públicas e exploradores de blocos independentes. A GEF não pode apagar nem reescrever uma blockchain pública. |
 
 As mensagens da Aplicação não são públicas. Os dois participantes podem ver o endereço de Carteira, o nome de utilizador, o avatar, as mensagens, as imagens, o estado da conversa e as marcas temporais um do outro. Os marcadores de leitura, as listas de bloqueio e as quotas de pedidos são registos operacionais e não são públicos.
 
 Retirar um recurso do catálogo da Aplicação não elimina as cópias já efetuadas por outras pessoas, serviços de pesquisa, arquivos, indexadores independentes ou blockchains públicas.
 
+Desativar um perfil público retira essa agregação do serviço de perfis; não elimina os saldos na cadeia pública nem promete anonimato. O acesso à lista de titulares é um limite de permissões da Aplicação, não uma restrição ao que leitores independentes da blockchain podem observar.
+
 ## 5. Campos públicos dos recursos
 
 Os campos disponíveis para um recurso podem mudar à medida que a Aplicação evolui. O formulário apresentado antes da publicação é o aviso mais direto sobre o que está a escolher publicar.
+
+As regras regionais de publicação podem exigir a revisão de uma nova listagem ou de uma alteração submetida. Os administradores e revisores regionais autorizados podem consultar, corrigir, aprovar, recusar, retirar ou restaurar recursos dentro das permissões atribuídas. Os registos de revisão podem incluir o conteúdo proposto, o motivo, quem atuou, a região, a decisão e os carimbos de data e hora. Uma alteração pendente não substitui automaticamente a listagem pública existente. Estas decisões do catálogo não apagam contratos, saldos nem histórico público.
 
 | Recurso | Informações que podem tornar-se públicas |
 | --- | --- |
@@ -131,11 +143,11 @@ Não tratamos a sua decisão de publicar um campo como consentimento para public
 
 ## 8. Dados obrigatórios e opcionais
 
-A Aplicação identifica os campos obrigatórios no formulário relevante. A criação guiada de uma conta exige atualmente um endereço de Carteira e uma prova de autenticação, um nome, uma imagem de perfil, um país e uma localização guardada, uma moeda preferida e pelo menos um endereço de correio eletrónico ou um número de telefone. O nome de utilizador é opcional. Outros percursos de início de sessão ou recuperação de conta podem criar valores temporários do sistema até o utilizador completar ou corrigir o perfil. Algumas funcionalidades podem exigir informações adicionais sobre transações, contactos, localização, elegibilidade ou recursos.
+A Aplicação identifica os campos obrigatórios no formulário relevante. A criação guiada atual de uma conta exige um endereço de Carteira e prova de autenticação, um nome, uma imagem de perfil, um país e uma localização guardada, e uma unidade de conta preferida. O email e o telefone são opcionais; o nome de utilizador é opcional no esquema do perfil e pode ser sugerido durante o registo. Outros percursos de início de sessão ou recuperação de conta podem criar valores temporários do sistema até o utilizador completar ou corrigir o perfil. Algumas funcionalidades podem exigir informações adicionais sobre transações, contactos, localização, elegibilidade ou recursos. Os contactos opcionais do perfil não eliminam a responsabilidade do Emissor de fornecer as informações de contacto e resolução de litígios exigidas pelas condições do seu Vale e pelos Termos de Serviço.
 
 Os restantes campos do perfil e dos recursos são opcionais, salvo indicação em contrário no formulário. Se não fornecer as informações obrigatórias, poderemos não conseguir criar uma conta, autenticá-lo, submeter uma transação, publicar um recurso, prestar apoio, cumprir um requisito legal ou disponibilizar a funcionalidade solicitada.
 
-Opcional não significa privado depois da publicação. Um dado de contacto, uma imagem, uma descrição ou um ponto no mapa opcionais tornam-se públicos se os adicionar a um recurso e publicar esse recurso.
+Os campos opcionais também podem ser partilhados. A sua visibilidade segue os controlos do perfil e as regras de acesso específicas dos recursos acima descritas. As informações copiadas para uma descrição pública, imagem, anexo ou ponto no mapa podem tornar-se públicas mesmo quando o campo correspondente do perfil é privado. Os campos de contacto dedicados têm o acesso mais restrito descrito neste Aviso.
 
 ## 9. Como recebemos os dados
 
@@ -236,6 +248,8 @@ Também pode apresentar uma reclamação à [Office of the Data Protection Commi
 ## 17. Alterações a este Aviso
 
 A GEF revê este Aviso quando o funcionamento da Aplicação, os prestadores, os requisitos legais ou as práticas de dados mudam de forma substancial. Publicaremos nesta página a versão atual e a data de entrada em vigor e forneceremos qualquer aviso ou consentimento adicional exigido pelo direito aplicável.
+
+A versão 1.1 atualiza as descrições factuais dos contactos opcionais, da identidade dos destinatários, dos controlos do perfil público, das listas autorizadas de titulares, da revisão regional de listagens e da expiração de sessões. Continuam a aplicar-se as finalidades, bases legais, direitos, canais de reclamação e responsabilidades estabelecidos neste Aviso.
 
 Um Aviso posterior não torna públicos dados que antes eram privados. A visibilidade de um recurso é determinada pelos campos, controlos e avisos aplicáveis quando este é publicado ou posteriormente editado.
 

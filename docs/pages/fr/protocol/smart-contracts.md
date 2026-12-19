@@ -14,6 +14,8 @@ Pour les mécanismes de création, d’émission, de destruction et d’expirati
 
 Un Bassin d’engagements rassemble des Bons sélectionnés selon des règles publiées. Son contrat détient l’inventaire et échange les actifs pris en charge. Un dépôt ne donne pas automatiquement au déposant des parts du Bassin ni des droits de remboursement, de retrait, de récompense ou de gouvernance. De tels droits exigent des conditions distinctes et communiquées aux participants.
 
+L’action **Dépôt** de l’Application actuelle est un envoi direct à l’adresse du Bassin. La fonction de contrat `deposit()`, toujours présente, est un autre point d’entrée, soumis à des contrôles. La [référence logicielle](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en anglais, compare ces deux opérations à un échange entrant.
+
 ### Composition et dépendances facultatives
 
 Vérifiez quels Bons le Bassin accepte, comment il établit ses taux de change, ses limites et ses frais, et qui peut les modifier. La référence technique décrit la [configuration et le verrouillage des paramètres d’un Bassin](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ Le taux de change d’un Bassin est distinct de la valeur déclarée d’un Bon 
 
 ## Politique et limites des redevances
 
-La **« Limite de crédit »** de l’Application est le solde maximal d’un Bon donné que le Bassin peut détenir. Elle décrit une capacité d’échange, plutôt qu’un emprunt personnel ou une garantie d’exécution. Consultez les [règles et la configuration du Bassin](https://software.cosmolocal.credit/contracts/pools) pour comprendre l’application des limites et des frais.
+La **« Limite de crédit »** de l’Application encadre les échanges faisant entrer un Bon donné dans un Bassin. Le contrôle porte sur le solde réel déjà détenu, augmenté du montant entrant. Il décrit une capacité d’échange, et non un emprunt personnel ou une garantie d’exécution.
+
+Les envois directs peuvent porter les avoirs au-delà de ce seuil sans recevoir d’actif en échange. **Lorsque la limite est atteinte ou dépassée, aucun montant supplémentaire de ce Bon ne peut entrer par échange.** Un échange sortant par ailleurs admissible peut réduire le solde et rétablir une capacité entrante. « Limite de dépôt » est un terme à abandonner dans la documentation de l’Application ; il ne désigne pas une restriction générale de réception du jeton. Consultez [Limites de crédit et contributions directes](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions), en anglais, pour les contrôles exacts et l’API de dépôt toujours présente.
 
 ## Contrôleur des frais de protocole
 

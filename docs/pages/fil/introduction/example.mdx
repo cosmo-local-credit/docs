@@ -14,13 +14,17 @@ Bawat kalahok ay gumagawa ng Voucher na may malinaw na tuntunin at naglalathala 
 - magagamit ang Voucher ng mekaniko para sa pagkukumpuni; at
 - magagamit ang Voucher ng dentista para sa serbisyong dental.
 
-Gumagawa ang dentista ng Pool ng Pangako na **Health Market**, naglalathala ng mga patakaran, tumatanggap ng tatlong Voucher, at nagdedeposito ng ilang Voucher sa serbisyong dental. Tinutukoy ng naka-configure na token-balance cap ng Pool kung gaano karaming Voucher ng magsasaka at mekaniko ang maaari nitong hawakan. Mga kontrol sa kapasidad ng Pool ang **“Credit limit”** na ito sa App, hindi personal na pautang.
+Gumagawa ang dentista ng Pool ng Pangako na **Health Market**, inilalathala ang mga patakaran nito, tinatanggap ang tatlong Voucher para sa palitan, at nagbibigay ng ilang Voucher sa serbisyong dental gamit ang **Deposito**, na nagbubukas ng **Ipadala** patungo sa Pool. Nagtatakda ang dentista ng **“Credit limit”** para sa papasok na palitan ng bawat Voucher. Kinokontrol ng mga ito ang kapasidad sa palitan ng Pool; hindi sila personal na pautang.
 
 Nakikita ng magsasaka ang Pangangailangan ng dentista para sa lokal na pagkain, sinusuri ang mga tuntunin ng Voucher at Pool ng dentista, at ipinagpapalit ang Voucher sa basket ng pagkain para sa Voucher sa serbisyong dental. Pagkatapos, nagpapa-appointment ang magsasaka, inihaharap ang Voucher, tumatanggap ng ipinangakong pangangalaga, at itinatala ng dentista ang discharge.
 
 Ipinagpapalit ng mekaniko ang Voucher sa pagkukumpuni para sa Voucher sa basket ng pagkain na hawak na ngayon ng Pool, at ginagamit ito para sa paghahatid ng pagkain. Maaaring ipalit ng dentista ang Voucher sa serbisyong dental sa Voucher ng mekaniko at gamitin iyon upang ipaayos ang sasakyan.
 
 Bawat palitan sa Pool ay nagsesettle ng mga balanse ng Voucher. Hiwalay na nananatiling responsable ang bawat Tagapag-isyu sa ipinangakong pagkain, pagkukumpuni, o serbisyong dental. Nagbibigay-daan ang Pool sa pagpapalitan ng maraming panig nang hindi kailangang magkatugma sa parehong oras ang gusto ng bawat pares.
+
+**Kapag lumampas sa credit limit ang hawak dahil sa direktang kontribusyon:** ipagpalagay na 100 ang limitasyon ng Voucher sa pagkain at may hawak na 80 ang Pool. Sa karaniwang token at walang bayarin, pasok ang palitang nagdadala ng 20 papasok, ngunit bigo ang nagdadala ng 21. Magsimula muli sa 80: kung direktang magpadala ng 50, magiging 130 ang hawak at walang Voucher sa serbisyong dental na ibabalik. Wala nang anumang positibong dami ng Voucher sa pagkain na maaaring ipasok sa pamamagitan ng palitan. Ang palitang pasok sa iba pang kondisyon at naglalabas ng 40 Voucher sa pagkain ay magpapababa sa hawak sa 90, kaya may kapasidad na 10 para sa papasok. Dapat ding maging kwalipikado ang isa pang papasok na Voucher at lahat ng natitirang kondisyon ng palitan.
+
+Magkakaiba ang presyo ng Offering ng magsasaka, ang nakasaad na halaga ng isang Voucher sa pagkain at ang rate ng palitan sa Health Market. Nagkakasundo ang mga kalahok sa ibibigay at sa halaga ng Voucher na ipapadala. Itinatala ng pribadong mensahe sa paghahatid o order ang mga tagubilin; hindi nito muling kinakalkula ang natapos nang paglilipat.
 
 ## Mas advanced na halimbawa: routed exchange
 
@@ -60,7 +64,7 @@ Sinusuri ng bawat Tagapangasiwa ng Pool ang mga asset at inilalathala ang sarili
 - ang kasalukuyang may-ari ng `SwapPool`, proxy administrator, at mahahalagang dependency controller;
 - mga tinanggap na Voucher at ibang suportadong asset;
 - mga paraan ng rate ng palitan o quote;
-- mga cap sa balanse ng token na tinatawag na **“Credit limit”** sa App;
+- mga hangganan sa papasok na palitan, na tinatawag na **“Credit limit”** sa App;
 - mga bayarin sa Pool at protocol;
 - imbentaryo at mga kapangyarihan sa pag-withdraw ng liquidity; at
 - anumang garantiya, reserba, o suportang hiwalay na pinondohan.
@@ -73,13 +77,15 @@ Hawak ng Pool sa transportasyon ang mga Voucher sa mais na maaaring ipalit sa Vo
 
 Nadaragdagan ng deposito ang magagamit na imbentaryo ng Pool, ngunit hindi ito awtomatikong lumilikha ng bahagi sa Pool o karapatan sa pagbabayad, withdrawal, reward, o pamamahala. Kailangang manggaling ang gayong mga karapatan sa hiwalay na isiniwalat na kaayusan.
 
+Sa kasalukuyang App, karaniwang pagpapadala ang paraan ng pagdagdag sa imbentaryo. Maaaring may direktang matanggap bago maaprubahan ang Voucher para sa palitan, at maaaring lumampas sa hangganan ng papasok na palitan ang hawak. Hiwalay na sinusuri ng Tagapangasiwa ang hindi inaasahang imbentaryo; ang pagtanggap nito ay hindi awtomatikong pag-endorso, pag-apruba o kasunduang magbayad pabalik.
+
 ### 5. Nakakahanap ang App ng ruta at nagbibigay ng quote
 
 Binubuksan ng Wallet ng paaralan ang view na **Kredito** at pinipili ang Voucher sa pagkain. Tinatantiya ng CLC Core ang posibleng daan:
 
 `transport voucher → mobility Pool → maize voucher → food-security Pool → meal voucher`
 
-Hindi pa pangakong magtatagumpay ang palitan ang resultang ito. Nakasalalay ang bawat hop sa kasalukuyang pagtanggap, mga cap ng Pool sa balanse ng token, magagamit na imbentaryo, configuration ng quote at bayarin, suportadong kilos ng token, at pagiging napapanahon ng datos ng serbisyo.
+Hindi pa pangako ng matagumpay na palitan ang resultang ito ng pagtuklas. Nakadepende ang bawat hakbang sa kasalukuyang pag-apruba sa Voucher para sa palitan, natitirang kapasidad sa papasok na credit, available na imbentaryo, pagsasaayos ng quote at bayarin, suportadong kilos ng token at pagiging napapanahon ng serbisyo. Kasama ang direktang kontribusyon sa aktuwal na balanse. Hindi maaaring ipasok sa Pool sa pamamagitan ng palitan ang Voucher na nasa o lampas sa credit limit, ngunit maaari pa rin itong ilabas sa kwalipikadong palitan.
 
 Pinipili ng paaralan ang halagang nais nitong **Kunin** o **Gastusin**. Nagku-quote ang App para sa buong palitan. Ipinapakita ng **Mga detalye ng ruta** ang dalawang hop, mga halaga, at bayarin sa Pool at protocol sa bawat hakbang. Sinusuri ng paaralan ang minimum na matatanggap at pag-expire ng quote bago magpatuloy.
 
@@ -117,7 +123,7 @@ Iba ang **“Humiling ng pag-retire”**: hinihiling ng kasalukuyang may-ari sa 
 
 ## Kapag walang available na ruta
 
-Maaaring walang mahanap na ruta ang App o mabigo ang quote kapag kulang ang imbentaryo, lalampas sa cap ng Pool, hindi tinatanggap ang Voucher, hindi suportado ang token o quoter, kulang ang input sa Wallet, luma ang datos ng ruta, o nabigo ang huling simulation ng batch. Maaari ring mag-expire o mawalan ng bisa ang quote bago isumite dahil nagbabago ang kalagayan ng Pool.
+Maaaring walang mahanap na ruta ang App o mabigo ang quote kapag kulang ang imbentaryo, lalampas ang papasok na palitan sa natitirang kapasidad ng Voucher, hindi tinatanggap ang Voucher, hindi suportado ang token o quoter, kulang ang input sa Wallet, luma ang data ng ruta, o bigo ang simulation ng huling batch. Maaari ring mag-expire o mawalan ng bisa ang quote bago isumite habang nagbabago ang estado ng Pool.
 
 Hindi binabago ng resultang iyon ang Pangangailangan, Offering, o mga umiiral na obligasyon ng Tagapag-isyu sa Voucher. Maaaring i-refresh ng kalahok ang ruta, pumili ng mas maliit na halaga, gumamit ng ibang kwalipikadong input Voucher, o maghintay na magbago ang kalagayan ng Pool.
 

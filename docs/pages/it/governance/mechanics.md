@@ -41,6 +41,8 @@ Un amministratore di registro o catalogo può affrontare elenchi errati, l'integ
 
 La rettifica o la rimozione di una quotazione non revoca un regolamento on-chain, non rimuove un saldo, non modifica la configurazione indipendentemente governata di un Fondo né assolve un impegno in essere. Tali risultati richiedono l'autorità e il processo applicabili al contratto, al Fondo, all'emittente o all'obbligo giuridico in questione.
 
+Le regole regionali di inclusione possono richiedere l'approvazione di nuove risorse e modifiche. Le richieste in attesa o respinte non sostituiscono automaticamente una voce pubblicata; l'assegnazione geografica di un amministratore ne limita l'autorità. Un'esenzione per account attendibili o una regola di pubblicazione automatica è un permesso operativo, non un'approvazione di merito o una garanzia. La [documentazione delle risorse](https://software.cosmolocal.credit/core-api/resources-and-visibility), in inglese, descrive il funzionamento attuale di autorizzazioni e revisioni.
+
 ## Evidenza del percorso e responsabilità
 
 Uno scambio instradato mantiene distinti i Fondi che lo compongono. Ogni Fondo applica le proprie regole e i propri controlli. Una ricevuta congiunta non unisce la governance dei Fondi né trasferisce la responsabilità di un Emittente all'operatore del percorso. Per i registri tecnici delle transazioni, consulti il [riferimento sugli scambi del software](https://software.cosmolocal.credit/contracts/swaps).
@@ -73,3 +75,7 @@ Questi strumenti sono facoltativi. L'App pubblica attualmente fornisce il routin
 L'operatore di app o il gestore di registro può nascondere, segnalare, sospendere o rimuovere un elemento da un'interfaccia. Tale azione non richiede necessariamente la sospensione di un contratto intelligente, l'annullamento di una transazione completata, la rimozione di un record di blockchain pubblico, l'eliminazione di un saldo o l'adempimento di un obbligo tra gli utenti. I piani di governance dovrebbero distinguere i controlli di interfaccia dalle autorità che esistono in catena e dai doveri legali che continuano fuori della catena.
 
 Per un approccio più ampio, vedere il Libro bianco [Capitolo Meccanica della governance](/it/white-paper/chapter-11-governance-mechanics).
+
+Il **Limite di credito** di un Fondo regola gli scambi in ingresso di un Buono, usando il saldo reale più l'importo in ingresso. Un contributo diretto può portare il saldo oltre il limite; nessuna ulteriore quantità di quel Buono può allora entrare tramite scambio finché non torna disponibile un margine sufficiente. Il Responsabile dovrebbe valutare i saldi inattesi o non ammessi senza considerare la ricezione come approvazione, sostegno o promessa di rimborso. Gli scambi in uscita ammissibili e i prelievi autorizzati possono ancora ridurre l'inventario.
+
+Il controllo multisig condivide l'autorità sul contratto secondo la soglia di firme configurata. Una proposta non è eseguita per il solo fatto di essere stata presentata o confermata: controlli lo stato di esecuzione. Le modifiche al catalogo autorizzate separatamente e i contributi diretti non richiedono automaticamente lo stesso quorum. Le responsabilità dell'Emittente e del Responsabile del Fondo restano distinte dall'indirizzo che esercita il controllo tecnico.

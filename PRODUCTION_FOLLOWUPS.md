@@ -1,8 +1,17 @@
 # Follow-ups outside the website correction
 
-These are recommendations, not changes made to the App, Core, Protocol,
-tracker/indexer, simulator, or video scripts. Source snapshots and website
-decisions are recorded in [the production audit](PRODUCTION_ALIGNMENT_AUDIT.md).
+Source-code, operational and training follow-ups below remain recommendations.
+Following the owner's authorization on 19 December 2026, Markdown-only
+corrections have been committed and pushed in Protocol, Core, ETH Tracker,
+ETH Indexer and the simulator. Their exact checkout commits and changed files are recorded in
+[the documentation checkpoint](PRODUCTION_DOCS_FOLLOWUP_CHECKPOINT.json).
+Every changed file in those five repositories is `.md`; their whitespace
+checks pass. No source code, Solidity, ABI, generated schemas, migrations,
+tests, model behavior, frozen results or deployment files changed. Those
+separate repository edits have verified signed commits and remote branch tips.
+
+Source snapshots and website decisions are recorded in
+[the production audit](PRODUCTION_ALIGNMENT_AUDIT.md).
 
 ## App and translations
 
@@ -19,7 +28,15 @@ decisions are recorded in [the production audit](PRODUCTION_ALIGNMENT_AUDIT.md).
   all 17 App catalogs. Test both desktop/mobile and maintain displayed units.
 - Keep localized documentation handoffs tied to deployed, reviewed revisions.
   A locale's older Privacy translation is not automatically v1.1 because its
-  URL exists. The docs expose an English-update notice while it is pending.
+  URL exists. All 16 translations are now reconciled and validated locally
+  against Privacy v1.1; production deployment and App-link verification remain
+  outstanding. Future pending revisions use a marked English-update notice.
+- Correct the Dzongkha App catalog's `Want` and `Wants` entries: production
+  commit `a0d24a870cd16dd1f2601453fe503baa1e98d57d`,
+  `packages/i18n/src/catalogs/dz/messages.po`, currently contains Arabic
+  `طلب` and `الطلبات`. The docs retain the established Dzongkha
+  `དགོས་མཁོ` with the English `Want` identifier instead of copying that error.
+  This is an App translation follow-up; no App catalog is changed here.
 
 ## Core API and event reporting
 
@@ -35,13 +52,15 @@ decisions are recorded in [the production audit](PRODUCTION_ALIGNMENT_AUDIT.md).
 - Distinguish ordinary transfers, checked `Deposit` events, swap inputs and
   derived `deposited` activity. Preserve de-duplication; do not infer missing
   activity solely from the absence of a raw Pool event.
-- Update tracker/indexer explanatory comments and data guides as needed.
-  Recognized-contract coverage is not detection of every arbitrary asset.
+- The Markdown tracker/indexer data-guide corrections are prepared as recorded
+  above. Source-comment changes remain a separate follow-up. Recognized-contract
+  coverage is not detection of every arbitrary asset.
 
 ## Protocol
 
-- Qualify `Limiter`/`ILimiter`/`SwapPool` documentation and historical invariant
-  comments: thresholds are enforced by checked callers, not token-wide receipt.
+- The Markdown specification now distinguishes checked callers from token-wide
+  receipt. Qualifying historical `Limiter`/`ILimiter`/`SwapPool` source comments
+  remains a separate change.
 - Keep executable logic, admission policy, ABI and arithmetic unchanged.
 - Identify or add focused characterization tests for a plain-token direct
   receipt above the limit, checked refusal, no reciprocal output/Pool Deposit
@@ -77,5 +96,7 @@ decisions are recorded in [the production audit](PRODUCTION_ALIGNMENT_AUDIT.md).
 3. Reconcile and validate documentation translations one language at a time.
 4. Verify the App's localized deep links against the deployed revision.
 
-Commits, deployment, and changes outside the two documentation repositories
-remain user-managed.
+The owner authorized the signed Git handoff on 19 December 2026. Production
+deployment verification remains outstanding. Further source-code or operational
+changes outside the documentation correction require their own implementation
+scope; the Markdown-only corrections above do not authorize them.

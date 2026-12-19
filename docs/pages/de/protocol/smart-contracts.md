@@ -14,6 +14,8 @@ Die Mechanismen für Erstellung, Prägen, Verbrennen und Ablauf finden Sie unter
 
 Ein Commitment-Fonds führt ausgewählte Gutscheine unter veröffentlichten Regeln zusammen. Sein Vertrag hält Bestände und tauscht unterstützte Vermögenswerte. Eine Einzahlung gibt der einzahlenden Person nicht automatisch Fondsanteile oder Rechte auf Rückzahlung, Abhebung, Belohnung oder Governance; solche Rechte benötigen gesondert offengelegte Bedingungen.
 
+Die aktuelle App-Aktion **Einlagen** ist eine direkte Sendung an die Fondsadresse. Die weiterhin vorhandene Vertragsfunktion `deposit()` ist ein anderer Zugangsweg, der Prüfungen durchführt. Die [Software-Dokumentation](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) vergleicht beide Vorgänge mit einem eingehenden Tausch auf Englisch.
+
 ### Zusammensetzung und optionale Abhängigkeiten
 
 Prüfen Sie, welche Gutscheine ein Fonds akzeptiert, wie er Wechselkurse festlegt, welche Grenzen und Gebühren gelten und wer sie ändern kann. Die Softwarereferenz beschreibt die [Konfiguration und Versiegelung von Fonds](https://software.cosmolocal.credit/contracts/pools).
@@ -40,7 +42,9 @@ Der Wechselkurs eines Fonds ist vom angegebenen Wert eines Gutscheins und den Ei
 
 ## Gebührenpolitik und Grenzwerte
 
-Das **„Kreditlimit“** der App ist der maximale Saldo eines bestimmten Gutscheins, den ein Fonds halten darf. Es beschreibt die Tauschkapazität statt persönlicher Kreditaufnahme oder einer Erfüllungsgarantie. Unter [Fondsregeln und Konfiguration](https://software.cosmolocal.credit/contracts/pools) wird erklärt, wie Grenzen und Gebühren angewendet werden.
+Das **„Kreditlimit“** der App regelt eingehende Tauschvorgänge mit einem bestimmten Gutschein in einem Fonds. Die Prüfung verwendet den tatsächlich vorhandenen Bestand plus die eingehende Menge. Es beschreibt Tauschkapazität, keine persönliche Kreditaufnahme oder Erfüllungsgarantie.
+
+Direkte Sendungen können den Bestand über diesen Schwellenwert erhöhen, ohne einen Tauschgegenwert zu erhalten. **Ist das Limit erreicht oder überschritten, kann keine weitere Menge dieses Gutscheins hineingetauscht werden.** Ein ansonsten zulässiger ausgehender Tausch kann den Bestand senken und Aufnahmekapazität wiederherstellen. „Einzahlungslimit“ ist veraltete App-Dokumentationsterminologie, keine generelle Einschränkung des Token-Empfangs. Die Seite [Kreditlimits und direkte Beiträge](https://software.cosmolocal.credit/contracts/pools#credit-limits-and-direct-contributions) beschreibt die genauen Prüfungen und die weiterhin vorhandene Einzahlungs-API auf Englisch.
 
 ## Protokollgebührencontroller
 
