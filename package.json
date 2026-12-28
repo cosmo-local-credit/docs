@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vocs dev",
-    "build": "npm run check:release && node scripts/run_vocs_build.mjs && node scripts/finalize_multilingual_build.mjs && node scripts/check_build_asset_sizes.mjs && npm run check:software-reference:build && npm run check:production:build && node scripts/check_publication_notices.mjs --built",
+    "build": "npm run check:release && node scripts/run_vocs_build.mjs && node scripts/finalize_multilingual_build.mjs && node scripts/check_build_asset_sizes.mjs && npm run check:software-reference:build && npm run check:production:build && node scripts/check_publication_notices.mjs --built && node scripts/check_voucher_terms.mjs && node scripts/check_pool_terms.mjs",
     "check:release": "npm run check:production && npm run typecheck && npm run check:i18n && npm run i18n:headings:check && npm run check:theme && npm run check:software-reference && node scripts/check_clarity_review.mjs && npm run check:publication-notices",
     "check:theme": "node scripts/check_theme.mjs",
     "check:software-reference": "node --test scripts/software_reference_rollout.test.mjs scripts/heading_data.test.mjs scripts/heading_aliases.test.mjs scripts/white_paper_release.test.mjs && node scripts/check_heading_aliases.mjs && node scripts/check_software_reference_links.mjs",

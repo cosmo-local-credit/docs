@@ -120,7 +120,11 @@ export function sidebarForLocale(locale: SupportedLocale): SidebarItem[] {
           { text: policyMessages.privacy, link: link('/governance/privacy') },
           { text: policyMessages.dataProtection, link: link('/governance/data-protection') },
           { text: policyMessages.childSafeguarding, link: link('/governance/child-safeguarding') },
-        { text: messages.items.terms, link: link('/governance/terms') },
+          { text: messages.items.terms, link: link('/governance/terms') },
+          ...(documentationLocale === 'en' ? [
+            { text: 'Voucher Terms and Conditions', link: '/governance/voucher-terms' },
+            { text: 'Pool Terms and Conditions', link: '/governance/pool-terms' },
+          ] : []),
         ],
       }]
       : []),
