@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { MDXProvider } from 'vocs/mdx-react'
 
 import { SiteControls } from './components/SiteControls'
+import { MinimumTermsSupplement } from './components/MinimumTermsSupplement'
 import { HeadingAliases } from './components/HeadingAliases'
 import { EnglishSourceLinks } from './components/EnglishSourceLinks'
 import { WhitePaperReadingContext, type SoftwareReadingNote } from './components/WhitePaperReadingContext'
@@ -51,7 +52,11 @@ export default function Layout({ children, path }: { children: ReactNode; path: 
       <SiteControls initialPath={path} />
       <MDXProvider components={withUpdates}>
         <EnglishSourceLinks path={path}>
-          <HeadingAliases path={path}>{children}</HeadingAliases>
+          <HeadingAliases path={path}>
+            {sourcePath === '/governance/terms'
+              ? <MinimumTermsSupplement>{children}</MinimumTermsSupplement>
+              : children}
+          </HeadingAliases>
         </EnglishSourceLinks>
       </MDXProvider>
     </>
